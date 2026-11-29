@@ -17,7 +17,7 @@
     "favicon": "https://www.radiosgold.com/favicon.png",
     "homepage": "https://www.radiosgold.com/",
     "stationUuid": "376e6c51-60d9-4647-8231-5400285ace6a",
-    "checkedAt": "2026-11-28T12:08:35.736Z",
+    "checkedAt": "2026-11-29T12:15:28.923Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -49,7 +49,7 @@
     "favicon": "https://zeno.fm/_ipx/s_144x144/https://images.zeno.fm/JlNSvkhKIeLNfu040zecnGtPqb7gY7DJA8Xubr6WQ-U/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNWQzYTk0NjMtMmEzNi00ZDEzLWIwZTEtYTcwOTdmZmViYzUxL2ltYWdlLz91PTE3Mzg1MTc5ODYwMDA.webp",
     "homepage": "https://zeno.fm/radio/conquista-webstation-brazil/",
     "stationUuid": "3700a67f-ae02-4aa6-8c5d-8a72f42e429f",
-    "checkedAt": "2026-11-28T12:08:35.747Z",
+    "checkedAt": "2026-11-29T12:15:28.926Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -76,7 +76,7 @@
     "favicon": "https://mpxwebradio.com/wp-content/uploads/2021/02/HITStop40.png",
     "homepage": "https://mpxwebradio.com/",
     "stationUuid": "0772d037-c55e-4428-80c8-b72f7caf5927",
-    "checkedAt": "2026-11-28T12:08:35.757Z",
+    "checkedAt": "2026-11-29T12:15:28.927Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -96,10 +96,35 @@
     "favicon": null,
     "homepage": "https://radio.liv.fran.nom.br/",
     "stationUuid": "9962ef6a-b5e5-4b31-9c7e-1ae742cdf8a1",
-    "checkedAt": "2026-11-28T12:08:36.394Z",
+    "checkedAt": "2026-11-29T12:15:29.354Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Rádio Dracena",
+    "url": "https://stream.zeno.fm/6zryrkgn698uv",
+    "country": "BR",
+    "type": "1980s",
+    "tags": [
+      "1980s",
+      "2000s",
+      "80s",
+      "90s",
+      "brazilian music",
+      "pop",
+      "pop music"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": "por",
+    "favicon": null,
+    "homepage": "https://zeno.fm/radio/radiodracena/",
+    "stationUuid": "b2325606-e214-47bb-b46c-87bcae423075",
+    "checkedAt": "2026-11-29T12:15:29.434Z",
+    "status": 404,
+    "contentType": null,
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "GOLD WEB RADIO (224kbps/mp3)",
@@ -118,7 +143,7 @@
     "favicon": "https://www.radiosgold.com/favicon.png",
     "homepage": "https://www.radiosgold.com/",
     "stationUuid": "63f3df26-1174-4ffe-b344-1b355c162d7c",
-    "checkedAt": "2026-11-28T12:08:36.701Z",
+    "checkedAt": "2026-11-29T12:15:29.523Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -141,7 +166,7 @@
     "favicon": null,
     "homepage": "http://www.circusradio.com/",
     "stationUuid": "19c2ba1d-0975-4aa0-9998-9892f3e27f17",
-    "checkedAt": "2026-11-28T12:08:37.704Z",
+    "checkedAt": "2026-11-29T12:15:30.286Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -164,7 +189,7 @@
     "favicon": "https://static.wixstatic.com/media/688516_0f0d5b22ff844b51b7002894cb4c3309%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/688516_0f0d5b22ff844b51b7002894cb4c3309%7emv2.png",
     "homepage": "http://www.radiogold.com.br/",
     "stationUuid": "d628cd75-f070-4e29-9bad-d458850f246e",
-    "checkedAt": "2026-11-28T12:08:37.779Z",
+    "checkedAt": "2026-11-29T12:15:30.298Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -190,10 +215,32 @@
     "favicon": "https://timewave.vidflowhub.com/logo.png",
     "homepage": "https://timewave.vidflowhub.com/",
     "stationUuid": "5600820d-b58f-4ae3-a847-fed33b81aa0e",
-    "checkedAt": "2026-11-28T12:08:38.084Z",
+    "checkedAt": "2026-11-29T12:15:30.422Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Jovem Pan FM - Passo Fundo - RS",
+    "url": "https://radio.saopaulo01.com.br:10937/aac",
+    "country": "BR",
+    "type": "80s",
+    "tags": [
+      "80s",
+      "90s",
+      "music",
+      "pop"
+    ],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": "portuguese",
+    "favicon": null,
+    "homepage": "https://jovempan.com.br/afiliada/passo-fundo-fm",
+    "stationUuid": "f71c6531-1af4-4886-8ce8-533f7daa90a5",
+    "checkedAt": "2026-11-29T12:15:31.031Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Rádio 80FM - I Love 80s",
@@ -211,7 +258,7 @@
     "favicon": "https://www.radio80fm.com.br/uploads/1672170046-80fm.ico",
     "homepage": "http://www.radio80fm.com.br/",
     "stationUuid": "35dff0d5-b74c-4607-b240-dad44900b9d2",
-    "checkedAt": "2026-11-28T12:08:39.112Z",
+    "checkedAt": "2026-11-29T12:15:31.284Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -230,7 +277,7 @@
     "favicon": null,
     "homepage": "https://radio.liv.fran.nom.br/",
     "stationUuid": "8a3d16ce-0c20-4af6-af54-47b89ed2f1c8",
-    "checkedAt": "2026-11-28T12:08:39.209Z",
+    "checkedAt": "2026-11-29T12:15:31.449Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -257,7 +304,7 @@
     "favicon": "https://www.animenight.com.br/logo.png",
     "homepage": "https://www.animenight.com.br/",
     "stationUuid": "8f19d10d-5b9f-4120-964c-eebbb3745921",
-    "checkedAt": "2026-11-28T12:08:39.562Z",
+    "checkedAt": "2026-11-29T12:15:31.607Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -274,7 +321,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/conquista-webstation-brazil/",
     "stationUuid": "62c15aba-1d58-4547-9cb5-f26d556e1f8a",
-    "checkedAt": "2026-11-28T12:08:42.091Z",
+    "checkedAt": "2026-11-29T12:15:34.002Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -291,7 +338,7 @@
     "favicon": "https://gold947.com.br/images/ic-logo-gold@2x.webp",
     "homepage": "https://gold947.com.br/html",
     "stationUuid": "e66cae6b-8ef8-4998-85a6-f0588f04eb73",
-    "checkedAt": "2026-11-28T12:08:43.458Z",
+    "checkedAt": "2026-11-29T12:15:35.384Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -308,7 +355,7 @@
     "favicon": null,
     "homepage": "https://grauna.com.br/",
     "stationUuid": "cdd11572-fa0e-4d39-82fe-517efbce772c",
-    "checkedAt": "2026-11-28T12:08:43.573Z",
+    "checkedAt": "2026-11-29T12:15:35.400Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -325,7 +372,7 @@
     "favicon": "http://obraluzdelmundo.org/2016/media/k2/items/cache/c82cc4e14a1d2c8c8ffff9840d24b558_L.jpg",
     "homepage": "http://obraluzdelmundo.org/",
     "stationUuid": "00f92537-5028-472a-9f2b-352c9a08123c",
-    "checkedAt": "2026-11-28T12:08:44.160Z",
+    "checkedAt": "2026-11-29T12:15:36.106Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -342,7 +389,7 @@
     "favicon": "https://i0.wp.com/www.massafm.com.br/wp-content/uploads/2023/04/cropped-favicon-massa-fm-1.webp?fit=180%2c180&#038;ssl=1",
     "homepage": "https://www.massafm.com.br/",
     "stationUuid": "7075e336-86e1-4a23-a245-f23ac46a5656",
-    "checkedAt": "2026-11-28T12:08:44.493Z",
+    "checkedAt": "2026-11-29T12:15:36.737Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -359,7 +406,7 @@
     "favicon": "https://radiocatedral.com.br/wp-content/uploads/2019/07/logo-catedral-oficial-e1562107838784.jpg",
     "homepage": "https://radiocatedral.com.br/",
     "stationUuid": "9af7c04b-3c92-4d3a-88f9-22b862b9ac7e",
-    "checkedAt": "2026-11-28T12:08:47.200Z",
+    "checkedAt": "2026-11-29T12:15:38.925Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -376,44 +423,27 @@
     "favicon": null,
     "homepage": "https://estereosom.com.br/",
     "stationUuid": "5d89f896-5714-4b82-aa5e-39dff6e7b371",
-    "checkedAt": "2026-11-28T12:08:48.004Z",
+    "checkedAt": "2026-11-29T12:15:39.825Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "Rádio Líder FM 93.5",
-    "url": "http://ice.stmserver.com/radio/8020/radio",
+    "name": "Rádio Guaíba",
+    "url": "https://radio.saopaulo01.com.br:10827/stream",
     "country": "BR",
     "type": "AAC",
     "tags": [],
     "codec": "AAC",
-    "bitrate": 128,
+    "bitrate": 64,
     "language": null,
-    "favicon": null,
-    "homepage": "https://www.liderdovalefm.com.br/",
-    "stationUuid": "e89504a6-ab60-4501-8d7b-b10e92243200",
-    "checkedAt": "2026-11-28T12:08:49.114Z",
+    "favicon": "https://guaiba.com.br/wp-content/uploads//2025/03/svgviewer-output.svg",
+    "homepage": "https://guaiba.com.br/",
+    "stationUuid": "1261b546-da1d-4525-8119-44d5c7112ec8",
+    "checkedAt": "2026-11-29T12:15:40.231Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Rádio Livramento",
-    "url": "https://cp-1.owh.radio.br/listen/owh_s35274/radio-mp3",
-    "country": "BR",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 96,
-    "language": null,
-    "favicon": "https://radiolivramento.com.br/wp-content/uploads/2021/06/logoradio.png",
-    "homepage": "https://radiolivramento.com.br/",
-    "stationUuid": "9c890175-d7df-4edc-8f29-227b8b7497f8",
-    "checkedAt": "2026-11-28T12:08:49.417Z",
-    "status": 502,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 502"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Rádio Meio Norte 91.1 FM",
@@ -427,7 +457,7 @@
     "favicon": "https://radiomeionorteto.com.br/wp-content/uploads/2025/03/logo-meio-norte.png",
     "homepage": "https://radiomeionorteto.com.br/",
     "stationUuid": "5b6f5ad3-f99a-4090-9121-fe168a644719",
-    "checkedAt": "2026-11-28T12:08:50.462Z",
+    "checkedAt": "2026-11-29T12:15:41.956Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -444,7 +474,7 @@
     "favicon": "https://static.wixstatic.com/media/37804f_6d90eaf023604a44b1d86bacb3e2b75a%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/37804f_6d90eaf023604a44b1d86bacb3e2b75a%7emv2.png",
     "homepage": "https://www.radionoticias.com.br/",
     "stationUuid": "8eb03f0d-ebf8-4f97-ba85-cdce78522733",
-    "checkedAt": "2026-11-28T12:08:50.832Z",
+    "checkedAt": "2026-11-29T12:15:42.363Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -461,27 +491,27 @@
     "favicon": null,
     "homepage": "http://novotempo.com/radio/",
     "stationUuid": "52e06cd9-4aaf-11e9-a4d7-52543be04c81",
-    "checkedAt": "2026-11-28T12:08:51.149Z",
+    "checkedAt": "2026-11-29T12:15:42.858Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "RADIO TOK",
-    "url": "https://cast2.hoost.com.br:20088/stream",
+    "name": "Rádio Prata FM",
+    "url": "https://r15.ciclano.io/proxy/radiopr2/stream",
     "country": "BR",
     "type": "AAC",
     "tags": [],
     "codec": "AAC",
     "bitrate": 128,
     "language": null,
-    "favicon": "https://radiotok.com.br/wp-content/uploads/2024/06/26232737237.webp",
-    "homepage": "https://radiotok.com.br/",
-    "stationUuid": "6ddbbbb6-79b9-4999-b7e2-1c67f569996c",
-    "checkedAt": "2026-11-28T12:08:52.593Z",
-    "status": 404,
+    "favicon": "https://radiopratafm.com.br/wp-content/uploads/2022/03/header21.jpg",
+    "homepage": "https://radiopratafm.com.br/",
+    "stationUuid": "96abf567-633e-44da-99fe-a112a0b9629e",
+    "checkedAt": "2026-11-29T12:15:43.161Z",
+    "status": 403,
     "contentType": "text/html",
-    "lastFailure": "HTTP 404"
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "Radio Tropical 103.7 FM",
@@ -495,7 +525,7 @@
     "favicon": null,
     "homepage": "https://radiotropicalvix.com.br/",
     "stationUuid": "71a7e038-33b1-4647-880b-2d0eebfb2878",
-    "checkedAt": "2026-11-28T12:08:52.837Z",
+    "checkedAt": "2026-11-29T12:15:44.510Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -512,7 +542,7 @@
     "favicon": "https://zbqsngzwxbgafppfjxyd.supabase.co/storage/v1/object/public/pwa-icons/82e5e039-1d32-4c20-88df-5cdf586765f8/85c8a299-f077-43f6-aee6-ad6133dd4c26/logo/1771540844472-gpunk9.png",
     "homepage": "https://www.socialradio.com.br/radio/verdeolivabsb/",
     "stationUuid": "11f394ba-a852-4036-9378-6c3ec2d46033",
-    "checkedAt": "2026-11-28T12:08:54.015Z",
+    "checkedAt": "2026-11-29T12:15:45.638Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -529,7 +559,7 @@
     "favicon": null,
     "homepage": "https://www.socialradio.com.br/radio/verdeolivatrescoracoes/",
     "stationUuid": "d451198e-098f-45a8-a4c5-6d1ea9fee7ae",
-    "checkedAt": "2026-11-28T12:08:54.217Z",
+    "checkedAt": "2026-11-29T12:15:45.763Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -546,7 +576,7 @@
     "favicon": "https://lh3.googleusercontent.com/H_nSVfHmD_7wr5Lwldg1W2MTPDkn4M-NNv64GR_Syq4TsBz2yF16S4_iTg8GtFWPLJMQpmH8ekucmbbtkiFrsxU=w1280",
     "homepage": "https://www.sertanejofm.com.br/",
     "stationUuid": "39a5bc65-90b4-4f61-b03a-b17e9efb98b5",
-    "checkedAt": "2026-11-28T12:08:54.618Z",
+    "checkedAt": "2026-11-29T12:15:46.186Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -563,7 +593,7 @@
     "favicon": null,
     "homepage": "https://abrantesgospel.dechost.com.br/",
     "stationUuid": "c07a8180-e604-4197-803d-b4b8560a0f98",
-    "checkedAt": "2026-11-28T12:08:56.069Z",
+    "checkedAt": "2026-11-29T12:15:47.526Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -580,7 +610,7 @@
     "favicon": null,
     "homepage": "https://www.dumontfm.com.br/",
     "stationUuid": "6a568293-4924-4e22-b193-935e4ea397dd",
-    "checkedAt": "2026-11-28T12:08:58.853Z",
+    "checkedAt": "2026-11-29T12:15:50.518Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -597,7 +627,7 @@
     "favicon": "https://www.interativa.fm.br/assets/img/interativa-fm-logo-topo.png",
     "homepage": "https://www.interativa.fm.br/",
     "stationUuid": "8de74fe8-67e4-4d4d-bb9a-180b3a26c8ae",
-    "checkedAt": "2026-11-28T12:08:59.585Z",
+    "checkedAt": "2026-11-29T12:15:51.194Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -614,7 +644,7 @@
     "favicon": "https://lirp.cdn-website.com/b3e9f76b/dms3rep/multi/opt/MARINGA-FM---RGB-c4a0259c-111w.png",
     "homepage": "https://www.maringafm.com.br/",
     "stationUuid": "ef01a0de-a6ce-4dc8-b074-b47b1e58514b",
-    "checkedAt": "2026-11-28T12:09:03.642Z",
+    "checkedAt": "2026-11-29T12:15:52.198Z",
     "status": 499,
     "contentType": "text/plain",
     "lastFailure": "HTTP 499"
@@ -631,7 +661,7 @@
     "favicon": "https://www.mega94.com.br/wp-content/uploads/2024/08/logo.svg",
     "homepage": "https://www.mega94.com.br/",
     "stationUuid": "a4a71488-33a0-4899-994d-9afe2634bc91",
-    "checkedAt": "2026-11-28T12:09:03.878Z",
+    "checkedAt": "2026-11-29T12:15:52.248Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -648,7 +678,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio35632_1631195264.png",
     "homepage": "https://www.radios.com.br/aovivo/nova-fm-seabra/35632",
     "stationUuid": "18735ba6-766c-4043-81fb-155ab3755154",
-    "checkedAt": "2026-11-28T12:09:05.211Z",
+    "checkedAt": "2026-11-29T12:15:53.692Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -665,7 +695,7 @@
     "favicon": "https://positividade.fm/wp-content/uploads/2022/04/favicon-32x32-1.png",
     "homepage": "https://positividade.fm/player/",
     "stationUuid": "f9e626d3-370a-43a4-bd3d-ccda45c567bb",
-    "checkedAt": "2026-11-28T12:09:05.649Z",
+    "checkedAt": "2026-11-29T12:15:53.914Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -682,7 +712,7 @@
     "favicon": "https://www.radio80fm.com.br/favicon.ico",
     "homepage": "https://www.radio80fm.com.br/",
     "stationUuid": "cf11fdab-e7f9-4c0d-ac09-b55743510978",
-    "checkedAt": "2026-11-28T12:09:06.335Z",
+    "checkedAt": "2026-11-29T12:15:54.643Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -699,7 +729,7 @@
     "favicon": null,
     "homepage": "https://www.youtube.com/@radioauriverdebauru",
     "stationUuid": "c73234c4-7c65-4ee4-a4da-e0fdb20f02f8",
-    "checkedAt": "2026-11-28T12:09:07.578Z",
+    "checkedAt": "2026-11-29T12:15:56.121Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -716,7 +746,7 @@
     "favicon": null,
     "homepage": "https://www.youtube.com/@radioauriverdebauru",
     "stationUuid": "ba709b6b-49b9-4b56-b87c-a5442fe62665",
-    "checkedAt": "2026-11-28T12:09:07.618Z",
+    "checkedAt": "2026-11-29T12:15:56.148Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -733,7 +763,7 @@
     "favicon": "https://yt3.googleusercontent.com/h6KAPH6zwCV5VxXmzsxco06EUUerBSVKvAOxrViaNsgDFLvLGhnCUPHtg1Eaj-lHqTe3HAohXQ=s176-c-k-c0x00ffffff-no-rj",
     "homepage": "https://www.instagram.com/radioauriverdebauru/",
     "stationUuid": "7b659f56-336e-4712-8b9f-2d84d470b2c1",
-    "checkedAt": "2026-11-28T12:09:07.633Z",
+    "checkedAt": "2026-11-29T12:15:56.235Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -750,7 +780,7 @@
     "favicon": null,
     "homepage": "https://www.webradiobonstempos.com/",
     "stationUuid": "2ce06720-f639-49de-a303-8fc3e104feab",
-    "checkedAt": "2026-11-28T12:09:07.738Z",
+    "checkedAt": "2026-11-29T12:15:56.262Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -767,7 +797,7 @@
     "favicon": null,
     "homepage": "https://radiocajaesportes.webradios.net/",
     "stationUuid": "f1af83b3-c4c4-4736-8cdc-cd3153278358",
-    "checkedAt": "2026-11-28T12:09:08.176Z",
+    "checkedAt": "2026-11-29T12:15:56.795Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -784,7 +814,7 @@
     "favicon": null,
     "homepage": "https://www.radios.com.br/aovivo/radio-cbn-natal-911-fm/11255",
     "stationUuid": "711f57a9-9539-4b49-b7f8-ce0c3423380b",
-    "checkedAt": "2026-11-28T12:09:08.507Z",
+    "checkedAt": "2026-11-29T12:15:57.017Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -801,7 +831,7 @@
     "favicon": "https://blogger.googleusercontent.com/img/a/AVvXsEir3TuSk961SNlIOx5_RAM-rAJai4CBp6UbtdjyejI-yl9mKjlQ-LeZZysgo0eNkhYGNMDxICHSG5MBXiAArsp5PucJg2hqRetFYGns2Ol0aGU85fjpS3XzzO_yqpP1RSM44qpO2yRXehQYNzPVqbALHC2-kDxQPtdzLGZCKZih_vIpC0b-aK7xzorDjJ-F=s1600",
     "homepage": "https://radio.ceadep.com.br/",
     "stationUuid": "6bbc978b-fbf3-40cd-b2a8-ccbd592ccf2e",
-    "checkedAt": "2026-11-28T12:09:08.672Z",
+    "checkedAt": "2026-11-29T12:15:57.022Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -818,7 +848,7 @@
     "favicon": "https://costazul.fm/wp-content/uploads/2021/04/logotipo-costaazul.png",
     "homepage": "https://costazul.fm/",
     "stationUuid": "ac607d6d-5a44-47f7-ae85-f519c4859528",
-    "checkedAt": "2026-11-28T12:09:09.337Z",
+    "checkedAt": "2026-11-29T12:15:57.548Z",
     "status": 404,
     "contentType": "text/html; charset=ISO-8859-1",
     "lastFailure": "HTTP 404"
@@ -835,7 +865,7 @@
     "favicon": null,
     "homepage": "http://www.fmmusicbrasil.com/",
     "stationUuid": "1718a5c0-5f44-4824-a19b-42c67efc75c1",
-    "checkedAt": "2026-11-28T12:09:10.141Z",
+    "checkedAt": "2026-11-29T12:15:58.435Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -852,7 +882,7 @@
     "favicon": "https://postimg.cc/K1DXMcHB",
     "homepage": "https://webgospellouvores.radionline.top/",
     "stationUuid": "13d525d8-83bb-4a27-9783-1b23aa33217a",
-    "checkedAt": "2026-11-28T12:09:10.926Z",
+    "checkedAt": "2026-11-29T12:15:59.162Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -869,7 +899,7 @@
     "favicon": "https://jmonline.com.br/",
     "homepage": "https://jmonline.com.br/",
     "stationUuid": "ed1f1f7e-6da2-4481-9796-4514285d6b1b",
-    "checkedAt": "2026-11-28T12:09:11.546Z",
+    "checkedAt": "2026-11-29T12:15:59.807Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -886,7 +916,7 @@
     "favicon": "https://imgur.com/a/cgkxgIq",
     "homepage": "https://www.radiolance.com.br/",
     "stationUuid": "72b20af3-057b-49e9-bda7-e4aef875b332",
-    "checkedAt": "2026-11-28T12:09:11.659Z",
+    "checkedAt": "2026-11-29T12:15:59.876Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -903,7 +933,7 @@
     "favicon": null,
     "homepage": "https://radiolike.com.br/",
     "stationUuid": "45623452-7831-49f8-ae9c-5ca57d255cec",
-    "checkedAt": "2026-11-28T12:09:11.844Z",
+    "checkedAt": "2026-11-29T12:16:00.067Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -920,7 +950,7 @@
     "favicon": "https://lovenight.orplay.com.br/public/55962-2026-06-03.jpeg",
     "homepage": "https://lovenight.orplay.com.br/",
     "stationUuid": "9ecfde3c-79dc-4532-bd26-afca87129ad2",
-    "checkedAt": "2026-11-28T12:09:11.899Z",
+    "checkedAt": "2026-11-29T12:16:00.096Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -937,7 +967,7 @@
     "favicon": null,
     "homepage": "https://www.radios.com.br/aovivo/radio-manga-879-fm/20840",
     "stationUuid": "6ceefc5c-825b-4369-884a-18c32ceca030",
-    "checkedAt": "2026-11-28T12:09:12.029Z",
+    "checkedAt": "2026-11-29T12:16:00.320Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -954,7 +984,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio13795_1481556161.png",
     "homepage": "https://radiomantiqueira.com/stream-radio?1746053921815",
     "stationUuid": "23ad619a-83f2-4fbf-93e6-26712fdd1a61",
-    "checkedAt": "2026-11-28T12:09:12.164Z",
+    "checkedAt": "2026-11-29T12:16:00.329Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -971,7 +1001,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/161648/cover/1b01a8dd82b5d2d33e7c97c77ec0e8a3.png",
     "homepage": "https://radiomundorock.com/",
     "stationUuid": "c1e83ac9-d8d8-4fe7-a16b-dea1d5996245",
-    "checkedAt": "2026-11-28T12:09:13.680Z",
+    "checkedAt": "2026-11-29T12:16:01.672Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -988,7 +1018,7 @@
     "favicon": "https://radioseara.fm/recursos/favicon.png",
     "homepage": "https://radioseara.fm/ao-vivo/",
     "stationUuid": "1ca16c78-915a-4789-bc57-0db5f61a9256",
-    "checkedAt": "2026-11-28T12:09:14.899Z",
+    "checkedAt": "2026-11-29T12:16:02.933Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1005,7 +1035,7 @@
     "favicon": "https://radioshockbox.com.br/wp-content/uploads/2023/11/SHOCK_BOX_logo_transparente_rgb-768x292.png",
     "homepage": "https://radioshockbox.com.br/",
     "stationUuid": "6014be9c-a8a5-4d7c-9268-60a50bfe34f5",
-    "checkedAt": "2026-11-28T12:09:15.205Z",
+    "checkedAt": "2026-11-29T12:16:03.244Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1022,7 +1052,7 @@
     "favicon": "https://www.google.com/search?q=logo+sintonia+fm&client=ms-android-xiaomi-terr1-rso2&hs=u3cV&sca_esv=38042b1a3801c004&sxsrf=APpeQns2TNlVMW0NeW7M4934JhH9akJr_Q:1784591351714&udm=2&sa=X&ved=2ahUKEwiw8tnsuOKVAxUxrpUCHbxTFgEQ7Al6BAgQEAM&biw=343&bih=623&dpr=2.1#sv=CAMSVxoyKhBlLWZ5UjY5Q2plRWlvLUpNMg5meVI2OUNqZUVpby1KTToOTHVCZzk1YkdYODJHSE0gBCoXCgFzEhBlLWZ5UjY5Q2plRWlvLUpNGAEwAUoECAEQAhgHIJTxhP4GSggQAhgBIAIoAQ",
     "homepage": "https://sintoniafm.noar.radio.br/",
     "stationUuid": "80728630-85a9-4725-b685-1eecd4d44f84",
-    "checkedAt": "2026-11-28T12:09:15.329Z",
+    "checkedAt": "2026-11-29T12:16:03.358Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1039,7 +1069,7 @@
     "favicon": null,
     "homepage": "https://radioviva.com.br/",
     "stationUuid": "7eb61a59-81e7-45ca-a32e-3114853d0916",
-    "checkedAt": "2026-11-28T12:09:16.041Z",
+    "checkedAt": "2026-11-29T12:16:04.116Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1056,7 +1086,7 @@
     "favicon": "https://radioviva.com.br/favicon.ico",
     "homepage": "https://radioviva.com.br/",
     "stationUuid": "c922d499-dba3-47e0-814b-7a264dd8cf59",
-    "checkedAt": "2026-11-28T12:09:16.127Z",
+    "checkedAt": "2026-11-29T12:16:04.144Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1073,7 +1103,7 @@
     "favicon": null,
     "homepage": "https://rainhafm.com.br/",
     "stationUuid": "c049ede6-a261-4851-872b-e6f5539658de",
-    "checkedAt": "2026-11-28T12:09:16.640Z",
+    "checkedAt": "2026-11-29T12:16:04.606Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1090,7 +1120,7 @@
     "favicon": null,
     "homepage": "https://www.rikinews.com.br/",
     "stationUuid": "c4067454-cbc7-4c41-bb60-da211687cfa3",
-    "checkedAt": "2026-11-28T12:09:16.834Z",
+    "checkedAt": "2026-11-29T12:16:04.706Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1107,7 +1137,7 @@
     "favicon": null,
     "homepage": "https://player.uaihost.audio/proxy/7014",
     "stationUuid": "79d45b42-0181-40a8-9859-0d77a0c8a6ec",
-    "checkedAt": "2026-11-28T12:09:17.333Z",
+    "checkedAt": "2026-11-29T12:16:05.137Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1124,7 +1154,7 @@
     "favicon": "https://terrafm94.com.br/wp-content/themes/terrafm/favicon.png",
     "homepage": "https://terrafm94.com.br/",
     "stationUuid": "e6a9a89b-87d5-4103-ac5e-2b02bb9fe735",
-    "checkedAt": "2026-11-28T12:09:18.750Z",
+    "checkedAt": "2026-11-29T12:16:06.613Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -1141,7 +1171,7 @@
     "favicon": "https://radioterrafm.com.br/wp-content/uploads/2020/06/PR-LOGO-MOBV2-1.png",
     "homepage": "https://radioterrafm.com.br/",
     "stationUuid": "912ff6c7-afd2-45ab-b529-fd37e11b2900",
-    "checkedAt": "2026-11-28T12:09:18.902Z",
+    "checkedAt": "2026-11-29T12:16:06.795Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1158,7 +1188,7 @@
     "favicon": null,
     "homepage": "https://viamaoweb.com/",
     "stationUuid": "99693583-1357-490e-8672-7176ee2259c8",
-    "checkedAt": "2026-11-28T12:09:19.053Z",
+    "checkedAt": "2026-11-29T12:16:06.885Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1175,7 +1205,7 @@
     "favicon": null,
     "homepage": "https://viamaoweb.com/",
     "stationUuid": "0f75b11d-97cc-43d5-b077-81098f793171",
-    "checkedAt": "2026-11-28T12:09:19.194Z",
+    "checkedAt": "2026-11-29T12:16:06.975Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1192,7 +1222,7 @@
     "favicon": null,
     "homepage": "https://webradiobalanco.com/",
     "stationUuid": "2a3f65db-a0cf-426a-8cf6-8defac2ef16c",
-    "checkedAt": "2026-11-28T12:09:19.548Z",
+    "checkedAt": "2026-11-29T12:16:07.403Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1213,7 +1243,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio240886_1722248014.jpg",
     "homepage": "https://radioapolo.com.br/",
     "stationUuid": "1590b1e7-6efc-4020-9ebe-999872438472",
-    "checkedAt": "2026-11-28T12:09:20.543Z",
+    "checkedAt": "2026-11-29T12:16:08.776Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -1233,7 +1263,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio10405_1582052266.jpg",
     "homepage": "https://www.bandvale.com/",
     "stationUuid": "e00d11d7-eed3-4631-a288-5275854a244e",
-    "checkedAt": "2026-11-28T12:09:20.653Z",
+    "checkedAt": "2026-11-29T12:16:08.794Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1256,7 +1286,7 @@
     "favicon": "https://maresiaradio.com.br/img/programas/d74ea8e7ebbad5a12fa3bc635688b8c8.jpg",
     "homepage": "https://maresiaradio.com.br/",
     "stationUuid": "d4445575-3268-4120-a823-122097b1de17",
-    "checkedAt": "2026-11-28T12:09:24.747Z",
+    "checkedAt": "2026-11-29T12:16:12.489Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1282,7 +1312,7 @@
     "favicon": "https://airadio.duckdns.org/static/uploads/radio_sombr/album_art.1781113785.webp",
     "homepage": "https://airadio.duckdns.org/",
     "stationUuid": "a5be9e80-bcd9-4ea1-bdd0-88b40bf8866e",
-    "checkedAt": "2026-11-28T12:09:25.085Z",
+    "checkedAt": "2026-11-29T12:16:12.815Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1302,7 +1332,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio9015_1555350246.png",
     "homepage": "http://www.alphafm.com.br/",
     "stationUuid": "1f03f836-223b-4643-a5cf-5613e27202df",
-    "checkedAt": "2026-11-28T12:09:25.914Z",
+    "checkedAt": "2026-11-29T12:16:13.713Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1323,7 +1353,7 @@
     "favicon": "https://www.novotempo.com/favicon.ico",
     "homepage": "https://www.novotempo.com/radioaovivo/",
     "stationUuid": "b2444277-896b-4325-a169-0fec84712956",
-    "checkedAt": "2026-11-28T12:09:27.551Z",
+    "checkedAt": "2026-11-29T12:16:15.447Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1344,7 +1374,7 @@
     "favicon": null,
     "homepage": "https://www.novotempo.com/radioflorianopolis/",
     "stationUuid": "66201400-865f-452e-a0f4-64abc5f683c9",
-    "checkedAt": "2026-11-28T12:09:27.567Z",
+    "checkedAt": "2026-11-29T12:16:15.466Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1365,7 +1395,7 @@
     "favicon": null,
     "homepage": "https://www.radiosobradinho.com.br/",
     "stationUuid": "e00bcbdf-2f4c-4dad-81d1-b4e6d497b0cc",
-    "checkedAt": "2026-11-28T12:09:27.595Z",
+    "checkedAt": "2026-11-29T12:16:15.479Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1385,7 +1415,26 @@
     "favicon": null,
     "homepage": "http://191.185.4.124:8000/",
     "stationUuid": "36b53859-94b3-41de-ae60-ebdfe2a835c8",
-    "checkedAt": "2026-11-28T12:09:28.001Z",
+    "checkedAt": "2026-11-29T12:16:15.792Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Indie 98",
+    "url": "http://indie.dyndns.tv:34100/indie98",
+    "country": "BR",
+    "type": "alternative / indie",
+    "tags": [
+      "alternative / indie"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": null,
+    "favicon": "http://indie98.mine.nu/favicon.ico",
+    "homepage": "http://indie98.mine.nu/",
+    "stationUuid": "daa66033-d260-4369-a67e-ec52ae87acf5",
+    "checkedAt": "2026-11-29T12:16:16.014Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1406,7 +1455,7 @@
     "favicon": "https://radiomeionorteto.com.br/wp-content/uploads/2025/03/logo-meio-norte.png",
     "homepage": "https://radiomeionorteto.com.br/",
     "stationUuid": "506333a3-ad13-4180-834e-8dc4bc5805d8",
-    "checkedAt": "2026-11-28T12:09:30.539Z",
+    "checkedAt": "2026-11-29T12:16:18.384Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1430,7 +1479,7 @@
     "favicon": "https://radio.app019.com/radio019-tile-512.png",
     "homepage": "https://app019.com/radio019/",
     "stationUuid": "00b44e6a-e45d-4a37-a158-e01b993dc901",
-    "checkedAt": "2026-11-28T12:09:30.921Z",
+    "checkedAt": "2026-11-29T12:16:18.829Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1454,7 +1503,7 @@
     "favicon": "https://radio.app019.com/radio019-tile-512.png",
     "homepage": "https://app019.com/radio019/",
     "stationUuid": "9db452a8-0c26-4b65-b768-9cd4950878b6",
-    "checkedAt": "2026-11-28T12:09:30.951Z",
+    "checkedAt": "2026-11-29T12:16:18.836Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1476,7 +1525,7 @@
     "favicon": null,
     "homepage": "https://radioboanova.com.br/",
     "stationUuid": "9667d940-1608-40c0-9c08-bc9b3f9150a4",
-    "checkedAt": "2026-11-28T12:09:31.066Z",
+    "checkedAt": "2026-11-29T12:16:18.902Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1502,7 +1551,7 @@
     "favicon": "https://www.animu.com.br/favicon.ico",
     "homepage": "https://www.animu.com.br/",
     "stationUuid": "411fcdcb-6cae-4365-be2c-22086445bb03",
-    "checkedAt": "2026-11-28T12:09:31.338Z",
+    "checkedAt": "2026-11-29T12:16:19.171Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1528,7 +1577,7 @@
     "favicon": "https://www.animu.com.br/favicon.ico",
     "homepage": "https://www.animu.com.br/",
     "stationUuid": "95943ccc-bc1f-4d25-b734-c4f1568c6478",
-    "checkedAt": "2026-11-28T12:09:31.563Z",
+    "checkedAt": "2026-11-29T12:16:19.278Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1553,7 +1602,7 @@
     "favicon": "https://www.animu.com.br/favicon.ico",
     "homepage": "https://www.animu.com.br/",
     "stationUuid": "69b073b3-bb02-495d-afff-52eb48e8c386",
-    "checkedAt": "2026-11-28T12:09:31.638Z",
+    "checkedAt": "2026-11-29T12:16:19.436Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1578,7 +1627,7 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio-asmr/",
     "stationUuid": "edc7f47c-284b-4072-a055-a696bacd184e",
-    "checkedAt": "2026-11-28T12:09:34.214Z",
+    "checkedAt": "2026-11-29T12:16:22.286Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1599,7 +1648,7 @@
     "favicon": "https://high.rs/user?name=y.Bro",
     "homepage": "https://high.rs/user?name=y.Bro",
     "stationUuid": "3612a05b-d6c8-477c-a5e8-a4b8f1f26145",
-    "checkedAt": "2026-11-28T12:09:38.419Z",
+    "checkedAt": "2026-11-29T12:16:26.451Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1621,7 +1670,7 @@
     "favicon": "https://www.mgtradio.net/images/ouvir-radio-online.png",
     "homepage": "https://www.mgtradio.net/",
     "stationUuid": "9bef4f1a-ac82-4f7f-98a4-3fd3dcceef63",
-    "checkedAt": "2026-11-28T12:09:39.394Z",
+    "checkedAt": "2026-11-29T12:16:27.352Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1648,7 +1697,7 @@
     "favicon": "https://radiobrasiliamundial.com/logo.png",
     "homepage": "https://radiobrasiliamundial.com/",
     "stationUuid": "71d44734-568a-4fa9-8d65-3360d70a9539",
-    "checkedAt": "2026-11-28T12:09:40.580Z",
+    "checkedAt": "2026-11-29T12:16:28.465Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1669,10 +1718,30 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/3/70823.v24.png",
     "homepage": null,
     "stationUuid": "4d01daf5-d90b-4899-accb-3a89e04fdb89",
-    "checkedAt": "2026-11-28T12:09:40.676Z",
+    "checkedAt": "2026-11-29T12:16:28.820Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio da Bibi",
+    "url": "http://168.138.140.195:9000/nexo_bac451990b47435080eceaa3e8c896d5.mp3",
+    "country": "BR",
+    "type": "brasil",
+    "tags": [
+      "brasil",
+      "highrise"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "portuguese",
+    "favicon": null,
+    "homepage": "https://derlei-radio.vanderlei-higinno2.chatgpt.site/",
+    "stationUuid": "5dc267be-c4c8-4da0-b254-540b35425129",
+    "checkedAt": "2026-11-29T12:16:29.006Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Hollywood",
@@ -1695,7 +1764,7 @@
     "favicon": "https://radiohollywood.online/icons/icon-512.png",
     "homepage": "https://radiohollywood.online/",
     "stationUuid": "1dd58dd1-aacc-456f-a83e-0135e855b4a7",
-    "checkedAt": "2026-11-28T12:09:41.127Z",
+    "checkedAt": "2026-11-29T12:16:29.266Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1724,7 +1793,7 @@
     "favicon": "https://ouroverdefm.com.br/wp-content/uploads/2022/11/favicon-150x150.png",
     "homepage": "https://www.ouroverdefm.com.br/",
     "stationUuid": "5b82bf3d-4ca9-4d03-9f3b-60fed0a9d258",
-    "checkedAt": "2026-11-28T12:09:41.263Z",
+    "checkedAt": "2026-11-29T12:16:29.329Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1745,7 +1814,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/9/79239.v8.png",
     "homepage": null,
     "stationUuid": "a388eacb-b1d0-459c-868e-cc21c695259c",
-    "checkedAt": "2026-11-28T12:09:41.291Z",
+    "checkedAt": "2026-11-29T12:16:29.407Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -1766,7 +1835,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/2/68172.v8.png",
     "homepage": null,
     "stationUuid": "43090e77-dba6-4168-93cf-2989a1a4f3ed",
-    "checkedAt": "2026-11-28T12:09:41.317Z",
+    "checkedAt": "2026-11-29T12:16:29.431Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1787,7 +1856,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/3/114783.v3.png",
     "homepage": null,
     "stationUuid": "1735e2d6-61dc-44e9-9444-dbce6d7c4bf0",
-    "checkedAt": "2026-11-28T12:09:41.892Z",
+    "checkedAt": "2026-11-29T12:16:29.824Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -1806,7 +1875,7 @@
     "favicon": "https://spaceks.net/sites/radioscalla.com.br/images/summer/user_594092681.jpg",
     "homepage": "https://www.radioscalla.com.br/",
     "stationUuid": "3505acbc-18f6-440a-8c55-3b2289aeff46",
-    "checkedAt": "2026-11-28T12:09:43.691Z",
+    "checkedAt": "2026-11-29T12:16:31.944Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1827,7 +1896,7 @@
     "favicon": null,
     "homepage": "https://www.ibahia.com/mundobahiafm",
     "stationUuid": "b57a7a67-0f63-4412-b79c-3274f64d4d47",
-    "checkedAt": "2026-11-28T12:09:44.081Z",
+    "checkedAt": "2026-11-29T12:16:32.321Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -1851,7 +1920,7 @@
     "favicon": "https://radio.brucelicorp.online/favicon.svg",
     "homepage": "https://radio.brucelicorp.online/",
     "stationUuid": "67f59cbb-bab6-4c3a-8c4b-824508f600d5",
-    "checkedAt": "2026-11-28T12:09:44.273Z",
+    "checkedAt": "2026-11-29T12:16:32.429Z",
     "status": 404,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1877,7 +1946,7 @@
     "favicon": "https://radio.brucelicorp.online/logo.png",
     "homepage": "https://radio.brucelicorp.online/",
     "stationUuid": "7afb4208-746d-4e5d-816c-234ce6040996",
-    "checkedAt": "2026-11-28T12:09:44.290Z",
+    "checkedAt": "2026-11-29T12:16:32.450Z",
     "status": 404,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1898,7 +1967,7 @@
     "favicon": "http://culturalfm.com.br/img/logo.png?1741492967",
     "homepage": "http://culturalfm.com.br/",
     "stationUuid": "73598095-69ba-4f9b-8a33-de5cfe32a841",
-    "checkedAt": "2026-11-28T12:09:44.558Z",
+    "checkedAt": "2026-11-29T12:16:32.667Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1918,7 +1987,7 @@
     "favicon": "https://i.postimg.cc/MHW7KnTn/04008009698.png",
     "homepage": "http://www.musiramafm.com.br/",
     "stationUuid": "0db29eac-2354-4cd6-8fcc-1810993bce03",
-    "checkedAt": "2026-11-28T12:09:45.384Z",
+    "checkedAt": "2026-11-29T12:16:33.475Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -1940,7 +2009,7 @@
     "favicon": "https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico",
     "homepage": "http://www.radioamericalatina.com/",
     "stationUuid": "962b7909-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-28T12:09:45.543Z",
+    "checkedAt": "2026-11-29T12:16:33.634Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1964,7 +2033,7 @@
     "favicon": null,
     "homepage": "https://www.ufmg.br/comunicacao/radio-ufmg-educativa/",
     "stationUuid": "d0f8c797-2263-482f-8714-dfa16af48e30",
-    "checkedAt": "2026-11-28T12:09:47.184Z",
+    "checkedAt": "2026-11-29T12:16:35.341Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1985,7 +2054,7 @@
     "favicon": "https://www.eb.mil.br/documents/20121/36350/favicon_logo/166a47a3-8e7a-869a-2b36-13682380ac8d",
     "homepage": "https://www.eb.mil.br/web/central-de-conteudos/radio-verde-oliva",
     "stationUuid": "62fc7998-c591-4d3f-a715-7a14ceef80e8",
-    "checkedAt": "2026-11-28T12:09:47.367Z",
+    "checkedAt": "2026-11-29T12:16:35.414Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -2012,7 +2081,7 @@
     "favicon": "https://jpimg.com.br/uploads/2024/02/avatar-blumenau-rgb-500x500.png",
     "homepage": "https://jovempan.com.br/afiliada/blumenau-fm",
     "stationUuid": "a071f06e-e7a2-4379-b9c9-3ca331f1db48",
-    "checkedAt": "2026-11-28T12:09:47.968Z",
+    "checkedAt": "2026-11-29T12:16:36.041Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -2035,7 +2104,7 @@
     "favicon": null,
     "homepage": "https://radiocambirela.com.br/",
     "stationUuid": "a6a28318-e554-4260-a464-5358b2f3679f",
-    "checkedAt": "2026-11-28T12:09:48.867Z",
+    "checkedAt": "2026-11-29T12:16:36.927Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2060,7 +2129,7 @@
     "favicon": null,
     "homepage": "http://www.radioativabdmg.com.br/",
     "stationUuid": "13375421-d98f-4cfe-884c-e46973e90943",
-    "checkedAt": "2026-11-28T12:09:50.132Z",
+    "checkedAt": "2026-11-29T12:16:38.476Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2080,7 +2149,7 @@
     "favicon": "https://harmoniageral.com.br/site/arquivos/imagens/harmonia-geral-favicon-[13-12-24][11-01-31].png",
     "homepage": "https://harmoniageral.com.br/site/aradio",
     "stationUuid": "3854668a-34d3-4ef2-b23b-49a456a417a3",
-    "checkedAt": "2026-11-28T12:09:51.507Z",
+    "checkedAt": "2026-11-29T12:16:39.687Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2100,7 +2169,7 @@
     "favicon": "https://static-media.streema.com/media/cache/b0/dc/b0dc965a83ec4dfdcc5e1c10a7c50d89.jpg",
     "homepage": "https://radioevangelizar.com.br/",
     "stationUuid": "30dbddcf-d06b-4ae0-8bc8-679d897920d6",
-    "checkedAt": "2026-11-28T12:09:52.383Z",
+    "checkedAt": "2026-11-29T12:16:40.501Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -2120,10 +2189,49 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio11213_1439401387.jpg",
     "homepage": "https://www.radiocatedral.org.br/",
     "stationUuid": "1e6b2eb0-980f-4b5d-bb57-71aa0fec36fb",
-    "checkedAt": "2026-11-28T12:09:52.572Z",
+    "checkedAt": "2026-11-29T12:16:40.565Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Boa Nova",
+    "url": "https://servidor27-2.brlogic.com:8016/live",
+    "country": "BR",
+    "type": "catolica",
+    "tags": [
+      "catolica"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "português (br)",
+    "favicon": "https://public-rf-upload.minhawebradio.net/2578/mobileicon/7eb82b1ea07b5f58313aa437509c3e69x192.png",
+    "homepage": "https://radioboanova.net/",
+    "stationUuid": "0083a684-184f-48eb-8ddb-cd57874fe2f0",
+    "checkedAt": "2026-11-29T12:16:40.648Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Adore 89,3 FM Maceió",
+    "url": "https://03.painelstreaming.com.br:27014/stream",
+    "country": "BR",
+    "type": "católica",
+    "tags": [
+      "católica",
+      "gospel music"
+    ],
+    "codec": "AAC+",
+    "bitrate": 96,
+    "language": "pt-br",
+    "favicon": "https://www.radios.com.br/aovivo/radio-adore-893-fm/198032",
+    "homepage": "https://adorefm.com/",
+    "stationUuid": "ba4f0645-cbfb-42b7-b511-7f01ad8e7483",
+    "checkedAt": "2026-11-29T12:16:40.767Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Rádio Santo FM",
@@ -2139,7 +2247,7 @@
     "favicon": null,
     "homepage": "https://santofm.ouviradio.com/",
     "stationUuid": "130928d6-e5c0-4474-9ada-1551ece9d4a4",
-    "checkedAt": "2026-11-28T12:09:53.641Z",
+    "checkedAt": "2026-11-29T12:16:41.753Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2158,7 +2266,7 @@
     "favicon": "https://santofm.ouviradio.com/public/68909-2026-07-04.jpg",
     "homepage": "https://santofm.ouviradio.com/",
     "stationUuid": "c3ca47d4-e976-4082-8b36-c74121496a1a",
-    "checkedAt": "2026-11-28T12:09:53.647Z",
+    "checkedAt": "2026-11-29T12:16:41.853Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2178,7 +2286,7 @@
     "favicon": null,
     "homepage": "https://www.nuevotiempo.org/radio/",
     "stationUuid": "5ff19ebb-456d-4e8f-be24-b1115eb93cc5",
-    "checkedAt": "2026-11-28T12:09:54.405Z",
+    "checkedAt": "2026-11-29T12:16:43.373Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2200,7 +2308,7 @@
     "favicon": null,
     "homepage": "https://www.nuevotiempo.org/radio/",
     "stationUuid": "851ebe29-95da-4047-b846-d2dd99dd812a",
-    "checkedAt": "2026-11-28T12:09:54.616Z",
+    "checkedAt": "2026-11-29T12:16:43.390Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2222,10 +2330,32 @@
     "favicon": "https://www.4shared.com/s/fJxKjxvWrjq",
     "homepage": "http://radiocharme.com/",
     "stationUuid": "ea36c8ae-f956-4af8-9560-9c373df6d577",
-    "checkedAt": "2026-11-28T12:09:55.185Z",
+    "checkedAt": "2026-11-29T12:16:43.512Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "RadioNOS",
+    "url": "https://nos.radio.br/stream/13/;",
+    "country": "BR",
+    "type": "choro",
+    "tags": [
+      "choro",
+      "electronica",
+      "experimental",
+      "jazz"
+    ],
+    "codec": "AAC+",
+    "bitrate": 32,
+    "language": null,
+    "favicon": "https://radionos.com/site/wp-content/uploads/2022/01/RadioNOS-Fundo-Transparente-e1756753294615.png",
+    "homepage": "https://radionos.com/site/",
+    "stationUuid": "a0c7991f-1d4b-4933-b283-c027210d14d9",
+    "checkedAt": "2026-11-29T12:16:44.171Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Rádio Mix Music",
@@ -2243,7 +2373,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio124584_1771865608.jpeg",
     "homepage": "https://radiomixmusic.com/",
     "stationUuid": "ce0eda1c-0de6-4422-8922-fb1021ba6f37",
-    "checkedAt": "2026-11-28T12:10:02.574Z",
+    "checkedAt": "2026-11-29T12:16:50.573Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2262,7 +2392,7 @@
     "favicon": null,
     "homepage": "https://www.webradiobonstempos.com/",
     "stationUuid": "2dca939e-b8af-4f3d-903c-7e045a2d6355",
-    "checkedAt": "2026-11-28T12:10:04.047Z",
+    "checkedAt": "2026-11-29T12:16:51.629Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2282,7 +2412,7 @@
     "favicon": "https://www.radionostalgia.com.br/public/12757-2024-12-21.png",
     "homepage": "https://www.radionostalgia.com.br/",
     "stationUuid": "79057d4f-d2de-4e9d-b164-35bb6300812c",
-    "checkedAt": "2026-11-28T12:10:04.522Z",
+    "checkedAt": "2026-11-29T12:16:52.288Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2301,7 +2431,7 @@
     "favicon": "https://www.radio80fm.com.br/uploads/1672170046-80fm.ico",
     "homepage": "http://www.radio80fm.com.br/",
     "stationUuid": "b2d88171-0a82-4940-a059-bc21ef4d0fbb",
-    "checkedAt": "2026-11-28T12:10:04.619Z",
+    "checkedAt": "2026-11-29T12:16:52.307Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2321,7 +2451,7 @@
     "favicon": "https://i.ibb.co/cSxC9QGC/image-2.webp",
     "homepage": "http://www.beatles4ever.br/",
     "stationUuid": "524abcd9-e1a4-4b91-8094-c56e0f9a2f40",
-    "checkedAt": "2026-11-28T12:10:04.821Z",
+    "checkedAt": "2026-11-29T12:16:52.434Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2342,7 +2472,7 @@
     "favicon": null,
     "homepage": "https://conectaweb.tech/",
     "stationUuid": "bdff85a9-cca9-46e2-8243-9496dbffecd6",
-    "checkedAt": "2026-11-28T12:10:05.020Z",
+    "checkedAt": "2026-11-29T12:16:52.552Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2363,7 +2493,7 @@
     "favicon": "https://radiofoxrock.com.br/wp-content/uploads/2021/04/cropped-favicon_google-180x180.png",
     "homepage": "https://radiofoxrock.com.br/",
     "stationUuid": "665415ec-48bf-4e67-b21c-15299f9a3ed1",
-    "checkedAt": "2026-11-28T12:10:06.051Z",
+    "checkedAt": "2026-11-29T12:16:53.039Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2382,7 +2512,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/204992/mobileicon/e69ece1be41091c923d068b4f309176bx192.png",
     "homepage": "https://geografiarock.webradiosite.com/",
     "stationUuid": "86ad5721-4ea2-4f7b-8f24-e1bd8ffdb096",
-    "checkedAt": "2026-11-28T12:10:06.064Z",
+    "checkedAt": "2026-11-29T12:16:53.066Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2401,7 +2531,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/204992/mobileicon/e69ece1be41091c923d068b4f309176bx192.png",
     "homepage": "https://geografiarock.webradiosite.com/",
     "stationUuid": "1830bd70-742b-48ce-9d64-ed09d2a512f4",
-    "checkedAt": "2026-11-28T12:10:06.090Z",
+    "checkedAt": "2026-11-29T12:16:53.112Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2422,7 +2552,7 @@
     "favicon": "https://static.wixstatic.com/media/69fb21_d1075bfa67cb45b69ab22502435fa701%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/69fb21_d1075bfa67cb45b69ab22502435fa701%7emv2.png",
     "homepage": "https://www.aradiorock.com.br/",
     "stationUuid": "fb57772f-9cc9-4a67-a4d3-e189d2fd5b14",
-    "checkedAt": "2026-11-28T12:10:06.723Z",
+    "checkedAt": "2026-11-29T12:16:53.867Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2442,7 +2572,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/11542/mobileicon/efdb6a896e5ea1395fb0e87672d8471fx192.png",
     "homepage": "https://www.radioterrafm999.net/",
     "stationUuid": "8be73812-b293-41b3-9ce3-afe653d6df0c",
-    "checkedAt": "2026-11-28T12:10:07.108Z",
+    "checkedAt": "2026-11-29T12:16:54.112Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2462,7 +2592,7 @@
     "favicon": "https://i.ibb.co/zhYdkhsH/image-1.webp",
     "homepage": "https://www.thebeatlesdiscografia.br/",
     "stationUuid": "5ddb9a47-62cc-405e-9d74-836fd99a24cf",
-    "checkedAt": "2026-11-28T12:10:07.117Z",
+    "checkedAt": "2026-11-29T12:16:54.174Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2481,7 +2611,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "78c70614-efd3-48be-8e13-f7e900ff0814",
-    "checkedAt": "2026-11-28T12:10:07.260Z",
+    "checkedAt": "2026-11-29T12:16:54.249Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2500,7 +2630,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "577c0241-1921-4fb5-a636-84eb589556ea",
-    "checkedAt": "2026-11-28T12:10:07.351Z",
+    "checkedAt": "2026-11-29T12:16:54.269Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2519,7 +2649,7 @@
     "favicon": null,
     "homepage": "http://sv14.hdradios.net:6860/index.html?sid=1",
     "stationUuid": "81354afe-a1d2-40c6-87f7-f38b170caf4c",
-    "checkedAt": "2026-11-28T12:10:07.413Z",
+    "checkedAt": "2026-11-29T12:16:54.272Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2538,7 +2668,7 @@
     "favicon": null,
     "homepage": "https://www.uniaofm.com.br/",
     "stationUuid": "826efd63-2c15-4721-a182-2ca6362ed26f",
-    "checkedAt": "2026-11-28T12:10:08.157Z",
+    "checkedAt": "2026-11-29T12:16:55.048Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2557,7 +2687,7 @@
     "favicon": "https://cp-1.owh.radio.br/static/uploads/owh_s35334/album_art.1792032083.jpg",
     "homepage": "https://www.owh.radio.br/",
     "stationUuid": "9f52a54e-9796-42b1-b4a5-79b389677bae",
-    "checkedAt": "2026-11-28T12:10:08.360Z",
+    "checkedAt": "2026-11-29T12:16:55.234Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -2581,10 +2711,10 @@
     "favicon": "https://mpxwebradio.com/wp-content/uploads/2021/02/DANCEMIX.png",
     "homepage": "https://mpxwebradio.com/dancemix",
     "stationUuid": "05dee416-bea9-4855-8c16-0ee7445000ae",
-    "checkedAt": "2026-11-28T12:10:08.955Z",
+    "checkedAt": "2026-11-29T12:16:55.553Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Martins FM 87,9 Maceió",
@@ -2600,10 +2730,32 @@
     "favicon": "https://www.radios.com.br/aovivo/radio-martins-879-fm/40460",
     "homepage": "http://www.martinsfm.com.br/",
     "stationUuid": "e6204b73-5aeb-41af-96b7-76197c563cae",
-    "checkedAt": "2026-11-28T12:10:09.831Z",
+    "checkedAt": "2026-11-29T12:16:56.453Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Maragogi Fm 97.3",
+    "url": "https://04.painelstreaming.com.br:27124/;",
+    "country": "BR",
+    "type": "contemporary music",
+    "tags": [
+      "contemporary music",
+      "forró",
+      "local news",
+      "mpb"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "portuguese",
+    "favicon": "https://maragogifm.com.br/images/logo.png",
+    "homepage": "https://maragogifm.com.br/",
+    "stationUuid": "0c7b22e4-b262-4f98-80e7-e4bdc097cc35",
+    "checkedAt": "2026-11-29T12:16:57.069Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Rádio Cidade 94,7",
@@ -2625,7 +2777,7 @@
     "favicon": null,
     "homepage": "https://www.cidade94.com.br/",
     "stationUuid": "e43271d1-9f68-4a56-a4e7-e7062819eec1",
-    "checkedAt": "2026-11-28T12:10:10.723Z",
+    "checkedAt": "2026-11-29T12:16:57.376Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2645,7 +2797,7 @@
     "favicon": null,
     "homepage": "https://fmuniversitaria967.ufpi.edu.br/",
     "stationUuid": "4fa9d4ee-09a8-4392-a2a3-6122e017dc4e",
-    "checkedAt": "2026-11-28T12:10:11.958Z",
+    "checkedAt": "2026-11-29T12:16:58.481Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2668,7 +2820,7 @@
     "favicon": "https://www.radiopraia.com.br/public/51480-2026-05-08.png",
     "homepage": "https://www.radiopraia.com.br/",
     "stationUuid": "8ac20242-b691-4cee-b817-a18e3d12498e",
-    "checkedAt": "2026-11-28T12:10:12.492Z",
+    "checkedAt": "2026-11-29T12:16:58.958Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2690,7 +2842,7 @@
     "favicon": null,
     "homepage": "https://www.placefm.com.br/",
     "stationUuid": "a225aaf2-db3c-40ab-aced-41a1aab34349",
-    "checkedAt": "2026-11-28T12:10:13.489Z",
+    "checkedAt": "2026-11-29T12:16:59.812Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2710,7 +2862,7 @@
     "favicon": "https://www.fyber.radio.br/files/2024/02/cropped-Simbolo_Logo_R%C3%A1dio-Fyber_05-192x192.png",
     "homepage": "https://fyber.radio.br/",
     "stationUuid": "712aa09c-6b17-4bd4-8d46-ec531e30da55",
-    "checkedAt": "2026-11-28T12:10:14.564Z",
+    "checkedAt": "2026-11-29T12:17:00.758Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2729,7 +2881,7 @@
     "favicon": "https://radio.pevaio.top/static/uploads/album_art.1784866749.png",
     "homepage": "https://radio.pevaio.top/public/benchi",
     "stationUuid": "36cb3478-f5ad-4bf1-a387-2a3b440b013f",
-    "checkedAt": "2026-11-28T12:10:15.233Z",
+    "checkedAt": "2026-11-29T12:17:01.265Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -2748,7 +2900,7 @@
     "favicon": "https://radio.pevaio.top/static/uploads/album_art.1784866749.png",
     "homepage": "https://radio.pevaio.top/public/benchi",
     "stationUuid": "69f15cb7-1a5b-4c59-9d95-fdb905b27941",
-    "checkedAt": "2026-11-28T12:10:15.298Z",
+    "checkedAt": "2026-11-29T12:17:01.330Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -2769,7 +2921,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio254398_1729773915.png",
     "homepage": "https://gazetawebradio.webradiosite.com/",
     "stationUuid": "a52b6ad8-5aa3-4f05-b9f4-102d6dc6768c",
-    "checkedAt": "2026-11-28T12:10:16.088Z",
+    "checkedAt": "2026-11-29T12:17:02.047Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2791,7 +2943,7 @@
     "favicon": null,
     "homepage": "https://rdiometro.weebly.com/",
     "stationUuid": "19b9d4ed-cc1f-47a6-b9bb-59cbc94f712c",
-    "checkedAt": "2026-11-28T12:10:16.215Z",
+    "checkedAt": "2026-11-29T12:17:02.189Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2811,7 +2963,7 @@
     "favicon": "https://raemi.xyz/icon.png",
     "homepage": "https://raemi.xyz/web-radio",
     "stationUuid": "f10a6e4e-bc45-40ac-a007-546b6c6c6b51",
-    "checkedAt": "2026-11-28T12:10:16.566Z",
+    "checkedAt": "2026-11-29T12:17:02.425Z",
     "status": 404,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2831,7 +2983,7 @@
     "favicon": null,
     "homepage": "https://98fmnatal.com.br/",
     "stationUuid": "5671cbaf-66f1-4cbc-a973-20c40255bb8d",
-    "checkedAt": "2026-11-28T12:10:18.372Z",
+    "checkedAt": "2026-11-29T12:17:04.368Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -2851,7 +3003,7 @@
     "favicon": "https://www.radios.com.br/aovivo/web-radio-a-voz-da-cidade-penedo-alagoas/276306",
     "homepage": "https://webradioavozdacidade.redehostlider.com.br/",
     "stationUuid": "9e055aa7-213e-4e98-891a-c23115dd84ac",
-    "checkedAt": "2026-11-28T12:10:18.451Z",
+    "checkedAt": "2026-11-29T12:17:04.379Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2874,7 +3026,7 @@
     "favicon": "https://platform-upload.cdn-brlogic.com/253238/logo/b3d0d07b0b2e82e89a2cac2248327ed9.png",
     "homepage": "https://www.ativafmdv.net.br/",
     "stationUuid": "96dff1f3-c7c5-4422-a969-ec828fedb206",
-    "checkedAt": "2026-11-28T12:10:18.571Z",
+    "checkedAt": "2026-11-29T12:17:04.580Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2894,7 +3046,7 @@
     "favicon": "http://play.radios.com.br/276315",
     "homepage": "https://webradiocorreiodosaofrancisco.redehostlider.com.br/",
     "stationUuid": "7121356f-f969-44f3-b5a8-7dd770397837",
-    "checkedAt": "2026-11-28T12:10:18.709Z",
+    "checkedAt": "2026-11-29T12:17:04.720Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2914,7 +3066,7 @@
     "favicon": "https://www.radios.com.br/aovivo/radio-gazeta-941-fm/13291",
     "homepage": "http://www.gazetafmmaceio.com.br/",
     "stationUuid": "e7b6a268-2c4e-42c9-8556-f03a9349220e",
-    "checkedAt": "2026-11-28T12:10:18.843Z",
+    "checkedAt": "2026-11-29T12:17:04.986Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2933,10 +3085,32 @@
     "favicon": "https://www.radios.com.br/aovivo/radio-moral-761-fm/283191",
     "homepage": "https://www.radiomoral.com/",
     "stationUuid": "9e4c6377-775c-4ded-b5f6-4aa3d6801fd6",
-    "checkedAt": "2026-11-28T12:10:19.693Z",
+    "checkedAt": "2026-11-29T12:17:05.757Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Rádio Imprensa FM 101,5",
+    "url": "http://rrdns-imprensafm.webnow.com.br/imprensafm64k.mp3",
+    "country": "BR",
+    "type": "eclética",
+    "tags": [
+      "eclética",
+      "jazz",
+      "pop rock",
+      "popular"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://www.imprensafm.com.br/",
+    "stationUuid": "97a993f8-1d31-4c9d-ace5-9a7ccd2c01f5",
+    "checkedAt": "2026-11-29T12:17:07.067Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Rádio Montense Flash Minas 102.9 FM",
@@ -2952,10 +3126,31 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio13976_1727984361.jpg",
     "homepage": "http://www.radiomontensefm.com.br/",
     "stationUuid": "65efbc1a-d1c1-43ca-8580-02d103ab90a8",
-    "checkedAt": "2026-11-28T12:10:22.310Z",
+    "checkedAt": "2026-11-29T12:17:07.648Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Rádio Nordeste FM Brasília",
+    "url": "https://centova3.transmissaodigital.com:20018/stream?1771934399261",
+    "country": "BR",
+    "type": "eclética",
+    "tags": [
+      "eclética",
+      "flashback",
+      "forró"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "portuguese",
+    "favicon": "https://img.radios.com.br/radio/lg/radio275898_1761741443.png",
+    "homepage": "http://nordestefmbrasilia.com.br/",
+    "stationUuid": "3f56258a-731f-4134-85ed-39ba411e74c7",
+    "checkedAt": "2026-11-29T12:17:07.661Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Rádio Paraíso 89.7 FM",
@@ -2971,7 +3166,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio14225_1695997616.png",
     "homepage": "https://paraisofm.com.br/",
     "stationUuid": "f8ea311b-cc42-4159-a0ee-4917b423f868",
-    "checkedAt": "2026-11-28T12:10:22.423Z",
+    "checkedAt": "2026-11-29T12:17:07.736Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2990,7 +3185,7 @@
     "favicon": "https://www.facebook.com/media/set/?set=a.100064151582361",
     "homepage": "https://radiotimblesom.blogspot.com/",
     "stationUuid": "0d5287df-9770-4968-abcf-c2fda25efea0",
-    "checkedAt": "2026-11-28T12:10:23.846Z",
+    "checkedAt": "2026-11-29T12:17:09.325Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3009,7 +3204,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio275580_1761048505.jpg",
     "homepage": "https://radiotorrebadaromg.com.br/",
     "stationUuid": "743ccf98-a145-45d0-b447-9b7f4f0230db",
-    "checkedAt": "2026-11-28T12:10:23.971Z",
+    "checkedAt": "2026-11-29T12:17:09.340Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3028,7 +3223,7 @@
     "favicon": "https://www.radios.com.br/aovivo/radio-wf-noticias/239293",
     "homepage": "https://www.wfnoticias.com.br/",
     "stationUuid": "89143698-772f-4122-b5ac-7c21db92fb56",
-    "checkedAt": "2026-11-28T12:10:24.197Z",
+    "checkedAt": "2026-11-29T12:17:09.477Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3047,7 +3242,7 @@
     "favicon": null,
     "homepage": "https://djwebradiosp.blogspot.com/",
     "stationUuid": "a72a12c9-f579-4fb9-aa97-c1effeb2d6f6",
-    "checkedAt": "2026-11-28T12:10:26.195Z",
+    "checkedAt": "2026-11-29T12:17:11.836Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3066,7 +3261,7 @@
     "favicon": "https://plain-enam-prod-public.komododecks.com/202610/14/wMHwlP13QXdzPSnPqe24/image.jpg",
     "homepage": null,
     "stationUuid": "e59ce01b-eed8-42f2-aed8-dc2ec13e75a6",
-    "checkedAt": "2026-11-28T12:10:26.396Z",
+    "checkedAt": "2026-11-29T12:17:11.915Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -3086,7 +3281,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/TysYLT9qZd.png",
     "homepage": "http://www.bandvalefm.com.br/",
     "stationUuid": "b3413044-6ca2-4df6-875e-a14fced02c06",
-    "checkedAt": "2026-11-28T12:10:26.620Z",
+    "checkedAt": "2026-11-29T12:17:11.996Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -3106,10 +3301,34 @@
     "favicon": null,
     "homepage": "https://esportestotal.com/",
     "stationUuid": "9bfd835e-332a-4984-bc4e-32d42fc47724",
-    "checkedAt": "2026-11-28T12:10:28.334Z",
+    "checkedAt": "2026-11-29T12:17:13.815Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "NBC FM - Rádio Comunitária de Nova Brasília - Imbituba/SC",
+    "url": "https://radio02.zas.media/proxy/nbcfm/stream",
+    "country": "BR",
+    "type": "esportes",
+    "tags": [
+      "esportes",
+      "futebol",
+      "gauchesca",
+      "local news",
+      "noticias",
+      "sertanejo"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "brazilian portuguese,portuguese",
+    "favicon": "https://www.nbcfm.com.br/wp-content/uploads/sites/7/2022/04/cropped-favicon.png",
+    "homepage": "https://www.nbcfm.com.br/",
+    "stationUuid": "46a14c86-8377-4e96-bdaf-879e52166976",
+    "checkedAt": "2026-11-29T12:17:13.947Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Sociedade",
@@ -3127,7 +3346,7 @@
     "favicon": null,
     "homepage": "https://sociedadeonline.com/",
     "stationUuid": "a80ffcae-725d-4995-958b-ed9d21f97dae",
-    "checkedAt": "2026-11-28T12:10:29.753Z",
+    "checkedAt": "2026-11-29T12:17:15.147Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -3146,7 +3365,7 @@
     "favicon": null,
     "homepage": "http://7602.site.stm-ip.com/",
     "stationUuid": "2b99061b-1630-4760-ba22-449bc1bf1053",
-    "checkedAt": "2026-11-28T12:10:33.320Z",
+    "checkedAt": "2026-11-29T12:17:18.666Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -3165,10 +3384,32 @@
     "favicon": null,
     "homepage": "http://7602.site.stm-ip.com/",
     "stationUuid": "65a13604-d894-48dd-a240-e5611619c3e6",
-    "checkedAt": "2026-11-28T12:10:33.381Z",
+    "checkedAt": "2026-11-29T12:17:18.826Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Rádio União FM 104,9 Mauriti",
+    "url": "https://servidor35-2.brlogic.com:7030/live?1599145118524",
+    "country": "BR",
+    "type": "forró",
+    "tags": [
+      "forró",
+      "mauriti",
+      "mpb",
+      "sertaneja"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "brazilian portuguese",
+    "favicon": "https://www.facebook.com/favicon.ico",
+    "homepage": "https://www.facebook.com/pages/R%C3%A1dio-Uni%C3%A3o-Fm/625567097459428",
+    "stationUuid": "5a7e4715-12b4-4dcd-a2a4-c6d96185f210",
+    "checkedAt": "2026-11-29T12:17:19.452Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Web Rádio Forró das Antigas",
@@ -3186,7 +3427,7 @@
     "favicon": null,
     "homepage": "https://radios.com.br/",
     "stationUuid": "fc5b9240-e113-4e4a-89a1-ce3594a6982c",
-    "checkedAt": "2026-11-28T12:10:34.125Z",
+    "checkedAt": "2026-11-29T12:17:19.474Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3208,7 +3449,7 @@
     "favicon": null,
     "homepage": "https://radios.com.br/",
     "stationUuid": "ed163b07-add6-4242-b6e8-066f6a4dbf3e",
-    "checkedAt": "2026-11-28T12:10:34.159Z",
+    "checkedAt": "2026-11-29T12:17:19.481Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3233,7 +3474,7 @@
     "favicon": "https://i.postimg.cc/ncT9hqH6/04008003142.png",
     "homepage": "https://bhfm.globo.com/",
     "stationUuid": "3998f9ae-ed80-4319-8109-0acb29efb256",
-    "checkedAt": "2026-11-28T12:10:34.804Z",
+    "checkedAt": "2026-11-29T12:17:20.149Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3255,7 +3496,7 @@
     "favicon": "https://www.facebook.com/photo/?fbid=212694897771018&set=a.212694874437687",
     "homepage": "https://www.facebook.com/people/-LEMIXX-Best-Funk-Groove-Radio-/100070915262093/",
     "stationUuid": "338e0d0b-fdd5-46d4-b6ac-19913fb28ac5",
-    "checkedAt": "2026-11-28T12:10:34.962Z",
+    "checkedAt": "2026-11-29T12:17:20.231Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3278,7 +3519,7 @@
     "favicon": null,
     "homepage": "https://www.radios.com.br/",
     "stationUuid": "25d45290-8c44-459d-9f3b-7bf32a41314f",
-    "checkedAt": "2026-11-28T12:10:34.987Z",
+    "checkedAt": "2026-11-29T12:17:20.331Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -3297,10 +3538,31 @@
     "favicon": null,
     "homepage": "https://dj.sparko-lab.com/api/radio/stream/cmwf9umew00nip70i2vivktg3/Anyath-Radio_HT",
     "stationUuid": "1a970a0d-f00f-4345-90d6-a53e535666a1",
-    "checkedAt": "2026-11-28T12:10:35.061Z",
+    "checkedAt": "2026-11-29T12:17:20.376Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
+  },
+  {
+    "name": "Rádio Guaíba 101.3 FM",
+    "url": "https://radio.saopaulo01.com.br:10827/stream",
+    "country": "BR",
+    "type": "futebol",
+    "tags": [
+      "futebol",
+      "musica",
+      "noticias"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": "brazilian portuguese,português  brasil",
+    "favicon": "https://guaiba.com.br/wp-content/uploads//2025/03/svgviewer-output.svg",
+    "homepage": "https://guaiba.com.br/",
+    "stationUuid": "e5edcc05-c286-4bed-8ddf-67ae9db9c295",
+    "checkedAt": "2026-11-29T12:17:20.661Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "VG Radio",
@@ -3321,7 +3583,7 @@
     "favicon": "https://images.opencollective.com/azuracast/2c4de99/background.png",
     "homepage": "https://vgradio.sytes.net/public/vg_radio",
     "stationUuid": "ab623c89-651e-49e6-8f78-714a2c260a90",
-    "checkedAt": "2026-11-28T12:10:35.583Z",
+    "checkedAt": "2026-11-29T12:17:20.696Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3342,7 +3604,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/160647/cover/aba2ae793faa9f512958e0fc9bbc5fab.png",
     "homepage": "https://radiopatriagaucha.com.br/",
     "stationUuid": "97d4e916-c5b2-480a-905e-0dd2aafd3c8b",
-    "checkedAt": "2026-11-28T12:10:36.170Z",
+    "checkedAt": "2026-11-29T12:17:21.280Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3363,7 +3625,7 @@
     "favicon": "https://www.google.com/s2/favicons?sz=64&domain_url=radioviva.com.br",
     "homepage": "https://radioviva.com.br/",
     "stationUuid": "6af1a3a1-cabe-4a83-9159-08e453fc90f3",
-    "checkedAt": "2026-11-28T12:10:36.659Z",
+    "checkedAt": "2026-11-29T12:17:21.764Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3384,7 +3646,7 @@
     "favicon": "https://stream.zeno.fm/dapc6eho8szuv",
     "homepage": "https://stream.zeno.fm/dapc6eho8szuv",
     "stationUuid": "90801be6-b2c0-434f-aab0-8c160d714d90",
-    "checkedAt": "2026-11-28T12:10:37.081Z",
+    "checkedAt": "2026-11-29T12:17:22.325Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -3403,7 +3665,7 @@
     "favicon": null,
     "homepage": "https://novacelestialgospel.radiobr.net/",
     "stationUuid": "cced317c-d18d-4b03-a28e-6790ca147942",
-    "checkedAt": "2026-11-28T12:10:37.247Z",
+    "checkedAt": "2026-11-29T12:17:22.461Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -3422,7 +3684,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio196133_1664576466.jpg",
     "homepage": "https://webradioexpressaolouvo.hostadonai.com.br/",
     "stationUuid": "c73719d8-8f6d-4784-87d6-e6c9fd76f4b0",
-    "checkedAt": "2026-11-28T12:10:38.567Z",
+    "checkedAt": "2026-11-29T12:17:23.600Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3441,7 +3703,7 @@
     "favicon": null,
     "homepage": "http://www.gospel.fm.br/",
     "stationUuid": "e7258ce5-5902-49fa-9c16-290668e719a1",
-    "checkedAt": "2026-11-28T12:10:38.580Z",
+    "checkedAt": "2026-11-29T12:17:23.678Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3460,7 +3722,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio147088_1770979244.png",
     "homepage": "https://sobrenatural.suawebradio.com/",
     "stationUuid": "ab56a039-a433-4e59-83bf-e7682bf0c667",
-    "checkedAt": "2026-11-28T12:10:38.768Z",
+    "checkedAt": "2026-11-29T12:17:23.832Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3479,7 +3741,7 @@
     "favicon": null,
     "homepage": "https://www.novamensagem.com.br/",
     "stationUuid": "0b401c47-202c-42b3-a635-588dc688e6fe",
-    "checkedAt": "2026-11-28T12:10:39.534Z",
+    "checkedAt": "2026-11-29T12:17:24.496Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3498,7 +3760,7 @@
     "favicon": null,
     "homepage": "https://www.facebook.com/BlocoJundiai/",
     "stationUuid": "4e547991-72f5-48eb-9cc9-9faeaec2b2c6",
-    "checkedAt": "2026-11-28T12:10:42.495Z",
+    "checkedAt": "2026-11-29T12:17:27.093Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3517,7 +3779,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio30392_1558439507.JPG",
     "homepage": "http://www.clamordaterra.com/",
     "stationUuid": "46cc20a2-1ad8-4d4b-884d-7adcdf6d1c5f",
-    "checkedAt": "2026-11-28T12:10:42.648Z",
+    "checkedAt": "2026-11-29T12:17:27.320Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3536,7 +3798,7 @@
     "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcFlakVBWnXLk03oT9x9jeD4Qn8UbpsbzkXyZf4VxzsqCzEA5oZCPJ5yEo4Kg1RzusOX99iQWfCQRuVybx_PgdY1yxcQt-b50EhRLakzor0ZwT74QpGwqQWeK5OD0w8vOe85wGXvU5q3R_eX1J6BMJI0PeK1NTTmpcNK9YmpEjAyhjnVxC7w4EvXRY6kw/s1600/rede-clamor-missionario.webp",
     "homepage": "https://redeclamormissionarioweb.zdx.com.br/",
     "stationUuid": "0bf7ee42-d5d9-4817-9cfe-c5537068e89f",
-    "checkedAt": "2026-11-28T12:10:43.889Z",
+    "checkedAt": "2026-11-29T12:17:28.466Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3556,7 +3818,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio39929_1646778380.jpeg",
     "homepage": "https://otimafm.com.br/",
     "stationUuid": "3f5ab69d-254e-4399-a267-8b0a45835248",
-    "checkedAt": "2026-11-28T12:10:46.955Z",
+    "checkedAt": "2026-11-29T12:17:31.678Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -3575,7 +3837,7 @@
     "favicon": null,
     "homepage": "http://radiosupermarket.com.br/",
     "stationUuid": "791cbcc5-c620-44c0-af8f-e531ddc68f75",
-    "checkedAt": "2026-11-28T12:10:47.511Z",
+    "checkedAt": "2026-11-29T12:17:32.247Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3594,7 +3856,7 @@
     "favicon": null,
     "homepage": "http://radioteciplast.com.br/",
     "stationUuid": "d62bb3f6-fdbe-43d9-99bf-320ac6ebd670",
-    "checkedAt": "2026-11-28T12:10:47.680Z",
+    "checkedAt": "2026-11-29T12:17:32.398Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3614,7 +3876,7 @@
     "favicon": "https://www.radiosgold.com/favicon.png",
     "homepage": "https://www.radiosgold.com/",
     "stationUuid": "cc952adc-371b-4d8d-a34d-86bc35df8572",
-    "checkedAt": "2026-11-28T12:10:48.447Z",
+    "checkedAt": "2026-11-29T12:17:33.179Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3634,30 +3896,10 @@
     "favicon": "https://www.radiosgold.com/favicon.png",
     "homepage": "https://www.radiosgold.com/",
     "stationUuid": "04963e61-76f5-411c-9fed-2a3b08f9054d",
-    "checkedAt": "2026-11-28T12:10:48.459Z",
+    "checkedAt": "2026-11-29T12:17:33.294Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Jovem pan 103,1 FM Caruaru",
-    "url": "https://cast4.audiostream.com.br:20003/jp101",
-    "country": "BR",
-    "type": "jovem",
-    "tags": [
-      "jovem",
-      "pop rock"
-    ],
-    "codec": "AAC+",
-    "bitrate": 128,
-    "language": "pt-br",
-    "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1013-fm/24305",
-    "homepage": "https://jovempan.com.br/afiliada/caruaru-fm",
-    "stationUuid": "8abb513c-baf3-40b6-bb56-dd824ee71ee7",
-    "checkedAt": "2026-11-28T12:10:52.543Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Jovem pan FM Curitiba 103,9",
@@ -3674,30 +3916,10 @@
     "favicon": "https://www.radios.com.br/aovivo/radio-jovem-pan-1039-fm/13401",
     "homepage": "https://jovempan.com.br/afiliada/curitiba-fm",
     "stationUuid": "66cb7295-1596-43b4-8983-90a3afce42f2",
-    "checkedAt": "2026-11-28T12:10:53.001Z",
+    "checkedAt": "2026-11-29T12:17:37.291Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Mix FM - Porto Alegre",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_POAAAC.aac",
-    "country": "BR",
-    "type": "jovem",
-    "tags": [
-      "jovem",
-      "pop-rock"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "brazilian portuguese",
-    "favicon": null,
-    "homepage": "http://www.mixfmpoa.com.br/",
-    "stationUuid": "59b79175-8524-45ad-ba89-bb6c16d7e2c0",
-    "checkedAt": "2026-11-28T12:10:53.180Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "107 FM Tatuí",
@@ -3717,7 +3939,7 @@
     "favicon": "https://static.wixstatic.com/media/37804f_ed9032a0826e40efa33fefcbf9fb882b~mv2.png/v1/fill/w_141,h_237,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/logo.png",
     "homepage": "https://www.107fm.net/",
     "stationUuid": "4dbf247c-52c0-44e8-bf5f-f9803f401fbd",
-    "checkedAt": "2026-11-28T12:10:56.500Z",
+    "checkedAt": "2026-11-29T12:17:40.100Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -3737,7 +3959,7 @@
     "favicon": "https://cbnmaringa.com.br/assets/img/favicon.ico",
     "homepage": "https://cbnmaringa.com.br/",
     "stationUuid": "91fa23e2-bfcc-4a75-9f83-b1513aa7e043",
-    "checkedAt": "2026-11-28T12:10:56.656Z",
+    "checkedAt": "2026-11-29T12:17:40.213Z",
     "status": 499,
     "contentType": "text/plain",
     "lastFailure": "HTTP 499"
@@ -3759,7 +3981,7 @@
     "favicon": "https://educadora1060.com.br/wp-content/themes/educadora1060/assets/logo.png",
     "homepage": "https://educadora1060.com.br/",
     "stationUuid": "39b27550-37f9-4506-9746-d2da5d3cbd03",
-    "checkedAt": "2026-11-28T12:10:56.669Z",
+    "checkedAt": "2026-11-29T12:17:40.225Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3780,7 +4002,7 @@
     "favicon": "https://img.radios.com.br/radio/xl/radio13304_1510576569.jpg",
     "homepage": "http://www.imembui.com.br/",
     "stationUuid": "2f35539f-5a14-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-11-28T12:10:57.044Z",
+    "checkedAt": "2026-11-29T12:17:40.711Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3799,7 +4021,7 @@
     "favicon": null,
     "homepage": "https://radioprincipejoinville.com/noticias",
     "stationUuid": "aca1fde1-0f93-11ea-a87e-52543be04c81",
-    "checkedAt": "2026-11-28T12:10:57.292Z",
+    "checkedAt": "2026-11-29T12:17:41.103Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3820,10 +4042,30 @@
     "favicon": null,
     "homepage": "http://102.7.radiomedianeira.com.br/",
     "stationUuid": "20d179c5-5963-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-11-28T12:10:57.466Z",
+    "checkedAt": "2026-11-29T12:17:41.267Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Prata FM",
+    "url": "https://r15.ciclano.io/proxy/radiopr2/stream",
+    "country": "BR",
+    "type": "local news",
+    "tags": [
+      "local news",
+      "sertanejo"
+    ],
+    "codec": "AAC",
+    "bitrate": 128,
+    "language": "portuguese,português  brasil",
+    "favicon": null,
+    "homepage": "https://radiopratafm.com.br/",
+    "stationUuid": "767897a4-367c-4769-862a-ce2b6a825255",
+    "checkedAt": "2026-11-29T12:17:41.780Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "Ternura FM",
@@ -3840,7 +4082,7 @@
     "favicon": null,
     "homepage": "https://www.ternurafm.com.br/",
     "stationUuid": "6e6f1b38-61bf-4d8a-9853-d458db2f2f8b",
-    "checkedAt": "2026-11-28T12:10:58.525Z",
+    "checkedAt": "2026-11-29T12:17:42.235Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -3860,7 +4102,7 @@
     "favicon": "http://radiolivresom.com.br/admin/assets/img/logo.png",
     "homepage": "https://www.radiolivresom.com.br/",
     "stationUuid": "a80ce0d0-2b1e-496a-ae57-1547926cfef6",
-    "checkedAt": "2026-11-28T12:10:58.598Z",
+    "checkedAt": "2026-11-29T12:17:42.351Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3880,7 +4122,7 @@
     "favicon": "http://radiolivresom.com.br/admin/assets/img/logo.png",
     "homepage": "https://www.radiolivresom.com.br/",
     "stationUuid": "748cedf1-55c8-4d2c-a134-f6100b716c75",
-    "checkedAt": "2026-11-28T12:10:58.659Z",
+    "checkedAt": "2026-11-29T12:17:42.356Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3899,7 +4141,7 @@
     "favicon": null,
     "homepage": "http://129.146.164.81:8181/listen/midnight_station/radio.mp3",
     "stationUuid": "e877b588-b416-4ce3-a093-f27fcddff84a",
-    "checkedAt": "2026-11-28T12:10:59.103Z",
+    "checkedAt": "2026-11-29T12:17:42.577Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3920,7 +4162,7 @@
     "favicon": null,
     "homepage": "http://129.146.164.81:8181/public/midnight_station",
     "stationUuid": "bd208d9a-7901-425f-88a8-92aa6ea9ba66",
-    "checkedAt": "2026-11-28T12:10:59.112Z",
+    "checkedAt": "2026-11-29T12:17:42.789Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3940,7 +4182,7 @@
     "favicon": null,
     "homepage": "https://conectaweb.tech/",
     "stationUuid": "cdcb25ab-fac7-4b91-af76-5352c5c96843",
-    "checkedAt": "2026-11-28T12:10:59.474Z",
+    "checkedAt": "2026-11-29T12:17:43.129Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3959,10 +4201,29 @@
     "favicon": null,
     "homepage": "https://www.fmpanorama.com.br/",
     "stationUuid": "126ea7f9-1545-4f2d-9e74-a15f30edf184",
-    "checkedAt": "2026-11-28T12:11:00.209Z",
+    "checkedAt": "2026-11-29T12:17:43.839Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Rádio Ecológica FM 98,7 Mhz (São João Del Rei - MG)",
+    "url": "https://server06.srvsh.com.br:7440/stream",
+    "country": "BR",
+    "type": "misc",
+    "tags": [
+      "misc"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "brazilian portuguese",
+    "favicon": null,
+    "homepage": "http://www.ecologicafm.com.br/",
+    "stationUuid": "950a73c1-5be8-4e99-b525-1f969e8daafe",
+    "checkedAt": "2026-11-29T12:17:44.309Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Xixová Radio Web",
@@ -3978,7 +4239,7 @@
     "favicon": null,
     "homepage": "https://www.xixovafmaestacaolocal.com/",
     "stationUuid": "0f6093fd-6ba6-4a16-b26a-47a5e36d7cee",
-    "checkedAt": "2026-11-28T12:11:05.242Z",
+    "checkedAt": "2026-11-29T12:17:45.601Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3997,7 +4258,7 @@
     "favicon": "https://cdn.voxhost.com.br/unsafe/512x512/smart/cdn.stmsrv.com/multi/8034/logo_peyg1a4.png",
     "homepage": "https://radioazulmar.com.br/",
     "stationUuid": "971f3e25-81c0-4ec2-a7e4-3c912424114f",
-    "checkedAt": "2026-11-28T12:11:05.580Z",
+    "checkedAt": "2026-11-29T12:17:46.126Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4016,7 +4277,7 @@
     "favicon": null,
     "homepage": "https://radiorefugio.seja.radio.br/",
     "stationUuid": "c677b002-697c-4ca2-b38f-f00564dd5ad8",
-    "checkedAt": "2026-11-28T12:11:06.196Z",
+    "checkedAt": "2026-11-29T12:17:46.834Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4035,7 +4296,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio205780_1663271468.jpg",
     "homepage": "http://radiotalisma.hostadonai.com.br/",
     "stationUuid": "741c027c-3417-404d-b497-2e9b7de796a5",
-    "checkedAt": "2026-11-28T12:11:06.307Z",
+    "checkedAt": "2026-11-29T12:17:46.927Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -4054,7 +4315,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio198521_1649426155.jpeg",
     "homepage": "http://webradiopopmix.hostadonai.com.br/",
     "stationUuid": "f029b1a9-e3d1-4437-a74b-cd517f22b984",
-    "checkedAt": "2026-11-28T12:11:06.449Z",
+    "checkedAt": "2026-11-29T12:17:47.042Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -4071,7 +4332,7 @@
     "favicon": null,
     "homepage": "https://www.80fmdancemusic.com.br/",
     "stationUuid": "76f60a9f-3112-4df3-9b46-5c66baaa4bd7",
-    "checkedAt": "2026-11-28T12:11:07.504Z",
+    "checkedAt": "2026-11-29T12:17:48.684Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4088,7 +4349,7 @@
     "favicon": "http://96fmarapiraca.com.br.dream.website/wp-content/uploads/2022/04/logo_site-colorido-1.png",
     "homepage": "http://96fmarapiraca.com.br.dream.website/",
     "stationUuid": "a698ad4b-a7bf-4219-891d-673316f8bc6b",
-    "checkedAt": "2026-11-28T12:11:07.815Z",
+    "checkedAt": "2026-11-29T12:17:49.329Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4105,7 +4366,7 @@
     "favicon": "https://www.google.com/search?q=logo+sintonia+fm&client=ms-android-xiaomi-terr1-rso2&hs=u3cV&sca_esv=38042b1a3801c004&sxsrf=APpeQns2TNlVMW0NeW7M4934JhH9akJr_Q:1784591351714&udm=2&sa=X&ved=2ahUKEwiw8tnsuOKVAxUxrpUCHbxTFgEQ7Al6BAgQEAM&biw=343&bih=623&dpr=2.1#sv=CAMSVxoyKhBlLWZ5UjY5Q2plRWlvLUpNMg5meVI2OUNqZUVpby1KTToOTHVCZzk1YkdYODJHSE0gBCoXCgFzEhBlLWZ5UjY5Q2plRWlvLUpNGAEwAUoECAEQAhgHIJTxhP4GSggQAhgBIAIoAQ",
     "homepage": "https://sintoniafm.noar.radio.br/",
     "stationUuid": "f7781f2d-00be-4f3e-a850-a8028abf46ff",
-    "checkedAt": "2026-11-28T12:11:08.526Z",
+    "checkedAt": "2026-11-29T12:17:49.765Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4122,7 +4383,7 @@
     "favicon": null,
     "homepage": "https://amorfm.com.br/",
     "stationUuid": "e82302eb-496c-4fcc-aaf2-ed634107568f",
-    "checkedAt": "2026-11-28T12:11:08.762Z",
+    "checkedAt": "2026-11-29T12:17:50.319Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4139,7 +4400,7 @@
     "favicon": "https://www.animu.com.br/wp-content/uploads/2021/10/cropped-cropped-cropped-cropped-Logo-nova-com-slogan-1.webp",
     "homepage": "https://www.animu.com.br/",
     "stationUuid": "aceba6e9-2ab8-4244-a724-4c3d498a208b",
-    "checkedAt": "2026-11-28T12:11:08.784Z",
+    "checkedAt": "2026-11-29T12:17:50.484Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4156,7 +4417,7 @@
     "favicon": null,
     "homepage": "https://aranasfm.com.br/",
     "stationUuid": "ad1b4fd1-5805-4bb1-a9ba-f05ce2540232",
-    "checkedAt": "2026-11-28T12:11:09.373Z",
+    "checkedAt": "2026-11-29T12:17:50.789Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4173,7 +4434,7 @@
     "favicon": null,
     "homepage": "https://sites.google.com/view/rdio-arco-da-velha/in%C3%ADcio",
     "stationUuid": "b1341694-873e-4874-9daa-04bd76d6bb92",
-    "checkedAt": "2026-11-28T12:11:09.806Z",
+    "checkedAt": "2026-11-29T12:17:51.211Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -4190,7 +4451,7 @@
     "favicon": "https://atlantidasc-prod.s3.amazonaws.com/wp-content/uploads/2023/08/Design-sem-nome-11-1.png",
     "homepage": "https://atlantidasc.com.br/radio/atlantida-blumenau/",
     "stationUuid": "ff631fc1-ec14-4aa2-a329-240670c8eb84",
-    "checkedAt": "2026-11-28T12:11:09.931Z",
+    "checkedAt": "2026-11-29T12:17:51.343Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -4207,7 +4468,7 @@
     "favicon": null,
     "homepage": "https://highrise.game/",
     "stationUuid": "08dde47d-1675-49ae-a70c-91549111110e",
-    "checkedAt": "2026-11-28T12:11:10.378Z",
+    "checkedAt": "2026-11-29T12:17:51.948Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -4224,7 +4485,7 @@
     "favicon": null,
     "homepage": "https://highrise.game/",
     "stationUuid": "cd207f10-ad76-4709-af84-c0bb14405dd6",
-    "checkedAt": "2026-11-28T12:11:10.546Z",
+    "checkedAt": "2026-11-29T12:17:52.083Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -4241,7 +4502,7 @@
     "favicon": null,
     "homepage": "https://jpradios.com.br/public/bailaohits",
     "stationUuid": "89872966-301c-4d2f-8e2a-5d5935fddc7e",
-    "checkedAt": "2026-11-28T12:11:10.570Z",
+    "checkedAt": "2026-11-29T12:17:52.160Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4258,7 +4519,7 @@
     "favicon": "https://www.saopaulo.sp.leg.br/camaraagora/wp-content/themes/camaraagora/library/images/logo-rede-camara-l.png",
     "homepage": "https://www.saopaulo.sp.leg.br/redecamara/web-radio/",
     "stationUuid": "21437803-16db-41d8-9fd9-72274188f9bb",
-    "checkedAt": "2026-11-28T12:11:12.045Z",
+    "checkedAt": "2026-11-29T12:17:53.399Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4275,7 +4536,7 @@
     "favicon": null,
     "homepage": "https://www.youtube.com/watch?v=HTKeY997gKA&list=PLSO1JbhUrW2cfyvjRuqiNkTPh3pHzOk-T",
     "stationUuid": "82044a8f-597f-4d32-85df-d6a55927ceab",
-    "checkedAt": "2026-11-28T12:11:12.973Z",
+    "checkedAt": "2026-11-29T12:17:54.228Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -4292,7 +4553,7 @@
     "favicon": null,
     "homepage": "http://www.cidadecancaofm.com.br/",
     "stationUuid": "c67d52b5-f74a-45f0-b2fe-9be2248f4b38",
-    "checkedAt": "2026-11-28T12:11:13.248Z",
+    "checkedAt": "2026-11-29T12:17:54.460Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4309,7 +4570,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/server0017",
     "stationUuid": "e410e0c0-49f9-44f4-a75c-5bcaccd8a40d",
-    "checkedAt": "2026-11-28T12:11:14.191Z",
+    "checkedAt": "2026-11-29T12:17:55.530Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4326,7 +4587,7 @@
     "favicon": "https://www.correiosat.com.br/img/logo_98.svg",
     "homepage": "https://www.correiosat.com.br/?radio=2",
     "stationUuid": "b72d081d-82ec-4d3d-93e9-fd7621dc7b91",
-    "checkedAt": "2026-11-28T12:11:14.791Z",
+    "checkedAt": "2026-11-29T12:17:56.065Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4343,7 +4604,7 @@
     "favicon": "https://p.stmip.net/fvosnojq/img/icon-180-180.png",
     "homepage": "https://www.culturalfm.online/",
     "stationUuid": "586a2f9d-c550-4c0b-a260-ca8d2b838f80",
-    "checkedAt": "2026-11-28T12:11:15.104Z",
+    "checkedAt": "2026-11-29T12:17:56.209Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4360,7 +4621,7 @@
     "favicon": "https://sampi.net.br/background.jpg",
     "homepage": "https://sampi.net.br/franca/radiodifusorafranca",
     "stationUuid": "367ab54b-b891-405c-9409-b6467f0993b7",
-    "checkedAt": "2026-11-28T12:11:15.131Z",
+    "checkedAt": "2026-11-29T12:17:56.315Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4377,7 +4638,7 @@
     "favicon": "https://sampi.net.br/background.jpg",
     "homepage": "https://sampi.net.br/franca/radiodifusorafranca",
     "stationUuid": "d3dbc65a-80be-483a-83aa-e3f312e94fb5",
-    "checkedAt": "2026-11-28T12:11:15.175Z",
+    "checkedAt": "2026-11-29T12:17:56.420Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4394,7 +4655,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/dj-pablo",
     "stationUuid": "afe5b51d-1ccb-4a41-99c2-ee0771224afa",
-    "checkedAt": "2026-11-28T12:11:15.794Z",
+    "checkedAt": "2026-11-29T12:17:56.959Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4411,7 +4672,7 @@
     "favicon": null,
     "homepage": "https://jpradios.com.br/public/djphillofc",
     "stationUuid": "1c83fc15-9f17-42b2-a9b9-359518b1cca3",
-    "checkedAt": "2026-11-28T12:11:15.825Z",
+    "checkedAt": "2026-11-29T12:17:57.021Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4428,10 +4689,27 @@
     "favicon": null,
     "homepage": "https://jpradios.com.br/public/djtroia-at-djtroia",
     "stationUuid": "a57f30c4-9e0e-4281-bcc0-a49197dc0747",
-    "checkedAt": "2026-11-28T12:11:15.882Z",
+    "checkedAt": "2026-11-29T12:17:57.052Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "DJ TROIA | Ao vivo | Perfil (@DJ.Troia)",
+    "url": "http://jpdofunk3.com.br:8018/stream",
+    "country": "BR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://jpdofunk3.com.br:2020/public/djtroia",
+    "stationUuid": "fcb2327f-f230-4bdf-aa6d-f9921db3720a",
+    "checkedAt": "2026-11-29T12:17:57.127Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Dj_mandrak.oficial",
@@ -4445,7 +4723,7 @@
     "favicon": null,
     "homepage": "https://jpradios.com.br/public/dj-mandrak-oficial",
     "stationUuid": "92202a79-774b-4afa-b933-8df4c971871d",
-    "checkedAt": "2026-11-28T12:11:16.051Z",
+    "checkedAt": "2026-11-29T12:17:57.138Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4462,7 +4740,7 @@
     "favicon": null,
     "homepage": "https://jpradios.com.br/public/dppablo",
     "stationUuid": "e09e6350-0c07-4c0d-9e95-0ccf763494de",
-    "checkedAt": "2026-11-28T12:11:16.107Z",
+    "checkedAt": "2026-11-29T12:17:57.166Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4479,7 +4757,7 @@
     "favicon": "https://gazetafm.com.br/",
     "homepage": "https://gazetafm.com.br/",
     "stationUuid": "3bea551b-f561-4bc8-81cc-6d382aca4a84",
-    "checkedAt": "2026-11-28T12:11:18.028Z",
+    "checkedAt": "2026-11-29T12:17:59.066Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4496,7 +4774,7 @@
     "favicon": null,
     "homepage": "https://jpradios.com.br/public/icemandrakhr",
     "stationUuid": "eb7c6a98-ef19-4537-8074-da652696fd02",
-    "checkedAt": "2026-11-28T12:11:18.841Z",
+    "checkedAt": "2026-11-29T12:17:59.898Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4513,10 +4791,27 @@
     "favicon": "https://www.igrejaemcampinagrande.com.br/WebRadio/images/radio.png",
     "homepage": "https://www.igrejaemcampinagrande.com.br/WebRadio/index.html",
     "stationUuid": "2d1be65d-89fb-4d16-a7de-ed044f926112",
-    "checkedAt": "2026-11-28T12:11:18.896Z",
+    "checkedAt": "2026-11-29T12:17:59.902Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "JAMBEIRO FM 104.9",
+    "url": "https://cast4.hoost.com.br:20010/stream",
+    "country": "BR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://www.jambeirofm.com.br/files/2025/02/CARNAVAL-SITE-LOGO.jpg",
+    "homepage": "http://www.jambeirofm.com.br/",
+    "stationUuid": "ff2aedd8-61a9-409e-94b0-ff2fb95d3595",
+    "checkedAt": "2026-11-29T12:17:59.930Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Jop Station",
@@ -4530,7 +4825,7 @@
     "favicon": null,
     "homepage": "http://141.148.191.250:8090/player",
     "stationUuid": "7f9e0bcf-4c15-4561-8847-1369a9fc27d1",
-    "checkedAt": "2026-11-28T12:11:19.295Z",
+    "checkedAt": "2026-11-29T12:18:00.050Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4547,7 +4842,7 @@
     "favicon": "https://clicjm.com/wp-content/uploads/2022/06/favicon.png",
     "homepage": "https://clicjm.com/",
     "stationUuid": "594873c5-4de0-468a-8e21-1243568abb84",
-    "checkedAt": "2026-11-28T12:11:19.416Z",
+    "checkedAt": "2026-11-29T12:18:00.214Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4564,7 +4859,7 @@
     "favicon": null,
     "homepage": "https://www.ledfm.com.br/",
     "stationUuid": "b218467b-9391-4490-af44-1838f6c87f22",
-    "checkedAt": "2026-11-28T12:11:19.859Z",
+    "checkedAt": "2026-11-29T12:18:00.821Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4581,7 +4876,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/lucasdj",
     "stationUuid": "57056e44-32ea-4e9b-af3f-29893aa3f537",
-    "checkedAt": "2026-11-28T12:11:20.658Z",
+    "checkedAt": "2026-11-29T12:18:01.604Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4598,7 +4893,7 @@
     "favicon": null,
     "homepage": "https://aovivo.radiomixfm.com.br/fortaleza",
     "stationUuid": "f6c63b49-4aa5-43b1-a599-6036a9b053a7",
-    "checkedAt": "2026-11-28T12:11:23.147Z",
+    "checkedAt": "2026-11-29T12:18:04.051Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4615,7 +4910,7 @@
     "favicon": null,
     "homepage": "http://google.com/",
     "stationUuid": "33154745-2e87-4e48-a9e2-39ad3c667e59",
-    "checkedAt": "2026-11-28T12:11:23.175Z",
+    "checkedAt": "2026-11-29T12:18:04.149Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4632,7 +4927,7 @@
     "favicon": null,
     "homepage": "https://portalcoroado.com.br/home/",
     "stationUuid": "e59336c2-06a8-4947-9be3-1760e1b08a21",
-    "checkedAt": "2026-11-28T12:11:23.300Z",
+    "checkedAt": "2026-11-29T12:18:04.316Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4649,7 +4944,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/pablo",
     "stationUuid": "b8e8b97f-17ed-44c9-bfbe-fac51cef460f",
-    "checkedAt": "2026-11-28T12:11:25.179Z",
+    "checkedAt": "2026-11-29T12:18:06.005Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4666,7 +4961,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/patrocinio-pobre",
     "stationUuid": "75dab04a-1ac4-4352-bdea-c5e67f2fb8b9",
-    "checkedAt": "2026-11-28T12:11:25.205Z",
+    "checkedAt": "2026-11-29T12:18:06.063Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -4683,7 +4978,7 @@
     "favicon": "https://imgur.com/a/pLiqqim",
     "homepage": "http://planetareggae.com.br/",
     "stationUuid": "9171f852-905a-4a8a-8817-599e37bb7bee",
-    "checkedAt": "2026-11-28T12:11:25.327Z",
+    "checkedAt": "2026-11-29T12:18:06.115Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4700,7 +4995,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/server0234",
     "stationUuid": "40916b3d-ebb9-4d5b-bdcf-dcedea7722ab",
-    "checkedAt": "2026-11-28T12:11:25.511Z",
+    "checkedAt": "2026-11-29T12:18:06.258Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4717,7 +5012,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/server0234",
     "stationUuid": "b8aef1cd-4e76-4c99-a143-9e6cef694406",
-    "checkedAt": "2026-11-28T12:11:25.527Z",
+    "checkedAt": "2026-11-29T12:18:06.273Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4734,7 +5029,7 @@
     "favicon": null,
     "homepage": "https://jpradios.com.br/public/praia-mineira",
     "stationUuid": "dbd89ed6-5b2c-4b34-8a38-2472e4581090",
-    "checkedAt": "2026-11-28T12:11:25.598Z",
+    "checkedAt": "2026-11-29T12:18:06.332Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4751,7 +5046,7 @@
     "favicon": null,
     "homepage": "https://www.80fmdancemusic.com.br/",
     "stationUuid": "61f12535-1840-43dd-848a-beca2eaafb48",
-    "checkedAt": "2026-11-28T12:11:25.934Z",
+    "checkedAt": "2026-11-29T12:18:06.687Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4768,7 +5063,7 @@
     "favicon": "https://www.wix.com/favicon.ico",
     "homepage": "https://leonelapantonellij.wixsite.com/website-2",
     "stationUuid": "c72c2a29-b42c-4aad-9317-9d5cd369c212",
-    "checkedAt": "2026-11-28T12:11:27.197Z",
+    "checkedAt": "2026-11-29T12:18:08.015Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4785,7 +5080,7 @@
     "favicon": null,
     "homepage": "https://radioamigosdorock.wixsite.com/radio-amigos-do-ro-1",
     "stationUuid": "e4ee83ed-ff4a-40fc-bd87-68b926aec4e8",
-    "checkedAt": "2026-11-28T12:11:27.233Z",
+    "checkedAt": "2026-11-29T12:18:08.038Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4802,7 +5097,7 @@
     "favicon": "https://www.animenight.com.br/logo.png",
     "homepage": "https://www.animenight.com.br/",
     "stationUuid": "a382a298-1223-45b5-a1e4-884beb17517a",
-    "checkedAt": "2026-11-28T12:11:27.363Z",
+    "checkedAt": "2026-11-29T12:18:08.150Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -4819,7 +5114,7 @@
     "favicon": "https://www.animenight.com.br/logo.png",
     "homepage": "https://www.animenight.com.br/",
     "stationUuid": "35fbc1ac-4eb8-47d2-80a2-94102be1da68",
-    "checkedAt": "2026-11-28T12:11:27.474Z",
+    "checkedAt": "2026-11-29T12:18:08.235Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -4836,7 +5131,7 @@
     "favicon": null,
     "homepage": "http://aratusfm.com.br/",
     "stationUuid": "8ac74fe3-eca0-4640-9931-a603c8ed4421",
-    "checkedAt": "2026-11-28T12:11:27.840Z",
+    "checkedAt": "2026-11-29T12:18:08.619Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4853,7 +5148,7 @@
     "favicon": "https://www.almg.gov.br/system/modules/br.gov.almg.portal/resources/img/logo/logo.svg",
     "homepage": "http://www.almg.gov.br/",
     "stationUuid": "8164ba6c-b86e-4162-80c0-9a2a99cd6c71",
-    "checkedAt": "2026-11-28T12:11:27.865Z",
+    "checkedAt": "2026-11-29T12:18:08.650Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4870,7 +5165,7 @@
     "favicon": null,
     "homepage": "http://www.radioativabdmg.com.br/",
     "stationUuid": "aeae9162-babb-4c40-8e08-ce22dbbf08fe",
-    "checkedAt": "2026-11-28T12:11:27.979Z",
+    "checkedAt": "2026-11-29T12:18:08.658Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4887,7 +5182,7 @@
     "favicon": null,
     "homepage": "https://radiocambirela.com.br/",
     "stationUuid": "8628edce-aa5b-43a7-8ccb-85512bfb362a",
-    "checkedAt": "2026-11-28T12:11:29.719Z",
+    "checkedAt": "2026-11-29T12:18:10.628Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -4904,7 +5199,7 @@
     "favicon": null,
     "homepage": "https://www.icvcristovem.com.br/",
     "stationUuid": "69813756-ed6f-475b-8f3f-b64f320c6913",
-    "checkedAt": "2026-11-28T12:11:31.264Z",
+    "checkedAt": "2026-11-29T12:18:11.718Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4921,7 +5216,7 @@
     "favicon": null,
     "homepage": "https://www.icvcristovem.com.br/",
     "stationUuid": "58ea9e17-24e4-4679-abd1-2e2ba0b2dd72",
-    "checkedAt": "2026-11-28T12:11:31.301Z",
+    "checkedAt": "2026-11-29T12:18:11.748Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4938,7 +5233,7 @@
     "favicon": null,
     "homepage": "https://jpdofunk3.com.br/public/radio-elite",
     "stationUuid": "e2ee42d0-2d7f-413e-81c6-dd7c98fabce4",
-    "checkedAt": "2026-11-28T12:11:32.079Z",
+    "checkedAt": "2026-11-29T12:18:12.703Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -4955,7 +5250,7 @@
     "favicon": "https://portalsud.com.br/wp-content/uploads/2022/09/radio-exaltacao-quadrado-150x150.jpg",
     "homepage": "https://portalsud.com.br/",
     "stationUuid": "55049452-08f6-456b-90c8-96ab539fb5a1",
-    "checkedAt": "2026-11-28T12:11:32.637Z",
+    "checkedAt": "2026-11-29T12:18:13.162Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4972,7 +5267,7 @@
     "favicon": "https://i.ibb.co/xtxKGckB/Grilli-Brasil-alta-preto.png",
     "homepage": "https://www.grillibrasil.com.br/",
     "stationUuid": "d9bfb213-fd9e-4d0a-9279-32a1484c59f0",
-    "checkedAt": "2026-11-28T12:11:33.651Z",
+    "checkedAt": "2026-11-29T12:18:14.040Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4989,10 +5284,27 @@
     "favicon": null,
     "homepage": "https://bispado.org.br/interativafm/",
     "stationUuid": "60475f46-84cc-4316-9991-fdf5c4f8b5df",
-    "checkedAt": "2026-11-28T12:11:34.322Z",
+    "checkedAt": "2026-11-29T12:18:14.868Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Rádio Marajá AM 660 kHz - RFC -",
+    "url": "https://servidor28-1.brlogic.com:8028/live?source=website",
+    "country": "BR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": "https://public-rf-assets.minhawebradio.net/img/favicon.ico?_t=f30da07117",
+    "homepage": "https://radiomaraja.com/",
+    "stationUuid": "ddcf7d66-4ea2-4983-a6e9-26d9cf0c798d",
+    "checkedAt": "2026-11-29T12:18:15.618Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio MixHits",
@@ -5006,7 +5318,7 @@
     "favicon": "https://minharadioonline.net/contents/670/icon/user_1224873370.ico",
     "homepage": "https://mixhits.com.br/",
     "stationUuid": "8bc1b01f-4180-4153-9128-501f39d79792",
-    "checkedAt": "2026-11-28T12:11:35.867Z",
+    "checkedAt": "2026-11-29T12:18:16.263Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5023,7 +5335,7 @@
     "favicon": "https://miro.medium.com/v2/resize:fit:2400/1*CHZqrIYIUPDCcTBhjTqBWg.jpeg",
     "homepage": "https://olavodecarvalho.org/",
     "stationUuid": "d5ab0db6-830d-42fa-bd4a-8ef73ca1b41d",
-    "checkedAt": "2026-11-28T12:11:36.969Z",
+    "checkedAt": "2026-11-29T12:18:17.424Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -5040,7 +5352,7 @@
     "favicon": null,
     "homepage": "https://www.facebook.com/Sertaneh",
     "stationUuid": "b26b5bfa-f8bd-472b-86f8-098c0d0d6f2f",
-    "checkedAt": "2026-11-28T12:11:36.981Z",
+    "checkedAt": "2026-11-29T12:18:17.469Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5057,7 +5369,7 @@
     "favicon": null,
     "homepage": "https://www.rj.gov.br/radioroquettepinto/",
     "stationUuid": "d6c52728-a2a6-43de-a664-2c415503c90f",
-    "checkedAt": "2026-11-28T12:11:38.151Z",
+    "checkedAt": "2026-11-29T12:18:18.436Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5074,7 +5386,7 @@
     "favicon": "https://santofm.ouviradio.com/public/68909-2026-07-04.jpg",
     "homepage": "https://santofm.ouviradio.com/",
     "stationUuid": "5d84adb9-2049-47bb-b049-107a735c40aa",
-    "checkedAt": "2026-11-28T12:11:38.278Z",
+    "checkedAt": "2026-11-29T12:18:18.612Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5091,7 +5403,7 @@
     "favicon": null,
     "homepage": "http://radiosertanejamix.com.br/radio/home/estrutura/banners/banner_click.php?id=9",
     "stationUuid": "2977c2f1-e889-4fcd-8141-ffcfe21c7ccf",
-    "checkedAt": "2026-11-28T12:11:38.500Z",
+    "checkedAt": "2026-11-29T12:18:18.861Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5108,7 +5420,7 @@
     "favicon": "https://radiotabira.blogspot.com/favicon.png",
     "homepage": "https://radiotabira.blogspot.com/",
     "stationUuid": "e3bae010-58b6-455f-93e3-dd1c4dd84691",
-    "checkedAt": "2026-11-28T12:11:39.132Z",
+    "checkedAt": "2026-11-29T12:18:19.481Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5125,7 +5437,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/11542/logo/d58fe441fa9fc3204fa949541d303bae.jpg",
     "homepage": "https://radioterrafm999.net/",
     "stationUuid": "eea8b3c4-241a-4c12-bcc6-23fa8781bc0b",
-    "checkedAt": "2026-11-28T12:11:39.237Z",
+    "checkedAt": "2026-11-29T12:18:19.485Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5142,7 +5454,7 @@
     "favicon": null,
     "homepage": "https://radiotupaciguaraweb.com.br/",
     "stationUuid": "c81f2564-d6ea-4437-876d-141c2f1765b1",
-    "checkedAt": "2026-11-28T12:11:39.556Z",
+    "checkedAt": "2026-11-29T12:18:19.912Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5159,7 +5471,7 @@
     "favicon": null,
     "homepage": "https://www.radiovibeploc.com/",
     "stationUuid": "e8477ff6-812f-4e51-a0fe-67dd93ef2872",
-    "checkedAt": "2026-11-28T12:11:40.474Z",
+    "checkedAt": "2026-11-29T12:18:20.819Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5176,10 +5488,10 @@
     "favicon": null,
     "homepage": "https://vilabelafm.com.br/",
     "stationUuid": "567d7262-e75c-4d3c-b2a0-4e5b1b60b53c",
-    "checkedAt": "2026-11-28T12:11:40.490Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "checkedAt": "2026-11-29T12:18:21.033Z",
+    "status": 416,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 416"
   },
   {
     "name": "Só Se For Dance",
@@ -5193,7 +5505,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/bk4zsmqxcf9uv/",
     "stationUuid": "834148ec-a076-4677-b735-e241bc3bb656",
-    "checkedAt": "2026-11-28T12:11:41.993Z",
+    "checkedAt": "2026-11-29T12:18:22.341Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5210,7 +5522,7 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio/bk4zsmqxcf9uv/",
     "stationUuid": "422cdde6-f77c-44c2-b29b-a00e3116580e",
-    "checkedAt": "2026-11-28T12:11:42.116Z",
+    "checkedAt": "2026-11-29T12:18:22.344Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5227,7 +5539,7 @@
     "favicon": null,
     "homepage": "https://www2.uesb.br/radio/",
     "stationUuid": "92cf144d-cd18-47dd-93a7-5e469c19390c",
-    "checkedAt": "2026-11-28T12:11:43.201Z",
+    "checkedAt": "2026-11-29T12:18:23.111Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5244,7 +5556,7 @@
     "favicon": null,
     "homepage": "https://underplay1.wordpress.com/",
     "stationUuid": "07b2a40a-40ca-45cd-be67-309898041cb5",
-    "checkedAt": "2026-11-28T12:11:43.368Z",
+    "checkedAt": "2026-11-29T12:18:23.451Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -5261,7 +5573,7 @@
     "favicon": null,
     "homepage": "http://www.rtu.org.br/",
     "stationUuid": "cf6b6485-65ec-4594-90b7-8e54f1256273",
-    "checkedAt": "2026-11-28T12:11:43.740Z",
+    "checkedAt": "2026-11-29T12:18:23.756Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5278,7 +5590,7 @@
     "favicon": "https://veneno.live/wp-content/uploads/2024/02/favicon.png",
     "homepage": "https://veneno.live/",
     "stationUuid": "5fcea0b1-dd78-49d3-a8f1-41ff3b00124f",
-    "checkedAt": "2026-11-28T12:11:44.401Z",
+    "checkedAt": "2026-11-29T12:18:24.153Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5295,7 +5607,7 @@
     "favicon": null,
     "homepage": "https://veneno.live/",
     "stationUuid": "c4b2699b-3a45-445e-a4df-729146f18cbd",
-    "checkedAt": "2026-11-28T12:11:44.411Z",
+    "checkedAt": "2026-11-29T12:18:24.180Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5312,7 +5624,7 @@
     "favicon": "https://fafxozdwpahyeoojgoqp.supabase.co/storage/v1/object/public/cms/stations/1780601581346-jv794o.png",
     "homepage": "https://www.sertanejoplay.com/",
     "stationUuid": "38a2ad46-073d-4196-8c0b-7a52d1941fbe",
-    "checkedAt": "2026-11-28T12:11:44.462Z",
+    "checkedAt": "2026-11-29T12:18:24.586Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5331,7 +5643,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio17334_1634642410.png",
     "homepage": "https://alphafm.com.br/",
     "stationUuid": "8d9e3aa7-2161-4a12-abf2-cce54156edff",
-    "checkedAt": "2026-11-28T12:11:45.467Z",
+    "checkedAt": "2026-11-29T12:18:25.286Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -5350,7 +5662,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio14120_1742926208.jpg",
     "homepage": "http://www.novabrasilfm.com.br/",
     "stationUuid": "264887d6-c81b-4cb9-b50d-95aeeb65ce03",
-    "checkedAt": "2026-11-28T12:11:46.501Z",
+    "checkedAt": "2026-11-29T12:18:26.051Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -5370,7 +5682,7 @@
     "favicon": "https://www.uniaofm.com.br/wp-content/themes/radiouniaotheme/favicon/favicon-128.png",
     "homepage": "http://www.uniaofm.com.br/",
     "stationUuid": "e314945d-718e-11e8-83fa-52543be04c81",
-    "checkedAt": "2026-11-28T12:11:47.086Z",
+    "checkedAt": "2026-11-29T12:18:26.527Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5392,7 +5704,7 @@
     "favicon": "https://www.uniaofm.com.br/wp-content/themes/radiouniaotheme/favicon/favicon-128.png",
     "homepage": "https://www.uniaofm.com.br/",
     "stationUuid": "8261610c-dc2d-4e8f-b7d1-efa43fe1e91e",
-    "checkedAt": "2026-11-28T12:11:47.199Z",
+    "checkedAt": "2026-11-29T12:18:26.604Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5414,7 +5726,7 @@
     "favicon": "https://lunafunny.nekoweb.org/luckyfm/assets/favicon.ico",
     "homepage": "https://lunafunny.nekoweb.org/luckyfm/",
     "stationUuid": "a26f1d2f-7e33-45ac-bfe5-24dbdf89d065",
-    "checkedAt": "2026-11-28T12:11:47.280Z",
+    "checkedAt": "2026-11-29T12:18:26.625Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5435,7 +5747,7 @@
     "favicon": "http://www.batatais.sp.gov.br",
     "homepage": "http://www.claretianafm.com.br/",
     "stationUuid": "a786adc1-5c41-4f0d-85c9-eddaadd713c8",
-    "checkedAt": "2026-11-28T12:11:47.579Z",
+    "checkedAt": "2026-11-29T12:18:26.991Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5454,7 +5766,7 @@
     "favicon": "null",
     "homepage": "http://www.claretianafm.com.br/",
     "stationUuid": "20887a94-3639-40c2-abba-5224742830ec",
-    "checkedAt": "2026-11-28T12:11:47.614Z",
+    "checkedAt": "2026-11-29T12:18:27.017Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5473,7 +5785,7 @@
     "favicon": null,
     "homepage": "http://148.72.158.239:8021/live",
     "stationUuid": "2299caf8-8e91-496a-b6f4-c65d1706e39f",
-    "checkedAt": "2026-11-28T12:11:48.100Z",
+    "checkedAt": "2026-11-29T12:18:27.500Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5492,7 +5804,7 @@
     "favicon": null,
     "homepage": "http://www.claretianafm.com.br/",
     "stationUuid": "bc4b7050-b1de-492f-be69-d3f316ca7d62",
-    "checkedAt": "2026-11-28T12:11:48.132Z",
+    "checkedAt": "2026-11-29T12:18:27.561Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5511,7 +5823,7 @@
     "favicon": null,
     "homepage": "http://www.claretianafm.com.br/",
     "stationUuid": "070eccfb-55aa-48fc-ba26-6bb6b0c27280",
-    "checkedAt": "2026-11-28T12:11:48.491Z",
+    "checkedAt": "2026-11-29T12:18:27.682Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5530,7 +5842,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/46195/favicon/f547a2beb3ed91807c528ca8edf940ac.png",
     "homepage": "https://radiomixmusic.com/",
     "stationUuid": "46982e38-57c0-4fb5-9a42-c597a7d10a33",
-    "checkedAt": "2026-11-28T12:11:49.619Z",
+    "checkedAt": "2026-11-29T12:18:28.868Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5551,7 +5863,7 @@
     "favicon": "https://tudoradio.com/img/uploads/radios/radio_educadoramontesclaros.png",
     "homepage": "https://educadoramoc.com/",
     "stationUuid": "beeae9b2-6c35-440f-b90a-b46fbc356be3",
-    "checkedAt": "2026-11-28T12:11:51.840Z",
+    "checkedAt": "2026-11-29T12:18:31.111Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5571,7 +5883,7 @@
     "favicon": "https://static.wixstatic.com/media/37804f_16136aea1d04418185851832f5b1b2c8%7emv2.png/v1/fit/w_2500,h_1330,al_c/37804f_16136aea1d04418185851832f5b1b2c8%7emv2.png",
     "homepage": "https://www.fmvaleverde.com.br/",
     "stationUuid": "36fb00ed-0774-41c1-a8fb-9e13cef330c9",
-    "checkedAt": "2026-11-28T12:11:52.510Z",
+    "checkedAt": "2026-11-29T12:18:31.709Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -5590,7 +5902,7 @@
     "favicon": null,
     "homepage": "https://paraisofm.com.br/",
     "stationUuid": "65eca2ed-13fe-40a3-a197-74bac26e27da",
-    "checkedAt": "2026-11-28T12:11:53.239Z",
+    "checkedAt": "2026-11-29T12:18:31.859Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5610,10 +5922,29 @@
     "favicon": "https://nossasertaneja.com.br/wp-content/uploads/2024/08/Logotipo-NOSSA-SERTANEJA.png",
     "homepage": "https://nossasertaneja.com.br/",
     "stationUuid": "d170c881-4de3-4e11-9cde-9a12780bc7d4",
-    "checkedAt": "2026-11-28T12:11:55.588Z",
+    "checkedAt": "2026-11-29T12:18:34.527Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Rádio Marajá AM 660 kHz  - RFC -",
+    "url": "https://servidor28-1.brlogic.com:8028/live",
+    "country": "BR",
+    "type": "nativista",
+    "tags": [
+      "nativista"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "brazilian portuguese",
+    "favicon": "https://public-rf-assets.minhawebradio.net/img/favicon.ico?_t=6bf21c6b79",
+    "homepage": "https://radiomaraja.com/",
+    "stationUuid": "371ed326-d331-4e2e-950c-7b1bd7b37ea8",
+    "checkedAt": "2026-11-29T12:18:34.991Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "BandNews Salvador",
@@ -5630,7 +5961,7 @@
     "favicon": "https://img.band.com.br/image/2025/05/19/band-news-fm-15641.jpg",
     "homepage": "https://www.band.com.br/bandnews-fm",
     "stationUuid": "227aa3fe-38f6-4ae0-89aa-2857f2fe86ab",
-    "checkedAt": "2026-11-28T12:11:56.492Z",
+    "checkedAt": "2026-11-29T12:18:35.562Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5651,7 +5982,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1HZy_jJa0ZglaPAucx8r2xhTbfZc0ci_7SdG92RG98g&s=10",
     "homepage": "https://redebrasilatual.com.br/",
     "stationUuid": "b2c74c79-4ed2-4d2e-ae41-b3409241af6e",
-    "checkedAt": "2026-11-28T12:11:58.434Z",
+    "checkedAt": "2026-11-29T12:18:37.564Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5672,7 +6003,7 @@
     "favicon": "https://redebrasilatual.com.br",
     "homepage": "https://redebrasilatual.com.br/",
     "stationUuid": "6f91e8d4-0715-491f-8d06-8f118334beb6",
-    "checkedAt": "2026-11-28T12:11:58.438Z",
+    "checkedAt": "2026-11-29T12:18:37.568Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5691,7 +6022,7 @@
     "favicon": null,
     "homepage": "http://www.novonordeste.com/",
     "stationUuid": "7445e329-3583-11e9-8f31-52543be04c81",
-    "checkedAt": "2026-11-28T12:12:01.889Z",
+    "checkedAt": "2026-11-29T12:18:40.894Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5710,7 +6041,7 @@
     "favicon": "https://static.wixstatic.com/ficons/688516_5438a05ca6d2407493112faa1c5ccdd2%7emv2.ico",
     "homepage": "http://www.radiogold.com.br/",
     "stationUuid": "39f1f009-2ec7-4d81-b28e-b8298885bb1b",
-    "checkedAt": "2026-11-28T12:12:02.179Z",
+    "checkedAt": "2026-11-29T12:18:41.215Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5729,7 +6060,7 @@
     "favicon": "https://static.wixstatic.com/media/688516_4124a34994a04b93a20cc6158118783d%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/688516_4124a34994a04b93a20cc6158118783d%7emv2.png",
     "homepage": "http://www.radiogold.com.br/",
     "stationUuid": "20cd3c94-1343-4ecb-a8c8-0b0deb1d60cc",
-    "checkedAt": "2026-11-28T12:12:02.219Z",
+    "checkedAt": "2026-11-29T12:18:41.301Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5746,7 +6077,7 @@
     "favicon": null,
     "homepage": "https://www.radios.com.br/aovivo/radio-105-fm/31440",
     "stationUuid": "e015c5ed-b7f7-47c0-bcd7-e331456304a9",
-    "checkedAt": "2026-11-28T12:12:02.343Z",
+    "checkedAt": "2026-11-29T12:18:41.387Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -5763,7 +6094,7 @@
     "favicon": "https://www.google.com/search?sca_esv=5f7e5526d42b14c0&sxsrf=APpeQnvO9X8nLNg_IsopEQ4UBgFu77lz_A:1791946187751&udm=2&fbs=ABfTbFVGaQeaqnsRPI5sOMG32Ksz_Qb61Fj5ZtxC2tjOZZgQR0Z0OQmfJ4j-jZ26kvi7H0rjaR_Y83kGWlnK5mlNCue1nTu7O-am8YA2Qswe7isYQ4djBZ1hfCgsbV6OkhJN8ZAHT_EXwscl__rCgeTg7aeg8xHD5py-B9Bg3Z5w4P8OUMM8EcRjqILqJzORERGyUcEh5-zSneUzCJGxTxPHDmKSDy_dCQ&q=amanda+fm&sa=X&ved=2ahUKEwiQyejfv7iXAxU7ELkGHdAEBqYQtKgLegQIFBAB&biw=1707&bih=772&dpr=1.13#sv=CAMSURoyKhBlLUVFYU9jeHJ5V2FqY2JNMg5FRWFPY3hyeVdhamNiTToOYUNVSkhWRm9qc1NfbE0gBCoXCgFzEhBlLUVFYU9jeHJ5V2FqY2JNGAEwARgHIPGMhbAOSggQAhgBIAIoAQ",
     "homepage": "https://radiosaovivo.net/amanda-fm/",
     "stationUuid": "1be3b961-a87a-48bc-b766-f1fdc76e3d3a",
-    "checkedAt": "2026-11-28T12:12:02.448Z",
+    "checkedAt": "2026-11-29T12:18:41.828Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -5780,7 +6111,7 @@
     "favicon": null,
     "homepage": "https://dj.sparko-lab.com/api/radio/stream/cmv2k0k9u007elr0i54ay6r1z/Abigail-HIGRISE",
     "stationUuid": "53cc8c92-fbfc-4a14-8807-1d84e134f5f4",
-    "checkedAt": "2026-11-28T12:12:03.015Z",
+    "checkedAt": "2026-11-29T12:18:41.936Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -5797,7 +6128,7 @@
     "favicon": null,
     "homepage": "https://dj.sparko-lab.com/api/radio/stream/cmwmz66a611acp70itnqyvr15/JlpGames206-so_as_bagacera",
     "stationUuid": "0a831572-132d-4b8b-a150-cfad22958366",
-    "checkedAt": "2026-11-28T12:12:03.032Z",
+    "checkedAt": "2026-11-29T12:18:42.016Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -5814,7 +6145,7 @@
     "favicon": null,
     "homepage": "https://www.laser933.com.br/",
     "stationUuid": "fbcac939-d185-4c06-a853-f2ae4b7feab7",
-    "checkedAt": "2026-11-28T12:12:03.167Z",
+    "checkedAt": "2026-11-29T12:18:42.063Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5831,7 +6162,7 @@
     "favicon": "https://play-lh.googleusercontent.com/INIeyx_-uo_-238WJu_v_mmqDD6IEOdgc06y-Mi8BZLNdWantxmOs45QXENyQdgYKUT-y79KBCaEAwft-LLs9w=w240-h480-rw",
     "homepage": "https://overrocks.com.br/",
     "stationUuid": "c9175e56-268f-43d8-9d9b-d970108d647c",
-    "checkedAt": "2026-11-28T12:12:03.224Z",
+    "checkedAt": "2026-11-29T12:18:42.108Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5848,7 +6179,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio10358_1526480428.jpg",
     "homepage": "http://www.bandfm.com.br/",
     "stationUuid": "b2d79770-c561-4f5d-9905-39a964364c48",
-    "checkedAt": "2026-11-28T12:12:03.227Z",
+    "checkedAt": "2026-11-29T12:18:42.119Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -5865,7 +6196,7 @@
     "favicon": null,
     "homepage": "https://www.radios.com.br/aovivo/radio-gaucha-937-fm/13176",
     "stationUuid": "b59fdb47-9f90-4948-814c-afc6760cd20a",
-    "checkedAt": "2026-11-28T12:12:03.237Z",
+    "checkedAt": "2026-11-29T12:18:42.235Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -5882,7 +6213,7 @@
     "favicon": null,
     "homepage": "https://ouvir.online/player/radioemunah%22%20title=%22PLAYER%20BOX%20%E2%80%94%20R%C3%A1dio%20Emunah%22%20style=%22display:block;width:100%;height:780px;border:0%22%20allow=%22autoplay;%20encrypted-media;%20presentation%22%20loading=%22lazy%22%3E%3C/iframe%3E",
     "stationUuid": "19d2eb7d-7e42-4f91-8c33-367a054d9854",
-    "checkedAt": "2026-11-28T12:12:03.244Z",
+    "checkedAt": "2026-11-29T12:18:42.244Z",
     "status": 404,
     "contentType": "text/plain; charset=UTF-8",
     "lastFailure": "HTTP 404"
@@ -5899,7 +6230,7 @@
     "favicon": null,
     "homepage": "https://www.radios.com.br/play/playlist/8807/listen-radio.m3u",
     "stationUuid": "d7d07cf0-149a-4b68-8db4-5d93228617b4",
-    "checkedAt": "2026-11-28T12:12:03.255Z",
+    "checkedAt": "2026-11-29T12:18:42.284Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -5916,7 +6247,7 @@
     "favicon": null,
     "homepage": "https://radiomensagem.am.br/",
     "stationUuid": "c37623a7-f70d-4ac6-a2e1-1385fd7c49ab",
-    "checkedAt": "2026-11-28T12:12:03.298Z",
+    "checkedAt": "2026-11-29T12:18:42.304Z",
     "status": 410,
     "contentType": "text/plain",
     "lastFailure": "HTTP 410"
@@ -5933,7 +6264,7 @@
     "favicon": "https://SEU-SITE.com/voodoo-radio-logo.png",
     "homepage": "https://voodoo-radio.ismyradio.com/",
     "stationUuid": "11e9bf52-da30-4528-bc34-2bb754b4ee24",
-    "checkedAt": "2026-11-28T12:12:03.588Z",
+    "checkedAt": "2026-11-29T12:18:42.559Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5954,7 +6285,7 @@
     "favicon": null,
     "homepage": "https://radio105fm.com.br/",
     "stationUuid": "f3e828d4-b532-4ae7-8877-cdd69ada7f27",
-    "checkedAt": "2026-11-28T12:12:03.741Z",
+    "checkedAt": "2026-11-29T12:18:42.612Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5973,10 +6304,29 @@
     "favicon": "https://100e7.com.br/images/favicon.png",
     "homepage": "https://100e7.com.br/",
     "stationUuid": "b0a0928e-8c32-4cab-9ba0-384e7f27c6fc",
-    "checkedAt": "2026-11-28T12:12:04.409Z",
-    "status": null,
+    "checkedAt": "2026-11-29T12:18:43.536Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "GOMES FM 100,7",
+    "url": "https://server19.srvsh.com.br:8126/",
+    "country": "BR",
+    "type": "pop",
+    "tags": [
+      "pop"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "portuques",
+    "favicon": "https://ouvirradioonline.com.br/logos_processadas/logo_75965_cad.webp",
+    "homepage": "https://player.srvsh.com.br/player-home-page/8126",
+    "stationUuid": "a3a37438-cb0f-4743-82e6-7f771d31f1fc",
+    "checkedAt": "2026-11-29T12:18:45.148Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "POP 95,1",
@@ -5993,7 +6343,7 @@
     "favicon": "https://www.pop95fm.com.br/wp-content/uploads/2021/04/cropped-favpop-180x180.png",
     "homepage": "http://www.pop95fm.com.br/",
     "stationUuid": "fadc35b7-0b1f-4238-ac53-25614edec241",
-    "checkedAt": "2026-11-28T12:12:06.563Z",
+    "checkedAt": "2026-11-29T12:18:45.872Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6012,7 +6362,7 @@
     "favicon": "https://valeverdefm.com.br/img/b1477f6674fb80a945ea178ecb46e51c.png",
     "homepage": "https://www.valeverdefm.com.br/",
     "stationUuid": "78b66dbe-5b3d-4966-8844-02a2eee24faf",
-    "checkedAt": "2026-11-28T12:12:06.705Z",
+    "checkedAt": "2026-11-29T12:18:45.995Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -6031,7 +6381,7 @@
     "favicon": null,
     "homepage": "https://abrmusic.com.br/",
     "stationUuid": "b481d89a-2aca-4dea-8178-02744fccee7d",
-    "checkedAt": "2026-11-28T12:12:06.886Z",
+    "checkedAt": "2026-11-29T12:18:46.168Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6050,7 +6400,7 @@
     "favicon": null,
     "homepage": "https://radioipiranga.com.br/",
     "stationUuid": "130280fe-95b6-4c22-a703-1030d286fa55",
-    "checkedAt": "2026-11-28T12:12:07.396Z",
+    "checkedAt": "2026-11-29T12:18:46.772Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6071,7 +6421,7 @@
     "favicon": null,
     "homepage": "https://www.radiolost.com.br/",
     "stationUuid": "f4b8c669-cfb0-4399-a64d-baa26ebc392d",
-    "checkedAt": "2026-11-28T12:12:07.567Z",
+    "checkedAt": "2026-11-29T12:18:46.922Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6090,7 +6440,7 @@
     "favicon": null,
     "homepage": "https://novabrasilfm.com.br/",
     "stationUuid": "8dcf2830-5f28-4369-8ddd-6eb41c519386",
-    "checkedAt": "2026-11-28T12:12:08.009Z",
+    "checkedAt": "2026-11-29T12:18:47.421Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6109,7 +6459,7 @@
     "favicon": null,
     "homepage": "https://sites.google.com/view/radio-pirafm/in%C3%ADcio",
     "stationUuid": "b3dfb268-c282-4a67-a2e3-8b6f03711d57",
-    "checkedAt": "2026-11-28T12:12:08.082Z",
+    "checkedAt": "2026-11-29T12:18:47.566Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -6128,7 +6478,7 @@
     "favicon": null,
     "homepage": "https://vozdovale.com/",
     "stationUuid": "5552b505-ba37-49d5-be8c-2f78ed0ee7c2",
-    "checkedAt": "2026-11-28T12:12:08.207Z",
+    "checkedAt": "2026-11-29T12:18:47.684Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6149,7 +6499,7 @@
     "favicon": null,
     "homepage": "https://radiounifm.com.br/",
     "stationUuid": "98d49d8d-9bff-473b-bf2e-ba7e3a16781f",
-    "checkedAt": "2026-11-28T12:12:08.366Z",
+    "checkedAt": "2026-11-29T12:18:48.067Z",
     "status": 503,
     "contentType": "text/html",
     "lastFailure": "HTTP 503"
@@ -6168,7 +6518,7 @@
     "favicon": "https://www.instagram.com/correiodovalefm/",
     "homepage": "https://portalcorreio.com.br/",
     "stationUuid": "032b8f3a-b54c-4d49-b4f0-2c2b51df9ac1",
-    "checkedAt": "2026-11-28T12:12:09.592Z",
+    "checkedAt": "2026-11-29T12:18:49.368Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6187,7 +6537,7 @@
     "favicon": null,
     "homepage": "http://jpdofunk3.com.br:2020/public/8218",
     "stationUuid": "e93fc053-df2b-4b99-a11d-91eb12616c46",
-    "checkedAt": "2026-11-28T12:12:09.736Z",
+    "checkedAt": "2026-11-29T12:18:49.382Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6206,29 +6556,30 @@
     "favicon": null,
     "homepage": "https://dj.sparko-lab.com/api/radio/stream/cmustzpjv03iqph0piwi10euv/yago-Xande",
     "stationUuid": "03e79e1b-3a58-42a2-b494-d965169fb198",
-    "checkedAt": "2026-11-28T12:12:10.978Z",
+    "checkedAt": "2026-11-29T12:18:50.278Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
   },
   {
-    "name": "RÁDIO CIDADE  (SATÉLITE)",
-    "url": "https://cp-1.owh.radio.br/listen/owh_s35226/radio-mp3",
+    "name": "Metropolitana FM 97,7 Maceió",
+    "url": "https://streaming.livespanel.com:8032/maceiofm",
     "country": "BR",
-    "type": "popular",
+    "type": "pop rock popular",
     "tags": [
-      "popular"
+      "pop rock popular",
+      "sertaneja"
     ],
     "codec": "AAC",
-    "bitrate": 96,
-    "language": "portuguese",
-    "favicon": "https://cp-1.owh.radio.br/static/uploads/owh_s35226/album_art.1790622456.png",
-    "homepage": "https://www.owh.radio.br/",
-    "stationUuid": "70bedac5-8e8b-4a49-9bdf-9a4f75defb49",
-    "checkedAt": "2026-11-28T12:12:12.043Z",
-    "status": 502,
+    "bitrate": 128,
+    "language": "pt-br",
+    "favicon": "https://www.radios.com.br/aovivo/radio-metropolitana-977-fm/260824",
+    "homepage": "https://maceiofm97-7.mobirisesite.com/",
+    "stationUuid": "a41c5dcc-7cd8-44da-a071-d74a3ea01ce4",
+    "checkedAt": "2026-11-29T12:18:50.784Z",
+    "status": 404,
     "contentType": "text/html",
-    "lastFailure": "HTTP 502"
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Rádio força do interior",
@@ -6244,10 +6595,31 @@
     "favicon": "https://cp-1.owh.radio.br/static/uploads/album_art.1779240973.png",
     "homepage": "https://www.owh.radio.br/",
     "stationUuid": "1117941b-a1cd-4e89-ab83-7d8b438840e1",
-    "checkedAt": "2026-11-28T12:12:12.143Z",
-    "status": 502,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 502"
+    "checkedAt": "2026-11-29T12:18:51.326Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Rádio Jambeiro 104.9 FM",
+    "url": "https://cast4.hoost.com.br:20010/stream",
+    "country": "BR",
+    "type": "popular",
+    "tags": [
+      "popular",
+      "sertanejo",
+      "sertanejo raiz"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "brazilian portuguese,portugues do brasil",
+    "favicon": "https://www.jambeirofm.com.br/files/2025/10/LOGO-210-SITE-BRANCO-VETOR.jpg",
+    "homepage": "https://www.jambeirofm.com.br/",
+    "stationUuid": "cb5fb75b-096b-49e6-8a0a-453ff2d3339f",
+    "checkedAt": "2026-11-29T12:18:51.960Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "RÁDIO PROFANUM MC MUNDIAL",
@@ -6263,7 +6635,7 @@
     "favicon": "https://cp-1.owh.radio.br/static/uploads/owh_s35319/album_art.1791535879.jpg",
     "homepage": "https://cp-1.owh.radio.br/public/owh_s35319",
     "stationUuid": "5f00fe52-2aff-46c4-bd22-b740fadc4887",
-    "checkedAt": "2026-11-28T12:12:12.787Z",
+    "checkedAt": "2026-11-29T12:18:52.072Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -6282,7 +6654,7 @@
     "favicon": null,
     "homepage": "https://radio105fm.com.br/",
     "stationUuid": "b8c3bf71-6363-4658-aea7-72ce7efe0e61",
-    "checkedAt": "2026-11-28T12:12:14.146Z",
+    "checkedAt": "2026-11-29T12:18:53.415Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6301,7 +6673,7 @@
     "favicon": "https://www.culturafm102.com.br/wp-content/themes/am1080/images/favicon.ico",
     "homepage": "https://www.culturafm102.com.br/author/am1080/",
     "stationUuid": "397d239c-02a8-44d3-bc30-3596be6e0d03",
-    "checkedAt": "2026-11-28T12:12:14.591Z",
+    "checkedAt": "2026-11-29T12:18:53.844Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -6320,7 +6692,7 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio/CNMABR/",
     "stationUuid": "4df6a2c5-e467-4a40-9ebb-16de11d9446d",
-    "checkedAt": "2026-11-28T12:12:14.768Z",
+    "checkedAt": "2026-11-29T12:18:53.960Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -6339,7 +6711,7 @@
     "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FIOCvpX-OlhsD6ZzpgXuF_2eu3sBF67ZBeEy_vAlzxC0%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURJN01XNTRBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURJdE5QSHN3a01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE1NDc1ODYwMDA_dT01NzYyODU4.webp&w=750&q=100",
     "homepage": "https://zeno.fm/radio/CNMABR",
     "stationUuid": "18f4b8c4-0907-4edc-adf6-a6580844739b",
-    "checkedAt": "2026-11-28T12:12:14.872Z",
+    "checkedAt": "2026-11-29T12:18:53.975Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -6358,7 +6730,7 @@
     "favicon": "https://kissfm.com.br/wp-content/uploads/2024/05/KISSFMSP.svg",
     "homepage": "https://kissfm.com.br/",
     "stationUuid": "42318752-be8e-4cd6-9bc0-24c4721fdfcb",
-    "checkedAt": "2026-11-28T12:12:16.255Z",
+    "checkedAt": "2026-11-29T12:18:55.008Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -6377,7 +6749,7 @@
     "favicon": "https://brasil2000fm.com.br/wp-content/uploads/2025/03/cropped-FAVICON-2-192x192.jpg",
     "homepage": "https://brasil2000fm.com.br/",
     "stationUuid": "22278648-0793-4eaa-9d85-77c87b93fbee",
-    "checkedAt": "2026-11-28T12:12:16.645Z",
+    "checkedAt": "2026-11-29T12:18:55.451Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6396,7 +6768,7 @@
     "favicon": null,
     "homepage": "https://radioamigosdorocknacional.dechost.com.br/",
     "stationUuid": "ab1c4b89-2682-4b21-8a9d-51b809a4224c",
-    "checkedAt": "2026-11-28T12:12:18.105Z",
+    "checkedAt": "2026-11-29T12:18:56.903Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6416,7 +6788,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio266679_1771886498.jpg",
     "homepage": "https://pulsi.webradiosite.com/",
     "stationUuid": "f3fd5052-f81a-4cf3-9dd5-9bb1705d2e5d",
-    "checkedAt": "2026-11-28T12:12:18.877Z",
+    "checkedAt": "2026-11-29T12:18:57.398Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6436,7 +6808,7 @@
     "favicon": "https://img.radios.com.br/radio/lg/radio217136_1683208620.png",
     "homepage": "https://www.prepmare.webradios.net/",
     "stationUuid": "af659a41-42d8-43a8-b81f-a7b5166019af",
-    "checkedAt": "2026-11-28T12:12:19.490Z",
+    "checkedAt": "2026-11-29T12:18:57.858Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6455,10 +6827,29 @@
     "favicon": null,
     "homepage": "https://www.radios.com.br/aovivo/radio-capital-1027-fm/11171",
     "stationUuid": "ed0a7ab3-6bd8-41fa-915d-bfcb87d4185b",
-    "checkedAt": "2026-11-28T12:12:19.673Z",
+    "checkedAt": "2026-11-29T12:18:58.046Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Clube FM 101,5 Curitiba",
+    "url": "https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8",
+    "country": "BR",
+    "type": "sertanejo",
+    "tags": [
+      "sertanejo"
+    ],
+    "codec": "AAC",
+    "bitrate": 120,
+    "language": "português  brasil",
+    "favicon": "https://clubefm.com/wp-content/themes/clubefm/assets/img/home/favicon.png",
+    "homepage": "https://clubefm.com/",
+    "stationUuid": "39efea04-18a0-47d6-b871-7c98939cdef1",
+    "checkedAt": "2026-11-29T12:18:58.151Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Rádio Tropical Diamantina",
@@ -6474,14 +6865,14 @@
     "favicon": "https://radiotropicaldiamantina.siteweb.net.br",
     "homepage": "https://radiotropicaldiamantina.siteweb.net.br/",
     "stationUuid": "13ebd690-b365-4f8b-afa4-6837be1ad9d2",
-    "checkedAt": "2026-11-28T12:12:20.879Z",
+    "checkedAt": "2026-11-29T12:18:59.065Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
     "name": "Rádio Viola FM 98.1",
-    "url": "https://f100.fabricahost.com.br/violafm?f=1795472001N01M857H29GN83873KH9832XWNJ&tid=01M857H29GCJABFH7QRV3F5TGB",
+    "url": "https://f100.fabricahost.com.br/violafm?f=1795904032N01M8J3HKRC5Y4J1G98S3RZWDK1&tid=01M8J3HKRC11TQ0FTYBDCZP5F0",
     "country": "BR",
     "type": "sertanejo",
     "tags": [
@@ -6493,7 +6884,7 @@
     "favicon": null,
     "homepage": "https://violafm.com.br/",
     "stationUuid": "37b1f840-9ec8-4cb7-a00f-8f26cc3da0fe",
-    "checkedAt": "2026-11-28T12:12:20.932Z",
+    "checkedAt": "2026-11-29T12:18:59.106Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -6512,7 +6903,7 @@
     "favicon": null,
     "homepage": "https://sucessonewsbsb.com.br/",
     "stationUuid": "8850c739-694b-464b-aee5-e5e129459e7f",
-    "checkedAt": "2026-11-28T12:12:21.123Z",
+    "checkedAt": "2026-11-29T12:18:59.235Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6531,7 +6922,7 @@
     "favicon": "https://www.radioliderparaopeba.com.br",
     "homepage": "https://www.radioliderparaopeba.com.br/",
     "stationUuid": "d65b66ff-3d2d-41fe-8440-87285e2a43ad",
-    "checkedAt": "2026-11-28T12:12:21.424Z",
+    "checkedAt": "2026-11-29T12:18:59.533Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6550,7 +6941,7 @@
     "favicon": "https://www.radioliderparaopeba.com.br",
     "homepage": "https://www.radioliderparaopeba.com.br/",
     "stationUuid": "f9708fdb-68ae-4810-8b19-4a9afde9ec27",
-    "checkedAt": "2026-11-28T12:12:21.457Z",
+    "checkedAt": "2026-11-29T12:18:59.676Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6569,10 +6960,27 @@
     "favicon": "https://miro.medium.com/v2/resize:fit:2400/1*CHZqrIYIUPDCcTBhjTqBWg.jpeg",
     "homepage": "https://olavodecarvalho.org/",
     "stationUuid": "add7eaa7-3b88-4057-b989-33aef9957272",
-    "checkedAt": "2026-11-28T12:12:22.502Z",
+    "checkedAt": "2026-11-29T12:19:00.707Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "ALECE FM",
+    "url": "https://streaming.viralmidia.com/hls/audio/stream.m3u8",
+    "country": "BR",
+    "type": "UNKNOWN",
+    "tags": [],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": null,
+    "favicon": "https://aleceplay.al.ce.gov.br/uploads/covers/66f2bb20956d8.png",
+    "homepage": "https://aleceplay.al.ce.gov.br/category.php?name=ALECE+FM",
+    "stationUuid": "3fb65748-1a22-4ec1-9373-03c6ad6d6ed3",
+    "checkedAt": "2026-11-29T12:19:01.587Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Rádio Fyber",
@@ -6588,7 +6996,7 @@
     "favicon": "https://www.fyber.radio.br/files/2024/02/cropped-Simbolo_Logo_R%C3%A1dio-Fyber_05-32x32.png",
     "homepage": "https://fyber.radio.br/",
     "stationUuid": "e1ec3f7b-4db9-4f5b-ac23-4e16959e27c1",
-    "checkedAt": "2026-11-28T12:12:25.414Z",
+    "checkedAt": "2026-11-29T12:19:03.309Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6607,7 +7015,7 @@
     "favicon": "https://www.fyber.radio.br/files/2024/02/cropped-Simbolo_Logo_R%C3%A1dio-Fyber_05-32x32.png",
     "homepage": "https://fyber.radio.br/",
     "stationUuid": "722b600b-f7d5-4c84-ac40-f988fbfcf082",
-    "checkedAt": "2026-11-28T12:12:25.843Z",
+    "checkedAt": "2026-11-29T12:19:03.542Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6626,7 +7034,7 @@
     "favicon": null,
     "homepage": "https://semeartoritama.top/",
     "stationUuid": "9d9c19ad-44a7-4010-a1c5-388af2387bff",
-    "checkedAt": "2026-11-28T12:12:25.962Z",
+    "checkedAt": "2026-11-29T12:19:03.646Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6645,7 +7053,7 @@
     "favicon": "https://i.ibb.co/fYPkym6J/Radido-Tabira-faveicon.jpg",
     "homepage": "https://radiotabira.blogspot.com/",
     "stationUuid": "0e5e076d-df79-4dec-bd31-5ab639b6edf8",
-    "checkedAt": "2026-11-28T12:12:25.975Z",
+    "checkedAt": "2026-11-29T12:19:03.651Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

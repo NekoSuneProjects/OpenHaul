@@ -16,29 +16,52 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "32cf0f3d-65db-4fa9-8fbb-4cb2efe4fbb9",
-    "checkedAt": "2026-11-28T12:16:06.317Z",
+    "checkedAt": "2026-11-29T12:22:15.545Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "CamerHits",
-    "url": "https://camerhits.com/icecast/stream",
+    "name": "Peña Mundi FM",
+    "url": "https://stream.zeno.fm/15k8hpd4fm0uv",
     "country": "CM",
     "type": "african music",
     "tags": [
       "african music",
-      "afro beat"
+      "news",
+      "talk"
     ],
     "codec": "MP3",
-    "bitrate": 0,
+    "bitrate": 128,
     "language": "french",
     "favicon": null,
-    "homepage": "https://camerhits.com/",
-    "stationUuid": "6e30c825-3416-49c9-bd33-d45a89fe0c61",
-    "checkedAt": "2026-11-28T12:16:06.326Z",
+    "homepage": "https://penamundi.radio12345.com/",
+    "stationUuid": "ba559818-25e0-41fc-887e-3b4036435138",
+    "checkedAt": "2026-11-29T12:22:15.607Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Radio Vie Nouvelle",
+    "url": "https://lafrequencedevie.ice.infomaniak.ch/lafrequencedevie-64.mp3",
+    "country": "CM",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "gospel",
+      "religious",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://radiovienouvelle.com/",
+    "stationUuid": "b4e1a053-e139-4e21-b11e-ccc3b31fd87a",
+    "checkedAt": "2026-11-29T12:22:16.805Z",
     "status": 404,
-    "contentType": "text/html; charset=utf-8",
+    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -55,7 +78,7 @@
     "favicon": null,
     "homepage": "http://www.radioequinoxe.com/",
     "stationUuid": "332f6491-d62d-48a4-b44a-fa8020896949",
-    "checkedAt": "2026-11-28T12:16:08.829Z",
+    "checkedAt": "2026-11-29T12:22:17.282Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -76,7 +99,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "04ca502e-2841-4568-a378-3df4fcbada2b",
-    "checkedAt": "2026-11-28T12:16:08.934Z",
+    "checkedAt": "2026-11-29T12:22:17.308Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -96,7 +119,7 @@
     "favicon": "https://radioenlignefrance.com/storage/radios/6885/8855/conversions/DkvJakmCUOOuVMaiESwrtRtXbTOkl6-metaQ1JUVi1SYWRpby5qcGc=--lg.webp",
     "homepage": "https://www.crtv.cm/",
     "stationUuid": "964b07c5-d89d-4b37-b5f1-dfddbac876c5",
-    "checkedAt": "2026-11-28T12:16:09.138Z",
+    "checkedAt": "2026-11-29T12:22:17.456Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -116,10 +139,10 @@
     "favicon": null,
     "homepage": "https://crtv.cm/",
     "stationUuid": "14f6e67f-a6bd-4829-b6d0-08550a53ec17",
-    "checkedAt": "2026-11-28T12:16:09.222Z",
-    "status": null,
+    "checkedAt": "2026-11-29T12:22:17.508Z",
+    "status": 503,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Dream FM",
@@ -137,7 +160,7 @@
     "favicon": null,
     "homepage": "https://dir.rcast.net/players/244422",
     "stationUuid": "50e84985-0372-4270-a16b-053aac9ecbbf",
-    "checkedAt": "2026-11-28T12:16:09.294Z",
+    "checkedAt": "2026-11-29T12:22:17.646Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -157,7 +180,7 @@
     "favicon": null,
     "homepage": "https://skyfmcameroon.com/",
     "stationUuid": "0c8b8cd4-0b04-442b-8fe5-dda559a31903",
-    "checkedAt": "2026-11-28T12:16:09.940Z",
+    "checkedAt": "2026-11-29T12:22:18.153Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -177,7 +200,7 @@
     "favicon": null,
     "homepage": "https://crtv.cm/radio/suellaba-fm",
     "stationUuid": "20cd420b-3af1-451a-9d79-5c0c3ae13f67",
-    "checkedAt": "2026-11-28T12:16:10.001Z",
+    "checkedAt": "2026-11-29T12:22:18.163Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
