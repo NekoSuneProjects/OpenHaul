@@ -1,5 +1,27 @@
 [
   {
+    "name": "Capital FM Réunion",
+    "url": "https://capitalfmreunion.ice.infomaniak.ch/capitalfmreunion.mp3",
+    "country": "RE",
+    "type": "974",
+    "tags": [
+      "974",
+      "créole",
+      "réunion",
+      "saint-denis"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/4qa2fweqmadn.jpg",
+    "homepage": "http://www.capitalfm.re/",
+    "stationUuid": "95ee019b-27d1-4fdf-878f-e78fc32f5266",
+    "checkedAt": "2026-12-03T03:42:33.214Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
     "name": "Music Intense 974",
     "url": "https://listen.radioking.com/radio/737336/stream/803717",
     "country": "RE",
@@ -16,7 +38,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/673/music-intense-974.3b7d0319.jpg",
     "homepage": "https://www.musicintense974.re/",
     "stationUuid": "1a2b764a-17d8-4758-8369-b9afdf964c76",
-    "checkedAt": "2026-11-29T13:07:38.666Z",
+    "checkedAt": "2026-12-03T03:42:33.218Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -37,10 +59,31 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/bnzjbtbqfqbv.png",
     "homepage": "http://www.topfm.re/",
     "stationUuid": "a71d51fc-6031-44ac-a60b-3187c10b0e5e",
-    "checkedAt": "2026-11-29T13:07:38.774Z",
+    "checkedAt": "2026-12-03T03:42:33.679Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "TOP FM (ile de la Réunion)",
+    "url": "https://radio6.pro-fhi.net/radio/9070/stream",
+    "country": "RE",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "re",
+      "réunion"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "french",
+    "favicon": "https://ui-avatars.com/api/?name=TOP+FM+%28ile+de+la+R%C3%A9union%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://radio6.pro-fhi.net/",
+    "stationUuid": "88717980-be7c-45d4-8a31-bf0642c60624",
+    "checkedAt": "2026-12-03T03:42:35.232Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Konect Radio",
@@ -54,7 +97,7 @@
     "favicon": "https://assets.comingsoonwp.com//themes/default/csmm-favicon.png",
     "homepage": "https://konect.re/",
     "stationUuid": "5a7ce3e3-11c3-4ba6-8428-13c5b2faf649",
-    "checkedAt": "2026-11-29T13:07:39.757Z",
+    "checkedAt": "2026-12-03T03:42:36.561Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -71,7 +114,7 @@
     "favicon": null,
     "homepage": "http://www.salazesfm.re/",
     "stationUuid": "8e5cb653-d39b-46cb-946f-99c2a1bad6ef",
-    "checkedAt": "2026-11-29T13:07:40.152Z",
+    "checkedAt": "2026-12-03T03:42:37.112Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

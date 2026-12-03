@@ -11,7 +11,7 @@
     "favicon": null,
     "homepage": "https://astanafm.kz/",
     "stationUuid": "e5b9eb79-1569-4cda-b86d-605750ec707a",
-    "checkedAt": "2026-11-29T12:52:54.010Z",
+    "checkedAt": "2026-12-03T03:26:47.946Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -31,7 +31,7 @@
     "favicon": null,
     "homepage": "http://spacebeat.strangled.net/",
     "stationUuid": "af31308a-5407-4f53-9986-50b01b8ce933",
-    "checkedAt": "2026-11-29T12:52:54.011Z",
+    "checkedAt": "2026-12-03T03:26:47.948Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -50,7 +50,7 @@
     "favicon": "https://tihbus.droppages.com/sbr-logo.png",
     "homepage": "https://t.me/spacebeatradio",
     "stationUuid": "4a1a7199-a7ec-435d-9835-7387b4941750",
-    "checkedAt": "2026-11-29T12:52:54.617Z",
+    "checkedAt": "2026-12-03T03:26:48.615Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -69,10 +69,94 @@
     "favicon": "null",
     "homepage": "https://qurango.net/radio/mahmoud_khalil_alhussary_warsh",
     "stationUuid": "2bdfd9b3-e163-4276-a476-5153d8e6bc00",
-    "checkedAt": "2026-11-29T12:52:55.413Z",
+    "checkedAt": "2026-12-03T03:26:49.507Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Love Radio",
+    "url": "https://stream.gakku.kz:8443/love128.mp3",
+    "country": "KZ",
+    "type": "kazakhstan",
+    "tags": [
+      "kazakhstan",
+      "kz",
+      "rest-asia"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "kazakh,russian",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128",
+    "homepage": "https://gakku.kz/",
+    "stationUuid": "0f5b450f-2e5f-461a-bfc7-401b5c2067ce",
+    "checkedAt": "2026-12-03T03:26:49.947Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Радио Дача",
+    "url": "https://stream.gakku.kz:8443/dacha",
+    "country": "KZ",
+    "type": "kazakhstan",
+    "tags": [
+      "kazakhstan",
+      "kz",
+      "rest-asia"
+    ],
+    "codec": "AAC+",
+    "bitrate": 192,
+    "language": "kazakh,russian",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128",
+    "homepage": "https://gakku.kz/",
+    "stationUuid": "7f933a95-11ab-4af1-bb3d-aefce2c99750",
+    "checkedAt": "2026-12-03T03:26:50.362Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Радио Орда",
+    "url": "https://ordacast.astanatv.kz:8443/orda",
+    "country": "KZ",
+    "type": "kazakhstan",
+    "tags": [
+      "kazakhstan",
+      "kz",
+      "rest-asia"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "kazakh,russian",
+    "favicon": "https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+%D0%9E%D1%80%D0%B4%D0%B0&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "a8869ee3-0b38-4058-8962-e17d13c10f17",
+    "checkedAt": "2026-12-03T03:26:50.487Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Той Думан",
+    "url": "https://stream.gakku.kz:8443/live.mp3",
+    "country": "KZ",
+    "type": "kazakhstan",
+    "tags": [
+      "kazakhstan",
+      "kz",
+      "rest-asia"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "kazakh,russian",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128",
+    "homepage": "https://gakku.kz/",
+    "stationUuid": "e11cc315-37bf-4b05-a3ac-039f546fdb44",
+    "checkedAt": "2026-12-03T03:26:50.601Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Love Radio Kazakhstan",
@@ -86,7 +170,7 @@
     "favicon": "https://loveradio.kz/img/touch-icon-ipad-pro.png",
     "homepage": "https://loveradio.kz/",
     "stationUuid": "75437893-9527-4de8-902e-c04f08af2dfc",
-    "checkedAt": "2026-11-29T12:52:55.828Z",
+    "checkedAt": "2026-12-03T03:26:50.910Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -103,7 +187,7 @@
     "favicon": null,
     "homepage": "http://178.88.167.62:8080/DALA_192",
     "stationUuid": "1fdb98e2-65dd-4cd5-85f1-99af94959fa0",
-    "checkedAt": "2026-11-29T12:52:55.924Z",
+    "checkedAt": "2026-12-03T03:26:51.078Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -123,7 +207,7 @@
     "favicon": "https://static.tildacdn.com/tild6336-3866-4639-b664-353833373961/GIF.gif",
     "homepage": "http://narodnoeradio.kz/",
     "stationUuid": "ab723787-b6b8-4a03-8114-403ee4bd82c7",
-    "checkedAt": "2026-11-29T12:52:56.291Z",
+    "checkedAt": "2026-12-03T03:26:51.371Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"

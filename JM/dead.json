@@ -1,5 +1,26 @@
 [
   {
+    "name": "Jam1rock Radio Jamaica",
+    "url": "https://stream.zeno.fm/0yfryyp7rs8uv",
+    "country": "JM",
+    "type": "central-america",
+    "tags": [
+      "central-america",
+      "jamaica",
+      "jm"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": "english",
+    "favicon": "https://ui-avatars.com/api/?name=Jam1rock+Radio+Jamaica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "e1fc3602-336e-492d-9f6b-01c142c599e6",
+    "checkedAt": "2026-12-03T03:25:56.554Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
     "name": "Jamaica Dancehall Radio",
     "url": "https://stream.jamaicadancehallradio.com/listen/jamaica_dancehall_radio/radio.mp3",
     "country": "JM",
@@ -16,7 +37,7 @@
     "favicon": null,
     "homepage": "https://jamaicadancehallradio.com/",
     "stationUuid": "be9a69a1-56f2-4ba3-a9e9-c8bd55834ac7",
-    "checkedAt": "2026-11-29T12:52:09.189Z",
+    "checkedAt": "2026-12-03T03:25:57.665Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -37,7 +58,7 @@
     "favicon": "https://radiosjamaica.com/sites/default/files/styles/116_x_116/public/radio/logos/logo-roots-961-fm.png",
     "homepage": "https://rootsfmjamaica.com/",
     "stationUuid": "8bf1e5dc-42ee-4acd-866a-8645479cbd38",
-    "checkedAt": "2026-11-29T12:52:09.272Z",
+    "checkedAt": "2026-12-03T03:25:57.763Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -57,10 +78,27 @@
     "favicon": null,
     "homepage": "http://www.klassportsradio.com/",
     "stationUuid": "961f5829-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:52:09.423Z",
+    "checkedAt": "2026-12-03T03:25:57.935Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Newstalk 93 FM",
+    "url": "http://procyon.shoutca.st:8083/quality196",
+    "country": "JM",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://newstalk93fm.net/wp-content/uploads/2020/06/apple-icon-144x144-1.png",
+    "homepage": "https://newstalk93fm.net/",
+    "stationUuid": "72baf53b-21f8-4536-804d-380b53b07a9a",
+    "checkedAt": "2026-12-03T03:25:58.843Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "reggea vibe radio",
@@ -74,7 +112,7 @@
     "favicon": null,
     "homepage": "https://stream.radiojar.com/qtv562rrs1duv",
     "stationUuid": "1375ae09-0394-427f-bca6-f5db549f51b5",
-    "checkedAt": "2026-11-29T12:52:10.832Z",
+    "checkedAt": "2026-12-03T03:25:58.930Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -91,7 +129,7 @@
     "favicon": "https://bit.ly/favicon.ico",
     "homepage": "https://bit.ly/3dS5wo0",
     "stationUuid": "0def5148-b222-43ba-9091-a410715f58e2",
-    "checkedAt": "2026-11-29T12:52:10.961Z",
+    "checkedAt": "2026-12-03T03:25:59.038Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -108,7 +146,7 @@
     "favicon": null,
     "homepage": "https://www.jango.com/stations/113321878/tunein",
     "stationUuid": "55944306-9605-4bfb-99fd-9c0fd5fc8ba8",
-    "checkedAt": "2026-11-29T12:52:11.055Z",
+    "checkedAt": "2026-12-03T03:25:59.139Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -127,9 +165,28 @@
     "favicon": null,
     "homepage": "http://www.reggaeviberadio.com/",
     "stationUuid": "c9b25c3b-f04f-491b-b29c-7c061850220c",
-    "checkedAt": "2026-11-29T12:52:11.128Z",
+    "checkedAt": "2026-12-03T03:25:59.175Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Newstalk 93 FM",
+    "url": "https://newstalk93fm.radioca.st/stream",
+    "country": "JM",
+    "type": "various",
+    "tags": [
+      "various"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,jamaicaans-patois",
+    "favicon": "https://newstalk93fm.net/images/logo.jpg",
+    "homepage": "https://newstalk93fm.net/",
+    "stationUuid": "6093482c-ed7a-49ea-8a6a-d11c8e19c6ec",
+    "checkedAt": "2026-12-03T03:25:59.407Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   }
 ]

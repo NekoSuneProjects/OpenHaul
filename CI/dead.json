@@ -1,28 +1,5 @@
 [
   {
-    "name": "LA VOIX DE L'ESPERANCE",
-    "url": "https://jookiidigit.radioca.st/rve.mp3",
-    "country": "CI",
-    "type": "christian",
-    "tags": [
-      "christian",
-      "education",
-      "gospel",
-      "religious",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french",
-    "favicon": null,
-    "homepage": "https://lavoixdelesperance.org/",
-    "stationUuid": "fa89af8b-bfef-4406-9ff6-75e9d73e0c90",
-    "checkedAt": "2026-11-29T12:21:37.603Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
     "name": "Radio Chandelier",
     "url": "http://serveur3.wanastream.com:10500/;",
     "country": "CI",
@@ -38,10 +15,31 @@
     "favicon": null,
     "homepage": "http://www.radiochandelier.ci/",
     "stationUuid": "7e19bf7b-c09c-48f7-81b3-f52a1ee9c27a",
-    "checkedAt": "2026-11-29T12:21:37.716Z",
+    "checkedAt": "2026-12-03T02:51:56.819Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio de la Paix",
+    "url": "https://www.radiodelapaix.ci/radio.mp3",
+    "country": "CI",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://www.radiodelapaix.ci/",
+    "stationUuid": "3837d79a-03d9-4f33-a601-069124aaf61a",
+    "checkedAt": "2026-12-03T02:51:56.849Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "RAVA (Rassemblement des Vrais Adorateurs)",
@@ -59,7 +57,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "5f281e6c-ee26-4fdd-a9ad-72a61c89975e",
-    "checkedAt": "2026-11-29T12:21:38.001Z",
+    "checkedAt": "2026-12-03T02:51:57.220Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -79,7 +77,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4618aed1-340e-42e1-8932-8317dcedc777",
-    "checkedAt": "2026-11-29T12:21:39.088Z",
+    "checkedAt": "2026-12-03T02:51:58.440Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"

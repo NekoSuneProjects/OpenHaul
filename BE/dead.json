@@ -1,25 +1,5 @@
 [
   {
-    "name": "DAX FM RADIO",
-    "url": "http://master.shoutcast.com:8000/dax-fm",
-    "country": "BE",
-    "type": "80's",
-    "tags": [
-      "80's",
-      "90's"
-    ],
-    "codec": "MP3",
-    "bitrate": 192,
-    "language": "dutch",
-    "favicon": "https://primary.jwwb.nl/public/o/c/v/temp-pdvdrgzrikqbudviaidm/dax-fm-logo-2021-klein-high.jpg",
-    "homepage": "https://gratis-3982935.jouwweb.be/",
-    "stationUuid": "ce72ed25-202f-4e8d-9198-998a16c6be59",
-    "checkedAt": "2026-11-29T12:14:21.389Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
     "name": "MOOYZO aac",
     "url": "https://media2.hostin.cc/mooyzo.aac",
     "country": "BE",
@@ -31,10 +11,136 @@
     "favicon": "https://mooyzo.be/wp-content/uploads/2018/06/mooyzo-favicon.png",
     "homepage": "https://mooyzo.be/",
     "stationUuid": "7c3ee6fb-d5ab-4cba-b8c8-e40ebaba8efc",
-    "checkedAt": "2026-11-29T12:14:22.082Z",
+    "checkedAt": "2026-12-03T02:42:36.875Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Arabel 106.8 Bruxelles, be",
+    "url": "http://arabelfm.ice.infomaniak.ch/arabelprodcastfm.mp3",
+    "country": "BE",
+    "type": "arabic",
+    "tags": [
+      "arabic",
+      "berber",
+      "community radio"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://www.arabel.fm/",
+    "stationUuid": "72b73b0f-f4a6-4eae-820b-73a801c42947",
+    "checkedAt": "2026-12-03T02:42:41.464Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "AraBel",
+    "url": "https://arabelfm.ice.infomaniak.ch/arabelprodcastfm.mp3",
+    "country": "BE",
+    "type": "be",
+    "tags": [
+      "be",
+      "belgium",
+      "western-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "dutch,french,german",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "d01b2570-338b-4867-888f-90eadf9cf0f8",
+    "checkedAt": "2026-12-03T02:42:41.626Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Blackmetal.live",
+    "url": "https://stream.blackmetal.live:8443/stream.ogg",
+    "country": "BE",
+    "type": "be",
+    "tags": [
+      "be",
+      "belgium",
+      "western-europe"
+    ],
+    "codec": "OGG",
+    "bitrate": 0,
+    "language": "dutch,french,german",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "8d08346f-8d83-45c1-8280-1cb2700c57fd",
+    "checkedAt": "2026-12-03T02:42:41.736Z",
+    "status": 503,
+    "contentType": "text/html; charset=iso-8859-1",
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Galaxie Radio Belgium",
+    "url": "https://listen.radioking.com/radio/309647/stream/356657",
+    "country": "BE",
+    "type": "be",
+    "tags": [
+      "be",
+      "belgium",
+      "western-europe"
+    ],
+    "codec": "AAC+",
+    "bitrate": 0,
+    "language": "dutch,french,german",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "f5ef35e5-045f-4abe-930b-ff099e3383c8",
+    "checkedAt": "2026-12-03T02:42:42.346Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Gemini",
+    "url": "https://stream.radiogemini.be/proxy/gemini",
+    "country": "BE",
+    "type": "be",
+    "tags": [
+      "be",
+      "belgium",
+      "western-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "dutch,french,german",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "b707bd01-7df4-49ed-b0aa-d4fa6dd6e3b5",
+    "checkedAt": "2026-12-03T02:42:44.670Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio ZRO",
+    "url": "https://stream.zro.be/zro.mp3",
+    "country": "BE",
+    "type": "be",
+    "tags": [
+      "be",
+      "belgium",
+      "western-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "dutch,french,german",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "c1da396a-afd6-4252-8456-75cdc7bfdfd6",
+    "checkedAt": "2026-12-03T02:42:46.703Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Antipode",
@@ -53,7 +159,7 @@
     "favicon": null,
     "homepage": "http://antipode.be/",
     "stationUuid": "0170bda3-e6a5-4aad-a4ef-6231484d5d03",
-    "checkedAt": "2026-11-29T12:14:27.010Z",
+    "checkedAt": "2026-12-03T02:42:48.488Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -78,7 +184,7 @@
     "favicon": null,
     "homepage": "https://www.degeluidsfabriek.com/",
     "stationUuid": "0df0cfb3-33a3-447c-8dd4-5e0a2e1edf4e",
-    "checkedAt": "2026-11-29T12:14:27.088Z",
+    "checkedAt": "2026-12-03T02:42:48.590Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -97,7 +203,7 @@
     "favicon": "https://rcf.be/wp-content/themes/neutro-rcf/favicon.ico",
     "homepage": "https://rcf.be/",
     "stationUuid": "31de9e75-8054-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-11-29T12:14:27.284Z",
+    "checkedAt": "2026-12-03T02:42:48.819Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -116,7 +222,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "96139b82-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:14:27.426Z",
+    "checkedAt": "2026-12-03T02:42:49.082Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -135,7 +241,7 @@
     "favicon": null,
     "homepage": "https://joe.be/luister/joe_christmas",
     "stationUuid": "fb43b13b-14c8-4541-921f-bf3949fa641f",
-    "checkedAt": "2026-11-29T12:14:27.463Z",
+    "checkedAt": "2026-12-03T02:42:49.101Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -159,7 +265,7 @@
     "favicon": null,
     "homepage": "https://www.boutersemonair.be/",
     "stationUuid": "bf2e499d-f4b2-466b-add2-dee95aeac971",
-    "checkedAt": "2026-11-29T12:14:27.545Z",
+    "checkedAt": "2026-12-03T02:42:49.222Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -178,7 +284,7 @@
     "favicon": null,
     "homepage": "https://feel-good-radioo.cms.webnode.be/",
     "stationUuid": "d4c5c947-6d01-48d9-888c-b74fe8620a58",
-    "checkedAt": "2026-11-29T12:14:27.605Z",
+    "checkedAt": "2026-12-03T02:42:49.334Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -197,7 +303,7 @@
     "favicon": null,
     "homepage": "https://www.bruce-radio.be/",
     "stationUuid": "bc98bdd4-b167-4bc4-999c-40c6b90ae31f",
-    "checkedAt": "2026-11-29T12:14:27.714Z",
+    "checkedAt": "2026-12-03T02:42:49.443Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -216,7 +322,7 @@
     "favicon": "https://laclassica.be/favicon.ico",
     "homepage": "https://www.laclassica.be/",
     "stationUuid": "5f41eb90-d9fc-40c4-addd-9a3cd3dc780a",
-    "checkedAt": "2026-11-29T12:14:28.767Z",
+    "checkedAt": "2026-12-03T02:42:50.504Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -235,7 +341,7 @@
     "favicon": "https://radio-plus.be/favicon.png",
     "homepage": "https://radio-plus.be/",
     "stationUuid": "c24617d9-2fe6-4211-895a-d815bfb6c437",
-    "checkedAt": "2026-11-29T12:14:28.883Z",
+    "checkedAt": "2026-12-03T02:42:50.617Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -254,29 +360,10 @@
     "favicon": null,
     "homepage": "https://onlineradiobox.com/be/goldies4u/?cs=be.goldies4u&played=1&lang=en",
     "stationUuid": "f5fe70cd-7ca3-486a-8fe3-89889aa8b94f",
-    "checkedAt": "2026-11-29T12:14:30.018Z",
+    "checkedAt": "2026-12-03T02:42:52.001Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Paradise",
-    "url": "http://stream.radioparadise.com/flac",
-    "country": "BE",
-    "type": "electronic",
-    "tags": [
-      "electronic"
-    ],
-    "codec": "OGG",
-    "bitrate": 1441,
-    "language": null,
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "f0c7bb84-8a3a-4fdb-ac6f-77e99c844bc9",
-    "checkedAt": "2026-11-29T12:14:30.759Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
   },
   {
     "name": "Crooze Radio",
@@ -293,10 +380,10 @@
     "favicon": "https://belgiefm.com/sites/default/files/radio/logos/logo-croozefm.png",
     "homepage": "https://crooze.eu/en/",
     "stationUuid": "2714541a-9983-4401-984e-27b7a824df99",
-    "checkedAt": "2026-11-29T12:14:30.795Z",
-    "status": 504,
+    "checkedAt": "2026-12-03T02:42:52.777Z",
+    "status": 404,
     "contentType": "text/html",
-    "lastFailure": "HTTP 504"
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "'t Is Vloms",
@@ -314,10 +401,29 @@
     "favicon": "https://tisvloms.eu/wp-content/uploads/2017/10/tis-vloms-logo-400.png",
     "homepage": "https://tisvloms.eu/",
     "stationUuid": "32269fbf-4191-40ae-ae41-2d9ecb936c0e",
-    "checkedAt": "2026-11-29T12:14:31.038Z",
+    "checkedAt": "2026-12-03T02:42:52.988Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "VRT Radio 1  - De LageLandenLijst",
+    "url": "http://icecast.vrtcdn.be/radio1_lagelanden-high.mp3",
+    "country": "BE",
+    "type": "folk",
+    "tags": [
+      "folk"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "dutch",
+    "favicon": "https://radio1.be/resources/favicon-radio1/apple-touch-icon-76x76.png",
+    "homepage": "https://radio1.be/programma/de-lage-landenlijst",
+    "stationUuid": "66c0eb09-f57a-47eb-879f-a10a4ee352bb",
+    "checkedAt": "2026-12-03T02:42:53.116Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Media 107 FM",
@@ -334,7 +440,7 @@
     "favicon": null,
     "homepage": "http://radiomedia.be.be/",
     "stationUuid": "4a5d52b4-05c0-465b-98f5-811aa6016cb7",
-    "checkedAt": "2026-11-29T12:14:31.542Z",
+    "checkedAt": "2026-12-03T02:42:53.497Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -353,7 +459,7 @@
     "favicon": null,
     "homepage": "https://www.radioninove.be/",
     "stationUuid": "8f035596-6224-42d7-b7bb-826d0ac806d1",
-    "checkedAt": "2026-11-29T12:14:32.433Z",
+    "checkedAt": "2026-12-03T02:42:54.117Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -373,7 +479,7 @@
     "favicon": null,
     "homepage": "https://tisvloms.eu/",
     "stationUuid": "513af0f8-7327-4b82-a989-e172a609737c",
-    "checkedAt": "2026-11-29T12:14:32.683Z",
+    "checkedAt": "2026-12-03T02:42:54.356Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -395,29 +501,10 @@
     "favicon": null,
     "homepage": "http://www.lazerhothits.eu/",
     "stationUuid": "962b4e52-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:14:32.839Z",
+    "checkedAt": "2026-12-03T02:42:54.470Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Internazionale",
-    "url": "http://str01.fluidstream.net/fluid06.mp3",
-    "country": "BE",
-    "type": "italian pop",
-    "tags": [
-      "italian pop"
-    ],
-    "codec": "MP3",
-    "bitrate": 192,
-    "language": "italian",
-    "favicon": null,
-    "homepage": "http://www.radiointernazionale.be/",
-    "stationUuid": "962b4923-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:14:33.038Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "' t Is Vloms Affligem, be",
@@ -431,7 +518,7 @@
     "favicon": null,
     "homepage": "https://tisvloms.eu/",
     "stationUuid": "ad105e4a-c4d9-4b11-a106-a2840dd08e00",
-    "checkedAt": "2026-11-29T12:14:33.749Z",
+    "checkedAt": "2026-12-03T02:42:55.279Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -448,7 +535,7 @@
     "favicon": null,
     "homepage": "https://tisvloms.eu/",
     "stationUuid": "808c18e9-51ab-4a35-9dbc-6b392b39de96",
-    "checkedAt": "2026-11-29T12:14:33.823Z",
+    "checkedAt": "2026-12-03T02:42:55.323Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -465,7 +552,7 @@
     "favicon": null,
     "homepage": "https://tisvloms.eu/",
     "stationUuid": "20d57f3e-e8f1-4f16-b08a-e7190009028b",
-    "checkedAt": "2026-11-29T12:14:33.835Z",
+    "checkedAt": "2026-12-03T02:42:55.343Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -482,7 +569,7 @@
     "favicon": null,
     "homepage": "https://tisvloms.eu/",
     "stationUuid": "95088657-c7eb-4f40-8952-bbd96677b6b0",
-    "checkedAt": "2026-11-29T12:14:33.879Z",
+    "checkedAt": "2026-12-03T02:42:55.353Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -499,7 +586,7 @@
     "favicon": "https://img1.wsimg.com/isteam/ip/405836de-9b54-4347-a9dd-4870992390f3/logo%20square%20390%20X%20388.png/:/rs=w:105,h:104,cg:true,m/cr=w:105,h:104/qt=q:100/ll",
     "homepage": "https://8090.rocks/home",
     "stationUuid": "72c95c2a-0728-433f-8bb0-67fb2d1fcfea",
-    "checkedAt": "2026-11-29T12:14:34.213Z",
+    "checkedAt": "2026-12-03T02:42:55.730Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -516,10 +603,27 @@
     "favicon": "https://www.antipode.be/images/antipode-red.png",
     "homepage": "https://www.antipode.be/",
     "stationUuid": "ec24e61c-1704-40a4-b593-a220b598e792",
-    "checkedAt": "2026-11-29T12:14:34.353Z",
+    "checkedAt": "2026-12-03T02:42:55.875Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "BX1",
+    "url": "https://bx1radio.ice.infomaniak.ch/bx1radio.mp3?4376",
+    "country": "BE",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://bx1.be/apple-touch-icon.png",
+    "homepage": "https://bx1.be/",
+    "stationUuid": "c2b63fae-f6ab-459d-8339-6bbea2c1d6b3",
+    "checkedAt": "2026-12-03T02:42:59.419Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Chillout CROOZE",
@@ -533,7 +637,7 @@
     "favicon": "https://crooze.fm/favicon.ico",
     "homepage": "https://crooze.fm/streams/chillout/",
     "stationUuid": "15768fa1-50b4-11ea-b877-52543be04c81",
-    "checkedAt": "2026-11-29T12:14:37.924Z",
+    "checkedAt": "2026-12-03T02:42:59.638Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -550,7 +654,7 @@
     "favicon": "https://spacial.com/wp-content/uploads/2019/08/cropped-favicon-180x180.png",
     "homepage": "http://spacial.com/",
     "stationUuid": "ac329316-ec89-4203-b4eb-ad3ac850222c",
-    "checkedAt": "2026-11-29T12:14:39.009Z",
+    "checkedAt": "2026-12-03T02:43:00.915Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -567,10 +671,27 @@
     "favicon": "https://radio.evebase.net/apple-touch-icon.png",
     "homepage": "https://radio.evebase.net/",
     "stationUuid": "f53be8b0-f603-4a05-bc5c-4cad3ab46a9d",
-    "checkedAt": "2026-11-29T12:14:39.598Z",
+    "checkedAt": "2026-12-03T02:43:01.471Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "galaxiebelgium.com",
+    "url": "https://listen.radioking.com/radio/309647/stream/356660",
+    "country": "BE",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://galaxiebelgium.com/",
+    "stationUuid": "7525b6f4-9066-48b3-b877-60b05a5b1e82",
+    "checkedAt": "2026-12-03T02:43:02.465Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Het Is Vloms Affligem, be",
@@ -584,7 +705,7 @@
     "favicon": null,
     "homepage": "https://tisvloms.eu/",
     "stationUuid": "6df8ec59-cd8c-47cd-8d04-bf146ec9be52",
-    "checkedAt": "2026-11-29T12:14:41.499Z",
+    "checkedAt": "2026-12-03T02:43:03.323Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -601,7 +722,7 @@
     "favicon": "https://www.jamendo.com/Client/assets/toolkit/images/icon/apple-touch-icon-180x180.780963008.png",
     "homepage": "https://www.jamendo.com/radios/Lounge",
     "stationUuid": "3b14899b-15fb-4d12-b092-ee8dd843e934",
-    "checkedAt": "2026-11-29T12:14:41.555Z",
+    "checkedAt": "2026-12-03T02:43:03.343Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -618,7 +739,24 @@
     "favicon": "https://onibradio.com/wp-content/uploads/2024/03/01-ONIB-DISCO-400X400-copie-170x170.jpg",
     "homepage": "https://onibradio.com/#",
     "stationUuid": "dc9fdacf-bcb3-45fb-9ded-57fc077efcbf",
-    "checkedAt": "2026-11-29T12:14:42.632Z",
+    "checkedAt": "2026-12-03T02:43:04.369Z",
+    "status": 404,
+    "contentType": null,
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "ONIB Radio",
+    "url": "https://www.radioking.com/play/galaxieradio-belgium-1/356660",
+    "country": "BE",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": null,
+    "favicon": "https://onibradio.com/favicon.ico",
+    "homepage": "https://onibradio.com/",
+    "stationUuid": "43dffdb5-ae10-43e7-ace2-71c9cbdf1a40",
+    "checkedAt": "2026-12-03T02:43:04.378Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -635,7 +773,7 @@
     "favicon": "https://pepsradio.be/upload/60396f9575fa23.74426916.ico",
     "homepage": "https://pepsradio.be/",
     "stationUuid": "ecb77cdf-0848-47b2-bcc2-fb53fb9cbd69",
-    "checkedAt": "2026-11-29T12:14:42.689Z",
+    "checkedAt": "2026-12-03T02:43:04.439Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -652,7 +790,7 @@
     "favicon": null,
     "homepage": "http://www.radio-minerva.be/",
     "stationUuid": "961872d1-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:14:44.423Z",
+    "checkedAt": "2026-12-03T02:43:06.437Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -669,7 +807,7 @@
     "favicon": null,
     "homepage": "https://www.radioninove.be/",
     "stationUuid": "4c6c636a-9774-4bdb-b02f-3638b169ddf3",
-    "checkedAt": "2026-11-29T12:14:44.568Z",
+    "checkedAt": "2026-12-03T02:43:06.566Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -686,7 +824,7 @@
     "favicon": null,
     "homepage": "https://www.radiostar.be/",
     "stationUuid": "0e4ea315-0ae0-4308-b6d1-49f7e17881fb",
-    "checkedAt": "2026-11-29T12:14:45.239Z",
+    "checkedAt": "2026-12-03T02:43:07.162Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -703,10 +841,10 @@
     "favicon": null,
     "homepage": "http://www.luister22.be/",
     "stationUuid": "58cae019-de8d-469a-ae31-dc60042d1d61",
-    "checkedAt": "2026-11-29T12:14:45.299Z",
-    "status": 401,
+    "checkedAt": "2026-12-03T02:43:07.222Z",
+    "status": null,
     "contentType": null,
-    "lastFailure": "HTTP 401"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "radiorsj.be",
@@ -720,7 +858,7 @@
     "favicon": null,
     "homepage": "https://www.radiorsj.be/",
     "stationUuid": "06845788-c9d7-4ab1-83e2-5550973048e9",
-    "checkedAt": "2026-11-29T12:14:45.676Z",
+    "checkedAt": "2026-12-03T02:43:07.662Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -737,10 +875,27 @@
     "favicon": null,
     "homepage": "http://www.sudradio.net/",
     "stationUuid": "960ee91b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:14:46.083Z",
+    "checkedAt": "2026-12-03T02:43:08.211Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "TOPradio TOPschaamteloos",
+    "url": "https://27793.live.streamtheworld.com/TOPSCHAAMTELOZE.mp3",
+    "country": "BE",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "dutch",
+    "favicon": "https://topradio.be/_next/image?url=https%3A%2F%2Fapi.topradio.be%2Fimages%2F7251.cd99757.1-1.128.90.webp&w=64&q=75",
+    "homepage": "https://topradio.be/",
+    "stationUuid": "1964ab1f-fa15-4742-9a0e-2e7211a5b211",
+    "checkedAt": "2026-12-03T02:43:09.297Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "We Are Various",
@@ -754,7 +909,7 @@
     "favicon": null,
     "homepage": "https://www.wearevarious.com/",
     "stationUuid": "1d734b4e-3282-4b57-8cc0-6d01b75bcea9",
-    "checkedAt": "2026-11-29T12:14:48.681Z",
+    "checkedAt": "2026-12-03T02:43:11.157Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -771,10 +926,29 @@
     "favicon": null,
     "homepage": "https://iranbelge.ismyradio.com/",
     "stationUuid": "01b93239-cfe8-4765-b958-12289f57ca59",
-    "checkedAt": "2026-11-29T12:14:49.372Z",
+    "checkedAt": "2026-12-03T02:43:11.752Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio1 Lage Landenlijst",
+    "url": "http://icecast.vrtcdn.be/radio1_lagelanden-high.mp3",
+    "country": "BE",
+    "type": "nederlandstalig",
+    "tags": [
+      "nederlandstalig"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "dutch",
+    "favicon": "https://radio1.be/resources/favicon-radio1/favicon-32x32.png",
+    "homepage": "https://radio1.be/",
+    "stationUuid": "058f3279-06da-47bc-8bdc-5b97970dd016",
+    "checkedAt": "2026-12-03T02:43:12.436Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Appolo",
@@ -791,7 +965,7 @@
     "favicon": "https://usercontent.one/wp/www.radioapollo.be/wp-content/uploads/2023/10/radioapollo.jpg",
     "homepage": "https://www.radioapollo.be/",
     "stationUuid": "0ed0b12c-4102-4607-b99b-a596b3b3bea1",
-    "checkedAt": "2026-11-29T12:14:49.961Z",
+    "checkedAt": "2026-12-03T02:43:12.446Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -811,7 +985,7 @@
     "favicon": null,
     "homepage": "http://www.komifoo.be/",
     "stationUuid": "6e6b2143-e35c-4297-841e-27927aa0ecee",
-    "checkedAt": "2026-11-29T12:14:51.095Z",
+    "checkedAt": "2026-12-03T02:43:14.438Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -831,7 +1005,7 @@
     "favicon": null,
     "homepage": "https://melindafm.be/",
     "stationUuid": "86cab780-21a4-4951-89e4-8532fee53255",
-    "checkedAt": "2026-11-29T12:14:51.581Z",
+    "checkedAt": "2026-12-03T02:43:14.652Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -850,7 +1024,7 @@
     "favicon": null,
     "homepage": "http://www.radioutopia.be/",
     "stationUuid": "4bb619df-aeab-4a34-bf7c-dedaba379caa",
-    "checkedAt": "2026-11-29T12:14:51.734Z",
+    "checkedAt": "2026-12-03T02:43:14.720Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -869,7 +1043,7 @@
     "favicon": null,
     "homepage": "http://www.radio-palermo.be/",
     "stationUuid": "eca781f2-c7d5-4c04-9ba4-702d07b9519a",
-    "checkedAt": "2026-11-29T12:14:54.019Z",
+    "checkedAt": "2026-12-03T02:43:17.259Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -888,7 +1062,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "9f14d03c-4d26-4c6f-b0ac-cae7bbc45e6f",
-    "checkedAt": "2026-11-29T12:14:54.132Z",
+    "checkedAt": "2026-12-03T02:43:17.340Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -907,7 +1081,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "84994bcd-c93c-40e5-97d9-0f8e8919a6fd",
-    "checkedAt": "2026-11-29T12:14:56.280Z",
+    "checkedAt": "2026-12-03T02:43:18.803Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -926,7 +1100,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "292ff027-ab96-44d1-9dc3-ee2b1cd7fdd9",
-    "checkedAt": "2026-11-29T12:14:56.328Z",
+    "checkedAt": "2026-12-03T02:43:18.881Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -945,7 +1119,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4e5b8555-1ce2-4ed5-b302-f9bb45a79ec0",
-    "checkedAt": "2026-11-29T12:14:56.358Z",
+    "checkedAt": "2026-12-03T02:43:18.909Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

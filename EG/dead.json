@@ -16,7 +16,7 @@
     "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDwzeSctQkMCxIOU3RhdGlvblByb2ZpbGUYgICI2cGI5gsMogEEemVubw/image/?u=1661122932000",
     "homepage": "https://zeno.fm/radio/abdel-halim-hafez/",
     "stationUuid": "580ef7ef-3ebe-45fd-8c90-25e365c64bc3",
-    "checkedAt": "2026-11-29T12:35:27.664Z",
+    "checkedAt": "2026-12-03T03:07:53.569Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -39,10 +39,29 @@
     "favicon": null,
     "homepage": "https://radio.xecod.com/listen/basit-archive",
     "stationUuid": "f4909283-122e-4fd9-8b0a-8022be9bd719",
-    "checkedAt": "2026-11-29T12:35:27.763Z",
+    "checkedAt": "2026-12-03T03:07:53.649Z",
     "status": 404,
     "contentType": "application/json",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": ".إذاعة ماهر المعيقلي",
+    "url": "https://backup.qurango.net/radio/maher",
+    "country": "EG",
+    "type": "classical",
+    "tags": [
+      "classical"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "1f82ec6c-21f0-4f65-8ab8-a8ba272e3a20",
+    "checkedAt": "2026-12-03T03:08:02.803Z",
+    "status": 500,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 500"
   },
   {
     "name": "إذاعة طريق السلف",
@@ -58,7 +77,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8f7c5854-1147-4c6e-9780-198d9b1105b8",
-    "checkedAt": "2026-11-29T12:35:41.071Z",
+    "checkedAt": "2026-12-03T03:08:02.927Z",
     "status": 503,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 503"
@@ -77,7 +96,7 @@
     "favicon": "https://nilefm.com/static/favicon-96x96.png",
     "homepage": "https://audio.nrpstream.com/public/nile_fm",
     "stationUuid": "482f0dca-f99f-43bc-b0f3-cc529b9bce3b",
-    "checkedAt": "2026-11-29T12:35:41.232Z",
+    "checkedAt": "2026-12-03T03:08:03.569Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -98,7 +117,7 @@
     "favicon": "https://nilefm.com/static/android-icon-192x192.png",
     "homepage": "https://nilefm.com/",
     "stationUuid": "7e7a093f-680c-45c4-ac66-862e471458dd",
-    "checkedAt": "2026-11-29T12:35:41.278Z",
+    "checkedAt": "2026-12-03T03:08:03.704Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -117,7 +136,7 @@
     "favicon": null,
     "homepage": "https://qurango.net",
     "stationUuid": "3f5d8a52-dea9-4201-9575-a58adc8e9263",
-    "checkedAt": "2026-11-29T12:35:41.284Z",
+    "checkedAt": "2026-12-03T03:08:03.709Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -134,7 +153,7 @@
     "favicon": "http://copticvoiceradio.org/wp-content/uploads/2015/08/logo_2000-fm.png",
     "homepage": "http://copticvoiceradio.org/",
     "stationUuid": "63720d26-6244-4f24-9e8d-d7e2ab7850e7",
-    "checkedAt": "2026-11-29T12:35:41.467Z",
+    "checkedAt": "2026-12-03T03:08:04.081Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -151,44 +170,10 @@
     "favicon": null,
     "homepage": "https://stream.zeno.fm/djqjrjhxsrgtv",
     "stationUuid": "90bf5b0a-b323-474f-aef1-1b34dbf165e3",
-    "checkedAt": "2026-11-29T12:35:41.630Z",
+    "checkedAt": "2026-12-03T03:08:04.290Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Radio 9090",
-    "url": "https://9090streaming.mobtada.com/9090FMEGYPT",
-    "country": "EG",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 64,
-    "language": null,
-    "favicon": "https://www.9090.fm/images/logo.png",
-    "homepage": "https://www.9090.fm/",
-    "stationUuid": "006d7922-ffce-4c74-85ab-55ff2ed60fcc",
-    "checkedAt": "2026-11-29T12:35:41.926Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio 9090 90.9",
-    "url": "http://9090streaming.mobtada.com/9090FMEGYPT",
-    "country": "EG",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 64,
-    "language": "arabic",
-    "favicon": "http://www.9090.fm/favicon.ico",
-    "homepage": "http://www.9090.fm/",
-    "stationUuid": "961a5858-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:35:41.932Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Elbarnameg Elaam",
@@ -202,7 +187,7 @@
     "favicon": null,
     "homepage": "https://www.maspero.eg/stream/10",
     "stationUuid": "6f433a14-faf4-4b46-8d25-cf8a63f39039",
-    "checkedAt": "2026-11-29T12:35:42.508Z",
+    "checkedAt": "2026-12-03T03:08:05.094Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -219,7 +204,7 @@
     "favicon": null,
     "homepage": "https://audio.nrpstream.com/public/nile_fm",
     "stationUuid": "07d857ca-436e-4090-8541-25fa626cd83c",
-    "checkedAt": "2026-11-29T12:35:42.514Z",
+    "checkedAt": "2026-12-03T03:08:05.097Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -236,7 +221,7 @@
     "favicon": null,
     "homepage": "https://audio.nrpstream.com/public/nile_fm",
     "stationUuid": "f3b3ebde-49e3-4d80-b821-7374ad1eacf7",
-    "checkedAt": "2026-11-29T12:35:42.523Z",
+    "checkedAt": "2026-12-03T03:08:05.106Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -253,10 +238,27 @@
     "favicon": null,
     "homepage": "https://www.nogoumfm.net/",
     "stationUuid": "6ac1523c-e81c-44ad-9d71-23f8f510c588",
-    "checkedAt": "2026-11-29T12:35:42.526Z",
+    "checkedAt": "2026-12-03T03:08:05.115Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Q1",
+    "url": "http://quraan.us:9990/",
+    "country": "EG",
+    "type": "Other",
+    "tags": [],
+    "codec": null,
+    "bitrate": 0,
+    "language": null,
+    "favicon": "http://104.7.66.64:8095/",
+    "homepage": "http://104.7.66.64:8095/",
+    "stationUuid": "54665bfd-e8ed-4bdd-8353-d919f39a8dce",
+    "checkedAt": "2026-12-03T03:08:05.124Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "al aghany",
@@ -272,7 +274,7 @@
     "favicon": null,
     "homepage": "https://www.maspero.eg/stream/13",
     "stationUuid": "92280bcc-8bdb-45e6-9077-de02a8056524",
-    "checkedAt": "2026-11-29T12:35:42.612Z",
+    "checkedAt": "2026-12-03T03:08:05.471Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -292,7 +294,7 @@
     "favicon": null,
     "homepage": "http://live.mp3quran.net:9728/",
     "stationUuid": "f6fa7958-c75f-11e8-a54a-52543be04c81",
-    "checkedAt": "2026-11-29T12:35:42.768Z",
+    "checkedAt": "2026-12-03T03:08:05.635Z",
     "status": 502,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 502"

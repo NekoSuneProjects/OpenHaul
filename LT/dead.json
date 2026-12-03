@@ -15,10 +15,29 @@
     "favicon": null,
     "homepage": "https://www.tauragesradijas.lt/",
     "stationUuid": "7c306b40-8092-4470-8f17-dd2dd2971add",
-    "checkedAt": "2026-11-29T12:53:21.673Z",
+    "checkedAt": "2026-12-03T03:27:14.829Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Revo Banga Rock",
+    "url": "http://sigi2kas.asuscomm.com:8000/stream",
+    "country": "LT",
+    "type": "clear",
+    "tags": [
+      "clear"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "35162bfe-068b-47c4-a247-a50d4aa19625",
+    "checkedAt": "2026-12-03T03:27:15.463Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "thisislit",
@@ -38,7 +57,7 @@
     "favicon": "https://litradio.org/static/uploads/browser_icon/192.1769443347.png",
     "homepage": "https://litradio.org/",
     "stationUuid": "38f6bee2-eb67-49e1-bdab-b8072f866b78",
-    "checkedAt": "2026-11-29T12:53:22.336Z",
+    "checkedAt": "2026-12-03T03:27:15.569Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -60,7 +79,7 @@
     "favicon": null,
     "homepage": "https://autopostas.lt/radijas2/",
     "stationUuid": "7e5aa8f2-eb81-4ac9-bc8a-b399a11d44bd",
-    "checkedAt": "2026-11-29T12:53:22.470Z",
+    "checkedAt": "2026-12-03T03:27:15.602Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -82,7 +101,7 @@
     "favicon": null,
     "homepage": "https://powerfm.zygmediagroup.com/",
     "stationUuid": "73771960-8329-475e-b1fe-2fbd3174e294",
-    "checkedAt": "2026-11-29T12:53:22.679Z",
+    "checkedAt": "2026-12-03T03:27:15.894Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -101,7 +120,7 @@
     "favicon": "https://voxfutura.space/noize/noize.png",
     "homepage": "http://brokenteeth.space/",
     "stationUuid": "d5222813-1966-46b0-96c3-c22782a548fc",
-    "checkedAt": "2026-11-29T12:53:22.851Z",
+    "checkedAt": "2026-12-03T03:27:16.263Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -120,7 +139,7 @@
     "favicon": null,
     "homepage": "https://radio.domkutis.com/",
     "stationUuid": "9a3a5423-b460-44d4-8369-fe2b3f0a7033",
-    "checkedAt": "2026-11-29T12:53:23.037Z",
+    "checkedAt": "2026-12-03T03:27:16.446Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -140,7 +159,7 @@
     "favicon": null,
     "homepage": "https://litradio.org/",
     "stationUuid": "96205ffe-2d31-4859-9737-e8c8f33aee0d",
-    "checkedAt": "2026-11-29T12:53:23.060Z",
+    "checkedAt": "2026-12-03T03:27:16.456Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -161,7 +180,28 @@
     "favicon": "https://scontent.fkun2-1.fna.fbcdn.net/v/t39.30808-1/237186583_218050030330917_8268135555047002828_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s200x200&_nc_cat=101&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=1Qs_-wA2x6sQ7kNvwHlBfGG&_nc_oc=AdrzexU-h_3-Y-imvQ8m2DllB2_b9eJMCt3dSV5DV8qBLU9yywIecELTpYtr5QJKhAc&_nc_zt=24&_nc_ht=scontent.fkun2-1.fna&_nc_gid=tKQ5737IPApATx2tflViPg&_nc_ss=7f289&oh=00_AQIPzCESU5vIsfyFsywsBdMAiAzfjtbAxvITB2Qj2BuqDg&oe=6A98A6F8",
     "homepage": "https://pukas.lt/",
     "stationUuid": "140b9dc3-da5c-4a66-850f-692ccb19fffe",
-    "checkedAt": "2026-11-29T12:53:23.145Z",
+    "checkedAt": "2026-12-03T03:27:16.593Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Rock FM",
+    "url": "https://stream2.rockfm.lt/crf128.mp3",
+    "country": "LT",
+    "type": "metal",
+    "tags": [
+      "metal",
+      "punk",
+      "rock"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "lithuanian",
+    "favicon": "https://rockfm.lt/wp-content/uploads/2024/11/logo-fav-100x100.png",
+    "homepage": "https://rockfm.lt/",
+    "stationUuid": "d82775da-f080-44d2-8de0-0effb81db596",
+    "checkedAt": "2026-12-03T03:27:16.912Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -178,7 +218,7 @@
     "favicon": "https://th.bing.com/th/id/OIP.0bD3EllJGSWsRQhdkQGuygHaL9?pid=ImgDet",
     "homepage": "https://radio.coldtear.com/",
     "stationUuid": "c9bbaec4-aa0e-4087-b346-523343d873c3",
-    "checkedAt": "2026-11-29T12:53:23.698Z",
+    "checkedAt": "2026-12-03T03:27:17.145Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -195,7 +235,7 @@
     "favicon": null,
     "homepage": "https://radio.domkutis.com/",
     "stationUuid": "ccfdc79b-a5bc-4099-8189-b2c379defca7",
-    "checkedAt": "2026-11-29T12:53:23.716Z",
+    "checkedAt": "2026-12-03T03:27:17.155Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -212,10 +252,27 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/kabradio/",
     "stationUuid": "51d969b3-4f43-48f8-acb9-eebcd57384c8",
-    "checkedAt": "2026-11-29T12:53:24.144Z",
+    "checkedAt": "2026-12-03T03:27:17.409Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "m-1",
+    "url": "http://radio.m-1.fm/lietus/MP3320",
+    "country": "LT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://m-1.lt/",
+    "stationUuid": "4a097926-fed9-4d61-8ed0-bc8fcf66df83",
+    "checkedAt": "2026-12-03T03:27:17.553Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Patejago",
@@ -229,7 +286,7 @@
     "favicon": null,
     "homepage": "https://stream-46.zeno.fm/f6m1zbud5p8uv",
     "stationUuid": "50f5be05-04aa-41b4-9ce3-2f440a38a6b2",
-    "checkedAt": "2026-11-29T12:53:24.599Z",
+    "checkedAt": "2026-12-03T03:27:18.009Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -246,10 +303,44 @@
     "favicon": "http://www.radijas.fm/media/_catalog/www.radijas.fm-radijo-stotis-lietus.png",
     "homepage": "https://www.lietus.fm/",
     "stationUuid": "ef8bef74-7125-473a-85c2-36dbcf8334b7",
-    "checkedAt": "2026-11-29T12:53:24.974Z",
+    "checkedAt": "2026-12-03T03:27:18.373Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Fiesta",
+    "url": "https://stream2.radiofiesta.lt/rfs128.mp3",
+    "country": "LT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://radiofiesta.lt/wp-content/uploads/2023/02/RadioFiesta-logo-1.png",
+    "homepage": "https://radiofiesta.lt/",
+    "stationUuid": "f4ad2cb4-8380-4158-826d-79708d93e068",
+    "checkedAt": "2026-12-03T03:27:18.374Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Fiesta",
+    "url": "https://stream2.radiofiesta.lt/rfs128.mp3",
+    "country": "LT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radiofiesta.lt/",
+    "stationUuid": "beb0a9b3-b050-4af4-8341-cd74fba76b64",
+    "checkedAt": "2026-12-03T03:27:18.408Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Radio RU",
@@ -263,7 +354,24 @@
     "favicon": null,
     "homepage": "https://radior.lt/",
     "stationUuid": "9182472a-9d9a-4469-ad0f-36ede5f1d7e3",
-    "checkedAt": "2026-11-29T12:53:25.058Z",
+    "checkedAt": "2026-12-03T03:27:18.462Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radiocentras",
+    "url": "https://stream2.rockfm.lt/crf128.mp3",
+    "country": "LT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://rczipbucket.s3.eu-north-1.amazonaws.com/rc/1665234650.jpg",
+    "homepage": "https://rc.lt/",
+    "stationUuid": "0b5592b3-a5b0-4626-976b-054729a6a236",
+    "checkedAt": "2026-12-03T03:27:18.588Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -280,7 +388,7 @@
     "favicon": null,
     "homepage": "https://rockfm.lt/",
     "stationUuid": "c124ca8d-7cf1-4a9e-b75f-344bc08a9026",
-    "checkedAt": "2026-11-29T12:53:25.305Z",
+    "checkedAt": "2026-12-03T03:27:18.688Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -297,7 +405,7 @@
     "favicon": null,
     "homepage": "https://saulesradijas.lt/",
     "stationUuid": "9c95a062-1333-4b7b-a987-0886e98130cd",
-    "checkedAt": "2026-11-29T12:53:25.408Z",
+    "checkedAt": "2026-12-03T03:27:18.805Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -314,10 +422,27 @@
     "favicon": null,
     "homepage": "https://solfm.lt/index.html",
     "stationUuid": "86a2be13-ea6e-4cb3-9977-ea443f2ac8ae",
-    "checkedAt": "2026-11-29T12:53:25.505Z",
+    "checkedAt": "2026-12-03T03:27:18.818Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "ZipFM",
+    "url": "https://stream2.zipfm.lt/zipfm128.mp3",
+    "country": "LT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://zipfm.lt/wp-content/uploads/2023/11/cropped-zipfm-icon-180x180.png",
+    "homepage": "https://zipfm.lt/",
+    "stationUuid": "ee662a9d-fa14-4d70-8d1d-b101ed6da89f",
+    "checkedAt": "2026-12-03T03:27:19.294Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Радио Сигнал",
@@ -331,7 +456,7 @@
     "favicon": null,
     "homepage": "https://radiosignal.news/",
     "stationUuid": "ab5eec21-da45-4c56-9f5b-29dd26ec9661",
-    "checkedAt": "2026-11-29T12:53:26.124Z",
+    "checkedAt": "2026-12-03T03:27:19.320Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -348,7 +473,7 @@
     "favicon": null,
     "homepage": "https://radiosignal.news/",
     "stationUuid": "aa47de76-c791-44e2-bb32-5879e918bd32",
-    "checkedAt": "2026-11-29T12:53:26.160Z",
+    "checkedAt": "2026-12-03T03:27:19.338Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -369,7 +494,7 @@
     "favicon": null,
     "homepage": "https://nashalenta.com/",
     "stationUuid": "4e057766-080f-4839-bafe-5518bc124e1e",
-    "checkedAt": "2026-11-29T12:53:26.381Z",
+    "checkedAt": "2026-12-03T03:27:19.563Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -386,7 +511,7 @@
     "favicon": null,
     "homepage": "https://www.lietus.fm/",
     "stationUuid": "37103a34-a5eb-4569-94b5-82c4fa4bbe51",
-    "checkedAt": "2026-11-29T12:53:26.521Z",
+    "checkedAt": "2026-12-03T03:27:19.674Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -403,7 +528,7 @@
     "favicon": null,
     "homepage": "https://www.lietus.fm/",
     "stationUuid": "c22cfbc0-ae1b-4c0f-bbce-684fce5bfb5d",
-    "checkedAt": "2026-11-29T12:53:26.562Z",
+    "checkedAt": "2026-12-03T03:27:19.711Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -422,7 +547,7 @@
     "favicon": null,
     "homepage": "https://upsas.lt/",
     "stationUuid": "2d4ff3d0-ba9e-49ec-b99b-d0ab50ad5dd8",
-    "checkedAt": "2026-11-29T12:53:26.841Z",
+    "checkedAt": "2026-12-03T03:27:20.141Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -441,7 +566,7 @@
     "favicon": null,
     "homepage": "https://rusradio.lt/",
     "stationUuid": "662e0761-69bc-49b3-8f3f-bd5deea5b375",
-    "checkedAt": "2026-11-29T12:53:27.020Z",
+    "checkedAt": "2026-12-03T03:27:20.339Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -460,7 +585,26 @@
     "favicon": "https://saulesradijas.lt/wp-content/themes/sr/img/icons/favicon.ico",
     "homepage": "http://saulesradijas.lt/",
     "stationUuid": "1e2ee9d1-274b-4573-a397-2ca875dd29a7",
-    "checkedAt": "2026-11-29T12:53:27.050Z",
+    "checkedAt": "2026-12-03T03:27:20.424Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radiocentras",
+    "url": "https://stream2.rc.lt/rc128.mp3",
+    "country": "LT",
+    "type": "pop rock",
+    "tags": [
+      "pop rock"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://rc.lt/",
+    "stationUuid": "b56671bc-2a27-40a2-84ac-5c474217ca8c",
+    "checkedAt": "2026-12-03T03:27:20.692Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -479,7 +623,7 @@
     "favicon": "https://streamingp.shoutcast.com/JamendoLounge?lang=lt%3bq%3d0.9",
     "homepage": "https://streamingp.shoutcast.com/JamendoLounge?lang=lt%3bq%3d0.9",
     "stationUuid": "1e0a1dd3-3563-465a-be48-36c7741eb46c",
-    "checkedAt": "2026-11-29T12:53:27.351Z",
+    "checkedAt": "2026-12-03T03:27:20.780Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -498,7 +642,7 @@
     "favicon": "https://radior.lt/wp-content/uploads/2024/06/cropped-button_red-4x-180x180.png",
     "homepage": "https://radior.lt/online/",
     "stationUuid": "0ab0244c-dfa4-4a28-8626-f3bded87e54f",
-    "checkedAt": "2026-11-29T12:53:27.627Z",
+    "checkedAt": "2026-12-03T03:27:20.873Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -517,7 +661,7 @@
     "favicon": null,
     "homepage": "http://www.m-1.fm/",
     "stationUuid": "963d153d-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-11-29T12:53:27.724Z",
+    "checkedAt": "2026-12-03T03:27:21.130Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -536,7 +680,7 @@
     "favicon": null,
     "homepage": "https://marsas.me/",
     "stationUuid": "dad71230-1782-4da9-8966-ea21318b2a5a",
-    "checkedAt": "2026-11-29T12:53:28.191Z",
+    "checkedAt": "2026-12-03T03:27:21.512Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -555,7 +699,7 @@
     "favicon": "http://tauragesradijas.lt/images/120x120.png",
     "homepage": "http://tauragesradijas.lt/",
     "stationUuid": "f93a2094-41fd-11e8-b74d-52543be04c81",
-    "checkedAt": "2026-11-29T12:53:28.203Z",
+    "checkedAt": "2026-12-03T03:27:21.518Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"

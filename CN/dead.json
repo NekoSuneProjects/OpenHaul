@@ -1,5 +1,32 @@
 [
   {
+    "name": "永川之声100.7",
+    "url": "https://lhttp.qtfm.cn/live/20210236/64k.mp3",
+    "country": "CN",
+    "type": "100.7",
+    "tags": [
+      "100.7",
+      "100.7 fm",
+      "5g智慧电台",
+      "information",
+      "music",
+      "news",
+      "oldies",
+      "public radio",
+      "traffic radio broadcast"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "http://www.yongchuanwang.com.cn/",
+    "stationUuid": "05575706-4776-42e1-a760-2ca2f8dd5def",
+    "checkedAt": "2026-12-03T02:54:12.803Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
     "name": "重庆经济广播",
     "url": "https://lhttp.qtfm.cn/live/1499/64k.mp3",
     "country": "CN",
@@ -14,7 +41,7 @@
     "favicon": "https://pic.qtfm.cn/2016/0408/20160408140827358.png",
     "homepage": "https://www.cbg.cn/",
     "stationUuid": "5bb0d2d0-12d9-4440-9844-80dc803e74e3",
-    "checkedAt": "2026-11-29T12:23:14.623Z",
+    "checkedAt": "2026-12-03T02:54:15.139Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -36,7 +63,7 @@
     "favicon": null,
     "homepage": "http://www.dzxw.net/",
     "stationUuid": "7a95c535-a933-4780-9583-5e760a3e8aea",
-    "checkedAt": "2026-11-29T12:23:15.388Z",
+    "checkedAt": "2026-12-03T02:54:15.930Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -58,7 +85,7 @@
     "favicon": null,
     "homepage": "http://www.shaoxing.com.cn/",
     "stationUuid": "bbe13b7a-1e84-4764-af38-c008145fb4b1",
-    "checkedAt": "2026-11-29T12:23:16.208Z",
+    "checkedAt": "2026-12-03T02:54:17.366Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -80,7 +107,7 @@
     "favicon": null,
     "homepage": "http://www.shaoxing.com.cn/",
     "stationUuid": "e844b0a7-6b44-42d2-bfc9-8a92a231b8fa",
-    "checkedAt": "2026-11-29T12:23:16.641Z",
+    "checkedAt": "2026-12-03T02:54:18.049Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -100,28 +127,27 @@
     "favicon": "https://i0.wp.com/top-radio.org/wp-content/uploads/2023/04/cropped-cropped-top-radio-512x512-1.png?fit=180%2c180&#038;ssl=1",
     "homepage": "https://top-radio.org/china/chengdu-simple-music-fm1051/",
     "stationUuid": "d01fcb00-226d-44ef-8188-7663fccb1d00",
-    "checkedAt": "2026-11-29T12:23:17.746Z",
+    "checkedAt": "2026-12-03T02:54:19.427Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "萧山综合广播",
-    "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshanaud1/128k.m3u8",
+    "name": "东源电台 FM101.5",
+    "url": "https://lhttp-hw.qtfm.cn/live/20500124/64k.mp3",
     "country": "CN",
-    "type": "107.9",
+    "type": "5g智慧电台",
     "tags": [
-      "107.9",
-      "107.9 fm",
-      "public radio"
+      "5g智慧电台",
+      "full service"
     ],
-    "codec": "UNKNOWN",
+    "codec": "MP3",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.xianghunet.com/",
-    "stationUuid": "a76bd9f3-4243-4269-b2af-f246e1b076b3",
-    "checkedAt": "2026-11-29T12:23:19.393Z",
+    "favicon": "https://pic.qtfm.cn/sso/48/1639704947691_M3w-uQctz.jpeg",
+    "homepage": "http://www.gddongyuan.gov.cn/",
+    "stationUuid": "11ff9c74-b7bf-49bd-986e-5f975b710d28",
+    "checkedAt": "2026-12-03T02:54:22.114Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -141,57 +167,10 @@
     "favicon": null,
     "homepage": "https://www.rtide.top/",
     "stationUuid": "f26eb7cc-8b15-46c1-8bac-6fd070908d27",
-    "checkedAt": "2026-11-29T12:23:25.203Z",
+    "checkedAt": "2026-12-03T02:54:27.933Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "成都潮台",
-    "url": "https://live.ximalaya.com/radio-first-page-app/live/2781/64.m3u8",
-    "country": "CN",
-    "type": "88.7",
-    "tags": [
-      "88.7",
-      "国家台",
-      "成都",
-      "流行音乐",
-      "音乐"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "https://superradio.cc/",
-    "stationUuid": "e07fb62f-19cf-4395-9294-2bd0d50e2221",
-    "checkedAt": "2026-11-29T12:23:26.563Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "怀旧音乐广播",
-    "url": "https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8",
-    "country": "CN",
-    "type": "89.5",
-    "tags": [
-      "89.5",
-      "895",
-      "music",
-      "地方台",
-      "怀旧",
-      "音乐"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "https://superradio.cc/",
-    "stationUuid": "7f0d6d5c-7707-4812-bbc1-a44eb9ccc74a",
-    "checkedAt": "2026-11-29T12:23:26.886Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "福建音乐广播",
@@ -208,10 +187,31 @@
     "favicon": "https://so1.360tres.com/t018afcf7cec54f927b.jpg",
     "homepage": "http://www.fjtv.net/",
     "stationUuid": "7151bcae-7867-4f18-a6f8-27e1410af843",
-    "checkedAt": "2026-11-29T12:23:27.989Z",
+    "checkedAt": "2026-12-03T02:54:31.085Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "祥符广播919",
+    "url": "https://lhttp.qtfm.cn/live/20500156/64k.mp3",
+    "country": "CN",
+    "type": "91.9",
+    "tags": [
+      "91.9",
+      "91.9 fm",
+      "public radio"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "http://www.xiangfuqu.gov.cn/index.html",
+    "stationUuid": "922a7528-3be2-45a5-acc0-0054929d6550",
+    "checkedAt": "2026-12-03T02:54:31.305Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "什邡广播电视台综合广播",
@@ -231,7 +231,48 @@
     "favicon": null,
     "homepage": "http://www.sfrmt.com/",
     "stationUuid": "f404da88-9ddf-40cb-8c8e-6c0d2a836c73",
-    "checkedAt": "2026-11-29T12:23:28.213Z",
+    "checkedAt": "2026-12-03T02:54:31.345Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "聊城经济广播",
+    "url": "https://lhttp.qtfm.cn/live/5022262/64k.mp3",
+    "country": "CN",
+    "type": "92.4",
+    "tags": [
+      "92.4",
+      "92.4 fm"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "http://www.lcbtv.com/",
+    "stationUuid": "65fa8d6b-e5da-4211-8483-387f26d0da8b",
+    "checkedAt": "2026-12-03T02:54:31.418Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "龙泉驿区龙泉人民广播电台",
+    "url": "https://lhttp.qingting.fm/live/20207769/64k.mp3?app_id=web",
+    "country": "CN",
+    "type": "93.3",
+    "tags": [
+      "93.3",
+      "93.3 fm",
+      "information"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://www.newslqy.com/img/2x/logo1.png",
+    "homepage": "https://www.newslqy.com/",
+    "stationUuid": "6bbca155-c367-4f1f-8f80-47b5aa6d9a4e",
+    "checkedAt": "2026-12-03T02:54:31.904Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -254,7 +295,7 @@
     "favicon": "http://img.shaoxing.com.cn/a/thumb/10001/201907/8bce752c2c560ddf9537fed0bd371476.jpg!w800_h600.jpg",
     "homepage": "http://www.shaoxing.com.cn/",
     "stationUuid": "36655b37-8360-4060-8a2d-57dd1a4f0a80",
-    "checkedAt": "2026-11-29T12:23:28.957Z",
+    "checkedAt": "2026-12-03T02:54:32.498Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -277,7 +318,7 @@
     "favicon": null,
     "homepage": "http://www.shaoxing.com.cn/",
     "stationUuid": "14790d75-51cb-420b-aa2a-b51787babbd6",
-    "checkedAt": "2026-11-29T12:23:29.390Z",
+    "checkedAt": "2026-12-03T02:54:33.053Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -299,7 +340,7 @@
     "favicon": null,
     "homepage": "http://www.shaoxing.com.cn/",
     "stationUuid": "f3e65a73-19d7-4df9-86e2-6f8f137b4134",
-    "checkedAt": "2026-11-29T12:23:30.628Z",
+    "checkedAt": "2026-12-03T02:54:34.088Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -321,30 +362,10 @@
     "favicon": null,
     "homepage": "http://www.shaoxing.com.cn/",
     "stationUuid": "d92edf04-81df-4e33-a44b-21155eb0136c",
-    "checkedAt": "2026-11-29T12:23:30.764Z",
+    "checkedAt": "2026-12-03T02:54:34.253Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "红安县电台",
-    "url": "https://lhttp.qtfm.cn/live/5022646/64k.mp3",
-    "country": "CN",
-    "type": "95.6",
-    "tags": [
-      "95.6",
-      "95.6 fm"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.redhongan.com/",
-    "stationUuid": "7ec84ef1-c187-4792-b1a0-bdcd7a37af97",
-    "checkedAt": "2026-11-29T12:23:34.564Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "云南旅游广播·香格里拉之声",
@@ -363,7 +384,7 @@
     "favicon": null,
     "homepage": "http://www.ynradio.com/v2/",
     "stationUuid": "27826574-35e5-451a-b542-c679ea067cc3",
-    "checkedAt": "2026-11-29T12:23:38.661Z",
+    "checkedAt": "2026-12-03T02:54:44.304Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -380,7 +401,7 @@
     "favicon": "http://cmsres.dianzhenkeji.com/files/images/2017/06/23/1498187753774837.png",
     "homepage": "http://www.hndt.com/",
     "stationUuid": "fd0060c0-48ba-415b-b950-80b46b66f0c9",
-    "checkedAt": "2026-11-29T12:23:40.641Z",
+    "checkedAt": "2026-12-03T02:54:47.116Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -400,7 +421,7 @@
     "favicon": "http://news.iqilu.com/favicon.ico",
     "homepage": "http://www.iqilu.com/",
     "stationUuid": "077abc54-66f4-4bc0-ab24-e2b0d438417a",
-    "checkedAt": "2026-11-29T12:23:42.502Z",
+    "checkedAt": "2026-12-03T02:54:49.479Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -420,7 +441,7 @@
     "favicon": "http://www.sxrtv.com/favicon.ico",
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "e86121bf-7739-4f8a-9726-0266b9bbdd09",
-    "checkedAt": "2026-11-29T12:23:42.606Z",
+    "checkedAt": "2026-12-03T02:54:50.112Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
@@ -439,7 +460,7 @@
     "favicon": "https://pic.qtfm.cn/sso/48/1697701163012_XRqfP8aNp.jpeg",
     "homepage": "https://news.hbtv.com.cn/",
     "stationUuid": "886fa935-929a-4288-8200-e0152285633a",
-    "checkedAt": "2026-11-29T12:23:43.130Z",
+    "checkedAt": "2026-12-03T02:54:50.666Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -474,7 +495,7 @@
     "favicon": null,
     "homepage": "https://news.023201.xyz/",
     "stationUuid": "ac3eb84e-cca1-4653-936e-d4bba7da56cf",
-    "checkedAt": "2026-11-29T12:23:45.855Z",
+    "checkedAt": "2026-12-03T02:54:53.348Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -495,7 +516,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "c812f372-b5a1-436b-a0dd-3eb5c71d45c4",
-    "checkedAt": "2026-11-29T12:23:47.286Z",
+    "checkedAt": "2026-12-03T02:54:55.752Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -516,7 +537,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "56ea170a-ade4-40a5-81eb-6f5abcf36d8d",
-    "checkedAt": "2026-11-29T12:23:47.288Z",
+    "checkedAt": "2026-12-03T02:54:55.951Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -537,7 +558,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "57e609a6-5b2a-462b-825b-2e93bcb80257",
-    "checkedAt": "2026-11-29T12:23:47.481Z",
+    "checkedAt": "2026-12-03T02:54:56.146Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -558,7 +579,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "efacd00b-5fae-48d4-bcf4-8dc1ad1788be",
-    "checkedAt": "2026-11-29T12:23:47.482Z",
+    "checkedAt": "2026-12-03T02:54:56.253Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -579,7 +600,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "d47384fd-096f-44c6-8e66-f12663c54caa",
-    "checkedAt": "2026-11-29T12:23:47.657Z",
+    "checkedAt": "2026-12-03T02:54:56.294Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -600,7 +621,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "12ec346c-14ed-4373-a91f-49296c023f74",
-    "checkedAt": "2026-11-29T12:23:47.676Z",
+    "checkedAt": "2026-12-03T02:54:56.342Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -621,7 +642,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "e78f12f7-10de-484b-967c-7c578ff96150",
-    "checkedAt": "2026-11-29T12:23:47.681Z",
+    "checkedAt": "2026-12-03T02:54:56.448Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -642,7 +663,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "7f1ecc25-d132-47ad-8ea7-5ae82bf19c22",
-    "checkedAt": "2026-11-29T12:23:47.864Z",
+    "checkedAt": "2026-12-03T02:54:56.489Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -663,7 +684,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "ea7afd31-0656-4699-adfd-b50d6c643305",
-    "checkedAt": "2026-11-29T12:23:47.868Z",
+    "checkedAt": "2026-12-03T02:54:56.540Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -684,7 +705,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "c2a4eb89-4966-43d0-ba7b-38b66986d39f",
-    "checkedAt": "2026-11-29T12:23:47.874Z",
+    "checkedAt": "2026-12-03T02:54:56.639Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -705,7 +726,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "deb4d5a8-03a5-45d3-8157-8417dc150fa5",
-    "checkedAt": "2026-11-29T12:23:47.879Z",
+    "checkedAt": "2026-12-03T02:54:56.648Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -726,7 +747,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "9a1316a7-4f25-4d79-a62e-8323a9ac0cb4",
-    "checkedAt": "2026-11-29T12:23:48.057Z",
+    "checkedAt": "2026-12-03T02:54:56.689Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -747,7 +768,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "feafe6f5-438a-43e2-af56-30cba77dc45b",
-    "checkedAt": "2026-11-29T12:23:48.059Z",
+    "checkedAt": "2026-12-03T02:54:56.735Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -768,7 +789,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "8402491d-a6d6-4f03-a311-3e1276036b68",
-    "checkedAt": "2026-11-29T12:23:48.077Z",
+    "checkedAt": "2026-12-03T02:54:56.847Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -789,7 +810,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "c929409b-2fe2-4b9d-86ea-9faba5fd4e68",
-    "checkedAt": "2026-11-29T12:23:48.079Z",
+    "checkedAt": "2026-12-03T02:54:56.851Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -810,7 +831,7 @@
     "favicon": null,
     "homepage": "https://tv.cctv.com/",
     "stationUuid": "4e24464e-228d-4bd3-a888-77bc49137c3e",
-    "checkedAt": "2026-11-29T12:23:48.250Z",
+    "checkedAt": "2026-12-03T02:54:56.890Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -831,7 +852,7 @@
     "favicon": null,
     "homepage": "https://www.cnr.cn/",
     "stationUuid": "31b540f3-3b4d-4f14-95d7-4c3b6910c019",
-    "checkedAt": "2026-11-29T12:23:48.258Z",
+    "checkedAt": "2026-12-03T02:54:56.921Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -852,7 +873,7 @@
     "favicon": null,
     "homepage": "https://www.cnr.cn/",
     "stationUuid": "d3aa67c8-8708-4700-b2ed-c39c26599bdc",
-    "checkedAt": "2026-11-29T12:23:48.272Z",
+    "checkedAt": "2026-12-03T02:54:57.007Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -873,7 +894,7 @@
     "favicon": null,
     "homepage": "https://www.cnr.cn/",
     "stationUuid": "d2aae39f-cbc6-4c63-83f1-164d31541934",
-    "checkedAt": "2026-11-29T12:23:48.278Z",
+    "checkedAt": "2026-12-03T02:54:57.046Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -894,7 +915,7 @@
     "favicon": null,
     "homepage": "https://www.cnr.cn/",
     "stationUuid": "577530f4-7ab8-42af-b7db-696bc12f7a9a",
-    "checkedAt": "2026-11-29T12:23:48.291Z",
+    "checkedAt": "2026-12-03T02:54:57.047Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -915,7 +936,7 @@
     "favicon": null,
     "homepage": "https://www.cnr.cn/",
     "stationUuid": "bc108fcc-377b-4da7-9964-16f4ad8e5901",
-    "checkedAt": "2026-11-29T12:23:48.444Z",
+    "checkedAt": "2026-12-03T02:54:57.090Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -936,7 +957,7 @@
     "favicon": null,
     "homepage": "https://www.cnr.cn/",
     "stationUuid": "0ee5d089-9112-44e7-a253-c1e74b1f1ac6",
-    "checkedAt": "2026-11-29T12:23:48.451Z",
+    "checkedAt": "2026-12-03T02:54:57.128Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -957,7 +978,7 @@
     "favicon": null,
     "homepage": "https://www.cnr.cn/",
     "stationUuid": "cbba811a-2f43-4924-ae6d-d28222041753",
-    "checkedAt": "2026-11-29T12:23:48.453Z",
+    "checkedAt": "2026-12-03T02:54:57.203Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -977,7 +998,7 @@
     "favicon": null,
     "homepage": "http://www.hndt.com/",
     "stationUuid": "2f3329d7-f279-47e0-9508-3e9b6b82434e",
-    "checkedAt": "2026-11-29T12:23:49.039Z",
+    "checkedAt": "2026-12-03T02:54:58.238Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -997,7 +1018,7 @@
     "favicon": "https://pic.qtfm.cn/2017/0328/20170328095251.jpeg",
     "homepage": "http://www.ynradio.com/v2/",
     "stationUuid": "0d02b866-3ba8-43ff-a9fa-c9ece40ef921",
-    "checkedAt": "2026-11-29T12:23:51.476Z",
+    "checkedAt": "2026-12-03T02:55:00.764Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1019,7 +1040,7 @@
     "favicon": "http://pic.qingting.fm/sso/48/1637552537206_tRfaVCcsp.jpeg",
     "homepage": "https://www.jlntv.cn/index",
     "stationUuid": "f0c497c5-956d-42b0-aa0f-9e620366d1b9",
-    "checkedAt": "2026-11-29T12:23:51.705Z",
+    "checkedAt": "2026-12-03T02:55:00.991Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1043,27 +1064,70 @@
     "favicon": null,
     "homepage": "http://www.nxtv.com.cn/",
     "stationUuid": "66550e32-b188-4aef-b294-c859ef4882bb",
-    "checkedAt": "2026-11-29T12:23:52.036Z",
+    "checkedAt": "2026-12-03T02:55:01.552Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "上虞广播-1",
-    "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+    "name": "Hebei Economics",
+    "url": "https://lhttp.qingting.fm/live/1645/64k.mp3",
     "country": "CN",
     "type": "china",
     "tags": [
       "china",
-      "zhejiang"
+      "cn",
+      "far-east"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://ui-avatars.com/api/?name=Hebei+Economics&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://lhttp.qingting.fm/",
+    "stationUuid": "8e8091a4-4b9f-4379-b6fb-60b3b7b3e422",
+    "checkedAt": "2026-12-03T02:55:04.774Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "青海交通音乐广播 FM97.2",
+    "url": "http://lhttp.qtfm.cn/live/5009/64k.mp3",
+    "country": "CN",
+    "type": "china",
+    "tags": [
+      "china",
+      "music",
+      "qinghai",
+      "traffic",
+      "xining"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "https://m.qingting.fm/channels/5009",
+    "stationUuid": "81c5e1b3-d01e-4ca3-b1cc-59e2a1fbaa83",
+    "checkedAt": "2026-12-03T02:55:12.429Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "德兴之声国际广播 DeXing International",
+    "url": "http://player4.juyun.tv/camera/158562106.m3u8?",
+    "country": "CN",
+    "type": "chinese",
+    "tags": [
+      "chinese"
     ],
     "codec": "UNKNOWN",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.sybtv.com/sylive?cid=60401",
-    "stationUuid": "665e82e0-4893-40f5-a611-32808f3d74ff",
-    "checkedAt": "2026-11-29T12:23:52.999Z",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/b21bb051f8198618367a8d10d6bf39738bd4b31c485e?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
+    "homepage": "https://www.hongkongitv.com/home_index",
+    "stationUuid": "0aee5904-fdb0-4ac5-a488-234946b37303",
+    "checkedAt": "2026-12-03T02:55:14.258Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1083,36 +1147,10 @@
     "favicon": "https://sao.fm/wp-content/uploads/20220725223526776-300x300.jpg",
     "homepage": "https://www.feiyang971.com/",
     "stationUuid": "0243ac2b-5a13-429a-b69a-30f6a3ff1a4a",
-    "checkedAt": "2026-11-29T12:23:55.807Z",
+    "checkedAt": "2026-12-03T02:55:14.521Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "长沙新闻广播",
-    "url": "https://lhttp.qtfm.cn/live/4877/64k.mp3",
-    "country": "CN",
-    "type": "classic hits",
-    "tags": [
-      "classic hits",
-      "hits",
-      "information",
-      "music",
-      "news",
-      "oldies",
-      "pop",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/2022/0121/20220121062312.jpeg",
-    "homepage": "https://www.csbtv.com/",
-    "stationUuid": "6cca27c2-7ce8-4b12-b908-f54f7c70fc95",
-    "checkedAt": "2026-11-29T12:23:57.127Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "河南网络广播·天籁古典",
@@ -1129,7 +1167,7 @@
     "favicon": null,
     "homepage": "http://www.hndt.com/",
     "stationUuid": "177a078b-b787-436e-b641-19f16b6708ef",
-    "checkedAt": "2026-11-29T12:23:58.982Z",
+    "checkedAt": "2026-12-03T02:55:18.536Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1149,7 +1187,7 @@
     "favicon": null,
     "homepage": "http://www.hndt.com/",
     "stationUuid": "8c7b3b41-d290-11e9-a861-52543be04c81",
-    "checkedAt": "2026-11-29T12:23:59.193Z",
+    "checkedAt": "2026-12-03T02:55:18.612Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1169,7 +1207,7 @@
     "favicon": null,
     "homepage": "https://a.app.qq.com/o/simple.jsp?pkgname=com.pdmi.binhai.media&fromcase=40003",
     "stationUuid": "935da57a-f1fe-407e-9d65-f0d58bc36792",
-    "checkedAt": "2026-11-29T12:24:00.546Z",
+    "checkedAt": "2026-12-03T02:55:20.344Z",
     "status": 504,
     "contentType": "text/html",
     "lastFailure": "HTTP 504"
@@ -1192,7 +1230,7 @@
     "favicon": "https://pic.qtfm.cn/2018/0702/20180702120841.jpeg",
     "homepage": "http://www.dongliao.gov.cn/xxgk/dtxw/dlxw/index_2.html",
     "stationUuid": "552ab873-5dfb-438f-b0ab-e108039fb839",
-    "checkedAt": "2026-11-29T12:24:00.846Z",
+    "checkedAt": "2026-12-03T02:55:20.380Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1212,7 +1250,7 @@
     "favicon": "https://wx2.sinaimg.cn/mw2000/6ec466fely8hlqwi4er4pj20n60n63z4.jpg",
     "homepage": "https://www.ynradio.cn/",
     "stationUuid": "98ad1d71-f7fa-4fa4-96f6-c8a96462b9b6",
-    "checkedAt": "2026-11-29T12:24:01.592Z",
+    "checkedAt": "2026-12-03T02:55:21.523Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1231,7 +1269,7 @@
     "favicon": "https://pic.qtfm.cn/2011/0926/20110926100411244.jpg",
     "homepage": "https://www.nmtv.cn/",
     "stationUuid": "89f4a008-dc90-48b8-b1d3-db16c0d008c7",
-    "checkedAt": "2026-11-29T12:24:01.712Z",
+    "checkedAt": "2026-12-03T02:55:21.992Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1252,7 +1290,7 @@
     "favicon": "https://pic.qtfm.cn/2015/1028/20151028091741871.jpg",
     "homepage": "http://www.nntv.cn/",
     "stationUuid": "5fd76e7d-bf36-42ee-9b1d-e1398d8d88a4",
-    "checkedAt": "2026-11-29T12:24:01.717Z",
+    "checkedAt": "2026-12-03T02:55:22.258Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1273,7 +1311,7 @@
     "favicon": "https://pic.qtfm.cn/2022/1212/20221212050437.png",
     "homepage": "http://mgl.tmtzq.gov.cn/am/66064/U_3.html",
     "stationUuid": "781fc562-2938-465e-87c9-ab5085a3b04a",
-    "checkedAt": "2026-11-29T12:24:02.356Z",
+    "checkedAt": "2026-12-03T02:55:23.642Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1294,7 +1332,7 @@
     "favicon": "https://nginx-dlrm.dlrm.cn/dlrm/site1/resource/tv/dlrm/202511/18/0c1dd1a8-aeba-409e-857b-a5f4d0dc9c27.png",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "6d2bc83c-d4f7-495e-b373-85df77ed153c",
-    "checkedAt": "2026-11-29T12:24:02.645Z",
+    "checkedAt": "2026-12-03T02:55:24.679Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -1313,7 +1351,27 @@
     "favicon": null,
     "homepage": "http://www.nxtv.com.cn/",
     "stationUuid": "104b2294-1147-4692-b33e-480e6a6a192f",
-    "checkedAt": "2026-11-29T12:24:03.549Z",
+    "checkedAt": "2026-12-03T02:55:24.718Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "承德交通文艺广播",
+    "url": "https://lhttp.qtfm.cn/live/15318216/64k.mp3",
+    "country": "CN",
+    "type": "culture",
+    "tags": [
+      "culture",
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "http://pic.qingting.fm/2016/0704/20160704100252695.png",
+    "homepage": "https://www.chengdetv.com/",
+    "stationUuid": "2e0244b5-04ec-4c0e-a4a1-f7714c889813",
+    "checkedAt": "2026-12-03T02:55:26.229Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1333,30 +1391,10 @@
     "favicon": "http://pic.qingting.fm/2020/0405/20200405101433.jpeg",
     "homepage": "http://www.hcrt.cn/",
     "stationUuid": "2cd26e18-34f7-492c-8e47-0bc15b93fce7",
-    "checkedAt": "2026-11-29T12:24:05.149Z",
+    "checkedAt": "2026-12-03T02:55:26.873Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "江苏文艺广播",
-    "url": "http://lzlive.vojs.cn/pL6NkZo/92/live.m3u8?",
-    "country": "CN",
-    "type": "culture",
-    "tags": [
-      "culture",
-      "entertainment"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/sso/198/1631521144242_HWTDZPFeW.jpeg",
-    "homepage": "http://www.vojs.cn/",
-    "stationUuid": "409bb05d-3dae-4ccf-b29a-a6950cd6c8f4",
-    "checkedAt": "2026-11-29T12:24:05.226Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "河北科教广播",
@@ -1372,29 +1410,10 @@
     "favicon": "http://tv.haoqu99.com/d/file/2016/0929/b6d66780015a60a45fb99eeccade9895.jpg",
     "homepage": "https://weibo.com/u/5044271705",
     "stationUuid": "499b7f4e-203b-4fd8-82f3-452bd4333f40",
-    "checkedAt": "2026-11-29T12:24:06.255Z",
+    "checkedAt": "2026-12-03T02:55:27.494Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "福州左海之声",
-    "url": "http://live.zohi.tv/audio/s10001-FM901/index.m3u8",
-    "country": "CN",
-    "type": "culture",
-    "tags": [
-      "culture"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "hokkien",
-    "favicon": null,
-    "homepage": "http://www.zohi.tv/",
-    "stationUuid": "8fc78bb6-a4a2-4d8b-9cf7-b58125ce8881",
-    "checkedAt": "2026-11-29T12:24:07.415Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "贵州旅游广播",
@@ -1411,7 +1430,7 @@
     "favicon": "https://pic.qtfm.cn/2015/0623/20150623132233126.jpg",
     "homepage": "https://www.gzstv.com/",
     "stationUuid": "9ad38310-34d2-49ee-a766-9bfaea66e142",
-    "checkedAt": "2026-11-29T12:24:08.655Z",
+    "checkedAt": "2026-12-03T02:55:29.524Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1430,52 +1449,10 @@
     "favicon": "https://miaobi-lite.bj.bcebos.com/miaobi/5mao/b'6YCa6L695bGe5LqO5Lic5YyX5ZCXXzE3MzM1MDYzMjIuNjMwODA5'/0.png",
     "homepage": "http://www.hkssstv.com.cn/",
     "stationUuid": "8d5b0699-51ab-4d6c-9c6f-b064477865c6",
-    "checkedAt": "2026-11-29T12:24:09.593Z",
+    "checkedAt": "2026-12-03T02:55:29.637Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "陕西经济广播",
-    "url": "http://radio.snrtv.com/audio/encnomy/index.m3u8",
-    "country": "CN",
-    "type": "culture",
-    "tags": [
-      "culture",
-      "music"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/2026/0423/20260423045410.jpeg",
-    "homepage": "http://m.snrtv.com/",
-    "stationUuid": "a3491d9e-fe99-4d61-9270-409de8761bbf",
-    "checkedAt": "2026-11-29T12:24:09.857Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "辽宁资讯广播",
-    "url": "https://lhttp.qtfm.cn/live/5022018/64k.mp3",
-    "country": "CN",
-    "type": "dalian city",
-    "tags": [
-      "dalian city",
-      "lifestyle",
-      "news",
-      "public radio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.lntv.cn/",
-    "stationUuid": "9981dcc4-0a65-4fb5-b2b0-b7afe5d6fbab",
-    "checkedAt": "2026-11-29T12:24:12.292Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "西安资讯广播",
@@ -1493,7 +1470,7 @@
     "favicon": "http://pic.qingting.fm/2018/0530/20180530035437.jpeg",
     "homepage": "http://v.xiancity.cn/",
     "stationUuid": "b3e2e67c-cc2d-45ce-aede-475a661bda38",
-    "checkedAt": "2026-11-29T12:24:13.411Z",
+    "checkedAt": "2026-12-03T02:55:32.854Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -1513,7 +1490,7 @@
     "favicon": "https://so1.360tres.com/t01e088341f8d9bba61.jpg",
     "homepage": "https://www.nbd.com.cn/corp/AiTv/index.html",
     "stationUuid": "bdf302f2-e009-4aad-b6ce-166072d519f2",
-    "checkedAt": "2026-11-29T12:24:14.396Z",
+    "checkedAt": "2026-12-03T02:55:33.406Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1532,29 +1509,10 @@
     "favicon": "https://pic.qtfm.cn/2015/0804/20150804105202673.jpg",
     "homepage": "https://www.nmtv.cn/",
     "stationUuid": "850f06e0-4950-493d-a79e-7a6de6a837dd",
-    "checkedAt": "2026-11-29T12:24:15.646Z",
+    "checkedAt": "2026-12-03T02:55:34.733Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "南京经济广播",
-    "url": "http://hls.njgb.com/live_hls/6/playlist.m3u8",
-    "country": "CN",
-    "type": "economics",
-    "tags": [
-      "economics"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.njgb.com/",
-    "stationUuid": "f0b8d295-14d8-4dc1-9b71-0c1a4fe8fbd9",
-    "checkedAt": "2026-11-29T12:24:15.877Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
   },
   {
     "name": "四川经济广播",
@@ -1570,7 +1528,7 @@
     "favicon": "https://scgcscreen.sctv-tf.com/favicon.ico",
     "homepage": "http://www.sctv.com/",
     "stationUuid": "fde623c3-0c29-4f0f-a81b-4721ef2d6b37",
-    "checkedAt": "2026-11-29T12:24:17.671Z",
+    "checkedAt": "2026-12-03T02:55:35.642Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1590,7 +1548,7 @@
     "favicon": "http://www.sxrtv.com/favicon.ico",
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "28e8d4b5-6a91-41f7-a74c-1dc0ccb5aeaf",
-    "checkedAt": "2026-11-29T12:24:18.242Z",
+    "checkedAt": "2026-12-03T02:55:36.004Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
@@ -1610,14 +1568,14 @@
     "favicon": "http://pic.qingting.fm/2015/1126/2015112616135145.jpg",
     "homepage": "https://www.cygbdst.com/",
     "stationUuid": "0f8bfc1d-120e-4b2a-b37d-23975d0e296a",
-    "checkedAt": "2026-11-29T12:24:19.375Z",
+    "checkedAt": "2026-12-03T02:55:36.637Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "每日经济新闻AI电视",
-    "url": "http://swiftplay.hxkjmedia.com/tv/yytestW.m3u8",
+    "name": "第一财经（一财官网线路）",
+    "url": "https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8",
     "country": "CN",
     "type": "economics",
     "tags": [
@@ -1626,10 +1584,10 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": "https://so1.360tres.com/t01e088341f8d9bba61.jpg",
-    "homepage": "https://www.nbd.com.cn/corp/AiTv/index.html",
-    "stationUuid": "fa55b8fb-b5a8-48cd-af99-6a3a357137e7",
-    "checkedAt": "2026-11-29T12:24:19.447Z",
+    "favicon": "https://www.yicai.com/img/logo.66870cb6.png",
+    "homepage": "https://www.yicai.com/",
+    "stationUuid": "e65b9f4c-511e-416b-9a30-83a72e893534",
+    "checkedAt": "2026-12-03T02:55:38.766Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1649,7 +1607,7 @@
     "favicon": null,
     "homepage": "http://www.jlntv.cn/newpc/wlt/dszb/folder3130/folder3138/",
     "stationUuid": "f973c540-62f1-4b84-b101-58b3d981c599",
-    "checkedAt": "2026-11-29T12:24:22.034Z",
+    "checkedAt": "2026-12-03T02:55:39.049Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1669,7 +1627,7 @@
     "favicon": null,
     "homepage": "http://38.76.209.235/public/nekofm_hit_songs",
     "stationUuid": "517f2494-86b4-4355-85bc-03e878429c7c",
-    "checkedAt": "2026-11-29T12:24:22.399Z",
+    "checkedAt": "2026-12-03T02:55:39.693Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1689,7 +1647,7 @@
     "favicon": "https://avatar.bdstatic.com/it/u=2384430107,437379490&fm=3012&app=3012&autime=1753174261&size=b200,200",
     "homepage": "https://haokan.baidu.com/author/1655684201701835",
     "stationUuid": "bf1db5bc-15fa-47eb-9586-bcc70143a9e3",
-    "checkedAt": "2026-11-29T12:24:22.769Z",
+    "checkedAt": "2026-12-03T02:55:40.005Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1710,7 +1668,7 @@
     "favicon": "http://pic.qingting.fm/2017/0328/20170328095251.jpeg",
     "homepage": "https://www.ynradio.cn/",
     "stationUuid": "d89101c5-7784-4eb8-8e6b-fd5631dcff69",
-    "checkedAt": "2026-11-29T12:24:22.808Z",
+    "checkedAt": "2026-12-03T02:55:40.298Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1732,32 +1690,10 @@
     "favicon": "https://nginx-dlrm.dlrm.cn/dlrm/site1/resource/tv/dlrm/202511/25/e9abc5f9-4964-4dce-8500-07eae4ce6799.jpg",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "ca0570d1-9c0a-442a-b2d3-0fdd1eb5911e",
-    "checkedAt": "2026-11-29T12:24:23.276Z",
+    "checkedAt": "2026-12-03T02:55:40.569Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "陕西青少广播",
-    "url": "http://radio.snrtv.com/audio/kids/index.m3u8",
-    "country": "CN",
-    "type": "education",
-    "tags": [
-      "education",
-      "educational",
-      "music",
-      "oldies"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/2020/0410/20200410094502.jpeg",
-    "homepage": "http://m.snrtv.com/?from=www.snrtv.com",
-    "stationUuid": "c99bb51c-20be-4546-b772-7173163a417f",
-    "checkedAt": "2026-11-29T12:24:23.474Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "BRTV北京外语广播（停播）",
@@ -1773,32 +1709,10 @@
     "favicon": "http://www.am774.com/_CMS_TPL_IMG_/public/a_images/sy_img_02.jpg",
     "homepage": "http://www.am774.com/index.shtml",
     "stationUuid": "2abdf5b4-1603-4fb0-9150-b1ffce2b396f",
-    "checkedAt": "2026-11-29T12:24:23.534Z",
+    "checkedAt": "2026-12-03T02:55:41.226Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "FM97 舟山交通音乐广播",
-    "url": "https://lhttp.qingting.fm/live/1161/64k.mp3",
-    "country": "CN",
-    "type": "entertainment",
-    "tags": [
-      "entertainment",
-      "music",
-      "pop",
-      "talk radio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qtfm.cn/2020/0411/20200411114604.png!200",
-    "homepage": "https://www.wifizs.cn/",
-    "stationUuid": "1161a62c-1f08-4b3d-ba3b-da4a3ad9a288",
-    "checkedAt": "2026-11-29T12:24:26.288Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Sao.FM 思奥FM",
@@ -1816,7 +1730,7 @@
     "favicon": "https://cdn.sao.fm/wp-content/uploads/20240329071020768.png",
     "homepage": "https://sao.fm/",
     "stationUuid": "b5ec7938-58dc-4a8d-97f5-82ba0cf30b0f",
-    "checkedAt": "2026-11-29T12:24:27.447Z",
+    "checkedAt": "2026-12-03T02:55:44.316Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1837,7 +1751,7 @@
     "favicon": "https://pic.qtfm.cn/2024/0723/20240723044806.jpeg",
     "homepage": "http://weixin.qq.com/r/ii0mPl3EHgBhrRld93iY",
     "stationUuid": "a667806d-517c-45a5-a771-ab80eb695810",
-    "checkedAt": "2026-11-29T12:24:30.809Z",
+    "checkedAt": "2026-12-03T02:55:48.234Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1856,7 +1770,7 @@
     "favicon": "https://pic.qtfm.cn/2022/1212/20221212050437.png",
     "homepage": "https://www.qtfm.cn/radios/4910",
     "stationUuid": "72235395-87ea-4019-aedf-d01f6a9dca88",
-    "checkedAt": "2026-11-29T12:24:31.823Z",
+    "checkedAt": "2026-12-03T02:55:49.235Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1876,10 +1790,30 @@
     "favicon": "https://pic.qtfm.cn/2026/0121/20260121091136.png",
     "homepage": "http://czpingan.gov.cn/e/action/ListInfo/?classid=52",
     "stationUuid": "65839c3b-8f3d-4dae-be73-ce47475118ce",
-    "checkedAt": "2026-11-29T12:24:32.306Z",
+    "checkedAt": "2026-12-03T02:55:49.588Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "宁波经济广播",
+    "url": "https://lhttp.qtfm.cn/live/1152/64k.mp3",
+    "country": "CN",
+    "type": "entertainment",
+    "tags": [
+      "entertainment",
+      "information"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "http://www.nbtv.cn/",
+    "stationUuid": "becb56d1-38ac-4403-8d45-1fba751fad6c",
+    "checkedAt": "2026-12-03T02:55:49.732Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "封丘综合广播风尚908",
@@ -1896,7 +1830,7 @@
     "favicon": "https://pic.qtfm.cn/2022/0704/20220704115326.png",
     "homepage": "http://www.fengqiu.gov.cn/",
     "stationUuid": "698173c2-8d9c-4765-b3fc-38767fc43953",
-    "checkedAt": "2026-11-29T12:24:33.363Z",
+    "checkedAt": "2026-12-03T02:55:50.966Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1915,10 +1849,30 @@
     "favicon": "http://www.sxrtv.com/favicon.ico",
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "bf0ea42d-17b0-4e95-8ddc-5ad4f4da5208",
-    "checkedAt": "2026-11-29T12:24:33.726Z",
+    "checkedAt": "2026-12-03T02:55:52.963Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "巴中交通旅游广播",
+    "url": "https://lhttp.qtfm.cn/live/20209340/64k.mp3",
+    "country": "CN",
+    "type": "entertainment",
+    "tags": [
+      "entertainment",
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://pic.qtfm.cn/2022/0221/20220221032216.jpeg",
+    "homepage": "http://www.bzgd.com/",
+    "stationUuid": "21206122-a0bd-48b8-921c-046d1465edc5",
+    "checkedAt": "2026-12-03T02:55:53.103Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "抚顺经济交通",
@@ -1935,7 +1889,7 @@
     "favicon": null,
     "homepage": "http://www.fs024.com/",
     "stationUuid": "4f403b83-6555-48ff-a6ee-f88e2f36e2a2",
-    "checkedAt": "2026-11-29T12:24:35.029Z",
+    "checkedAt": "2026-12-03T02:55:55.771Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1955,7 +1909,7 @@
     "favicon": null,
     "homepage": "http://www.wsnews.com.cn/",
     "stationUuid": "35dec51f-878e-4424-90a2-d617cfd8967e",
-    "checkedAt": "2026-11-29T12:24:35.072Z",
+    "checkedAt": "2026-12-03T02:55:56.098Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1975,7 +1929,7 @@
     "favicon": "http://pic.qtfm.cn/device/b70f9a3879da45d1afee1ca35566ed62/1626423014787_pnfzhBn9g.jpeg!200",
     "homepage": "http://www.liuyang.gov.cn/ztzl/dwzt/czj39/lyczyjsgk7/42406074/42406022/",
     "stationUuid": "26f11d2b-c32a-471d-a8d9-20bf16ad7b0d",
-    "checkedAt": "2026-11-29T12:24:37.493Z",
+    "checkedAt": "2026-12-03T02:56:00.152Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1994,7 +1948,7 @@
     "favicon": null,
     "homepage": "http://www.njgb.com/",
     "stationUuid": "28582658-7b8a-4804-aac6-a28ce6496441",
-    "checkedAt": "2026-11-29T12:24:37.774Z",
+    "checkedAt": "2026-12-03T02:56:01.326Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -2013,7 +1967,7 @@
     "favicon": null,
     "homepage": "http://m.hbgbdst.com/",
     "stationUuid": "955399fb-bf1c-4250-80fa-52669ddf2fb8",
-    "checkedAt": "2026-11-29T12:24:39.168Z",
+    "checkedAt": "2026-12-03T02:56:03.193Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2033,10 +1987,29 @@
     "favicon": null,
     "homepage": "http://www.zgbctv.com/fccommon/home/index",
     "stationUuid": "30228d54-c158-4477-a79e-eea1b0e634b4",
-    "checkedAt": "2026-11-29T12:24:41.884Z",
+    "checkedAt": "2026-12-03T02:56:05.468Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "蚌埠交通文艺广播",
+    "url": "http://live.ximalaya.com/radio-first-page-app/live/151/64.m3u8",
+    "country": "CN",
+    "type": "entertainment",
+    "tags": [
+      "entertainment"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://wx1.sinaimg.cn/mw2000/dcf6803fly8h8vghk5czrj20go0go3yu.jpg",
+    "homepage": "https://www.weibo.com/u/3707142207",
+    "stationUuid": "897b612a-667b-4a0e-a3b4-9e71f958496b",
+    "checkedAt": "2026-12-03T02:56:05.582Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "赣州农村科教广播",
@@ -2054,27 +2027,26 @@
     "favicon": null,
     "homepage": "http://www.jxgztv.com/",
     "stationUuid": "b549f86e-4bb5-4856-9787-9d9aabb6473e",
-    "checkedAt": "2026-11-29T12:24:42.836Z",
+    "checkedAt": "2026-12-03T02:56:06.250Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "镇江文艺广播",
-    "url": "https://zjtv-wshls.homecdn.com/live/64524.m3u8",
+    "name": "通辽交通文艺广播",
+    "url": "https://video.tongliaowang.com:2443/live/cid5.m3u8",
     "country": "CN",
     "type": "entertainment",
     "tags": [
-      "entertainment",
-      "music"
+      "entertainment"
     ],
     "codec": "UNKNOWN",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": "http://pic.qtfm.cn/2013/channel_logo/4605.jpg!200",
-    "homepage": "https://www.zjmc.tv/",
-    "stationUuid": "794ad6ab-7249-4fd8-8fff-bfbf4542c04a",
-    "checkedAt": "2026-11-29T12:24:43.566Z",
+    "favicon": "https://tdrm-h5.tongliaowang.com/mio/tongliao-dev/uploads/picture/2024-11-25/722f8080646cb3cf4ed6782c14a15947.png",
+    "homepage": "https://m.liqucn.com/os/android/rj/76673.wml",
+    "stationUuid": "29c50526-0f11-4156-aa84-9c5716fcfcad",
+    "checkedAt": "2026-12-03T02:56:06.472Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2095,7 +2067,7 @@
     "favicon": "https://www.yjtvw.com/assets/player/fm895.jpg",
     "homepage": "https://www.yjtvw.com/index.html",
     "stationUuid": "093cbbea-f51a-4d8e-98e9-d671970ada04",
-    "checkedAt": "2026-11-29T12:24:44.192Z",
+    "checkedAt": "2026-12-03T02:56:08.266Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2114,10 +2086,30 @@
     "favicon": null,
     "homepage": "http://wap.qtv.com.cn/",
     "stationUuid": "4996275f-751c-11e9-af37-52543be04c81",
-    "checkedAt": "2026-11-29T12:24:44.569Z",
+    "checkedAt": "2026-12-03T02:56:08.859Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "岳阳时尚广播EASY FM",
+    "url": "http://lhttp.qingting.fm/live/5022391/64k.mp3",
+    "country": "CN",
+    "type": "fashion",
+    "tags": [
+      "fashion",
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "http://www.0730news.com/",
+    "stationUuid": "8a0621fc-6945-46bc-ade3-71cbac4bdb38",
+    "checkedAt": "2026-12-03T02:56:10.232Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Cinemix电影音乐频道",
@@ -2136,7 +2128,7 @@
     "favicon": "https://i3.radionomy.com/radios/200/e32b5e31-0ebe-42e8-bb90-6aa0dff1f787.jpg",
     "homepage": "https://www.cinemix.us/",
     "stationUuid": "3d4d7515-eed3-4f9b-a0cc-3a5e5b165b12",
-    "checkedAt": "2026-11-29T12:24:45.906Z",
+    "checkedAt": "2026-12-03T02:56:10.673Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2159,7 +2151,7 @@
     "favicon": "https://pic.qtfm.cn/2020/0827/20200827094032.jpeg",
     "homepage": "https://jxyc.jxnews.com.cn/gaxww/bmdq/index.shtml",
     "stationUuid": "1079ee04-8879-494d-b5c3-b463df7cec97",
-    "checkedAt": "2026-11-29T12:24:46.382Z",
+    "checkedAt": "2026-12-03T02:56:12.452Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2179,7 +2171,7 @@
     "favicon": "https://pic.qtfm.cn/sso/48/1698889217738_0rTyUlJIJ.jpeg",
     "homepage": "http://www.aihuazhou.com/",
     "stationUuid": "a52631c1-4af4-4f49-be79-9ec640302fc8",
-    "checkedAt": "2026-11-29T12:24:47.323Z",
+    "checkedAt": "2026-12-03T02:56:14.319Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2198,28 +2190,9 @@
     "favicon": "https://img.downkuai.com/logo/20250524/edc68368cca3bb8634dc648abdbd549d.png",
     "homepage": "https://m.downkuai.com/android/157422.html",
     "stationUuid": "d8be8bae-ce58-48a5-b622-a787fdeda766",
-    "checkedAt": "2026-11-29T12:24:48.228Z",
+    "checkedAt": "2026-12-03T02:56:16.531Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "东港新东港广播",
-    "url": "https://lhttp-hw.qtfm.cn/live/5022186/64k.mp3",
-    "country": "CN",
-    "type": "full service",
-    "tags": [
-      "full service"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://www.tvyan.com/uploads/dianshi/donggangtv.jpg",
-    "homepage": "https://www.donggang.gov.cn/",
-    "stationUuid": "b68d76b4-c85d-4b20-9bec-3865133e2c56",
-    "checkedAt": "2026-11-29T12:24:49.292Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -2236,7 +2209,7 @@
     "favicon": "http://klmysjtglxt.rcsxzx.com/skin/default/images/klmyrongmei.png",
     "homepage": "http://klmysjtglxt.rcsxzx.com/",
     "stationUuid": "ef21c8df-b16b-4ad1-8711-a87568c11b4e",
-    "checkedAt": "2026-11-29T12:24:51.102Z",
+    "checkedAt": "2026-12-03T02:56:18.697Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2255,10 +2228,48 @@
     "favicon": null,
     "homepage": "http://klmysjtglxt.rcsxzx.com/",
     "stationUuid": "a6ca6bc7-bfc2-44ad-a23c-fb1eefafb96a",
-    "checkedAt": "2026-11-29T12:24:51.567Z",
+    "checkedAt": "2026-12-03T02:56:19.126Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "兵团二师铁门关综合广播",
+    "url": "https://lhttp-hw.qtfm.cn/live/20211703/64k.mp3",
+    "country": "CN",
+    "type": "full service",
+    "tags": [
+      "full service"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://pic.qtfm.cn/2019/1129/20191129062130.png",
+    "homepage": "https://www.tmg.gov.cn/info/iList.jsp?cat_id=10023&cur_page=311",
+    "stationUuid": "c8fe8d59-f123-4f76-b7bf-b4d72de9ef25",
+    "checkedAt": "2026-12-03T02:56:21.496Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "北京顺义区广播FM92.9",
+    "url": "https://livesy.chinamcache.com/live/gb01.m3u8",
+    "country": "CN",
+    "type": "full service",
+    "tags": [
+      "full service"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://zuiai.tv/zb_users/upload/2021/3/2021031265399941.jpg",
+    "homepage": "http://www.bjsytv.com/",
+    "stationUuid": "61e3dd70-ac19-48c4-ac54-92e9d33b4626",
+    "checkedAt": "2026-12-03T02:56:22.906Z",
+    "status": 404,
+    "contentType": null,
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "哈密新闻广播",
@@ -2274,7 +2285,7 @@
     "favicon": null,
     "homepage": "http://www.xfdown.com/soft/155512.html",
     "stationUuid": "6b1df702-aa5f-4626-9e0e-0a8b3ad4ae1d",
-    "checkedAt": "2026-11-29T12:24:58.056Z",
+    "checkedAt": "2026-12-03T02:56:25.699Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2293,7 +2304,7 @@
     "favicon": "http://pic.xfdown.com/uploads/2023-6/202361143067807.png",
     "homepage": "http://www.xfdown.com/soft/155512.html",
     "stationUuid": "0861fee3-44e0-4f3b-9401-bb48567fc646",
-    "checkedAt": "2026-11-29T12:24:58.224Z",
+    "checkedAt": "2026-12-03T02:56:25.839Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2312,7 +2323,7 @@
     "favicon": "http://pic.xfdown.com/uploads/2023-6/202361143067807.png",
     "homepage": "http://www.xfdown.com/soft/155512.html",
     "stationUuid": "5babe7d9-a3ff-46c5-b1cd-2502f6661fcb",
-    "checkedAt": "2026-11-29T12:24:58.409Z",
+    "checkedAt": "2026-12-03T02:56:25.863Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2331,7 +2342,7 @@
     "favicon": "https://bkimg.cdn.bcebos.com/pic/9e3df8dcd100baa1cd11678ed144ae12c8fcc3ce80f0?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
     "homepage": "http://www.jiading.gov.cn/",
     "stationUuid": "a620a356-328c-4efe-8127-656d29ac717f",
-    "checkedAt": "2026-11-29T12:24:58.553Z",
+    "checkedAt": "2026-12-03T02:56:26.098Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2351,7 +2362,7 @@
     "favicon": "https://bkimg.cdn.bcebos.com/pic/1f178a82b9014a90f603b4cd8d2b2e12b31bb0514034?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "9195d1ca-f555-4b8e-84aa-0fc7ab66fccf",
-    "checkedAt": "2026-11-29T12:25:00.605Z",
+    "checkedAt": "2026-12-03T02:56:29.239Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -2370,29 +2381,10 @@
     "favicon": "https://bkimg.cdn.bcebos.com/pic/1b4c510fd9f9d72a6059ddf0ea7c3f34349b023b0d9d?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080",
     "homepage": "https://cyxw.cn/",
     "stationUuid": "8ea16e58-9a9e-41c2-adbc-0713d416f534",
-    "checkedAt": "2026-11-29T12:25:05.594Z",
+    "checkedAt": "2026-12-03T02:56:32.290Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "广饶广播电视台",
-    "url": "https://lhttp-hw.qtfm.cn/live/20500036/64k.mp3",
-    "country": "CN",
-    "type": "full service",
-    "tags": [
-      "full service"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/2024/1113/20241113042249.jpeg",
-    "homepage": "https://pic.qtfm.cn/2024/1113/20241113042249.jpeg",
-    "stationUuid": "d57184e9-fa4b-4518-8fdd-098c1d7f02f4",
-    "checkedAt": "2026-11-29T12:25:06.958Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "德清之声",
@@ -2408,7 +2400,7 @@
     "favicon": "http://pic.qtfm.cn/2022/0428/20220428050759.jpeg",
     "homepage": "http://dqnews.zjol.com.cn/",
     "stationUuid": "1d765201-6fc2-4a97-a8e5-ec8ee488c366",
-    "checkedAt": "2026-11-29T12:25:09.374Z",
+    "checkedAt": "2026-12-03T02:56:36.294Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -2427,7 +2419,7 @@
     "favicon": "https://www.huairtv.com/liveshowoss/resource/dvw_1610609746703.png",
     "homepage": "https://www.huairtv.com/",
     "stationUuid": "48815e57-7883-4d76-b031-4a4a12535eda",
-    "checkedAt": "2026-11-29T12:25:10.650Z",
+    "checkedAt": "2026-12-03T02:56:36.611Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -2446,7 +2438,7 @@
     "favicon": "https://pic.qtfm.cn/2021/0122/20210122105428.jpeg",
     "homepage": "http://www.fs024.com/",
     "stationUuid": "912abf36-772d-43ed-ab15-c56001fce38c",
-    "checkedAt": "2026-11-29T12:25:11.755Z",
+    "checkedAt": "2026-12-03T02:56:37.222Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2465,7 +2457,7 @@
     "favicon": null,
     "homepage": "http://www.wsnews.com.cn/",
     "stationUuid": "3be7fdc1-2cc8-4e06-8b21-9afcf94291d9",
-    "checkedAt": "2026-11-29T12:25:11.783Z",
+    "checkedAt": "2026-12-03T02:56:37.263Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2484,26 +2476,7 @@
     "favicon": "https://pic.qtfm.cn/2024/0821/20240821111520.jpeg",
     "homepage": "https://www.meizhou.cn/",
     "stationUuid": "6561ee7d-baf1-4d67-a8d0-0af381df8fb4",
-    "checkedAt": "2026-11-29T12:25:16.665Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "正阳综合广播",
-    "url": "https://lhttp-hw.qtfm.cn/live/20212397/64k.mp3",
-    "country": "CN",
-    "type": "full service",
-    "tags": [
-      "full service"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/2020/0604/20200604113902.jpeg",
-    "homepage": "http://m.zmdnews.cn/category/46",
-    "stationUuid": "9f40969c-e4d1-4271-94fd-ef6e541827eb",
-    "checkedAt": "2026-11-29T12:25:17.589Z",
+    "checkedAt": "2026-12-03T02:56:41.158Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2522,7 +2495,7 @@
     "favicon": "https://pic.qtfm.cn/sso/198/1563343327234_W-JYU6s7T.png",
     "homepage": "http://hanchuan.cjyun.org/",
     "stationUuid": "749e6067-443a-40d3-9fb3-f96d9e665ba5",
-    "checkedAt": "2026-11-29T12:25:18.175Z",
+    "checkedAt": "2026-12-03T02:56:42.141Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2541,10 +2514,29 @@
     "favicon": "http://pic.qtfm.cn/2018/0112/20180112044626.png!200",
     "homepage": "https://hym.yunxya.com/",
     "stationUuid": "9864c18c-954c-4523-91f8-191a09590d71",
-    "checkedAt": "2026-11-29T12:25:18.454Z",
+    "checkedAt": "2026-12-03T02:56:42.248Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "江陵广播电视台 综合广播",
+    "url": "https://lhttp-hw.qtfm.cn/live/20500203/64k.mp3",
+    "country": "CN",
+    "type": "full service",
+    "tags": [
+      "full service"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://pic.qtfm.cn/sso/48/1704348992639_gbNMIhY2y.jpeg",
+    "homepage": "https://www.qtfm.cn/radios/20500203",
+    "stationUuid": "21e46cfc-97ed-4b67-bb9b-a019427f0d3b",
+    "checkedAt": "2026-12-03T02:56:43.128Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "河源综合广播",
@@ -2560,7 +2552,7 @@
     "favicon": "https://so1.360tres.com/t016d529e8c88842368.png",
     "homepage": "https://www.hyrtv.cn/",
     "stationUuid": "684b2d82-f6e3-4bd6-add8-9d153f9e1ce3",
-    "checkedAt": "2026-11-29T12:25:19.711Z",
+    "checkedAt": "2026-12-03T02:56:43.676Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2579,7 +2571,7 @@
     "favicon": "https://imagev2.xmcdn.com/storages/7191-audiofreehighqps/6B/BD/GKwRIW4Gv_RZAAUzbQGNvt2Z.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios",
     "homepage": "http://www.sishui.gov.cn/col/col17481/index.html",
     "stationUuid": "7f067c10-acc0-4f38-897b-a4b44a66b9e3",
-    "checkedAt": "2026-11-29T12:25:19.817Z",
+    "checkedAt": "2026-12-03T02:56:44.038Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2598,29 +2590,10 @@
     "favicon": "http://pic.qingting.fm/sso/48/1682325565418_w0caPM5GW.png",
     "homepage": "http://tv.1545ts.com/",
     "stationUuid": "bec19809-a04a-4205-af72-79d29d30bad2",
-    "checkedAt": "2026-11-29T12:25:19.915Z",
+    "checkedAt": "2026-12-03T02:56:44.102Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "海口综合广播 FM101.8",
-    "url": "https://live2.hkbtv.cn/live/fm1018.m3u8",
-    "country": "CN",
-    "type": "full service",
-    "tags": [
-      "full service"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://zos.hkbtv.cn/hgw-static/harmonyos/79dcaa12-d6c0-4952-8436-cbb658ca2beb.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260606T071832Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Credential=7NNOZ3KF7E624SU2WF7E%2F20260606%2F%2Fs3%2Faws4_request&X-Amz-Signature=e3f70c51e87d5bc6dce84b442a11dbfff0a9c3ad1b02b3464f24483dbe4c9d95",
-    "homepage": "https://www.hkbtv.cn/#/",
-    "stationUuid": "6daa9013-7f22-49c7-bc9f-120bf900ef68",
-    "checkedAt": "2026-11-29T12:25:23.456Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   },
   {
     "name": "淮北综合广播",
@@ -2636,7 +2609,7 @@
     "favicon": "http://pic.qingting.fm/2018/0502/20180502105316.jpeg",
     "homepage": "https://www.hbnews.net/",
     "stationUuid": "ab5650c9-8eeb-48ad-af4a-07d971dbb1d9",
-    "checkedAt": "2026-11-29T12:25:24.056Z",
+    "checkedAt": "2026-12-03T02:56:48.735Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2655,29 +2628,10 @@
     "favicon": "https://pic.qtfm.cn/2017/1017/20171017081632.png",
     "homepage": "https://www.yuxinet.cn/?pc=1",
     "stationUuid": "a8639110-48d9-444e-8b8a-743b5663affc",
-    "checkedAt": "2026-11-29T12:25:27.040Z",
+    "checkedAt": "2026-12-03T02:56:52.378Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "石狮综合广播",
-    "url": "https://live-new.chinashishi.net/SSradio/sd/live.m3u8",
-    "country": "CN",
-    "type": "full service",
-    "tags": [
-      "full service"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://radio.nettvpro.xyz/uploads/allimg/19/1-1Z51H031450-L.jpg",
-    "homepage": "https://www.chinashishi.net/",
-    "stationUuid": "2add7790-f139-4446-a364-9825bd3c5977",
-    "checkedAt": "2026-11-29T12:25:28.207Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "芒市广播电视台",
@@ -2693,7 +2647,7 @@
     "favicon": "https://pic.qtfm.cn/2021/1027/20211027112120.jpeg",
     "homepage": "https://ms.dhzf.gov.cn/news/",
     "stationUuid": "6e93aea2-9106-4b35-ba5d-45b0e83b55ff",
-    "checkedAt": "2026-11-29T12:25:29.174Z",
+    "checkedAt": "2026-12-03T02:56:55.744Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2712,7 +2666,7 @@
     "favicon": "http://pic.qtfm.cn/2026/0129/20260129042445.jpeg",
     "homepage": "https://www.patv123.com/",
     "stationUuid": "6e7e309a-b471-4178-87d4-e0525bd695ee",
-    "checkedAt": "2026-11-29T12:25:29.938Z",
+    "checkedAt": "2026-12-03T02:56:57.150Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2731,10 +2685,48 @@
     "favicon": "http://pic.qtfm.cn/sso/48/1657850965659_T1r0nElfI.png",
     "homepage": "https://www.zyjjw.cn/tx/",
     "stationUuid": "2bceb10f-ab8b-463d-ae11-f9fcd00cd584",
-    "checkedAt": "2026-11-29T12:25:33.600Z",
+    "checkedAt": "2026-12-03T02:57:00.331Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "通辽汉语综合广播",
+    "url": "https://video.tongliaowang.com:2443/live/cid2.m3u8",
+    "country": "CN",
+    "type": "full service",
+    "tags": [
+      "full service"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://tdrm-h5.tongliaowang.com/mio/tongliao-dev/uploads/picture/2024-11-25/a6d88098dbf833e710cc502d2599d3dd.png",
+    "homepage": "https://m.liqucn.com/os/android/rj/76673.wml",
+    "stationUuid": "af619d33-165e-470d-a543-0d235ec9fcb4",
+    "checkedAt": "2026-12-03T02:57:00.335Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "通辽蒙语综合广播",
+    "url": "https://video.tongliaowang.com:2443/live/cid3.m3u8",
+    "country": "CN",
+    "type": "full service",
+    "tags": [
+      "full service"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "mongolian",
+    "favicon": "https://tdrm-h5.tongliaowang.com/mio/tongliao-dev/uploads/picture/2024-11-25/95324a3633a85598898da194527515e9.png",
+    "homepage": "https://m.liqucn.com/os/android/rj/76673.wml",
+    "stationUuid": "f225f466-9111-41b8-b07b-164b95797031",
+    "checkedAt": "2026-12-03T02:57:00.498Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "隆安综合广播（微赞视频慢直播线路）",
@@ -2750,7 +2742,7 @@
     "favicon": "https://cdnjdphoto.aikan.pdnews.cn//upload/ueditor/image/20230323/a_823442216193093632.jpeg",
     "homepage": "https://www.peopleapp.com/author/2018032",
     "stationUuid": "8ff8f1ce-b2b6-4821-9336-30041ac818ef",
-    "checkedAt": "2026-11-29T12:25:37.052Z",
+    "checkedAt": "2026-12-03T02:57:03.604Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2769,7 +2761,7 @@
     "favicon": "http://pic.qingting.fm/2017/0701/20170701083425.jpeg",
     "homepage": "https://www.sxhcrm.cn/",
     "stationUuid": "aea04aa2-c22c-41cc-b56b-493244d14b42",
-    "checkedAt": "2026-11-29T12:25:37.878Z",
+    "checkedAt": "2026-12-03T02:57:05.210Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2788,7 +2780,7 @@
     "favicon": "http://pic.qingting.fm/2015/0206/20150206234001978.jpg",
     "homepage": "http://www.qdnrbs.cn/",
     "stationUuid": "018ebca1-2dfc-413d-a6c1-c5bead93b382",
-    "checkedAt": "2026-11-29T12:25:40.698Z",
+    "checkedAt": "2026-12-03T02:57:08.463Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2808,7 +2800,7 @@
     "favicon": null,
     "homepage": "https://myradio.023520.xyz:4443/public/pop7890",
     "stationUuid": "aed5c581-3b85-4c8c-82c4-1594afadce5c",
-    "checkedAt": "2026-11-29T12:25:42.257Z",
+    "checkedAt": "2026-12-03T02:57:10.399Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2829,7 +2821,7 @@
     "favicon": "https://nginx-dlrm.dlrm.cn/dlrm/site1/resource/tv/dlrm/202511/18/30e1c945-ef65-4831-b196-3e9fc7b4960d.jpg",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "2414f1c5-bfff-4a22-8074-ed471bb03a0a",
-    "checkedAt": "2026-11-29T12:25:43.617Z",
+    "checkedAt": "2026-12-03T02:57:12.029Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -2849,7 +2841,7 @@
     "favicon": "http://www.sxrtv.com/favicon.ico",
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "e6c1f098-342d-4d18-b9d7-db9e7fc672c3",
-    "checkedAt": "2026-11-29T12:25:44.328Z",
+    "checkedAt": "2026-12-03T02:57:12.126Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
@@ -2869,7 +2861,7 @@
     "favicon": null,
     "homepage": "http://www.fantv.hk/",
     "stationUuid": "19c96827-666a-11e8-b15b-52543be04c81",
-    "checkedAt": "2026-11-29T12:25:45.557Z",
+    "checkedAt": "2026-12-03T02:57:14.016Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2890,7 +2882,7 @@
     "favicon": null,
     "homepage": "http://www.cnr.cn/",
     "stationUuid": "4a953750-49f8-46bb-a488-0e428cd7c232",
-    "checkedAt": "2026-11-29T12:25:48.248Z",
+    "checkedAt": "2026-12-03T02:57:16.343Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2909,7 +2901,7 @@
     "favicon": "https://pic.qtfm.cn/2020/0806/20200806032958.png",
     "homepage": "https://apps.apple.com/cn/app/%E9%87%91%E4%B8%B0%E5%9F%8E/id1671507779",
     "stationUuid": "5ac9a2e7-9100-40ca-b2fe-929fdfc8e870",
-    "checkedAt": "2026-11-29T12:25:48.847Z",
+    "checkedAt": "2026-12-03T02:57:17.146Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2929,26 +2921,7 @@
     "favicon": "http://img.njgb.com/templates/njgb/plLogo/fm966_20240419.png",
     "homepage": "http://www.njgb.com/",
     "stationUuid": "1fb63453-d4b8-4607-ad52-91563b87e0e0",
-    "checkedAt": "2026-11-29T12:25:51.514Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "南川融媒体中心综合广播",
-    "url": "https://lhttp-hw.qtfm.cn/live/15318405/64k.mp3",
-    "country": "CN",
-    "type": "information",
-    "tags": [
-      "information"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/2022/0711/20220711055656.jpeg",
-    "homepage": "https://nanchuan.cbg.cn/wap/",
-    "stationUuid": "73d5fb45-5d31-4f18-853c-177e7f5860fd",
-    "checkedAt": "2026-11-29T12:25:51.611Z",
+    "checkedAt": "2026-12-03T02:57:19.973Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2968,7 +2941,7 @@
     "favicon": "https://pic.qtfm.cn/sso/198/1588926376033_JZDSf2mUW.png",
     "homepage": "https://apps.apple.com/cn/app/%E4%BA%91%E4%B8%8A%E6%96%B0%E5%8E%BF/id1466032756",
     "stationUuid": "5eae6396-bda9-4a02-96e4-0388e22783ee",
-    "checkedAt": "2026-11-29T12:25:54.487Z",
+    "checkedAt": "2026-12-03T02:57:24.434Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2987,30 +2960,30 @@
     "favicon": "http://pic.qingting.fm/2020/0405/20200405091347.jpeg",
     "homepage": "http://www.hcrt.cn/",
     "stationUuid": "44360a66-6420-40de-82af-540ec359ccf6",
-    "checkedAt": "2026-11-29T12:25:55.327Z",
+    "checkedAt": "2026-12-03T02:57:26.241Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "海口生活广播 FM104.4",
-    "url": "https://live2.hkbtv.cn/live/fm1044.m3u8",
+    "name": "江苏交通广播网",
+    "url": "http://lzlive.vojs.cn/4TaHTeL/92/live.m3u8?",
     "country": "CN",
     "type": "information",
     "tags": [
       "information",
-      "music"
+      "traffic"
     ],
     "codec": "UNKNOWN",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": "http://pic.qtfm.cn/sso/48/1750988323778_kYAImyfh7.png!200",
-    "homepage": "https://www.hkbtv.cn/#/",
-    "stationUuid": "2833266d-986e-4359-ab32-13edab14e447",
-    "checkedAt": "2026-11-29T12:25:57.695Z",
+    "favicon": "http://pic.qingting.fm/sso/198/1631519000891__6ukgTMjU.jpeg",
+    "homepage": "http://www.vojs.cn/",
+    "stationUuid": "45d70f9c-94ab-45cd-8760-96da8ee24501",
+    "checkedAt": "2026-12-03T02:57:27.315Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "漯河综合广播",
@@ -3026,7 +2999,7 @@
     "favicon": "http://pic.qingting.fm/2022/0613/20220613112022.jpeg",
     "homepage": "http://www.luohe.com.cn/",
     "stationUuid": "ed0a474f-10f2-4d41-a350-9653fe0a3ab0",
-    "checkedAt": "2026-11-29T12:25:58.559Z",
+    "checkedAt": "2026-12-03T02:57:28.645Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3047,10 +3020,29 @@
     "favicon": "https://bkimg.cdn.bcebos.com/pic/a08b87d6277f9e2f07080737d07cfe24b899a90155f5?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
     "homepage": "http://www.fcxnews.cn/app/",
     "stationUuid": "fda6d61b-6c67-4042-9ef5-d3c140e740a5",
-    "checkedAt": "2026-11-29T12:25:59.260Z",
+    "checkedAt": "2026-12-03T02:57:30.178Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "蚌埠综合广播",
+    "url": "http://live.ximalaya.com/radio-first-page-app/live/2680/64.m3u8",
+    "country": "CN",
+    "type": "information",
+    "tags": [
+      "information"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://wx1.sinaimg.cn/mw2000/dcf6803fly8h8vghk5czrj20go0go3yu.jpg",
+    "homepage": "https://www.weibo.com/u/3707142207",
+    "stationUuid": "add1b78d-407e-4f3c-b41c-9e212a181ca6",
+    "checkedAt": "2026-12-03T02:57:31.404Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "郏县综合广播",
@@ -3067,26 +3059,7 @@
     "favicon": "https://pic.qtfm.cn/2024/0521/20240521111937.jpeg",
     "homepage": "https://m.weibo.cn/u/3195974732",
     "stationUuid": "5440fe81-984b-4998-8e60-5376f57e2bcb",
-    "checkedAt": "2026-11-29T12:26:00.943Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "蒙古之声",
-    "url": "https://api.xmgspace.me/api/vom-latest/",
-    "country": "CN",
-    "type": "international",
-    "tags": [
-      "international"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.vom.mn/zh",
-    "stationUuid": "9936ad1a-fffe-4675-99ef-8bf6425826f9",
-    "checkedAt": "2026-11-29T12:26:03.656Z",
+    "checkedAt": "2026-12-03T02:57:32.437Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3105,7 +3078,7 @@
     "favicon": "https://pic.qtfm.cn/2025/0303/20250303093300.jpeg",
     "homepage": "https://www.weibo.com/fm107car?refer_flag=1005055013_",
     "stationUuid": "ed1fc1ee-229d-4370-b8cb-f716f1d103b2",
-    "checkedAt": "2026-11-29T12:26:05.211Z",
+    "checkedAt": "2026-12-03T02:57:39.300Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3124,7 +3097,7 @@
     "favicon": "https://pic.qtfm.cn/2015/0818/20150818110223254.png",
     "homepage": "http://www.fsaxgb.com/",
     "stationUuid": "fb3bd8a8-0510-41e1-9de8-59f443641484",
-    "checkedAt": "2026-11-29T12:26:05.824Z",
+    "checkedAt": "2026-12-03T02:57:40.129Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3143,7 +3116,7 @@
     "favicon": "https://pic.qtfm.cn/2015/0213/20150213163921469.png",
     "homepage": "http://fsaxgb.com/",
     "stationUuid": "3830e3ce-bfbf-4ded-9e78-1cb18a6a4b1e",
-    "checkedAt": "2026-11-29T12:26:06.024Z",
+    "checkedAt": "2026-12-03T02:57:40.137Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -3164,10 +3137,29 @@
     "favicon": "http://pic.qtfm.cn/2019/0518/20190518042423.jpeg",
     "homepage": "https://m.weibo.cn/u/2881623280?jumpfrom=weibocom",
     "stationUuid": "e541c9fc-71c1-4d16-a574-2b6615284429",
-    "checkedAt": "2026-11-29T12:26:06.171Z",
+    "checkedAt": "2026-12-03T02:57:40.197Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "云南经济广播",
+    "url": "https://lhttp.qtfm.cn/live/1927/64k.mp3",
+    "country": "CN",
+    "type": "lifestyle",
+    "tags": [
+      "lifestyle"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "http://www.ynradio.com/v2/",
+    "stationUuid": "bfdeba3c-7ab9-4aec-8cb7-9e635f222eb9",
+    "checkedAt": "2026-12-03T02:57:42.924Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "内蒙古城乡生活广播（视频直播线路）",
@@ -3183,7 +3175,7 @@
     "favicon": "https://cdn-bt.nmtv.cn/saas/image/2026-06/8f87a320-1a36-4ee5-a075-2be56feddf0a.png?sign=1783672339-2ptqpf2f-0-103e3cd96a570bd3ffb43fcd9171c3b6&imageMogr2/format/webp",
     "homepage": "https://www.nmtv.cn/index",
     "stationUuid": "45ce6bb0-6f69-4b8f-a427-e7f409eaa1ab",
-    "checkedAt": "2026-11-29T12:26:09.140Z",
+    "checkedAt": "2026-12-03T02:57:42.974Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -3202,7 +3194,7 @@
     "favicon": "http://pic.qingting.fm/2022/0104/20220104033228.jpeg",
     "homepage": "http://www.chinactv.com/",
     "stationUuid": "b6b014ba-63bc-4762-b17f-c61cce33b8e6",
-    "checkedAt": "2026-11-29T12:26:12.809Z",
+    "checkedAt": "2026-12-03T02:57:50.205Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3221,7 +3213,7 @@
     "favicon": null,
     "homepage": "http://www.chinactv.com/",
     "stationUuid": "02ed2843-c323-4aca-8bac-f709a9140c98",
-    "checkedAt": "2026-11-29T12:26:12.878Z",
+    "checkedAt": "2026-12-03T02:57:50.392Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3240,7 +3232,7 @@
     "favicon": "http://www.hljtv.com/hljtv.ico",
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "b4e8edb9-104b-4b94-8db1-fc00497756af",
-    "checkedAt": "2026-11-29T12:26:13.780Z",
+    "checkedAt": "2026-12-03T02:57:51.108Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3259,7 +3251,7 @@
     "favicon": null,
     "homepage": "http://www.btgdt.com/",
     "stationUuid": "ed62a1ba-0f95-45bc-b6e8-7f638967bf04",
-    "checkedAt": "2026-11-29T12:26:14.166Z",
+    "checkedAt": "2026-12-03T02:57:51.247Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3278,7 +3270,26 @@
     "favicon": "http://www.syiptv.com/favicon.ico",
     "homepage": "http://www.syiptv.com/",
     "stationUuid": "bd786ad9-7259-4194-b15b-80dfdc520fe5",
-    "checkedAt": "2026-11-29T12:26:14.199Z",
+    "checkedAt": "2026-12-03T02:57:51.390Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "巴彦淖尔文艺生活广播",
+    "url": "https://lhttp.qtfm.cn/live/1894/64k.mp3",
+    "country": "CN",
+    "type": "literature",
+    "tags": [
+      "literature"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "https://haokan.baidu.com/haokan/wiseauthor?app_id=1608400942284067&fr=aladdin_vid_cooperate",
+    "stationUuid": "3a3b2369-6120-4365-ad38-db12ae2f17c3",
+    "checkedAt": "2026-12-03T02:57:53.149Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3297,7 +3308,7 @@
     "favicon": "http://www.hljtv.com/hljtv.ico",
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "bac7634f-dd95-46c0-b176-3961f1742511",
-    "checkedAt": "2026-11-29T12:26:15.608Z",
+    "checkedAt": "2026-12-03T02:57:53.486Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3317,88 +3328,9 @@
     "favicon": "https://pic.qingting.fm/2021/0104/20210104082111.png",
     "homepage": "http://www.lpsntv.com/",
     "stationUuid": "bc7cb7ff-da8e-439f-9353-dc3d189b7966",
-    "checkedAt": "2026-11-29T12:26:15.832Z",
+    "checkedAt": "2026-12-03T02:57:53.693Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "宁波交通广播",
-    "url": "http://ihzlh.linker.cc/ihzlh/zjnb_ts01_939.m3u8",
-    "country": "CN",
-    "type": "m3u8",
-    "tags": [
-      "m3u8",
-      "traffic radio broadcast"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2013/channel_logo/1140.jpg",
-    "homepage": "http://www.nbtv.cn/gbds/",
-    "stationUuid": "eef9b4ce-b3db-4af6-a4e3-621860c845fa",
-    "checkedAt": "2026-11-29T12:26:16.305Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "宁波经济广播",
-    "url": "http://ihzlh.linker.cc/ihzlh/zjnb_ts03_1029.m3u8",
-    "country": "CN",
-    "type": "m3u8",
-    "tags": [
-      "m3u8"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2016/0321/2016032112384235.png",
-    "homepage": "http://www.nbtv.cn/gbds/",
-    "stationUuid": "7035e69e-ee4f-4383-ae11-32de0a447dd6",
-    "checkedAt": "2026-11-29T12:26:16.334Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "宁波综合广播",
-    "url": "http://ihzlh.linker.cc/ihzlh/zjnb_ts04_920.m3u8",
-    "country": "CN",
-    "type": "m3u8",
-    "tags": [
-      "m3u8",
-      "news"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2017/0609/20170609033140.png",
-    "homepage": "http://www.nbtv.cn/gbds/",
-    "stationUuid": "7f1e0f5c-bbc9-484f-b521-c31e51503e9e",
-    "checkedAt": "2026-11-29T12:26:16.456Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "宁波音乐广播",
-    "url": "http://ihzlh.linker.cc/ihzlh/zjnb_ts02_986.m3u8",
-    "country": "CN",
-    "type": "m3u8",
-    "tags": [
-      "m3u8",
-      "music"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2016/0919/20160919041852.jpeg",
-    "homepage": "http://www.nbtv.cn/gbds/",
-    "stationUuid": "8ad93a05-a594-4a66-836b-c7644be3659f",
-    "checkedAt": "2026-11-29T12:26:16.692Z",
-    "status": 404,
-    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -3417,7 +3349,7 @@
     "favicon": "http://www.sxrtv.com/favicon.ico",
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "9d06d030-d629-4219-931e-cd03fa7240fc",
-    "checkedAt": "2026-11-29T12:26:16.949Z",
+    "checkedAt": "2026-12-03T02:57:55.341Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
@@ -3437,7 +3369,7 @@
     "favicon": "http://www.sxrtv.com/favicon.ico",
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "fea849cc-49f8-42d3-b56e-36c2979861d8",
-    "checkedAt": "2026-11-29T12:26:17.342Z",
+    "checkedAt": "2026-12-03T02:57:55.554Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
@@ -3457,7 +3389,7 @@
     "favicon": null,
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "7c064051-80b3-4fd8-975b-d58674068907",
-    "checkedAt": "2026-11-29T12:26:17.570Z",
+    "checkedAt": "2026-12-03T02:57:56.174Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
@@ -3477,7 +3409,7 @@
     "favicon": "http://www.sxrtv.com/favicon.ico",
     "homepage": "http://www.sxrtv.com/radio/",
     "stationUuid": "fbe87d69-468a-4927-b721-d56d4a3ce539",
-    "checkedAt": "2026-11-29T12:26:17.614Z",
+    "checkedAt": "2026-12-03T02:57:56.217Z",
     "status": 403,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 403"
@@ -3498,29 +3430,10 @@
     "favicon": null,
     "homepage": "https://a.app.qq.com/o/simple.jsp?pkgname=com.pdmi.binhai.media&fromcase=40003",
     "stationUuid": "b1d8bf02-7a1d-4c59-9ee1-3fead65c8ee9",
-    "checkedAt": "2026-11-29T12:26:17.990Z",
+    "checkedAt": "2026-12-03T02:57:56.489Z",
     "status": 504,
     "contentType": "text/html",
     "lastFailure": "HTTP 504"
-  },
-  {
-    "name": "青岛新闻综合广播",
-    "url": "http://video10.qtv.com.cn/zhiboxwgb/manifest.m3u8",
-    "country": "CN",
-    "type": "m3u8",
-    "tags": [
-      "m3u8"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qtfm.cn/2021/0112/20210112095009.jpeg!200",
-    "homepage": "http://guangdian.qtv.com.cn/",
-    "stationUuid": "dda70e1c-e440-41ce-8106-e3c633440527",
-    "checkedAt": "2026-11-29T12:26:18.137Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "80后音悦台",
@@ -3534,7 +3447,7 @@
     "favicon": null,
     "homepage": "http://www.hndt.com/",
     "stationUuid": "f2d9ec8c-00a5-4b8d-8764-7d96e379a41a",
-    "checkedAt": "2026-11-29T12:26:18.824Z",
+    "checkedAt": "2026-12-03T02:57:57.111Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3551,7 +3464,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/4/157454.v6.png",
     "homepage": "https://bigbigmix.com/",
     "stationUuid": "e501d69e-2de4-4276-a099-75c0d29e8ebd",
-    "checkedAt": "2026-11-29T12:26:19.446Z",
+    "checkedAt": "2026-12-03T02:57:57.952Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3568,7 +3481,7 @@
     "favicon": null,
     "homepage": "http://38.76.209.235/public/nekofm_hit_songs",
     "stationUuid": "22edc6f0-9890-4dcd-9329-526485f00d2e",
-    "checkedAt": "2026-11-29T12:26:21.891Z",
+    "checkedAt": "2026-12-03T02:58:00.875Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3585,7 +3498,7 @@
     "favicon": null,
     "homepage": "http://www.dpcm.cn/",
     "stationUuid": "542f45ed-b762-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:26:22.281Z",
+    "checkedAt": "2026-12-03T02:58:01.500Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3602,7 +3515,7 @@
     "favicon": "https://www.team-bhp.com/forum/attachments/street-experiences/458327d1692240014t-radio-auto-launched-radio-tuk-tuk-tuk_tuk_logo.308112138_std.jpg",
     "homepage": "https://radio.gawooni.games/",
     "stationUuid": "41dc05fc-7be7-4231-bd73-5bc1e39e49cd",
-    "checkedAt": "2026-11-29T12:26:23.673Z",
+    "checkedAt": "2026-12-03T02:58:03.275Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -3619,7 +3532,7 @@
     "favicon": "https://pic.qtfm.cn/2024/0924/20240924023803.jpeg",
     "homepage": "https://www.qingting.fm/radios/20211653",
     "stationUuid": "89950ef1-8b45-469c-b0e1-ce3d3650c074",
-    "checkedAt": "2026-11-29T12:26:25.441Z",
+    "checkedAt": "2026-12-03T02:58:05.620Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3636,27 +3549,27 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio/qf4m209fnxhvv/",
     "stationUuid": "6c36b453-62af-4888-a512-b36c93e98e8f",
-    "checkedAt": "2026-11-29T12:26:26.091Z",
+    "checkedAt": "2026-12-03T02:58:05.930Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "信阳广播二套",
-    "url": "https://lhttp.qtfm.cn/live/15318156/64k.mp3",
+    "name": "信仰广播一套",
+    "url": "https://lhttp.qtfm.cn/live/5021977/64k.mp3",
     "country": "CN",
     "type": "MP3",
     "tags": [],
     "codec": "MP3",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2016/0808/20160808041737.jpeg",
+    "favicon": "http://pic.qingting.fm/2023/0907/20230907081250.jpeg",
     "homepage": "https://m.xyxww.com.cn/",
-    "stationUuid": "c4218b1e-5b0a-49cf-baa7-fca091c0d475",
-    "checkedAt": "2026-11-29T12:26:26.504Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "stationUuid": "7f8378c6-7b11-4132-97fa-d8c16c7b81af",
+    "checkedAt": "2026-12-03T02:58:06.340Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "古风现代音乐",
@@ -3670,7 +3583,7 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio/p8zqvdsyexhvv/",
     "stationUuid": "1f5cd4f8-ae17-4fdd-9b7a-af5ddeea0517",
-    "checkedAt": "2026-11-29T12:26:28.435Z",
+    "checkedAt": "2026-12-03T02:58:08.840Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3687,27 +3600,10 @@
     "favicon": "https://so1.360tres.com/t011b75e6e56cb532bb.jpg",
     "homepage": "https://zeno.fm/radio/jay-chou-station/",
     "stationUuid": "e5545833-d1f0-4030-bb16-8b5baaed4714",
-    "checkedAt": "2026-11-29T12:26:28.506Z",
+    "checkedAt": "2026-12-03T02:58:08.876Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "呼和浩特综合广播",
-    "url": "https://lhttp-hw.qtfm.cn/live/5021543/64k.mp3",
-    "country": "CN",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qtfm.cn/2024/1031/20241031090217.jpeg!200",
-    "homepage": "https://www.0471tv.org.cn/",
-    "stationUuid": "08d1e1b5-6789-4d20-9c3b-f4664eb7ece4",
-    "checkedAt": "2026-11-29T12:26:28.534Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "四川哈语交通文艺广播",
@@ -3721,24 +3617,7 @@
     "favicon": null,
     "homepage": "https://lhttp-hw.qtfm.cn/live/1090/64k.mp3",
     "stationUuid": "ff8a49e4-186c-4b9e-919c-1cf61327a8a9",
-    "checkedAt": "2026-11-29T12:26:28.687Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "固镇人民广播电台",
-    "url": "https://lhttp-hw.qtfm.cn/live/20500125/64k.mp3",
-    "country": "CN",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/sso/48/1640338349240_eAOwXbvyQ.jpeg",
-    "homepage": "https://www.guzhen.gov.cn/gzdt/spxw/index.html",
-    "stationUuid": "b8a3d91c-25eb-425f-abf5-e20fdcc2ee9b",
-    "checkedAt": "2026-11-29T12:26:28.840Z",
+    "checkedAt": "2026-12-03T02:58:09.082Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3755,7 +3634,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/chinese_ambassadorsradio/",
     "stationUuid": "e10cffd0-9037-46e3-8a2f-876a3e111a70",
-    "checkedAt": "2026-11-29T12:26:29.009Z",
+    "checkedAt": "2026-12-03T02:58:09.417Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3772,7 +3651,7 @@
     "favicon": "https://pic.qtfm.cn/sso/198/1614908090184_zF-X35-Mf.jpeg",
     "homepage": "http://wlzb.dalitv.net/live/pc/index?liveId=234246175&shareuid=0",
     "stationUuid": "6b0c5758-9911-4774-a792-a8b4ea6ff37d",
-    "checkedAt": "2026-11-29T12:26:29.107Z",
+    "checkedAt": "2026-12-03T02:58:09.516Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3789,7 +3668,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/x064x7r1exhvv/",
     "stationUuid": "40f008bb-bae0-4a53-805b-3bc654899d66",
-    "checkedAt": "2026-11-29T12:26:29.597Z",
+    "checkedAt": "2026-12-03T02:58:10.275Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3806,7 +3685,7 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio/4x68eyvfnxhvv/",
     "stationUuid": "fa8abc5b-eeb7-4234-9ac6-d7ec90e4a083",
-    "checkedAt": "2026-11-29T12:26:30.038Z",
+    "checkedAt": "2026-12-03T02:58:11.384Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3823,7 +3702,7 @@
     "favicon": "http://pic.qingting.fm/2024/0311/20240311125755.png",
     "homepage": "https://www.zjkgdcs.com/",
     "stationUuid": "c0026cc9-d2af-4640-a8ef-7e916dfa63df",
-    "checkedAt": "2026-11-29T12:26:31.152Z",
+    "checkedAt": "2026-12-03T02:58:12.604Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3840,7 +3719,7 @@
     "favicon": null,
     "homepage": "https://www.qtfm.cn/radios/5021523/",
     "stationUuid": "32ec3d4a-0ced-4b15-a9cf-4b18c7f5c85c",
-    "checkedAt": "2026-11-29T12:26:31.320Z",
+    "checkedAt": "2026-12-03T02:58:12.951Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3857,7 +3736,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "486e43d0-e25d-4785-9bd4-f2b3ec1ac445",
-    "checkedAt": "2026-11-29T12:26:32.314Z",
+    "checkedAt": "2026-12-03T02:58:14.340Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3874,7 +3753,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "7bcc6678-c334-4554-8071-a5ca6ba324ef",
-    "checkedAt": "2026-11-29T12:26:32.327Z",
+    "checkedAt": "2026-12-03T02:58:14.392Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3891,7 +3770,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "4f7be892-7114-4d98-b672-39a5e89c4aa4",
-    "checkedAt": "2026-11-29T12:26:32.415Z",
+    "checkedAt": "2026-12-03T02:58:14.418Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3908,7 +3787,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "e2304861-a690-4f77-881e-6705d8475833",
-    "checkedAt": "2026-11-29T12:26:32.461Z",
+    "checkedAt": "2026-12-03T02:58:14.644Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3925,7 +3804,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "84139b19-58ba-43a4-b133-c577f1cfa522",
-    "checkedAt": "2026-11-29T12:26:33.208Z",
+    "checkedAt": "2026-12-03T02:58:15.519Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3942,7 +3821,7 @@
     "favicon": "http://pic.qingting.fm/2016/0831/20160831105925.png",
     "homepage": "https://www.hh.cn/",
     "stationUuid": "d63c8949-7fc7-42e8-80c1-3cefb8f7f2bf",
-    "checkedAt": "2026-11-29T12:26:34.120Z",
+    "checkedAt": "2026-12-03T02:58:17.120Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3959,7 +3838,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/11wv2kt70xhvv/",
     "stationUuid": "55b9fabf-f6b9-4a68-acfd-5fdebc825eed",
-    "checkedAt": "2026-11-29T12:26:34.741Z",
+    "checkedAt": "2026-12-03T02:58:17.518Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3978,7 +3857,7 @@
     "favicon": null,
     "homepage": "http://www.hndt.com/",
     "stationUuid": "9aebbdea-d291-11e9-a861-52543be04c81",
-    "checkedAt": "2026-11-29T12:26:38.115Z",
+    "checkedAt": "2026-12-03T02:58:21.750Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3998,7 +3877,7 @@
     "favicon": "http://www.bigbigmix.com/wp-content/uploads/2023/09/cropped-MIX-LOGO-INDEX.png",
     "homepage": "http://bigbigmix.com/",
     "stationUuid": "d67ef458-8c9e-4b21-ab68-aeb6d62b203a",
-    "checkedAt": "2026-11-29T12:26:39.264Z",
+    "checkedAt": "2026-12-03T02:58:23.222Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4018,29 +3897,9 @@
     "favicon": null,
     "homepage": "https://www.brtv.org.cn/",
     "stationUuid": "72482946-62c6-4a73-a161-7ec312ae48bf",
-    "checkedAt": "2026-11-29T12:26:40.164Z",
+    "checkedAt": "2026-12-03T02:58:23.484Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "FM104.1北岳之声 浑源人民广播电台",
-    "url": "https://lhttp-hw.qtfm.cn/live/20212209/64k.mp3",
-    "country": "CN",
-    "type": "music",
-    "tags": [
-      "music",
-      "oldies"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://pic.qtfm.cn/2020/0817/20200817115611.jpeg",
-    "homepage": "http://www.hunyuan.gov.cn/hyxrmzfz/xwzx/ywzx.shtml",
-    "stationUuid": "fd73ab92-a100-4291-b152-8a9eb8088d83",
-    "checkedAt": "2026-11-29T12:26:40.899Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -4058,29 +3917,10 @@
     "favicon": "https://raggakings.radio/wprk/wp-content/uploads/2020/12/cropped-RaggakingsLogo_ohneURL_512x512.jpg",
     "homepage": "https://raggakings.radio/wprk/",
     "stationUuid": "9b6699c4-576a-4ad7-a666-324cdefec14b",
-    "checkedAt": "2026-11-29T12:26:41.751Z",
+    "checkedAt": "2026-12-03T02:58:24.811Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "临汾音乐广播",
-    "url": "https://live.ximalaya.com/radio-first-page-app/live/2516/64.m3u8?transcode=ts",
-    "country": "CN",
-    "type": "music",
-    "tags": [
-      "music"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://imagev2.xmcdn.com/group44/M08/7F/B7/wKgKjFsHqb6Dr9hiAAKeliwZXq0319.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios",
-    "homepage": "https://www.lfgdw.cn/",
-    "stationUuid": "b0a9d1cc-dd57-4c87-9953-19b6873315a4",
-    "checkedAt": "2026-11-29T12:26:42.736Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "云浮交通音乐广播",
@@ -4096,10 +3936,48 @@
     "favicon": null,
     "homepage": "http://www.yunfucity.com/",
     "stationUuid": "c852e186-7b1f-4f8e-ba3a-2dbc0ba5bdae",
-    "checkedAt": "2026-11-29T12:26:44.543Z",
+    "checkedAt": "2026-12-03T02:58:26.922Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "保定1058飞扬调频汽车音乐广播（清苑区融媒体中心）",
+    "url": "http://jwcdnqx.hebyun.com.cn/live/fytp1058/1500k/tzwj_video.m3u8",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "http://pic.qingting.fm/2015/0619/20150619103352832.jpg",
+    "homepage": "https://www.hebyun.com.cn/html/download.html?siteId=74dbae32fbf74c36986c83a309f88d78",
+    "stationUuid": "4bff5176-4a52-4d3c-8802-785c93c41a6a",
+    "checkedAt": "2026-12-03T02:58:27.346Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "保定交通频道",
+    "url": "https://lhttp.qtfm.cn/live/20168/64k.mp3",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "http://pic.qingting.fm/2016/0316/20160316181505706.png",
+    "homepage": "http://www.bdgdw.com/",
+    "stationUuid": "03f40bbc-71d4-45cc-a42c-f29d20cdd4bc",
+    "checkedAt": "2026-12-03T02:58:27.518Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "保定城市服务广播",
@@ -4116,26 +3994,7 @@
     "favicon": "https://pic.qtfm.cn/2024/0319/20240319030620.jpeg",
     "homepage": "http://m.fbaoding.com/",
     "stationUuid": "27914812-e5a2-4aa1-9bb0-39809855c28f",
-    "checkedAt": "2026-11-29T12:26:45.189Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "信阳平桥广播",
-    "url": "https://lhttp.qingting.fm/live/15318156/64k.mp3",
-    "country": "CN",
-    "type": "music",
-    "tags": [
-      "music"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.xytv.cn/",
-    "stationUuid": "57c4f8b9-0262-4c02-adeb-e68c982f8445",
-    "checkedAt": "2026-11-29T12:26:45.477Z",
+    "checkedAt": "2026-12-03T02:58:27.732Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4154,7 +4013,7 @@
     "favicon": null,
     "homepage": "http://klmysjtglxt.rcsxzx.com/",
     "stationUuid": "5b0085e0-e029-440a-913b-9c8ca875d30c",
-    "checkedAt": "2026-11-29T12:26:45.600Z",
+    "checkedAt": "2026-12-03T02:58:28.241Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4174,27 +4033,7 @@
     "favicon": null,
     "homepage": "http://www.njgb.com/",
     "stationUuid": "8441319e-5782-46fa-9916-aa488723335d",
-    "checkedAt": "2026-11-29T12:26:45.853Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "南京体育广播",
-    "url": "http://hls.njgb.com/live_hls/3/playlist.m3u8",
-    "country": "CN",
-    "type": "music",
-    "tags": [
-      "music",
-      "sports"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.njgb.com/",
-    "stationUuid": "47ab10f1-f1e2-4e2d-a1c4-2fdf2439d63a",
-    "checkedAt": "2026-11-29T12:26:47.683Z",
+    "checkedAt": "2026-12-03T02:58:28.278Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -4213,7 +4052,7 @@
     "favicon": null,
     "homepage": "http://www.njgb.com/",
     "stationUuid": "34f4c6dd-b974-44f9-a7db-7b2a41ddcee4",
-    "checkedAt": "2026-11-29T12:26:47.743Z",
+    "checkedAt": "2026-12-03T02:58:30.222Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -4233,7 +4072,7 @@
     "favicon": "https://image.cm.jstv.com/images/2024/9/5/2024951725522063507_773_s.png",
     "homepage": "http://www.njls.gov.cn/jrs/syw/index_15.html",
     "stationUuid": "0ee9de6f-73dc-4293-9750-5f9d3381fea4",
-    "checkedAt": "2026-11-29T12:26:47.969Z",
+    "checkedAt": "2026-12-03T02:58:30.644Z",
     "status": 404,
     "contentType": "application/json",
     "lastFailure": "HTTP 404"
@@ -4253,7 +4092,7 @@
     "favicon": "https://so1.360tres.com/t01ad424713a4ba945d.jpg",
     "homepage": "http://www.taierzhuang.gov.cn/?ivk_sa=1024320u",
     "stationUuid": "310674ca-acc4-48f6-9caf-a0b4678f5ca2",
-    "checkedAt": "2026-11-29T12:26:49.942Z",
+    "checkedAt": "2026-12-03T02:58:34.248Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4273,7 +4112,7 @@
     "favicon": null,
     "homepage": "https://app.iqilu.com/share/cmFkaW9sLTI2OS0x.html?UL=2",
     "stationUuid": "71097794-8a8b-49a1-ae12-fa01c90ea4c5",
-    "checkedAt": "2026-11-29T12:26:52.903Z",
+    "checkedAt": "2026-12-03T02:58:38.165Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4292,7 +4131,7 @@
     "favicon": "https://pic.qtfm.cn/2024/0108/20240108040809.png",
     "homepage": "http://www.tstv.cn/",
     "stationUuid": "c56a051d-a802-4763-99b2-7ace2c260053",
-    "checkedAt": "2026-11-29T12:26:53.994Z",
+    "checkedAt": "2026-12-03T02:58:40.454Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4311,7 +4150,7 @@
     "favicon": null,
     "homepage": "http://cz.hebei.com.cn/",
     "stationUuid": "3f7002bb-4ba4-4dbf-90fe-a2e796934bd4",
-    "checkedAt": "2026-11-29T12:26:54.881Z",
+    "checkedAt": "2026-12-03T02:58:42.249Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4331,7 +4170,7 @@
     "favicon": null,
     "homepage": "http://www.gzastv.com/",
     "stationUuid": "6a0dc377-b2f4-47fe-9249-80e2ad5126f9",
-    "checkedAt": "2026-11-29T12:26:55.812Z",
+    "checkedAt": "2026-12-03T02:58:43.265Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4350,7 +4189,7 @@
     "favicon": "http://pic.qingting.fm/2018/1128/20181128155326321.jpg",
     "homepage": "https://www.newsyc.com/",
     "stationUuid": "39eafae9-5d67-44c5-b59b-9067db9085f1",
-    "checkedAt": "2026-11-29T12:26:57.726Z",
+    "checkedAt": "2026-12-03T02:58:45.018Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4370,10 +4209,30 @@
     "favicon": null,
     "homepage": "https://www.qingting.fm/radios/20500109/",
     "stationUuid": "5d3c386b-954d-4d94-b309-5fad0ad5ff80",
-    "checkedAt": "2026-11-29T12:26:58.904Z",
+    "checkedAt": "2026-12-03T02:58:46.811Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "广西综合广播 新闻910",
+    "url": "https://lhttp-hw.qtfm.cn/live/1753/64k.mp3",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music",
+      "news"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://pic.qtfm.cn/2013/channel_logo/1753.jpg",
+    "homepage": "https://www.gxtv.cn/",
+    "stationUuid": "de05e102-8f56-4236-9212-cb1585691a56",
+    "checkedAt": "2026-12-03T02:58:48.183Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "思奥电台 Live",
@@ -4389,10 +4248,30 @@
     "favicon": "https://cdn.sao.fm/wp-content/uploads/20220416145845425.jpg",
     "homepage": "https://sao.fm/",
     "stationUuid": "5fd80260-39ed-455e-b0a1-c43e52257a87",
-    "checkedAt": "2026-11-29T12:27:02.273Z",
+    "checkedAt": "2026-12-03T02:58:50.053Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "承德旅游生活广播",
+    "url": "https://lhttp.qtfm.cn/live/15318158/64k.mp3",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music",
+      "pop"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "https://www.chengdetv.com/",
+    "stationUuid": "5a2f4a1c-f54e-4ed3-be5c-34f61e5dea12",
+    "checkedAt": "2026-12-03T02:58:51.256Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "文山交通广播",
@@ -4409,7 +4288,7 @@
     "favicon": null,
     "homepage": "http://www.wsrtv.com.cn/",
     "stationUuid": "75485b4a-a342-438b-a00b-0c0b0b08e20c",
-    "checkedAt": "2026-11-29T12:27:03.546Z",
+    "checkedAt": "2026-12-03T02:58:51.952Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4428,7 +4307,7 @@
     "favicon": "https://v.qq.com/favicon.ico",
     "homepage": "https://v.qq.com/s/videoplus/112693392",
     "stationUuid": "2e4e4cab-cf98-4ba7-bda2-26a615fd0d1c",
-    "checkedAt": "2026-11-29T12:27:04.844Z",
+    "checkedAt": "2026-12-03T02:58:54.116Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4447,7 +4326,7 @@
     "favicon": null,
     "homepage": "http://m.gltvs.com/",
     "stationUuid": "ac4a0463-1720-11ea-a620-52543be04c81",
-    "checkedAt": "2026-11-29T12:27:06.484Z",
+    "checkedAt": "2026-12-03T02:58:56.156Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4466,30 +4345,30 @@
     "favicon": "http://pic.qingting.fm/2016/0911/20160911041424.jpeg",
     "homepage": "https://www.gltvs.com/",
     "stationUuid": "b60fd5f7-8502-4fb1-adcd-b4af383a5453",
-    "checkedAt": "2026-11-29T12:27:06.503Z",
+    "checkedAt": "2026-12-03T02:58:56.185Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "江西故事广播",
-    "url": "http://live.ximalaya.com/radio-first-page-app/live/613/64.m3u8",
+    "name": "武穴人民广播电台",
+    "url": "http://lhttp.qingting.fm/live/5022071/64k.mp3",
     "country": "CN",
     "type": "music",
     "tags": [
       "music",
-      "pop"
+      "news"
     ],
-    "codec": "UNKNOWN",
+    "codec": "MP3",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": "http://pic.qtfm.cn/2018/08/01/partner_a275c338d8c5a41dda65d1347414a091.jpg!200",
-    "homepage": "https://www.jxntv.cn/?mnlhl=16821",
-    "stationUuid": "5eb60978-5c98-4bbe-88d0-5cf4d20800ec",
-    "checkedAt": "2026-11-29T12:27:08.643Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "favicon": null,
+    "homepage": "http://www.hbwuxue.com/",
+    "stationUuid": "56e53c86-3ee9-4ae3-8cd7-99dba7b781ea",
+    "checkedAt": "2026-12-03T02:58:56.888Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "沙县沙溪之声",
@@ -4506,7 +4385,7 @@
     "favicon": "https://pic.qtfm.cn/2015/0330/2015033017402282.jpg",
     "homepage": "https://www.365500.com/",
     "stationUuid": "80738e7c-fd1a-4ba3-b3ff-6ba49bc777de",
-    "checkedAt": "2026-11-29T12:27:09.734Z",
+    "checkedAt": "2026-12-03T02:59:00.176Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4525,7 +4404,7 @@
     "favicon": null,
     "homepage": "http://www.hndt.com/",
     "stationUuid": "ec377298-822a-4df2-8412-d67ef64156d9",
-    "checkedAt": "2026-11-29T12:27:10.729Z",
+    "checkedAt": "2026-12-03T02:59:01.742Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4546,7 +4425,7 @@
     "favicon": null,
     "homepage": "https://www.hyrtv.cn/",
     "stationUuid": "a4fe89aa-39ea-4766-a79c-1d3d70347922",
-    "checkedAt": "2026-11-29T12:27:11.359Z",
+    "checkedAt": "2026-12-03T02:59:01.997Z",
     "status": 404,
     "contentType": "text/html;charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4565,29 +4444,10 @@
     "favicon": null,
     "homepage": "http://www.1545ts.com/Radio/",
     "stationUuid": "1881c331-6db8-44be-bbd6-1a6acc8bee9b",
-    "checkedAt": "2026-11-29T12:27:11.391Z",
+    "checkedAt": "2026-12-03T02:59:02.040Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "海口音乐广播 WHIZRADIO",
-    "url": "https://live2.hkbtv.cn/live/fm916.m3u8",
-    "country": "CN",
-    "type": "music",
-    "tags": [
-      "music"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qtfm.cn/2018/0102/20180102115350.jpeg!200",
-    "homepage": "https://www.hkbtv.cn/#/",
-    "stationUuid": "bddf8ba4-ed2e-4087-a00d-4727cb205c46",
-    "checkedAt": "2026-11-29T12:27:12.957Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   },
   {
     "name": "涉县新闻综合广播",
@@ -4604,7 +4464,7 @@
     "favicon": null,
     "homepage": "https://www.qingting.fm/radios/20211631",
     "stationUuid": "de2f0d5e-75c0-4135-bd01-2d42c6ed265d",
-    "checkedAt": "2026-11-29T12:27:13.101Z",
+    "checkedAt": "2026-12-03T02:59:04.847Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4623,10 +4483,29 @@
     "favicon": null,
     "homepage": "http://www.0763f.com/",
     "stationUuid": "99ace9a5-fb19-4f3d-99b6-0976d4a18bd9",
-    "checkedAt": "2026-11-29T12:27:13.656Z",
+    "checkedAt": "2026-12-03T02:59:06.164Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "温州音乐之声",
+    "url": "https://lhttp.qtfm.cn/live/1149/64k.mp3",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "http://www.wztv.cn/",
+    "stationUuid": "28840851-dab7-44ab-99ee-1ce667546e43",
+    "checkedAt": "2026-12-03T02:59:07.379Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "湖北楚天音乐广播",
@@ -4642,29 +4521,10 @@
     "favicon": "https://pic.qtfm.cn/2018/0313/20180313045625.png",
     "homepage": "http://m.hbgbdst.com/",
     "stationUuid": "312a5df5-3e7d-4072-974d-fc2905ed0744",
-    "checkedAt": "2026-11-29T12:27:15.016Z",
+    "checkedAt": "2026-12-03T02:59:07.575Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "湖南交通广播",
-    "url": "http://a.live.hnradio.com/jtpd/radio120k_jtpd.m3u8?auth_key=1588751155-0-0-301d7e28868eff70a72edf5e4569b546",
-    "country": "CN",
-    "type": "music",
-    "tags": [
-      "music"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2016/0415/20160415120156858.png",
-    "homepage": "http://www.hnradio.com/",
-    "stationUuid": "8e07dc4b-44d6-41df-aea0-2a74eda9bc6b",
-    "checkedAt": "2026-11-29T12:27:15.097Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "湛江交通音乐广播",
@@ -4680,10 +4540,29 @@
     "favicon": null,
     "homepage": "http://m.gdzjdaily.com.cn/",
     "stationUuid": "44de3463-41ef-41cf-b77b-5f4262d96f3a",
-    "checkedAt": "2026-11-29T12:27:16.022Z",
+    "checkedAt": "2026-12-03T02:59:08.922Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "潍坊音乐文旅广播",
+    "url": "https://lhttp-hw.qtfm.cn/live/15318631/64k.mp3",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://pic.qtfm.cn/2023/0531/20230531105224.png",
+    "homepage": "http://www.wfcmw.cn/",
+    "stationUuid": "5d50680b-4166-4fa7-b972-385efaef8c24",
+    "checkedAt": "2026-12-03T02:59:10.664Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "珠海活力915·音乐调频",
@@ -4700,7 +4579,7 @@
     "favicon": null,
     "homepage": "http://www.n21.cc/",
     "stationUuid": "1a178822-5085-41d2-a4f2-335df176a541",
-    "checkedAt": "2026-11-29T12:27:17.766Z",
+    "checkedAt": "2026-12-03T02:59:12.116Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4719,7 +4598,7 @@
     "favicon": null,
     "homepage": "http://www.zohi.tv/",
     "stationUuid": "aa4ab95d-14a4-11e9-a80b-52543be04c81",
-    "checkedAt": "2026-11-29T12:27:18.873Z",
+    "checkedAt": "2026-12-03T02:59:13.111Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4738,10 +4617,29 @@
     "favicon": "http://pic.qtfm.cn/2019/0518/20190518112724.jpeg",
     "homepage": "https://www.zohi.tv/",
     "stationUuid": "4eba01dc-fac4-46be-8aff-b645eaade8ec",
-    "checkedAt": "2026-11-29T12:27:19.145Z",
+    "checkedAt": "2026-12-03T02:59:13.370Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "禹州人民广播电台 调频FM93.4",
+    "url": "http://live.ximalaya.com/radio-first-page-app/live/2866/24.m3u8",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://imagev2.xmcdn.com/storages/2aa3-audiofreehighqps/CA/61/GKwRIJIJKe5SAAFw4gJ9fTA9.png!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios",
+    "homepage": "https://www.baidu.com/link?url=KdyHzUE-7VadX4_PYE73utwBBSehEFDL3h8K5ulzkKHyrDQ9MiUDWEi-wzzT6nSh&wd=&eqid=818bc4d9001db65c0000000365e02a96",
+    "stationUuid": "06f170ef-b6d9-49f1-94df-58110e36496d",
+    "checkedAt": "2026-12-03T02:59:13.411Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "绵阳科技生活Pop-Radio912",
@@ -4758,7 +4656,7 @@
     "favicon": "http://pic.qingting.fm/2018/0508/20180508044233.jpeg",
     "homepage": "http://www.myntv.cn/",
     "stationUuid": "7db62691-d16f-4dd5-8ce3-a5f2df8265b9",
-    "checkedAt": "2026-11-29T12:27:19.768Z",
+    "checkedAt": "2026-12-03T02:59:14.501Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4778,7 +4676,7 @@
     "favicon": "https://pic.qtfm.cn/2017/1117/20171117123448.png",
     "homepage": "http://www.mmstw.com/",
     "stationUuid": "42e9bdc5-8cf4-4a87-8c97-4bbce88f6e0e",
-    "checkedAt": "2026-11-29T12:27:20.983Z",
+    "checkedAt": "2026-12-03T02:59:16.031Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4797,7 +4695,7 @@
     "favicon": "http://pic.qingting.fm/2015/0528/20150528101127365.jpg",
     "homepage": "http://v.xiancity.cn/",
     "stationUuid": "eadabc82-ee72-405d-825c-f77c2e1bb70c",
-    "checkedAt": "2026-11-29T12:27:21.840Z",
+    "checkedAt": "2026-12-03T02:59:17.186Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -4816,7 +4714,7 @@
     "favicon": "https://pic.qtfm.cn/2017/0123/20170123055023.jpeg",
     "homepage": "https://www.qtfm.cn/radiopage/239/2",
     "stationUuid": "d49f5c67-a314-4c43-886c-00b1ec83ae19",
-    "checkedAt": "2026-11-29T12:27:22.588Z",
+    "checkedAt": "2026-12-03T02:59:17.977Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4835,7 +4733,7 @@
     "favicon": "http://pic.qingting.fm/2017/0123/20170123055023.jpeg",
     "homepage": "https://bookingmaster.gxrb.com.cn/cloudgxLive/liveDetails/2846",
     "stationUuid": "e7740ede-f965-4ce3-ba2e-4a04f1bb5e0f",
-    "checkedAt": "2026-11-29T12:27:22.750Z",
+    "checkedAt": "2026-12-03T02:59:17.998Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -4855,7 +4753,7 @@
     "favicon": null,
     "homepage": "https://www.gystv.com/",
     "stationUuid": "429f6d90-66f4-4a58-a23e-3232062b7fda",
-    "checkedAt": "2026-11-29T12:27:23.098Z",
+    "checkedAt": "2026-12-03T02:59:18.188Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4874,10 +4772,29 @@
     "favicon": "https://pic.qtfm.cn/2017/0317/20170317030908.png",
     "homepage": "http://www.gxhzxw.com/",
     "stationUuid": "05579077-4285-4176-bac8-f2ad282b1392",
-    "checkedAt": "2026-11-29T12:27:23.133Z",
+    "checkedAt": "2026-12-03T02:59:18.281Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "邯郸都市生活广播",
+    "url": "https://lhttp.qtfm.cn/live/3951/64k.mp3",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "http://pic.qingting.fm/2020/1126/20201126011538.jpeg",
+    "homepage": "http://www.hdbs.cn/",
+    "stationUuid": "7b19084a-18f8-4c9f-8b2b-190a23274570",
+    "checkedAt": "2026-12-03T02:59:20.432Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "长春乡村戏曲广播",
@@ -4893,10 +4810,29 @@
     "favicon": null,
     "homepage": "http://www.chinactv.com/",
     "stationUuid": "bd9b1429-7c55-11ea-8a3b-52543be04c81",
-    "checkedAt": "2026-11-29T12:27:26.425Z",
+    "checkedAt": "2026-12-03T02:59:22.994Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "陕西音乐广播",
+    "url": "http://radio.snrtv.com/audio/music/index.m3u8",
+    "country": "CN",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://pic.qtfm.cn/sso/198/1631506916079_0-KbsSKet.jpeg",
+    "homepage": "http://m.snrtv.com/",
+    "stationUuid": "f6a3c73b-2d22-41f7-9d82-c9c4dff739db",
+    "checkedAt": "2026-12-03T02:59:25.343Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "CNR-1 中国之声（蚌埠1042）",
@@ -4912,7 +4848,7 @@
     "favicon": "https://ytmedia.radio.cn/CCYT/202302/09/16/ooaRWbtET4tHDAMFR2023020916528.png",
     "homepage": "https://www.radio.cn/pc-portal/client.html",
     "stationUuid": "3e036973-4631-4c12-8d7a-0956f790fe11",
-    "checkedAt": "2026-11-29T12:27:29.968Z",
+    "checkedAt": "2026-12-03T02:59:30.116Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4932,7 +4868,7 @@
     "favicon": null,
     "homepage": "http://www.lnddbs.com/",
     "stationUuid": "4bf555f2-2f52-420b-9ea7-c46104777e4f",
-    "checkedAt": "2026-11-29T12:27:31.975Z",
+    "checkedAt": "2026-12-03T02:59:32.905Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4951,7 +4887,7 @@
     "favicon": "https://pic.qtfm.cn/2011/0926/20110926100610683.jpg",
     "homepage": "https://www.nmtv.cn/",
     "stationUuid": "3e41dc10-ebdd-4bab-b6ba-41806ee8b204",
-    "checkedAt": "2026-11-29T12:27:34.290Z",
+    "checkedAt": "2026-12-03T02:59:36.288Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4970,7 +4906,7 @@
     "favicon": null,
     "homepage": "http://www.nydt.cn/",
     "stationUuid": "1bcea339-b8d7-49f2-af15-968df3c06927",
-    "checkedAt": "2026-11-29T12:27:35.026Z",
+    "checkedAt": "2026-12-03T02:59:37.193Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4989,14 +4925,14 @@
     "favicon": null,
     "homepage": "https://2020.xmtv.cn/",
     "stationUuid": "dbd753f1-1fa4-4a8a-9765-3c04ff45a5df",
-    "checkedAt": "2026-11-29T12:27:35.241Z",
+    "checkedAt": "2026-12-03T02:59:37.771Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "呼和浩特综合广播",
-    "url": "https://lhttp.qingting.fm/live/5021543/64k.mp3",
+    "name": "台州综合广播",
+    "url": "https://lhttp.qingting.fm/live/1145/64k.mp3",
     "country": "CN",
     "type": "news",
     "tags": [
@@ -5005,13 +4941,13 @@
     "codec": "MP3",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": null,
-    "homepage": "http://www.0471tv.org.cn/home/55295_huhehaotegd.html",
-    "stationUuid": "2a9d707e-78db-4146-99b8-1d266ba034e6",
-    "checkedAt": "2026-11-29T12:27:36.034Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "favicon": "http://www.576tv.com/favicon.ico",
+    "homepage": "http://www.576tv.com/",
+    "stationUuid": "0a9dd80c-ae39-490d-8090-dc26599577a1",
+    "checkedAt": "2026-12-03T02:59:38.021Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "大连新闻综合广播 FM103.3 AM882",
@@ -5027,7 +4963,7 @@
     "favicon": "https://nginx-dlrm.dlrm.cn/dlrm/site1/resource/tv/dlrm/202511/25/e5643a71-6827-4e18-8011-bc103d43e33a.png",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "d3591773-54d2-4cb1-8800-efae2a63f8b5",
-    "checkedAt": "2026-11-29T12:27:37.347Z",
+    "checkedAt": "2026-12-03T02:59:41.510Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5046,14 +4982,14 @@
     "favicon": "http://pic.qingting.fm/2017/0319/20170319100642.jpeg",
     "homepage": "http://www.dzsm.com/",
     "stationUuid": "9d27408f-3e7e-41cf-b88f-2d777024f4f8",
-    "checkedAt": "2026-11-29T12:27:39.803Z",
+    "checkedAt": "2026-12-03T02:59:46.022Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
   },
   {
-    "name": "成都新闻广播",
-    "url": "https://lhttp-hw.qtfm.cn/live/4897/64k.mp3",
+    "name": "承德综合广播",
+    "url": "https://lhttp.qtfm.cn/live/20500052/64k.mp3",
     "country": "CN",
     "type": "news",
     "tags": [
@@ -5062,10 +4998,10 @@
     "codec": "MP3",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2015/1216/20151216141201263.jpg",
-    "homepage": "https://www.cditv.cn/",
-    "stationUuid": "ea4080c4-ba71-46f2-baa2-7e88fc1502ea",
-    "checkedAt": "2026-11-29T12:27:42.597Z",
+    "favicon": null,
+    "homepage": "https://www.chengdetv.com/",
+    "stationUuid": "1dab6209-d9b1-487f-9b72-9f4fff45f0af",
+    "checkedAt": "2026-12-03T02:59:54.151Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5084,7 +5020,7 @@
     "favicon": null,
     "homepage": "http://www.wsrtv.com.cn/",
     "stationUuid": "d4c86e2f-5454-4c0c-9261-4ce1be4cbbd9",
-    "checkedAt": "2026-11-29T12:27:43.175Z",
+    "checkedAt": "2026-12-03T02:59:55.109Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5103,7 +5039,7 @@
     "favicon": "https://www.rfi.fr/apple-touch-icon.png",
     "homepage": "https://www.rfi.fr/cn/",
     "stationUuid": "3f6d52c1-9373-4fd2-8bef-5dd476e4e7d2",
-    "checkedAt": "2026-11-29T12:27:43.733Z",
+    "checkedAt": "2026-12-03T02:59:55.779Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5122,14 +5058,14 @@
     "favicon": "http://pic.qtfm.cn/2023/0726/20230726035317.png!200",
     "homepage": "https://www.hn0746.com/",
     "stationUuid": "16d995ef-dea7-4926-9101-cee649230e0d",
-    "checkedAt": "2026-11-29T12:27:45.643Z",
+    "checkedAt": "2026-12-03T02:59:59.325Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "江苏新闻广播",
-    "url": "http://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8?",
+    "name": "江西综合新闻广播",
+    "url": "http://live.ximalaya.com/radio-first-page-app/live/606/64.m3u8?transcode=ts",
     "country": "CN",
     "type": "news",
     "tags": [
@@ -5138,10 +5074,10 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": "http://www.vojs.cn/favicon.ico",
-    "homepage": "http://www.vojs.cn/",
-    "stationUuid": "612d94bc-fe01-45fd-a84a-e3e495d23ce9",
-    "checkedAt": "2026-11-29T12:27:45.792Z",
+    "favicon": "https://wx2.sinaimg.cn/mw2000/bf25dc40ly8fx5936i2jrj20yi0yi768.jpg",
+    "homepage": "https://www.jxntv.cn/?mnlhl=16821",
+    "stationUuid": "1851c9e5-b9b3-4a89-b04c-6190172799f2",
+    "checkedAt": "2026-12-03T02:59:59.988Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5160,7 +5096,7 @@
     "favicon": "https://www.rfi.fr/apple-touch-icon.png",
     "homepage": "https://www.rfi.fr/cn/",
     "stationUuid": "a9763c72-8502-4ca7-a172-a562af79d4d4",
-    "checkedAt": "2026-11-29T12:27:47.643Z",
+    "checkedAt": "2026-12-03T03:00:02.359Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5179,14 +5115,14 @@
     "favicon": "https://www.rfi.fr/apple-touch-icon.png",
     "homepage": "https://www.rfi.fr/cn/",
     "stationUuid": "c4f67482-7919-40a3-bb2b-a5a6add10e45",
-    "checkedAt": "2026-11-29T12:27:47.725Z",
+    "checkedAt": "2026-12-03T03:00:02.374Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "湖南综合广播",
-    "url": "http://a.live.hnradio.com/xwpd/radio120k_xwpd.m3u8?auth_key=1588751187-0-0-f1675340b0cec8720747b81d8dfc9e99",
+    "name": "浙江新闻频道",
+    "url": "http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
     "country": "CN",
     "type": "news",
     "tags": [
@@ -5196,9 +5132,9 @@
     "bitrate": 0,
     "language": "chinese",
     "favicon": null,
-    "homepage": "http://www.hnradio.com/",
-    "stationUuid": "1b2618b3-fbd8-4310-a460-5404a40902de",
-    "checkedAt": "2026-11-29T12:27:50.984Z",
+    "homepage": "http://www.cztv.com/",
+    "stationUuid": "36cf109d-ee95-4498-8594-222ac1248c1b",
+    "checkedAt": "2026-12-03T03:00:03.110Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5217,10 +5153,29 @@
     "favicon": null,
     "homepage": "https://a.app.qq.com/o/simple.jsp?pkgname=com.pdmi.binhai.media&fromcase=40003",
     "stationUuid": "cc4f14eb-2268-4542-9289-94d8685829a0",
-    "checkedAt": "2026-11-29T12:27:51.238Z",
+    "checkedAt": "2026-12-03T03:00:06.037Z",
     "status": 504,
     "contentType": "text/html",
     "lastFailure": "HTTP 504"
+  },
+  {
+    "name": "蒙阴广播",
+    "url": "https://lhttp.qtfm.cn/live/15318571/64k.mp3",
+    "country": "CN",
+    "type": "news",
+    "tags": [
+      "news"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://tieba.baidu.com/favicon.ico",
+    "homepage": "https://tieba.baidu.com/f?kw=%E8%92%99%E9%98%B4%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0&fr=ala0&loc=rec&refer=baidualaddin&query=%E8%92%99%E9%98%B4%E5%B9%BF%E6%92%AD%E7%94%B5%E8%A7%86%E5%8F%B0&tids=395131034,394464839",
+    "stationUuid": "b8ba2e41-1b66-4562-88a2-16fb84f34b17",
+    "checkedAt": "2026-12-03T03:00:13.174Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "西安新闻广播",
@@ -5236,7 +5191,7 @@
     "favicon": "http://pic.qingting.fm/2015/1116/20151116155201700.jpg",
     "homepage": "http://v.xiancity.cn/",
     "stationUuid": "a3986e20-41db-4842-99e9-56051c675160",
-    "checkedAt": "2026-11-29T12:27:58.837Z",
+    "checkedAt": "2026-12-03T03:00:14.248Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5255,7 +5210,7 @@
     "favicon": "https://www.qqhrnews.com/assets/img/favicon.ico",
     "homepage": "https://www.qqhrnews.com/",
     "stationUuid": "99d17936-172b-4ddf-af70-657ddbc65118",
-    "checkedAt": "2026-11-29T12:28:03.168Z",
+    "checkedAt": "2026-12-03T03:00:19.647Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5272,7 +5227,26 @@
     "favicon": "https://thumbnails.odycdn.com/optimize/s:300:0/quality:95/plain/https://thumbs.odycdn.com/0d1b7857e184a813b5c5adf14ee00aba.webp",
     "homepage": "https://odysee.com/@Shanghai-Beat-Radio:2",
     "stationUuid": "09bc54ef-2a64-4a26-afb7-4df8d3cacf02",
-    "checkedAt": "2026-11-29T12:28:03.645Z",
+    "checkedAt": "2026-12-03T03:00:19.868Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "平定综合广播 经典流行FM101.1",
+    "url": "https://lhttp-hw.qtfm.cn/live/5022407/64k.mp3",
+    "country": "CN",
+    "type": "oldies",
+    "tags": [
+      "oldies"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "https://pic.qtfm.cn/2018/1221/20181221034004.png",
+    "homepage": "https://yangquan.sxgov.cn/node_298836_2.htm",
+    "stationUuid": "4d88d857-374b-4bf1-941a-78d4e660f1d7",
+    "checkedAt": "2026-12-03T03:00:20.715Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5291,10 +5265,29 @@
     "favicon": "https://oss.zjwtv.com/2023/8/4/bbb8c450-6dde-fadd-71a8-0a12708fbb5e.png",
     "homepage": "http://www.zjwtv.com/",
     "stationUuid": "0941ed99-579a-472e-8306-e6c24e840bd6",
-    "checkedAt": "2026-11-29T12:28:06.510Z",
+    "checkedAt": "2026-12-03T03:00:23.112Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "肇庆高要综合广播",
+    "url": "https://live.ximalaya.com/radio-first-page-app/live/2870/64.m3u8?transcode=ts",
+    "country": "CN",
+    "type": "oldies",
+    "tags": [
+      "oldies"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "cantonese",
+    "favicon": "https://imagev2.xmcdn.com/storages/c989-audiofreehighqps/13/49/GKwRIRwJcnsHAAA6rQKYqkI8.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios",
+    "homepage": "http://www.xjrb.com/",
+    "stationUuid": "5a714abd-1c0c-4564-9ee1-663d697fbdfc",
+    "checkedAt": "2026-12-03T03:00:23.483Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "齐河年代882",
@@ -5310,10 +5303,29 @@
     "favicon": "http://pic.qtfm.cn/2024/0109/20240109104937.png!200",
     "homepage": "http://www.2265.com/soft/445260.html",
     "stationUuid": "0a1a639d-5533-4090-94a8-9cdf44294a51",
-    "checkedAt": "2026-11-29T12:28:07.316Z",
+    "checkedAt": "2026-12-03T03:00:24.652Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "全国党员干部现代远程教育",
+    "url": "https://12371wbndks.v.kcdnvip.com/12371wbnd/dangyuanwang_2/index.m3u8",
+    "country": "CN",
+    "type": "public radio",
+    "tags": [
+      "public radio"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 900,
+    "language": "chinese",
+    "favicon": null,
+    "homepage": "https://dygbjy.12371.cn/",
+    "stationUuid": "6678ee03-a9fb-48c2-9ca7-e13c7e0ae2d5",
+    "checkedAt": "2026-12-03T03:00:26.689Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "保定经济广播",
@@ -5330,7 +5342,7 @@
     "favicon": "http://pic.qingting.fm/2022/1031/20221031114358.jpeg",
     "homepage": "https://sj.qq.com/appdetail/com.baoding.rmt.android",
     "stationUuid": "1a8885b0-44ce-480c-92aa-bbf787400b66",
-    "checkedAt": "2026-11-29T12:28:12.619Z",
+    "checkedAt": "2026-12-03T03:00:33.298Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5349,7 +5361,7 @@
     "favicon": null,
     "homepage": "http://xiancity.cn/",
     "stationUuid": "d53d8b9d-436e-11e8-b74d-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:13.645Z",
+    "checkedAt": "2026-12-03T03:00:34.343Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5368,7 +5380,7 @@
     "favicon": null,
     "homepage": "http://xiancity.cn/",
     "stationUuid": "aee9f13d-436e-11e8-b74d-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:13.682Z",
+    "checkedAt": "2026-12-03T03:00:34.365Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5387,7 +5399,7 @@
     "favicon": null,
     "homepage": "http://xiancity.cn/",
     "stationUuid": "4c570e3c-436e-11e8-b74d-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:13.813Z",
+    "checkedAt": "2026-12-03T03:00:34.452Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5406,7 +5418,7 @@
     "favicon": null,
     "homepage": "http://xiancity.cn/",
     "stationUuid": "7f9e926d-436e-11e8-b74d-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:14.051Z",
+    "checkedAt": "2026-12-03T03:00:34.567Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5426,7 +5438,7 @@
     "favicon": "https://pic.qtfm.cn/sso/198/1631520307064_Vedy5KORW.jpeg",
     "homepage": "https://www.brtv.org.cn/wap_index.shtml",
     "stationUuid": "7fb68cfc-de7e-495f-9cd1-cfb342c2626a",
-    "checkedAt": "2026-11-29T12:28:15.456Z",
+    "checkedAt": "2026-12-03T03:00:34.885Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5447,7 +5459,7 @@
     "favicon": "https://bkimg.cdn.bcebos.com/pic/eaf81a4c510fd9f9d72a101ce064c32a2834349b0e26?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "7d6d2f3a-8d4a-45af-8c41-14d98512c56b",
-    "checkedAt": "2026-11-29T12:28:15.769Z",
+    "checkedAt": "2026-12-03T03:00:35.031Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5466,7 +5478,7 @@
     "favicon": "https://pic.qtfm.cn/sso/198/1631520307064_Vedy5KORW.jpeg",
     "homepage": "https://www.brtv.org.cn/",
     "stationUuid": "c202d338-7674-4082-83a7-2f4fb8589b4e",
-    "checkedAt": "2026-11-29T12:28:15.883Z",
+    "checkedAt": "2026-12-03T03:00:35.168Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -5485,7 +5497,7 @@
     "favicon": "https://nginx-dlrm.dlrm.cn/dlrm/site1/resource/tv/dlrm/202511/14/0db0df48-d58d-4547-a716-e03ae7df2b46.jpg",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "cfacdc69-16c6-4ca4-91ba-f0089dfaccf0",
-    "checkedAt": "2026-11-29T12:28:16.271Z",
+    "checkedAt": "2026-12-03T03:00:35.596Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5504,7 +5516,7 @@
     "favicon": "http://news.iqilu.com/favicon.ico",
     "homepage": "http://www.iqilu.com/",
     "stationUuid": "456b636c-793b-4c20-9c02-6b2d6396d0b9",
-    "checkedAt": "2026-11-29T12:28:16.353Z",
+    "checkedAt": "2026-12-03T03:00:35.644Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -5523,10 +5535,29 @@
     "favicon": "http://pic.qtfm.cn/2020/0326/upload_90e8c35b186e5c215ac65419703608af.100136-06EC340E-3E24-48A0-BAA1-23834A231276!200",
     "homepage": "https://www.brtv.org.cn/",
     "stationUuid": "cc120955-eb97-4052-8233-b4d26310bfbc",
-    "checkedAt": "2026-11-29T12:28:16.395Z",
+    "checkedAt": "2026-12-03T03:00:35.769Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "江苏故事广播",
+    "url": "http://lzlive.vojs.cn/rWjyus9/92/live.m3u8?",
+    "country": "CN",
+    "type": "storytelling",
+    "tags": [
+      "storytelling"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "http://pic.qingting.fm/2016/1214/20161214124757.jpeg",
+    "homepage": "http://www.vojs.cn/",
+    "stationUuid": "5bbeb892-0f47-4992-99f5-f20f1bdbba61",
+    "checkedAt": "2026-12-03T03:00:36.421Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "辽宁高速广播网",
@@ -5542,7 +5573,7 @@
     "favicon": "https://wx3.sinaimg.cn/mw2000/bf5fd4fdly8gxfr6vgecfj20j60j6t96.jpg",
     "homepage": "https://www.lnjttz.cn/",
     "stationUuid": "27a76a54-ef2f-4d33-bb7b-bd37c40b6202",
-    "checkedAt": "2026-11-29T12:28:17.822Z",
+    "checkedAt": "2026-12-03T03:00:36.755Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5561,26 +5592,7 @@
     "favicon": "https://pic.qtfm.cn/2012/0814/20120814015923282.jpg",
     "homepage": "http://www.lnddbs.com/",
     "stationUuid": "2bccbc16-39c1-4901-8746-c9f6b41a6d3c",
-    "checkedAt": "2026-11-29T12:28:19.240Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "呼和浩特交通广播",
-    "url": "https://lhttp-hw.qtfm.cn/live/5021545/64k.mp3",
-    "country": "CN",
-    "type": "traffic",
-    "tags": [
-      "traffic"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2022/1207/20221207064610.jpeg",
-    "homepage": "https://www.0471tv.org.cn/",
-    "stationUuid": "bde9816a-f0a0-49d2-ade6-15c42016624f",
-    "checkedAt": "2026-11-29T12:28:20.189Z",
+    "checkedAt": "2026-12-03T03:00:37.741Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5599,7 +5611,7 @@
     "favicon": "http://pic.qtfm.cn/2015/0824/20150824145313387.jpg!200",
     "homepage": "http://www.dzsm.com/",
     "stationUuid": "27081f70-2af5-40f8-879d-e0b983bdc45b",
-    "checkedAt": "2026-11-29T12:28:22.467Z",
+    "checkedAt": "2026-12-03T03:00:42.363Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5618,7 +5630,7 @@
     "favicon": "http://pic.qingting.fm/2015/0513/20150513163337451.jpg",
     "homepage": "http://www.luohe.com.cn/",
     "stationUuid": "be1a2eed-52e8-4a82-8c92-d93796c7b6f2",
-    "checkedAt": "2026-11-29T12:28:25.890Z",
+    "checkedAt": "2026-12-03T03:00:45.287Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5637,7 +5649,7 @@
     "favicon": null,
     "homepage": "http://www.mmstw.com/",
     "stationUuid": "c93d1995-51d8-4467-b177-a3934d2cc30d",
-    "checkedAt": "2026-11-29T12:28:26.835Z",
+    "checkedAt": "2026-12-03T03:00:47.078Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5656,7 +5668,7 @@
     "favicon": null,
     "homepage": "http://v.xiancity.cn/",
     "stationUuid": "3ac160d3-bcfa-45e5-9c8e-20cfcaa507fe",
-    "checkedAt": "2026-11-29T12:28:27.519Z",
+    "checkedAt": "2026-12-03T03:00:47.822Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5675,7 +5687,7 @@
     "favicon": null,
     "homepage": "http://www.jxgztv.com/",
     "stationUuid": "4ecbd1f4-6af8-4a25-bb5b-faecfd877c66",
-    "checkedAt": "2026-11-29T12:28:27.772Z",
+    "checkedAt": "2026-12-03T03:00:47.868Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5694,10 +5706,29 @@
     "favicon": "http://pic.qtfm.cn/2012/0814/20120814015923282.jpg!200",
     "homepage": "http://dandong.nen.com.cn/",
     "stationUuid": "f884e75c-1cdd-4a4a-8b23-37bfe1fe55fa",
-    "checkedAt": "2026-11-29T12:28:28.947Z",
+    "checkedAt": "2026-12-03T03:00:49.607Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "宜昌交通广播",
+    "url": "https://liveplay.ycrmt.cn/fm/jtt.m3u8",
+    "country": "CN",
+    "type": "traffic information",
+    "tags": [
+      "traffic information"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "http://pic.qtfm.cn/2018/0308/20180308105236.jpeg!200",
+    "homepage": "https://www.cn3x.com.cn/index.html",
+    "stationUuid": "54f8ff9a-2183-4998-9a04-9e3c5a220c64",
+    "checkedAt": "2026-12-03T03:00:51.102Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "宿州交通广播",
@@ -5713,26 +5744,7 @@
     "favicon": "http://pic.qingting.fm/2015/0409/20150409103501988.jpg",
     "homepage": "http://www.ahsz.tv/",
     "stationUuid": "5c4940a2-55ee-4e9c-8751-eac9fa6417f2",
-    "checkedAt": "2026-11-29T12:28:30.271Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "海口旅游交通广播",
-    "url": "https://live2.hkbtv.cn/live/fm954.m3u8",
-    "country": "CN",
-    "type": "traffic information",
-    "tags": [
-      "traffic information"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://zos.hkbtv.cn/hgw-static/harmonyos/ba0b7a31-f4fd-4e2e-a117-d99ccbd820f8.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260606T071832Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Credential=7NNOZ3KF7E624SU2WF7E%2F20260606%2F%2Fs3%2Faws4_request&X-Amz-Signature=8f42a49d841d54bed5853d684398c0548f3769fe3027d04349aa0be8df2b7593",
-    "homepage": "https://www.hkbtv.cn/#/",
-    "stationUuid": "2cac76e3-444b-4583-bdd1-ecf554a3a28d",
-    "checkedAt": "2026-11-29T12:28:30.969Z",
+    "checkedAt": "2026-12-03T03:00:51.447Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5751,7 +5763,7 @@
     "favicon": null,
     "homepage": "http://www.xfdown.com/soft/155512.html",
     "stationUuid": "97ad9954-0000-44cb-854f-497278e7a7ca",
-    "checkedAt": "2026-11-29T12:28:34.844Z",
+    "checkedAt": "2026-12-03T03:00:56.683Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5770,7 +5782,7 @@
     "favicon": "https://nginx-dlrm.dlrm.cn/dlrm/site1/resource/tv/dlrm/202511/14/49331907-cfbb-4636-b0ec-406aa8987e93.png",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "b4a2f55f-8eec-4034-9518-6fa0de776748",
-    "checkedAt": "2026-11-29T12:28:34.878Z",
+    "checkedAt": "2026-12-03T03:00:56.744Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5789,7 +5801,7 @@
     "favicon": "https://pic.qtfm.cn/2018/0117/20180117115019.jpeg",
     "homepage": "http://www.tstv.cn/",
     "stationUuid": "c9a32b20-acf0-42d7-8ac3-dd456cec8298",
-    "checkedAt": "2026-11-29T12:28:35.433Z",
+    "checkedAt": "2026-12-03T03:00:56.805Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5808,7 +5820,7 @@
     "favicon": "https://pic.qtfm.cn/2019/0201/20190201091856.jpeg",
     "homepage": "http://www.chiznews.com/",
     "stationUuid": "cda6ce7f-9af4-45cd-b343-9a4f1441168d",
-    "checkedAt": "2026-11-29T12:28:36.774Z",
+    "checkedAt": "2026-12-03T03:00:58.637Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5827,10 +5839,29 @@
     "favicon": null,
     "homepage": "https://www.gystv.com/",
     "stationUuid": "41c76094-5d06-4e20-a8c7-a61f01c9ea20",
-    "checkedAt": "2026-11-29T12:28:39.359Z",
+    "checkedAt": "2026-12-03T03:01:00.036Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "镇江交通广播",
+    "url": "https://zjtv-wshls.homecdn.com/live/6451e.m3u8",
+    "country": "CN",
+    "type": "traffic radio broadcast",
+    "tags": [
+      "traffic radio broadcast"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "chinese",
+    "favicon": "http://pic.qtfm.cn/2012/0809/20120809023827782.jpg!200",
+    "homepage": "https://www.zjmc.tv/",
+    "stationUuid": "03df6961-f7a7-46d7-b50b-f7417027aba5",
+    "checkedAt": "2026-12-03T03:01:00.919Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "BTV影视伴音",
@@ -5846,10 +5877,10 @@
     "favicon": null,
     "homepage": "https://www.brtv.org.cn/mobile/",
     "stationUuid": "25551838-e7c7-43cc-a1e7-7afac24f1bfe",
-    "checkedAt": "2026-11-29T12:28:41.002Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "checkedAt": "2026-12-03T03:01:02.720Z",
+    "status": 404,
+    "contentType": "application/vnd.apple.mpegurl",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "西安移动电视",
@@ -5865,7 +5896,7 @@
     "favicon": "https://so1.360tres.com/t011098ae17ba650adc.jpg",
     "homepage": "https://v.xiancity.cn/",
     "stationUuid": "444e9a7b-b8bb-4eec-b2d8-e58caf8dfac9",
-    "checkedAt": "2026-11-29T12:28:44.356Z",
+    "checkedAt": "2026-12-03T03:01:05.508Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5884,7 +5915,7 @@
     "favicon": "https://bkimg.cdn.bcebos.com/pic/80cb39dbb6fd5266d0161fef0654802bd40734fa98be?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
     "homepage": "http://tieling.nen.com.cn/",
     "stationUuid": "aeb79487-a8f7-4899-9c66-d760e738ce00",
-    "checkedAt": "2026-11-29T12:28:44.839Z",
+    "checkedAt": "2026-12-03T03:01:05.733Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5901,7 +5932,7 @@
     "favicon": null,
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "4417592a-b730-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:45.500Z",
+    "checkedAt": "2026-12-03T03:01:06.393Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5918,7 +5949,7 @@
     "favicon": null,
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "9323ddbd-b730-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:45.526Z",
+    "checkedAt": "2026-12-03T03:01:06.519Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5935,7 +5966,7 @@
     "favicon": null,
     "homepage": "http://www.cctv.com/",
     "stationUuid": "0433b02c-3742-11e9-9b4e-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:45.817Z",
+    "checkedAt": "2026-12-03T03:01:06.868Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -5952,7 +5983,7 @@
     "favicon": null,
     "homepage": "http://www.zgqx.gov.cn/",
     "stationUuid": "65a10f20-c24b-11e9-8502-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:46.778Z",
+    "checkedAt": "2026-12-03T03:01:07.777Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5969,7 +6000,7 @@
     "favicon": null,
     "homepage": "https://www.vfm995.com/pc.html",
     "stationUuid": "f686ae25-b33c-4f4b-977a-b7865945b815",
-    "checkedAt": "2026-11-29T12:28:47.073Z",
+    "checkedAt": "2026-12-03T03:01:08.035Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5986,7 +6017,7 @@
     "favicon": null,
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "2b013028-fd6d-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:47.751Z",
+    "checkedAt": "2026-12-03T03:01:08.281Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6003,7 +6034,7 @@
     "favicon": "http://www.hljtv.com/hljtv.ico",
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "f94655b7-fd6b-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:47.754Z",
+    "checkedAt": "2026-12-03T03:01:08.284Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6020,7 +6051,7 @@
     "favicon": null,
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "2a4eef07-fd6e-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:47.769Z",
+    "checkedAt": "2026-12-03T03:01:08.290Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6037,7 +6068,7 @@
     "favicon": "http://www.hljtv.com/hljtv.ico",
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "b07ecaf1-fd6d-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:47.791Z",
+    "checkedAt": "2026-12-03T03:01:08.292Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6054,7 +6085,7 @@
     "favicon": "http://www.hljtv.com/hljtv.ico",
     "homepage": "http://www.hljtv.com/",
     "stationUuid": "a70e03d2-fd6c-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:47.795Z",
+    "checkedAt": "2026-12-03T03:01:08.294Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6071,24 +6102,24 @@
     "favicon": "http://www.huangchuan.gov.cn/favicon.ico",
     "homepage": "http://www.huangchuan.gov.cn/",
     "stationUuid": "3d0e9714-f984-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:48.929Z",
+    "checkedAt": "2026-12-03T03:01:08.961Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
   },
   {
-    "name": "Kiangsu Health Radio",
-    "url": "http://lzlive.vojs.cn/EWpb5Ov/92/live.m3u8",
+    "name": "Kiangsu General News Radio",
+    "url": "http://lzlive.vojs.cn/rTyLc36/92/live.m3u8",
     "country": "CN",
     "type": "UNKNOWN",
     "tags": [],
     "codec": "UNKNOWN",
     "bitrate": 0,
     "language": "chinese",
-    "favicon": null,
+    "favicon": "http://www.vojs.cn/favicon.ico",
     "homepage": "http://www.vojs.cn/",
-    "stationUuid": "cacb51e2-ba8b-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:49.602Z",
+    "stationUuid": "ade84795-ba89-11e8-aaf2-52543be04c81",
+    "checkedAt": "2026-12-03T03:01:09.464Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6105,7 +6136,7 @@
     "favicon": null,
     "homepage": "http://www.guangshan.gov.cn/",
     "stationUuid": "37dc665f-c24a-11e9-8502-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:50.830Z",
+    "checkedAt": "2026-12-03T03:01:11.005Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6122,7 +6153,7 @@
     "favicon": null,
     "homepage": "http://www.qguiyang.cn/",
     "stationUuid": "1fc70394-b9b1-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:51.036Z",
+    "checkedAt": "2026-12-03T03:01:11.196Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6139,7 +6170,7 @@
     "favicon": null,
     "homepage": "http://www.qguiyang.cn/",
     "stationUuid": "48deb640-b9b1-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:51.263Z",
+    "checkedAt": "2026-12-03T03:01:11.361Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6156,7 +6187,7 @@
     "favicon": null,
     "homepage": "http://www.mengzhou.gov.cn/",
     "stationUuid": "16147a52-0de2-11ea-a87e-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:51.695Z",
+    "checkedAt": "2026-12-03T03:01:11.681Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6173,7 +6204,7 @@
     "favicon": null,
     "homepage": "http://www.myntv.cn/",
     "stationUuid": "f6f2b276-bff5-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:51.943Z",
+    "checkedAt": "2026-12-03T03:01:11.785Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6190,7 +6221,7 @@
     "favicon": null,
     "homepage": "http://www.hnxx.gov.cn/",
     "stationUuid": "e2cb53e9-d45d-11e9-a861-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:54.875Z",
+    "checkedAt": "2026-12-03T03:01:14.026Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6207,7 +6238,7 @@
     "favicon": null,
     "homepage": "http://www.qtv.com.cn/",
     "stationUuid": "b2db59b9-bda9-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:56.971Z",
+    "checkedAt": "2026-12-03T03:01:16.961Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6224,7 +6255,7 @@
     "favicon": null,
     "homepage": "http://tv.yuzhou.net.cn/",
     "stationUuid": "dc95bebf-cee3-11e9-a861-52543be04c81",
-    "checkedAt": "2026-11-29T12:28:59.439Z",
+    "checkedAt": "2026-12-03T03:01:18.346Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6241,7 +6272,7 @@
     "favicon": "https://hellostreetcat.com/favicon.ico",
     "homepage": "https://hellostreetcat.com/",
     "stationUuid": "64bbcac5-a658-4f7e-a5fb-3a5cc1be9f04",
-    "checkedAt": "2026-11-29T12:28:59.752Z",
+    "checkedAt": "2026-12-03T03:01:18.528Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6258,7 +6289,7 @@
     "favicon": "http://tv.haoqu99.com/d/file/2016/0621/20160621010247354.jpg",
     "homepage": "https://www.runsky.com/",
     "stationUuid": "45023230-2687-4487-88fa-bca98d078c41",
-    "checkedAt": "2026-11-29T12:29:05.347Z",
+    "checkedAt": "2026-12-03T03:01:23.891Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -6275,24 +6306,7 @@
     "favicon": "https://www.tv-asahi.co.jp/favicon.ico",
     "homepage": "https://www.tv-asahi.co.jp/",
     "stationUuid": "f557e499-a0d9-44c0-9eea-49c42364f78b",
-    "checkedAt": "2026-11-29T12:29:06.755Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "江西信息交通广播",
-    "url": "http://live.ximalaya.com/radio-first-page-app/live/609/64.m3u8",
-    "country": "CN",
-    "type": "UNKNOWN",
-    "tags": [],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "http://pic.qingting.fm/2022/0712/20220712044858.jpeg",
-    "homepage": "https://www.jxntv.cn/?mnlhl=16821",
-    "stationUuid": "69ab09eb-67d4-4ebe-b2e8-9cc4cec64a39",
-    "checkedAt": "2026-11-29T12:29:08.062Z",
+    "checkedAt": "2026-12-03T03:01:25.019Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6309,7 +6323,7 @@
     "favicon": "http://www.uniqueradio.jp/favicon.ico",
     "homepage": "http://www.uniqueradio.jp/",
     "stationUuid": "55dbe1e7-ab0c-4956-bce3-3f00b4e8e0be",
-    "checkedAt": "2026-11-29T12:29:09.263Z",
+    "checkedAt": "2026-12-03T03:01:26.418Z",
     "status": 503,
     "contentType": "text/html",
     "lastFailure": "HTTP 503"
@@ -6326,7 +6340,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "a82870a5-1533-45a3-b268-3ce56e462503",
-    "checkedAt": "2026-11-29T12:29:09.469Z",
+    "checkedAt": "2026-12-03T03:01:26.613Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6343,7 +6357,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "fac57b97-83a9-47b4-874e-a3ab5c3e2bff",
-    "checkedAt": "2026-11-29T12:29:09.597Z",
+    "checkedAt": "2026-12-03T03:01:26.841Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6360,7 +6374,7 @@
     "favicon": null,
     "homepage": "https://www.fqxww.cn/",
     "stationUuid": "bf8f7ac9-b963-4692-b406-5a2ece95b17a",
-    "checkedAt": "2026-11-29T12:29:10.232Z",
+    "checkedAt": "2026-12-03T03:01:27.186Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6377,27 +6391,27 @@
     "favicon": "null",
     "homepage": "https://fm995.ddns.net/hls1/fm995.m3u8",
     "stationUuid": "56b490bf-0565-4016-8b5d-e5ae40523e2a",
-    "checkedAt": "2026-11-29T12:29:10.872Z",
+    "checkedAt": "2026-12-03T03:01:27.763Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "甘孜康巴藏语综合广播",
-    "url": "https://m3u8channel.ganzitv.com/nmip-media/audiolive/audio100645/playlist.m3u8",
+    "name": "盘山电台FM93.9",
+    "url": "http://live.ximalaya.com/radio-first-page-app/live/1069/64.m3u8",
     "country": "CN",
     "type": "UNKNOWN",
     "tags": [],
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "language": "tibetan",
-    "favicon": null,
-    "homepage": "http://www.ganzitv.com/",
-    "stationUuid": "8c864fe5-3ef8-49a7-b906-7b7959eda334",
-    "checkedAt": "2026-11-29T12:29:11.112Z",
-    "status": 504,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 504"
+    "language": "chinese",
+    "favicon": "http://fm1007.com/images/1069.jpg",
+    "homepage": "https://www.tianyancha.com/company/3098341241",
+    "stationUuid": "20555741-1426-44a2-b0cb-d45654b754f8",
+    "checkedAt": "2026-12-03T03:01:27.903Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "綠邨電台",
@@ -6411,7 +6425,7 @@
     "favicon": "https://mfm995.com/wp-content/uploads/2022/09/cropped-icon20220930_1.png",
     "homepage": "https://mfm995.com/",
     "stationUuid": "030d3fc5-a775-4c61-a671-497766a51f32",
-    "checkedAt": "2026-11-29T12:29:11.445Z",
+    "checkedAt": "2026-12-03T03:01:28.061Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6428,10 +6442,27 @@
     "favicon": null,
     "homepage": "https://www.gdtv.cn/",
     "stationUuid": "56fc3a43-a6bb-4bc4-ba9d-6ddb3ba48c57",
-    "checkedAt": "2026-11-29T12:29:11.448Z",
+    "checkedAt": "2026-12-03T03:01:28.077Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "腹股沟第三方他还会",
+    "url": "https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8",
+    "country": "CN",
+    "type": "UNKNOWN",
+    "tags": [],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://shenniaotv.com/",
+    "stationUuid": "3aa38e34-aee5-47a7-a496-d51407223009",
+    "checkedAt": "2026-12-03T03:01:28.251Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "衡阳综合广播官播",
@@ -6445,7 +6476,7 @@
     "favicon": "http://www.hydst.com/UploadsGD/Images/MidThumbnail/20210708/2021070809472963710.jpg",
     "homepage": "http://www.hydst.com/hygdindex.html",
     "stationUuid": "f88ea47f-d059-4bcb-b413-e35bcb6ca164",
-    "checkedAt": "2026-11-29T12:29:12.019Z",
+    "checkedAt": "2026-12-03T03:01:28.736Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6464,7 +6495,7 @@
     "favicon": null,
     "homepage": "https://www.radio.cn/pc-portal/erji/radioStation.html",
     "stationUuid": "cf3316eb-d3c5-4328-9a88-f256fceb4261",
-    "checkedAt": "2026-11-29T12:29:21.397Z",
+    "checkedAt": "2026-12-03T03:01:36.708Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"

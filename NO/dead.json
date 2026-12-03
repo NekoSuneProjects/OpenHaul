@@ -17,7 +17,7 @@
     "favicon": "https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.HOAywCIcPgJ0vItUYj6ksgAAAA%3Fr%3D0%26pid%3DApi&sp=1790487437T07a588a42d19ba595cbc40d918a2b48de4a3db9c7dc6720acd5555be8cf95eef",
     "homepage": "https://www.aor.am/",
     "stationUuid": "c045ad63-eb22-4a3e-8148-763bdd67609f",
-    "checkedAt": "2026-11-29T13:02:17.320Z",
+    "checkedAt": "2026-12-03T03:36:31.154Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -40,7 +40,7 @@
     "favicon": null,
     "homepage": "https://radiometro.no/",
     "stationUuid": "7b1266f2-da4f-47a9-9f50-d689a8d64d3f",
-    "checkedAt": "2026-11-29T13:02:17.519Z",
+    "checkedAt": "2026-12-03T03:36:31.313Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -63,7 +63,7 @@
     "favicon": "https://5000bergen.no/wp-content/uploads/2020/06/cropped-favicon-32x32.png",
     "homepage": "https://5000bergen.no/",
     "stationUuid": "2f147458-9d03-47e3-a3c5-50e1c62459f5",
-    "checkedAt": "2026-11-29T13:02:17.687Z",
+    "checkedAt": "2026-12-03T03:36:31.488Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -85,10 +85,31 @@
     "favicon": "https://pbs.twimg.com/media/Fn3VyiVWQAAqut9?format=png",
     "homepage": "https://www.radioguide.fm/internet-radio-norway/unleashing-epic-soundtrack",
     "stationUuid": "fb4fa30f-071a-4f76-a27d-ff4fa80016c5",
-    "checkedAt": "2026-11-29T13:02:17.891Z",
+    "checkedAt": "2026-12-03T03:36:31.715Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "radiOrakel",
+    "url": "https://stream.radiorakel.no/radiorakel_hq",
+    "country": "NO",
+    "type": "feminist",
+    "tags": [
+      "feminist",
+      "minority genders",
+      "progressive politics"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "norwegian",
+    "favicon": "https://radiorakel.no/wp-content/uploads/2024/10/logo-radiorakel-fm-99.3.png",
+    "homepage": "https://radiorakel.no/",
+    "stationUuid": "d09031a8-abea-44dc-bb5b-d7739ec28ceb",
+    "checkedAt": "2026-12-03T03:36:31.721Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "1FM Jazz",
@@ -104,7 +125,7 @@
     "favicon": "https://www.1fmmolde.com/uploads/1/2/2/5/122527073/jazz_orig.png",
     "homepage": "https://www.1fmmolde.com/",
     "stationUuid": "81564356-298b-45a5-99e0-446e83e5981a",
-    "checkedAt": "2026-11-29T13:02:18.741Z",
+    "checkedAt": "2026-12-03T03:36:32.401Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -123,7 +144,7 @@
     "favicon": null,
     "homepage": "https://www.aor.am/",
     "stationUuid": "f60e9207-5acf-4073-995a-805ffb7c21d9",
-    "checkedAt": "2026-11-29T13:02:18.824Z",
+    "checkedAt": "2026-12-03T03:36:32.550Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -143,7 +164,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/logo/1/77071.v16.png",
     "homepage": "https://www.aor.am/",
     "stationUuid": "b95ee41d-7322-4533-9421-c70122cde00b",
-    "checkedAt": "2026-11-29T13:02:18.843Z",
+    "checkedAt": "2026-12-03T03:36:32.570Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -160,7 +181,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/420/1fm-rock.0a45dd11.png",
     "homepage": "https://www.1fmmolde.com/",
     "stationUuid": "b5b89594-8687-495b-90bf-3834b26e354a",
-    "checkedAt": "2026-11-29T13:02:19.224Z",
+    "checkedAt": "2026-12-03T03:36:32.953Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -177,27 +198,10 @@
     "favicon": null,
     "homepage": "https://5000bergen.no/",
     "stationUuid": "52458b21-a252-4391-b1d7-cc77174a9b6f",
-    "checkedAt": "2026-11-29T13:02:19.299Z",
+    "checkedAt": "2026-12-03T03:36:33.013Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
-  },
-  {
-    "name": "Nærkanalen",
-    "url": "https://stream.radiomeloy.no:8003/radiomeloy",
-    "country": "NO",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 160,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://narkanalen.no/",
-    "stationUuid": "c84b3d3a-1ba1-4fc7-bfa1-c8d0ba0b4652",
-    "checkedAt": "2026-11-29T13:02:19.583Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radio Rox",
@@ -211,10 +215,27 @@
     "favicon": "https://radiorox.no/wp-content/uploads/2017/09/rox-logo.png",
     "homepage": "https://radiorox.no/",
     "stationUuid": "b52a92d5-a8c1-4120-8318-46854c657378",
-    "checkedAt": "2026-11-29T13:02:21.615Z",
+    "checkedAt": "2026-12-03T03:36:35.553Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "radiOrakel FM 99.3",
+    "url": "https://stream.radiorakel.no/fm993.mp3",
+    "country": "NO",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://radiorakel.no/wp-content/uploads/2020/06/RoR_Logo_Transparent_compact-1.png",
+    "homepage": "https://radiorakel.no/",
+    "stationUuid": "31b93aef-1b32-4a6f-b91a-dea7d92e691b",
+    "checkedAt": "2026-12-03T03:36:35.785Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "RRA",
@@ -228,7 +249,7 @@
     "favicon": null,
     "homepage": "http://rastaarena.no/",
     "stationUuid": "b184b203-10d1-45aa-8d16-6ba8a5be5f4b",
-    "checkedAt": "2026-11-29T13:02:21.929Z",
+    "checkedAt": "2026-12-03T03:36:35.808Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -245,7 +266,7 @@
     "favicon": "https://www.scansat.no/favicon.ico",
     "homepage": "https://www.scansat.no/",
     "stationUuid": "84554245-69c3-4e7d-a1ef-681b7bb79120",
-    "checkedAt": "2026-11-29T13:02:22.017Z",
+    "checkedAt": "2026-12-03T03:36:36.006Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -262,7 +283,7 @@
     "favicon": "https://www.radiototen.no/favicon.ico",
     "homepage": "https://www.radiototen.no/",
     "stationUuid": "41bdec91-34d0-4396-b783-6ab940dde681",
-    "checkedAt": "2026-11-29T13:02:22.633Z",
+    "checkedAt": "2026-12-03T03:36:36.603Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -281,7 +302,7 @@
     "favicon": null,
     "homepage": "https://radiometro.no/",
     "stationUuid": "c85ea118-4061-4b4e-bf09-9dc68ff14a0d",
-    "checkedAt": "2026-11-29T13:02:22.888Z",
+    "checkedAt": "2026-12-03T03:36:37.207Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -298,7 +319,7 @@
     "favicon": null,
     "homepage": "https://www.aor.am/",
     "stationUuid": "946cc55d-1638-46ea-9cbf-87c593d52cde",
-    "checkedAt": "2026-11-29T13:02:23.590Z",
+    "checkedAt": "2026-12-03T03:36:43.051Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -315,7 +336,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "cf6ffaa0-2e00-4b76-a6b7-00cf04b1a2a8",
-    "checkedAt": "2026-11-29T13:02:23.652Z",
+    "checkedAt": "2026-12-03T03:36:43.082Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -332,7 +353,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/radio-korgen-direkte/",
     "stationUuid": "1806358e-7444-42e5-9c80-00606c483e24",
-    "checkedAt": "2026-11-29T13:02:23.940Z",
+    "checkedAt": "2026-12-03T03:36:43.194Z",
     "status": 404,
     "contentType": "application/json",
     "lastFailure": "HTTP 404"
@@ -351,7 +372,7 @@
     "favicon": "https://www.radio.net/images/broadcasts/ff/1e/10026/1/c300.png",
     "homepage": "https://radiometro.no/",
     "stationUuid": "090afb3b-63dc-439b-bd7f-5ea81122d620",
-    "checkedAt": "2026-11-29T13:02:25.997Z",
+    "checkedAt": "2026-12-03T03:36:44.377Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -370,7 +391,7 @@
     "favicon": "null",
     "homepage": "http://108.59.11.81:10107/stream",
     "stationUuid": "246132bf-4896-47c4-b94d-0855def3b7ec",
-    "checkedAt": "2026-11-29T13:02:26.548Z",
+    "checkedAt": "2026-12-03T03:36:44.666Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

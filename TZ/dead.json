@@ -1,5 +1,47 @@
 [
   {
+    "name": "ABM FM",
+    "url": "https://cast1.my-control-panel.com/proxy/abmfm/abm",
+    "country": "TZ",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "tanzania",
+      "tz"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=ABM+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "f7cef009-3a30-4270-846d-c9906820732e",
+    "checkedAt": "2026-12-03T03:50:04.936Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Shammah Fm",
+    "url": "https://stream.rcast.net/71593",
+    "country": "TZ",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "tanzania",
+      "tz"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=Shammah+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "3b4f1f4e-7630-40bb-8f43-c613238b8366",
+    "checkedAt": "2026-12-03T03:50:06.936Z",
+    "status": 403,
+    "contentType": "text/plain; charset=utf-8",
+    "lastFailure": "HTTP 403"
+  },
+  {
     "name": "street One radio",
     "url": "http://stream.zeno.fm/d3as2fmadnruv",
     "country": "TZ",
@@ -17,32 +59,10 @@
     "favicon": null,
     "homepage": "https://streetoneradiotz.blogspot.com/",
     "stationUuid": "71c1fb57-34bf-4501-a2db-730ff9bf3a90",
-    "checkedAt": "2026-11-29T13:14:57.046Z",
+    "checkedAt": "2026-12-03T03:50:07.740Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Makie Max Radio",
-    "url": "https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1",
-    "country": "TZ",
-    "type": "entertainment",
-    "tags": [
-      "entertainment",
-      "news",
-      "sports",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": "kiswahili,swahili",
-    "favicon": "https://www.dropbox.com/scl/fi/x7vljyzk9rkibiwmq1364/IMG-20261018-WA8046.jpg",
-    "homepage": "https://makiemaxinstaller.blogspot.com/",
-    "stationUuid": "bdc5ea78-cd94-4408-884e-34fd64647dcc",
-    "checkedAt": "2026-11-29T13:14:57.048Z",
-    "status": 502,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 502"
   },
   {
     "name": "Radio Ngamia",
@@ -56,7 +76,7 @@
     "favicon": "http://radiongamia.com/favicon.ico",
     "homepage": "http://radiongamia.com/",
     "stationUuid": "22772c9d-86fd-4825-b98d-3883c48e31ad",
-    "checkedAt": "2026-11-29T13:14:57.663Z",
+    "checkedAt": "2026-12-03T03:50:08.909Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

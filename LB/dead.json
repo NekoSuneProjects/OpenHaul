@@ -15,7 +15,7 @@
     "favicon": "https://matrixfmlebanon.com/assets/img/icns/apple-touch-icon-180x180.png",
     "homepage": "https://matrixfmlebanon.com/",
     "stationUuid": "862001c7-1ff4-4573-b936-40f634d8be45",
-    "checkedAt": "2026-11-29T12:53:09.058Z",
+    "checkedAt": "2026-12-03T03:27:01.915Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -41,7 +41,7 @@
     "favicon": null,
     "homepage": "https://clickfm.net/",
     "stationUuid": "2c076f29-e122-4f09-a853-f99b294a3569",
-    "checkedAt": "2026-11-29T12:53:09.576Z",
+    "checkedAt": "2026-12-03T03:27:02.449Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -60,46 +60,30 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "cee5d76c-dc30-4446-b4b4-db1512bbad2f",
-    "checkedAt": "2026-11-29T12:53:09.737Z",
+    "checkedAt": "2026-12-03T03:27:02.563Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "BeLight FM 104.1",
-    "url": "https://cast4.my-control-panel.com/proxy/radiode1/stream",
+    "name": "Radio YaSour",
+    "url": "https://yasourfm.radioca.st/stream",
     "country": "LB",
-    "type": "christian",
+    "type": "community",
     "tags": [
-      "christian"
+      "community",
+      "news"
     ],
     "codec": "MP3",
-    "bitrate": 128,
+    "bitrate": 96,
     "language": "arabic",
-    "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/6f/01/0d6f0155-d824-6b35-70c3-edaf765cb8f9/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/1024x1024bb.jpg",
-    "homepage": "https://belight.fm/",
-    "stationUuid": "24a69c54-7237-4573-9669-e907f7b51ff1",
-    "checkedAt": "2026-11-29T12:53:10.183Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Fame FM Lebanon",
-    "url": "https://l3.itworkscdn.net/itwaudio/9044/stream",
-    "country": "LB",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": "https://www.instagram.com/favicon.ico",
-    "homepage": "https://www.instagram.com/famefmlb",
-    "stationUuid": "d275b356-1068-4012-a46a-46e340e12ab9",
-    "checkedAt": "2026-11-29T12:53:13.169Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
+    "favicon": "https://www.yasour.org/themes/yas/assets/images/logo2.png",
+    "homepage": "https://yasour.org/",
+    "stationUuid": "5cde6cd5-2916-46e4-945b-b92222a0d981",
+    "checkedAt": "2026-12-03T03:27:03.627Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Voice of Van",
@@ -113,27 +97,10 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "797a3f43-9ff0-4173-8071-6f3f21e664ed",
-    "checkedAt": "2026-11-29T12:53:13.587Z",
+    "checkedAt": "2026-12-03T03:27:06.687Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Sawt Al Farah 104.3 FM",
-    "url": "https://l3.itworkscdn.net/itwaudio/9036/stream",
-    "country": "LB",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": "https://graph.facebook.com/sawtalfarah/picture?width=1024&height=1024",
-    "homepage": "https://sawtalfarah.com/",
-    "stationUuid": "c4a64f1f-b77d-47b2-8187-f472a52669c3",
-    "checkedAt": "2026-11-29T12:53:13.661Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
   },
   {
     "name": "Sawt El Wifak",
@@ -147,10 +114,10 @@
     "favicon": null,
     "homepage": "https://sawtelwifak.com/",
     "stationUuid": "5a6f9ddf-6ad5-4eec-bc91-dcce53927f40",
-    "checkedAt": "2026-11-29T12:53:13.882Z",
-    "status": 504,
+    "checkedAt": "2026-12-03T03:27:07.016Z",
+    "status": 404,
     "contentType": "text/html",
-    "lastFailure": "HTTP 504"
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Aghani Aghani TV",
@@ -166,7 +133,7 @@
     "favicon": "https://aghaniaghani.com/images/logo.png",
     "homepage": "https://aghaniaghani.com/",
     "stationUuid": "3f2c9689-bfb2-479c-9ecf-b0e80a360d6f",
-    "checkedAt": "2026-11-29T12:53:14.345Z",
+    "checkedAt": "2026-12-03T03:27:07.440Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"

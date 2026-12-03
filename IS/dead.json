@@ -1,25 +1,22 @@
 [
   {
-    "name": "Suðurland FM",
-    "url": "https://ice-11.spilarinn.is/xsudurlandfm",
+    "name": "Útvarp Boðun",
+    "url": "https://bodun.is:8443/stream?type=.mp3",
     "country": "IS",
-    "type": "country",
+    "type": "christian",
     "tags": [
-      "country",
-      "pop",
-      "rock",
-      "varied"
+      "christian"
     ],
     "codec": "MP3",
-    "bitrate": 0,
+    "bitrate": 128,
     "language": "icelandic",
-    "favicon": "https://www.sudurlandfm.is/wp-content/uploads/2016/05/logo_blue-3.png",
-    "homepage": "https://www.sudurlandfm.is/",
-    "stationUuid": "625512ba-218e-49b5-a676-efc76c5871c7",
-    "checkedAt": "2026-11-29T12:50:52.682Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "favicon": null,
+    "homepage": "https://bodun.is/",
+    "stationUuid": "1101aa57-b5b0-434b-8c66-fa979f9239be",
+    "checkedAt": "2026-12-03T03:24:30.527Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Cathedral 13",
@@ -33,7 +30,7 @@
     "favicon": "http://cathedral13.com/wp-content/uploads/2017/10/c13logo13-170x170.png",
     "homepage": "http://cathedral13.com/#!",
     "stationUuid": "efc88f87-3dfa-4478-9c8f-fa0148804328",
-    "checkedAt": "2026-11-29T12:50:52.962Z",
+    "checkedAt": "2026-12-03T03:24:32.223Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
