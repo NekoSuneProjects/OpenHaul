@@ -18,7 +18,7 @@
     "favicon": "https://www.ouiradio.com/wp-content/uploads/2023/06/OUI-Radio-Logo-White-5000.png",
     "homepage": "https://www.ouiradio.com/",
     "stationUuid": "d7c6d471-0e42-4f73-8c2b-4c4203227d0e",
-    "checkedAt": "2026-12-03T03:28:18.052Z",
+    "checkedAt": "2026-12-05T13:09:18.618Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -44,30 +44,30 @@
     "favicon": "https://rod.ouiradio.com/images/OUi-Radio-Rodrigues-Logo.png",
     "homepage": "https://rod.ouiradio.com/",
     "stationUuid": "91be8181-df6c-4874-8f1a-dabd6fdc943e",
-    "checkedAt": "2026-12-03T03:28:18.055Z",
+    "checkedAt": "2026-12-05T13:09:18.641Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Top FM Mauritius",
-    "url": "https://s3.voscast.com:10153/stream",
+    "name": "MBC Kool FM",
+    "url": "https://radio.mbconline.xyz/hls/koolfm.m3u8",
     "country": "MU",
-    "type": "hits",
+    "type": "dance",
     "tags": [
-      "hits",
-      "music"
+      "dance",
+      "pop"
     ],
-    "codec": null,
+    "codec": "UNKNOWN",
     "bitrate": 0,
-    "language": "french",
+    "language": "english,french",
     "favicon": null,
-    "homepage": "https://topfm.mu/",
-    "stationUuid": "ade5bafd-7dce-4340-b61f-86619a26d183",
-    "checkedAt": "2026-12-03T03:28:18.188Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "homepage": "https://mbcradio.tv/",
+    "stationUuid": "adb22f44-ff89-43ae-8406-6632c85298d0",
+    "checkedAt": "2026-12-05T13:09:18.672Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "OUi Radio Rodrigues",
@@ -81,7 +81,7 @@
     "favicon": "https://rod.ouiradio.com/images/OUi-Radio-Rodrigues-Logo.png",
     "homepage": "https://rod.ouiradio.com/",
     "stationUuid": "385b3d31-8952-464f-a1f1-a86b68d3c35e",
-    "checkedAt": "2026-12-03T03:28:18.253Z",
+    "checkedAt": "2026-12-05T13:09:18.855Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -98,7 +98,7 @@
     "favicon": "https://www.topfm.mu/sites/default/files/topfmlogo_0_0.png",
     "homepage": "https://www.topfm.mu/",
     "stationUuid": "f8620783-2536-4275-a49b-bb08b8a25e1f",
-    "checkedAt": "2026-12-03T03:28:18.557Z",
+    "checkedAt": "2026-12-05T13:09:19.251Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"

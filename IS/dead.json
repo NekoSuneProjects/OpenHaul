@@ -13,10 +13,31 @@
     "favicon": null,
     "homepage": "https://bodun.is/",
     "stationUuid": "1101aa57-b5b0-434b-8c66-fa979f9239be",
-    "checkedAt": "2026-12-03T03:24:30.527Z",
+    "checkedAt": "2026-12-05T13:05:22.948Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Snow Radio Network",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM02AAC45_SC",
+    "country": "IS",
+    "type": "iceland",
+    "tags": [
+      "iceland",
+      "is",
+      "rest-europe"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "icelandic",
+    "favicon": "https://ui-avatars.com/api/?name=Snow+Radio+Network&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "92d9cb8e-ff27-4461-b618-d740f7fb7e73",
+    "checkedAt": "2026-12-05T13:05:24.169Z",
+    "status": 404,
+    "contentType": "text/html; charset=ISO-8859-1",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Cathedral 13",
@@ -30,7 +51,7 @@
     "favicon": "http://cathedral13.com/wp-content/uploads/2017/10/c13logo13-170x170.png",
     "homepage": "http://cathedral13.com/#!",
     "stationUuid": "efc88f87-3dfa-4478-9c8f-fa0148804328",
-    "checkedAt": "2026-12-03T03:24:32.223Z",
+    "checkedAt": "2026-12-05T13:05:24.282Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

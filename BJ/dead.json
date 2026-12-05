@@ -1,36 +1,44 @@
 [
   {
-    "name": "Radio Tokpa",
-    "url": "https://radiotokpa.info/liveradio",
+    "name": "Radio RCL",
+    "url": "https://listen.radioking.com/radio/699122/stream/764123",
     "country": "BJ",
-    "type": "MP3",
-    "tags": [],
+    "type": "africa",
+    "tags": [
+      "africa",
+      "benin",
+      "bj"
+    ],
     "codec": "MP3",
-    "bitrate": 64,
-    "language": null,
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "d7fbd544-a15e-4665-9265-6e76b509c2fc",
-    "checkedAt": "2026-12-03T02:43:52.424Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+    "homepage": "https://radioking.com/",
+    "stationUuid": "e9dbe68d-4411-4838-891d-088d8aecf269",
+    "checkedAt": "2026-12-05T12:21:01.853Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
-    "name": "Radio Tokpa",
-    "url": "https://radiotokpa.info/liveradio",
+    "name": "DIMusic Trance Club  🇧🇯",
+    "url": "http://stream1.dimusic.club:11534/rw?type=.aac",
     "country": "BJ",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
+    "type": "dance",
+    "tags": [
+      "dance",
+      "electro",
+      "trance"
+    ],
+    "codec": "AAC+",
     "bitrate": 64,
-    "language": null,
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "9a34a9f9-eb0d-4eb2-938f-32f935f9635b",
-    "checkedAt": "2026-12-03T02:43:52.452Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "language": "english",
+    "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240605_205404475.jpg?alt=media&token=7e00c4a6-0db7-4d46-a07f-986ccc98b821",
+    "homepage": "http://dimusic.club/",
+    "stationUuid": "43bffd48-8e43-4344-93cc-476a30d63812",
+    "checkedAt": "2026-12-05T12:21:02.126Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   }
 ]

@@ -17,7 +17,7 @@
     "favicon": null,
     "homepage": "https://flavaradioandtv.com/",
     "stationUuid": "7f5bc9bf-6987-4644-aed2-c64c6e20805b",
-    "checkedAt": "2026-12-03T04:15:20.334Z",
+    "checkedAt": "2026-12-05T13:57:47.124Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -38,32 +38,10 @@
     "favicon": null,
     "homepage": "https://kasamaradio.com/",
     "stationUuid": "9a4b7c3f-f637-46e8-b915-2c755e475fd1",
-    "checkedAt": "2026-12-03T04:15:20.335Z",
+    "checkedAt": "2026-12-05T13:57:47.125Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Hone FM Radio 94.1",
-    "url": "https://s5.radio.co/sd5df7c98b/listen",
-    "country": "ZM",
-    "type": "afro beat",
-    "tags": [
-      "afro beat",
-      "education",
-      "news",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "english",
-    "favicon": null,
-    "homepage": "https://www.evelynhone.ac.zm/",
-    "stationUuid": "b04b7980-5aec-4f2e-80ce-7e620a1e732b",
-    "checkedAt": "2026-12-03T04:15:20.856Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
   },
   {
     "name": "K-FM 95.5",
@@ -81,52 +59,10 @@
     "favicon": null,
     "homepage": "https://kfmmansa.radio12345.com/",
     "stationUuid": "581d323f-0fe1-4aae-8cb8-f26815897284",
-    "checkedAt": "2026-12-03T04:15:20.888Z",
+    "checkedAt": "2026-12-05T13:57:47.764Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Oasis Radio",
-    "url": "https://oasisradiozambia.out.airtime.pro/oasisradiozambia_a",
-    "country": "ZM",
-    "type": "christian",
-    "tags": [
-      "christian",
-      "gospel",
-      "religious"
-    ],
-    "codec": "MP3",
-    "bitrate": 64,
-    "language": "english",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "42af65ce-abef-47e2-b9b9-cb2b1f1c3aab",
-    "checkedAt": "2026-12-03T04:15:21.573Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Maria Yatsani Voice",
-    "url": "https://dreamsiteradiocp5.com/proxy/zambialusakaaac?mp=/stream",
-    "country": "ZM",
-    "type": "christian",
-    "tags": [
-      "christian",
-      "religious",
-      "talk"
-    ],
-    "codec": "AAC+",
-    "bitrate": 48,
-    "language": "english",
-    "favicon": null,
-    "homepage": "https://www.radiomaria.co.zm/",
-    "stationUuid": "74f66d82-991e-439c-9d81-69446f4d954f",
-    "checkedAt": "2026-12-03T04:15:21.619Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
   },
   {
     "name": "RCZ Foston Radio",
@@ -144,34 +80,54 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "87559094-0e45-49ad-ba5b-7b6cd2f7917c",
-    "checkedAt": "2026-12-03T04:15:21.803Z",
+    "checkedAt": "2026-12-05T13:57:48.568Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Byta FM",
-    "url": "https://s13.myradiostream.com/38946/listen.mp3",
+    "name": "Gifts and Blessings Radio",
+    "url": "https://stream.zeno.fm/h575zb67schvv",
     "country": "ZM",
-    "type": "news",
+    "type": "gospel",
     "tags": [
-      "news",
-      "talk"
+      "gospel"
     ],
     "codec": "MP3",
-    "bitrate": 96,
+    "bitrate": 128,
     "language": "english",
     "favicon": null,
     "homepage": null,
-    "stationUuid": "6fa4b5a6-a1cf-4944-ad95-e766aca9745b",
-    "checkedAt": "2026-12-03T04:15:22.910Z",
-    "status": null,
+    "stationUuid": "558541ab-0279-4c48-886c-e2b6c4560e45",
+    "checkedAt": "2026-12-05T13:57:48.978Z",
+    "status": 503,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 503"
   },
   {
-    "name": "Choma Maanu Radio Station",
-    "url": "https://s26.myradiostream.com:22860/listen.mp3/;",
+    "name": "Breeze FM Zambia",
+    "url": "https://stream-163.zeno.fm/pwythexn1v8uv",
+    "country": "ZM",
+    "type": "news",
+    "tags": [
+      "news",
+      "pop",
+      "talk"
+    ],
+    "codec": "AAC",
+    "bitrate": 19,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://breezefmchipata.com/",
+    "stationUuid": "6f13a428-4477-4c1e-a494-77c9e7b826e4",
+    "checkedAt": "2026-12-05T13:57:49.669Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Sky FM Zambia",
+    "url": "https://stream.zeno.fm/7s554b67schvv",
     "country": "ZM",
     "type": "news",
     "tags": [
@@ -179,15 +135,15 @@
       "talk"
     ],
     "codec": "MP3",
-    "bitrate": 96,
+    "bitrate": 128,
     "language": "english",
     "favicon": null,
-    "homepage": "https://choma-maanu-radio-station.mdn.live/",
-    "stationUuid": "fc0a82e8-02fa-4dc2-a4ba-56e8e30f4213",
-    "checkedAt": "2026-12-03T04:15:22.969Z",
-    "status": 401,
+    "homepage": null,
+    "stationUuid": "4924e50c-2d24-4235-97bb-9677f6d50cfb",
+    "checkedAt": "2026-12-05T13:57:50.531Z",
+    "status": 503,
     "contentType": null,
-    "lastFailure": "HTTP 401"
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Tuta Radio",
@@ -205,7 +161,7 @@
     "favicon": null,
     "homepage": "https://tutaradio.com/",
     "stationUuid": "eb76e7a2-25b7-4fb5-8415-8f39b938aee9",
-    "checkedAt": "2026-12-03T04:15:23.902Z",
+    "checkedAt": "2026-12-05T13:57:50.721Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -226,7 +182,7 @@
     "favicon": null,
     "homepage": "https://yoursfmradio.on-air.fm/",
     "stationUuid": "53abdbff-3d19-4cff-9099-1426bbad265d",
-    "checkedAt": "2026-12-03T04:15:24.025Z",
+    "checkedAt": "2026-12-05T13:57:50.798Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

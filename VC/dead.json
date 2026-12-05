@@ -1,5 +1,29 @@
 [
   {
+    "name": "Old School 94.1 FM",
+    "url": "https://ec3.yesstreaming.net:4245/stream",
+    "country": "VC",
+    "type": "80s",
+    "tags": [
+      "80s",
+      "90s",
+      "dance",
+      "disco",
+      "gospel",
+      "reggae"
+    ],
+    "codec": "AAC",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW7u-ddLakUqlSi4UMucAHo7yNKTDG2o-spkfc_WD3Dw&s=10",
+    "homepage": "https://oldschoolfm784.wixsite.com/live",
+    "stationUuid": "76025416-742b-443e-bf73-10fb5201b411",
+    "checkedAt": "2026-12-05T13:56:50.795Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
     "name": "Star FM 98.3 & 104.7 Kingstown",
     "url": "http://starradio.serverroom.net:6688/",
     "country": "VC",
@@ -17,7 +41,7 @@
     "favicon": null,
     "homepage": "http://www.star983fm.com/",
     "stationUuid": "96217456-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-03T04:14:27.428Z",
+    "checkedAt": "2026-12-05T13:56:50.799Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -38,9 +62,32 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUVwGvGr-dGeCZYYhBrXCQLJqriKtpqIkQ1XZNBILTza574AXUbSkT8KA&s=10",
     "homepage": "https://boom1069.com/",
     "stationUuid": "7ad2a622-77db-4341-bd9e-45587ee42abd",
-    "checkedAt": "2026-12-03T04:14:27.430Z",
+    "checkedAt": "2026-12-05T13:56:50.801Z",
     "status": 404,
     "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Magic 103.7 FM SVG",
+    "url": "https://video1.getstreamhosting.com:8388/stream",
+    "country": "VC",
+    "type": "hip-hop",
+    "tags": [
+      "hip-hop",
+      "oldies",
+      "pop",
+      "reggae",
+      "today's hits"
+    ],
+    "codec": "MP3",
+    "bitrate": 100,
+    "language": "english",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2E587oK-ml8MVT2Szyl4WAtstUXidczrOPcTDy2B6yOIs1yYlPujACswh&s=10",
+    "homepage": "https://www.facebook.com/magic1037svg/",
+    "stationUuid": "5db451df-eca7-4af5-8633-3402f41b3188",
+    "checkedAt": "2026-12-05T13:56:50.802Z",
+    "status": 404,
+    "contentType": "text/plain",
     "lastFailure": "HTTP 404"
   }
 ]
