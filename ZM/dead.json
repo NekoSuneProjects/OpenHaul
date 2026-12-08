@@ -17,7 +17,7 @@
     "favicon": null,
     "homepage": "https://flavaradioandtv.com/",
     "stationUuid": "7f5bc9bf-6987-4644-aed2-c64c6e20805b",
-    "checkedAt": "2026-12-05T13:57:47.124Z",
+    "checkedAt": "2026-12-08T16:30:26.437Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -38,7 +38,7 @@
     "favicon": null,
     "homepage": "https://kasamaradio.com/",
     "stationUuid": "9a4b7c3f-f637-46e8-b915-2c755e475fd1",
-    "checkedAt": "2026-12-05T13:57:47.125Z",
+    "checkedAt": "2026-12-08T16:30:26.437Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -59,7 +59,7 @@
     "favicon": null,
     "homepage": "https://kfmmansa.radio12345.com/",
     "stationUuid": "581d323f-0fe1-4aae-8cb8-f26815897284",
-    "checkedAt": "2026-12-05T13:57:47.764Z",
+    "checkedAt": "2026-12-08T16:30:26.976Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -80,10 +80,30 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "87559094-0e45-49ad-ba5b-7b6cd2f7917c",
-    "checkedAt": "2026-12-05T13:57:48.568Z",
+    "checkedAt": "2026-12-08T16:30:27.792Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Zed 365",
+    "url": "https://stream.zeno.fm/7wlks3yk2ogtv",
+    "country": "ZM",
+    "type": "education",
+    "tags": [
+      "education",
+      "pop"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "96cc99eb-4cc4-49bc-a04a-8297c2b61a54",
+    "checkedAt": "2026-12-08T16:30:28.099Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Gifts and Blessings Radio",
@@ -99,31 +119,31 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "558541ab-0279-4c48-886c-e2b6c4560e45",
-    "checkedAt": "2026-12-05T13:57:48.978Z",
-    "status": 503,
+    "checkedAt": "2026-12-08T16:30:28.204Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "HTTP 401"
   },
   {
-    "name": "Breeze FM Zambia",
-    "url": "https://stream-163.zeno.fm/pwythexn1v8uv",
+    "name": "Elite Radio Zm",
+    "url": "https://stream.zeno.fm/ysmbgr9kw23tv",
     "country": "ZM",
-    "type": "news",
+    "type": "hits",
     "tags": [
-      "news",
+      "hits",
       "pop",
-      "talk"
+      "rb"
     ],
-    "codec": "AAC",
-    "bitrate": 19,
+    "codec": "MP3",
+    "bitrate": 128,
     "language": "english",
     "favicon": null,
-    "homepage": "https://breezefmchipata.com/",
-    "stationUuid": "6f13a428-4477-4c1e-a494-77c9e7b826e4",
-    "checkedAt": "2026-12-05T13:57:49.669Z",
-    "status": 503,
+    "homepage": "https://zeno.fm/radio/elite-radio-6kfs/",
+    "stationUuid": "c03e168e-69d4-4877-a31b-3f782c3f65f5",
+    "checkedAt": "2026-12-08T16:30:28.411Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Sky FM Zambia",
@@ -140,10 +160,32 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4924e50c-2d24-4235-97bb-9677f6d50cfb",
-    "checkedAt": "2026-12-05T13:57:50.531Z",
-    "status": 503,
+    "checkedAt": "2026-12-08T16:30:29.680Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Smooth 90.1fm",
+    "url": "https://s25.myradiostream.com/15172/listen.mp3",
+    "country": "ZM",
+    "type": "news",
+    "tags": [
+      "news",
+      "pop",
+      "sports",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://www.smoothfmzambia.org/",
+    "stationUuid": "0dbbbaa1-fd10-4f09-a960-958438a5f34d",
+    "checkedAt": "2026-12-08T16:30:29.746Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Tuta Radio",
@@ -161,28 +203,7 @@
     "favicon": null,
     "homepage": "https://tutaradio.com/",
     "stationUuid": "eb76e7a2-25b7-4fb5-8415-8f39b938aee9",
-    "checkedAt": "2026-12-05T13:57:50.721Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Yours FM",
-    "url": "http://5.135.154.91:17362/stream",
-    "country": "ZM",
-    "type": "news",
-    "tags": [
-      "news",
-      "sports",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": "english",
-    "favicon": null,
-    "homepage": "https://yoursfmradio.on-air.fm/",
-    "stationUuid": "53abdbff-3d19-4cff-9099-1426bbad265d",
-    "checkedAt": "2026-12-05T13:57:50.798Z",
+    "checkedAt": "2026-12-08T16:30:29.777Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

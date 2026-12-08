@@ -1,5 +1,56 @@
 [
   {
+    "name": "Delta 101.7",
+    "url": "https://radiodelta.fm/mp3",
+    "country": "LB",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radiodelta.fm/",
+    "stationUuid": "13a35633-bd74-4349-ab1a-915a4c5e5a63",
+    "checkedAt": "2026-12-08T15:37:08.654Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio Delta Lebanon",
+    "url": "http://radiodelta.fm/live",
+    "country": "LB",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": "arabic",
+    "favicon": null,
+    "homepage": "http://radiodelta.fm/",
+    "stationUuid": "7cd7f061-5011-4cfa-96d9-7fe2eaae8093",
+    "checkedAt": "2026-12-08T15:37:08.668Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio Delta Lebanon",
+    "url": "https://radiodelta.fm/mp3",
+    "country": "LB",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://radiodelta.fm/images/Delta-2019.png",
+    "homepage": "https://radiodelta.fm/home.html",
+    "stationUuid": "205e8dd4-ce6c-4bb7-9d63-6a658337f5cb",
+    "checkedAt": "2026-12-08T15:37:08.738Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
     "name": "Matrix FM 103.5 Lebanon",
     "url": "https://play.matrixfmlebanon.com:8003/;stream.mp3",
     "country": "LB",
@@ -15,10 +66,10 @@
     "favicon": "https://matrixfmlebanon.com/assets/img/icns/apple-touch-icon-180x180.png",
     "homepage": "https://matrixfmlebanon.com/",
     "stationUuid": "862001c7-1ff4-4573-b936-40f634d8be45",
-    "checkedAt": "2026-12-05T13:07:59.795Z",
+    "checkedAt": "2026-12-08T15:37:09.722Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Click FM Lebanon",
@@ -41,7 +92,7 @@
     "favicon": null,
     "homepage": "https://clickfm.net/",
     "stationUuid": "2c076f29-e122-4f09-a853-f99b294a3569",
-    "checkedAt": "2026-12-05T13:08:00.402Z",
+    "checkedAt": "2026-12-08T15:37:10.450Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -60,30 +111,10 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "cee5d76c-dc30-4446-b4b4-db1512bbad2f",
-    "checkedAt": "2026-12-05T13:08:00.536Z",
+    "checkedAt": "2026-12-08T15:37:10.721Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Irtiqaa Way Radio - Prophetic Hadith",
-    "url": "https://s4.radio.co/s5a0c81b0f/listen",
-    "country": "LB",
-    "type": "hadith",
-    "tags": [
-      "hadith",
-      "islamic"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": "https://irtiqaaway.com/wp-content/uploads/2025/03/logo.png",
-    "homepage": "https://irtiqaaway.com/",
-    "stationUuid": "19b673e5-2aa3-4236-9f79-be9e61dfb517",
-    "checkedAt": "2026-12-05T13:08:02.442Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
   },
   {
     "name": "Radio Voice of Van",
@@ -97,7 +128,7 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "797a3f43-9ff0-4173-8071-6f3f21e664ed",
-    "checkedAt": "2026-12-05T13:08:05.145Z",
+    "checkedAt": "2026-12-08T15:37:17.306Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -114,7 +145,7 @@
     "favicon": null,
     "homepage": "https://sawtelwifak.com/",
     "stationUuid": "5a6f9ddf-6ad5-4eec-bc91-dcce53927f40",
-    "checkedAt": "2026-12-05T13:08:05.459Z",
+    "checkedAt": "2026-12-08T15:37:17.592Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -133,7 +164,7 @@
     "favicon": "https://aghaniaghani.com/images/logo.png",
     "homepage": "https://aghaniaghani.com/",
     "stationUuid": "3f2c9689-bfb2-479c-9ecf-b0e80a360d6f",
-    "checkedAt": "2026-12-05T13:08:06.015Z",
+    "checkedAt": "2026-12-08T15:37:17.990Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"

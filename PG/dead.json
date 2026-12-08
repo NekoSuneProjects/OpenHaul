@@ -11,10 +11,27 @@
     "favicon": null,
     "homepage": "https://legendfm.net/",
     "stationUuid": "96859a1a-16e2-453c-a491-c7f2ed10ff78",
-    "checkedAt": "2026-12-05T13:20:16.130Z",
+    "checkedAt": "2026-12-08T15:50:44.751Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Nau FM",
+    "url": "https://stream.rcs.revma.com/ae7zr39kmbpwv",
+    "country": "PG",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": null,
+    "favicon": "https://yumifm.net/wp-content/uploads/2021/06/Yumi-FM-CORRECT-LOGO.png",
+    "homepage": "https://yumifm.net/",
+    "stationUuid": "c287d828-7656-4486-9ce2-a31dd68a5110",
+    "checkedAt": "2026-12-08T15:50:44.753Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "NauFM",
@@ -28,7 +45,7 @@
     "favicon": null,
     "homepage": "https://naufm.net/",
     "stationUuid": "7d0bd428-793d-41f6-83d8-b42c07e1c317",
-    "checkedAt": "2026-12-05T13:20:16.133Z",
+    "checkedAt": "2026-12-08T15:50:44.759Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -45,7 +62,7 @@
     "favicon": "https://naufm.net/wp-content/uploads/2021/05/cropped-Nau-FM-Logo.png",
     "homepage": "https://naufm.net/",
     "stationUuid": "27a00b46-c1f0-4461-a806-8415aae635c0",
-    "checkedAt": "2026-12-05T13:20:16.134Z",
+    "checkedAt": "2026-12-08T15:50:44.813Z",
     "status": 404,
     "contentType": "text/html; charset=ISO-8859-1",
     "lastFailure": "HTTP 404"
@@ -62,7 +79,7 @@
     "favicon": "http://radiobantaba.com/wp-content/uploads/2022/03/Radio_tv_bantaba_logo.png",
     "homepage": "https://radiobantaba.com/station/ouvir-radio/",
     "stationUuid": "e06f82c9-4147-4add-ac57-ce71a99db447",
-    "checkedAt": "2026-12-05T13:20:16.135Z",
+    "checkedAt": "2026-12-08T15:50:44.814Z",
     "status": 503,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 503"
@@ -79,9 +96,49 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb7X9voyYUIdYktqtBxDSEYEv7679qzQiJdQ&s",
     "homepage": "http://yumifm.net/",
     "stationUuid": "92269afb-fb0d-48af-9c6c-d2f393e3e672",
-    "checkedAt": "2026-12-05T13:20:16.136Z",
+    "checkedAt": "2026-12-08T15:50:44.821Z",
     "status": 404,
     "contentType": "text/html; charset=ISO-8859-1",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Yumi FM",
+    "url": "https://stream.rcs.revma.com/n5vb288kmbpwv",
+    "country": "PG",
+    "type": "pacific island",
+    "tags": [
+      "pacific island",
+      "reggae"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "tok pisin",
+    "favicon": "https://yumifm.net/wp-content/uploads/2021/06/Yumi-FM-CORRECT-LOGO.png",
+    "homepage": "https://yumifm.net/",
+    "stationUuid": "56e07caa-ca7c-4617-83fa-078141feab04",
+    "checkedAt": "2026-12-08T15:50:44.823Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Yumi FM",
+    "url": "https://stream.rcs.revma.com/n5vb288kmbpwv",
+    "country": "PG",
+    "type": "pacific island music",
+    "tags": [
+      "pacific island music",
+      "reggae"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "neo-melanesian,pidgin,tok pisin",
+    "favicon": "https://yumifm.net/wp-content/uploads/2021/06/Yumi-FM-CORRECT-LOGO.png",
+    "homepage": "https://yumifm.net/",
+    "stationUuid": "7196a5cc-c53f-422a-ab42-9066bd6d8139",
+    "checkedAt": "2026-12-08T15:50:45.873Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   }
 ]

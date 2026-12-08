@@ -1,5 +1,45 @@
 [
   {
+    "name": "Asia FM 106.9",
+    "url": "https://lhttp.qingting.fm/live/20071/64k.mp3",
+    "country": "MO",
+    "type": "asian music",
+    "tags": [
+      "asian music",
+      "variety"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "cantonese",
+    "favicon": null,
+    "homepage": "http://www.asiafm.cn/",
+    "stationUuid": "7b0db4ec-a09f-49a9-a3d9-f7c3e468d4b0",
+    "checkedAt": "2026-12-08T15:38:52.362Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "CityFM Macau - 90.5 FM",
+    "url": "https://lhttp.qtfm.cn/live/20500153/64k.mp3",
+    "country": "MO",
+    "type": "internet radio",
+    "tags": [
+      "internet radio",
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "chinese,portuguese",
+    "favicon": "https://pic.qtfm.cn/2022/0703/20220703121159.jpeg",
+    "homepage": "https://m.qtfm.cn/",
+    "stationUuid": "5a7a719f-ed6b-46fc-a25e-b16d5d373b25",
+    "checkedAt": "2026-12-08T15:38:53.563Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
     "name": "澳門綠邨電台",
     "url": "https://fm995.ddns.net/hls1/fm995.m3u8",
     "country": "MO",
@@ -13,7 +53,7 @@
     "favicon": null,
     "homepage": "https://www.vfm995.com/m.html",
     "stationUuid": "6999fe07-c0f3-4d36-ad2c-179bdc749c03",
-    "checkedAt": "2026-12-05T13:09:06.462Z",
+    "checkedAt": "2026-12-08T15:38:54.201Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -32,7 +72,7 @@
     "favicon": "https://cdn.sao.fm/wp-content/uploads/20240115004813288.jpg",
     "homepage": "https://www.tdm.com.mo/zh-hant/program/radio_zh",
     "stationUuid": "e8d5fa81-e361-4952-9f18-4daea447e2eb",
-    "checkedAt": "2026-12-05T13:09:07.316Z",
+    "checkedAt": "2026-12-08T15:38:55.043Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -51,10 +91,29 @@
     "favicon": "https://cdn.sao.fm/wp-content/uploads/20240115003259241.jpg",
     "homepage": "https://www.tdm.com.mo/zh-hant/program/radio_zh",
     "stationUuid": "8b815a7a-da6a-468b-8e6f-08979408f1bd",
-    "checkedAt": "2026-12-05T13:09:07.383Z",
+    "checkedAt": "2026-12-08T15:38:55.143Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio Veritas Asia 1044 AM",
+    "url": "http://icecast.eradioportal.com:8000/radyo-veritas-846",
+    "country": "MO",
+    "type": "religious",
+    "tags": [
+      "religious"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,filipino,mandarin",
+    "favicon": "https://www.rvasia.org/favicon",
+    "homepage": "https://www.rvasia.org/",
+    "stationUuid": "8cb70465-2796-4d90-aed3-968dea6a3184",
+    "checkedAt": "2026-12-08T15:38:55.578Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "101.7 BIG HEART FM",
@@ -72,7 +131,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJlv53fkkLJDk_Kfdz2kv20-Rad_UnpdEgUKjuHbnKHmwoL7lSyYTsZLe6&s=10",
     "homepage": "https://bigheartfm.weebly.com/",
     "stationUuid": "a4c941e9-5ce2-4926-ae3c-4bd7d8f697e2",
-    "checkedAt": "2026-12-05T13:09:08.124Z",
+    "checkedAt": "2026-12-08T15:38:56.093Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -89,7 +148,7 @@
     "favicon": null,
     "homepage": "https://www.vfm995.com/m.html",
     "stationUuid": "82c7579a-dcfe-4224-bb02-ec11cf2f4744",
-    "checkedAt": "2026-12-05T13:09:08.288Z",
+    "checkedAt": "2026-12-08T15:38:57.042Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -106,9 +165,29 @@
     "favicon": null,
     "homepage": "https://fm995.ddns.net/",
     "stationUuid": "3faf8d23-bae1-4724-8201-89e0cc66fa21",
-    "checkedAt": "2026-12-05T13:09:08.404Z",
+    "checkedAt": "2026-12-08T15:38:57.066Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Lotus Macau Radio - 1062 AM",
+    "url": "https://lhttp.qtfm.cn/live/20133/64k.mp3",
+    "country": "MO",
+    "type": "variety",
+    "tags": [
+      "variety",
+      "world music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "english,mandarin",
+    "favicon": "https://upload.wikimedia.org/wikipedia/en/9/99/Lotus_TV_Macau_logo.jpg",
+    "homepage": "https://wap.macaulotustv.cc/wap.php",
+    "stationUuid": "535befe5-6f62-4e14-86bb-ec4ac4b7b337",
+    "checkedAt": "2026-12-08T15:38:57.354Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   }
 ]

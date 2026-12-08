@@ -11,7 +11,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/",
     "stationUuid": "694b32bf-8463-493b-86c5-1e7c818f1b59",
-    "checkedAt": "2026-12-05T12:10:17.666Z",
+    "checkedAt": "2026-12-08T14:37:00.046Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -32,53 +32,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Tradita&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "14f584b9-f8e5-4bd1-8899-be6cbe518b9a",
-    "checkedAt": "2026-12-05T12:10:18.576Z",
+    "checkedAt": "2026-12-08T14:37:00.934Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Love Radio Digital",
-    "url": "https://radios.albaniadigitalradio.al/albanialoveradio",
-    "country": "AL",
-    "type": "balada",
-    "tags": [
-      "balada",
-      "pop",
-      "romantic",
-      "top 40"
-    ],
-    "codec": "MP3",
-    "bitrate": 160,
-    "language": "albanian",
-    "favicon": null,
-    "homepage": "http://www.loveradio.al/",
-    "stationUuid": "15f7df1a-4936-428e-b4ac-970e2574a312",
-    "checkedAt": "2026-12-05T12:10:19.289Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Chill Albania",
-    "url": "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35",
-    "country": "AL",
-    "type": "chill out",
-    "tags": [
-      "chill out",
-      "easy listening",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "albanian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "43bbf2f7-e62f-4f6a-b586-f2b30a35a21f",
-    "checkedAt": "2026-12-05T12:10:19.744Z",
-    "status": 503,
-    "contentType": "text/html; charset=UTF-8",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Extravaganza Radio - Sexy Secrets Records",
@@ -96,32 +53,32 @@
     "favicon": null,
     "homepage": "https://extravaganza-radio.com/",
     "stationUuid": "9fb0abb6-a53d-43e7-ae61-34b79bb1e258",
-    "checkedAt": "2026-12-05T12:10:20.433Z",
+    "checkedAt": "2026-12-08T14:37:02.351Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Radio DJ 98.2",
-    "url": "https://radios.albaniadigitalradio.al/albaniaradiodj",
+    "name": "Pulse FM",
+    "url": "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm",
     "country": "AL",
     "type": "dance",
     "tags": [
       "dance",
-      "house",
-      "pop",
-      "top 40"
+      "hits",
+      "oldies",
+      "pop"
     ],
     "codec": "MP3",
-    "bitrate": 128,
+    "bitrate": 192,
     "language": "albanian",
     "favicon": null,
-    "homepage": "https://www.albaniaradiodj.al/",
-    "stationUuid": "f9cd3240-6f05-45a3-b7fd-1fecd2c47d1d",
-    "checkedAt": "2026-12-05T12:10:20.557Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "homepage": "https://pulsefm.al/",
+    "stationUuid": "207b21a1-b67e-4b52-9582-0db71b29fcdc",
+    "checkedAt": "2026-12-08T14:37:02.378Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "ArgusRadio",
@@ -140,50 +97,10 @@
     "favicon": "https://argusradio.net/static/uploads/branding/argus_logo.png",
     "homepage": "https://argusradio.net/public/argusradio",
     "stationUuid": "b87b9635-7424-4643-aa1b-3cb7246608ab",
-    "checkedAt": "2026-12-05T12:10:20.594Z",
+    "checkedAt": "2026-12-08T14:37:02.495Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "test",
-    "url": "http://stream-uk1.radioparadise.com/aac-320",
-    "country": "AL",
-    "type": "djjd",
-    "tags": [
-      "djjd"
-    ],
-    "codec": "AAC",
-    "bitrate": 320,
-    "language": "english uk",
-    "favicon": "null",
-    "homepage": "https://ya.ru/",
-    "stationUuid": "8534a807-12bb-45c0-8f3c-2b4cb007c0be",
-    "checkedAt": "2026-12-05T12:10:20.640Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "Radio Klea",
-    "url": "http://uk21freenew.listen2myradio.com:23300/;",
-    "country": "AL",
-    "type": "ethnic",
-    "tags": [
-      "ethnic",
-      "news",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": "albanian",
-    "favicon": null,
-    "homepage": "https://radioklea.radio12345.com/",
-    "stationUuid": "face265e-8a7c-44ba-9bc8-e38452c86a3c",
-    "checkedAt": "2026-12-05T12:10:20.739Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
   },
   {
     "name": "Intradio",
@@ -200,7 +117,7 @@
     "favicon": null,
     "homepage": "https://intradio.live/",
     "stationUuid": "bbe507a3-14d6-400f-9b3f-8420266bcb9e",
-    "checkedAt": "2026-12-05T12:10:21.504Z",
+    "checkedAt": "2026-12-08T14:37:03.351Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -220,7 +137,7 @@
     "favicon": null,
     "homepage": "https://www.oranews.tv/",
     "stationUuid": "c2caf164-c2bf-4eac-a719-ce6bd6cf25cb",
-    "checkedAt": "2026-12-05T12:10:22.132Z",
+    "checkedAt": "2026-12-08T14:37:04.057Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -237,7 +154,7 @@
     "favicon": null,
     "homepage": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio075/chunklist.m3u8",
     "stationUuid": "e439aa52-203a-4f83-a8e4-995d5c90f554",
-    "checkedAt": "2026-12-05T12:10:22.443Z",
+    "checkedAt": "2026-12-08T14:37:04.456Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"

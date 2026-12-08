@@ -15,7 +15,7 @@
     "favicon": "https://ui-avatars.com/api/?name=ABM+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "f7cef009-3a30-4270-846d-c9906820732e",
-    "checkedAt": "2026-12-05T13:32:05.258Z",
+    "checkedAt": "2026-12-08T16:03:55.865Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -36,10 +36,31 @@
     "favicon": "https://ui-avatars.com/api/?name=Shammah+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "3b4f1f4e-7630-40bb-8f43-c613238b8366",
-    "checkedAt": "2026-12-05T13:32:07.381Z",
+    "checkedAt": "2026-12-08T16:03:57.906Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "WAPO Radio",
+    "url": "https://cast3.my-control-panel.com/proxy/john1236/stream",
+    "country": "TZ",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "tanzania",
+      "tz"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=WAPO+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "31f9de56-c0f6-4671-990a-f56dff899a0a",
+    "checkedAt": "2026-12-08T16:03:58.413Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "street One radio",
@@ -59,7 +80,7 @@
     "favicon": null,
     "homepage": "https://streetoneradiotz.blogspot.com/",
     "stationUuid": "71c1fb57-34bf-4501-a2db-730ff9bf3a90",
-    "checkedAt": "2026-12-05T13:32:08.262Z",
+    "checkedAt": "2026-12-08T16:03:58.658Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -76,7 +97,7 @@
     "favicon": "http://radiongamia.com/favicon.ico",
     "homepage": "http://radiongamia.com/",
     "stationUuid": "22772c9d-86fd-4825-b98d-3883c48e31ad",
-    "checkedAt": "2026-12-05T13:32:09.405Z",
+    "checkedAt": "2026-12-08T16:03:59.747Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

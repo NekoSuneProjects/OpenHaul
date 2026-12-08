@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "name": "Hero Radio (Liberia)",
+    "url": "https://a2.asurahosting.com:6790/liberia.mp3",
+    "country": "LR",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "liberia",
+      "lr"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english",
+    "favicon": "https://ui-avatars.com/api/?name=Hero+Radio+%28Liberia%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://a2.asurahosting.com/",
+    "stationUuid": "6b2eb0de-2724-43ac-afd9-190ded29afe7",
+    "checkedAt": "2026-12-08T15:37:24.208Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "TOP FM LIBERIA",
+    "url": "https://ny1.radio.serverroom.net/4485/stream",
+    "country": "LR",
+    "type": "news",
+    "tags": [
+      "news"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://topfmliberia.com/",
+    "stationUuid": "31db5186-8ec3-4012-aaf3-448717fec84e",
+    "checkedAt": "2026-12-08T15:37:24.256Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  }
+]

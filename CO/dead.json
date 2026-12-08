@@ -19,27 +19,10 @@
     "favicon": "https://static-media.streema.com/media/cache/2a/71/2a71006c8bbed1b17cc6ecefbb7f8ce9.jpg",
     "homepage": "https://radioelmundodelrock.wixsite.com/radio",
     "stationUuid": "2c698788-e07c-4db5-8fa6-aa539414633a",
-    "checkedAt": "2026-12-05T12:31:15.115Z",
+    "checkedAt": "2026-12-08T14:57:56.759Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Areito Stéreo",
-    "url": "https://virtual3.emisorasvirtuales.com:8220/live",
-    "country": "CO",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 320,
-    "language": null,
-    "favicon": "https://areitoradio.com/wp-content/uploads/2019/08/cropped-Areito-Stereo-32x32.png",
-    "homepage": "https://areitoradio.com/",
-    "stationUuid": "97eb1850-3085-4a30-ad21-51a176359e47",
-    "checkedAt": "2026-12-05T12:31:15.358Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Cayena TV Fundación Magdalena",
@@ -53,7 +36,7 @@
     "favicon": null,
     "homepage": "https://www.cayenatv.com/tv.html",
     "stationUuid": "39be9575-bbaf-4bb4-b151-51218e191f59",
-    "checkedAt": "2026-12-05T12:31:15.744Z",
+    "checkedAt": "2026-12-08T14:57:57.452Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -70,7 +53,7 @@
     "favicon": "https://fiestastereo958.com/wp-content/uploads/2021/11/logobg.png",
     "homepage": "https://fiestastereo958.com/",
     "stationUuid": "4286dd02-37a7-4106-9e0c-42d1e498a05b",
-    "checkedAt": "2026-12-05T12:31:16.118Z",
+    "checkedAt": "2026-12-08T14:57:57.823Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -87,7 +70,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/",
     "stationUuid": "0a3cff17-ac6c-4cd1-bb90-df8f5d5cdaad",
-    "checkedAt": "2026-12-05T12:31:17.062Z",
+    "checkedAt": "2026-12-08T14:57:58.751Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -104,44 +87,44 @@
     "favicon": null,
     "homepage": "https://www.facebook.com/kristian.jimenezgomez.79?mibextid=ZbWKwL",
     "stationUuid": "044bc75f-2faa-4552-a44a-8aa0d02da157",
-    "checkedAt": "2026-12-05T12:31:17.579Z",
+    "checkedAt": "2026-12-08T14:57:59.386Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "Carnaval X Siempre (Barranquilla)",
-    "url": "https://streaming.radiosenlinea.com.ar:10328/stream/1/",
+    "name": "Caliente stereo 90.2",
+    "url": "https://play8.tikast.com:20003/stream",
     "country": "CO",
     "type": "AAC+",
     "tags": [],
     "codec": "AAC+",
-    "bitrate": 56,
-    "language": "spanish",
-    "favicon": "https://emisorascolombianas.online/logos/carnaval-barranquilla.png",
-    "homepage": "https://emisorascolombianas.online/carnaval-barranquilla/",
-    "stationUuid": "d74c9d75-c10f-4ebc-8df4-a36a598558ca",
-    "checkedAt": "2026-12-05T12:31:18.550Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
+    "bitrate": 48,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://www.calientestereo.com.co/",
+    "stationUuid": "f566ed2b-fa16-4315-b2b2-822f2aa9cd0a",
+    "checkedAt": "2026-12-08T14:58:00.402Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
-    "name": "Carnavalxsiempre",
-    "url": "https://streaming.radiosenlinea.com.ar/8880/stream",
+    "name": "Caracol Radio Colombia (HJGL 100.9 / HJCY 810 AM, Bogotá) [AAC]",
+    "url": "http://27583.live.streamtheworld.com/CARACOL_RADIOAAC_SC",
     "country": "CO",
     "type": "AAC+",
     "tags": [],
     "codec": "AAC+",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "http://cdn-radiotime-logos.tunein.com/s230348d.png",
-    "homepage": null,
-    "stationUuid": "24ff6683-aeb0-42df-bd7c-bfd4d8f5f7be",
-    "checkedAt": "2026-12-05T12:31:18.562Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
+    "bitrate": 32,
+    "language": null,
+    "favicon": "http://www.caracol.com.co/pf/resources/caracol-colombia/touch-icon-ipad.png?d=246",
+    "homepage": "http://www.caracol.com.co/",
+    "stationUuid": "ae86e748-e425-47e2-a93d-68e4654dea2e",
+    "checkedAt": "2026-12-08T14:58:00.407Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Diciebre Stereo",
@@ -155,7 +138,7 @@
     "favicon": null,
     "homepage": "https://www.emisorascolombianas.co/diciembre-stereo",
     "stationUuid": "864e41c5-eaf2-4e3f-8f06-b69c27d12f74",
-    "checkedAt": "2026-12-05T12:31:18.675Z",
+    "checkedAt": "2026-12-08T14:58:00.674Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -172,7 +155,7 @@
     "favicon": "https://cdn.colombia.com/canales/la-kalle-3023-v1.jpg",
     "homepage": "https://www.colombia.com/radio/la-kalle-96.9-fm-bogota-3706",
     "stationUuid": "2da02883-86eb-41dd-96df-7eb1ea314c38",
-    "checkedAt": "2026-12-05T12:31:19.016Z",
+    "checkedAt": "2026-12-08T14:58:00.991Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -189,7 +172,7 @@
     "favicon": null,
     "homepage": "https://laquetegusta.com/",
     "stationUuid": "6fbe41f2-4aa3-46ad-87ee-e340d8437470",
-    "checkedAt": "2026-12-05T12:31:19.512Z",
+    "checkedAt": "2026-12-08T14:58:01.407Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -206,7 +189,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/4/42/Mix_Colombia_logo.png",
     "homepage": "https://mixradio.co/category/cali/",
     "stationUuid": "2fc9e873-75b5-43e2-a317-f9d813849b6c",
-    "checkedAt": "2026-12-05T12:31:20.200Z",
+    "checkedAt": "2026-12-08T14:58:01.865Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -223,10 +206,44 @@
     "favicon": "https://emisorascolombianas.online/logos/paisa-estereo.png",
     "homepage": "https://emisorascolombianas.online/paisa-estereo/",
     "stationUuid": "c69c2e51-61e2-4206-884f-64c82fd9b2dc",
-    "checkedAt": "2026-12-05T12:31:22.002Z",
+    "checkedAt": "2026-12-08T14:58:03.024Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Tiempo Cali 89.5 FM",
+    "url": "https://26583.live.streamtheworld.com/RT_CALIAAC_SC",
+    "country": "CO",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "español colombia",
+    "favicon": null,
+    "homepage": "https://radiotiempo.co/",
+    "stationUuid": "bd685f16-8589-41e4-92ab-7dddc9cd9804",
+    "checkedAt": "2026-12-08T14:58:03.965Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Radio Tiempo Cali 89.5 FM",
+    "url": "https://26583.live.streamtheworld.com/RT_CALIAAC_SC",
+    "country": "CO",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": null,
+    "favicon": "https://static-media.streema.com/media/cache/a9/be/a9bedc8728e2ce94959a49264504bbaa.jpg",
+    "homepage": "https://radiotiempo.co/",
+    "stationUuid": "3cdac9d6-1eca-4d0e-8271-916eedc3d046",
+    "checkedAt": "2026-12-08T14:58:04.568Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "UdeC Radio",
@@ -240,7 +257,7 @@
     "favicon": null,
     "homepage": "https://www.udecradio.co/",
     "stationUuid": "c05be753-6130-4e8a-893e-153c3b8735db",
-    "checkedAt": "2026-12-05T12:31:24.727Z",
+    "checkedAt": "2026-12-08T14:58:07.070Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -264,38 +281,42 @@
     "favicon": "https://ruv.unad.edu.co/ruvwp/wp-content/themes/ruvtheme/img/logo-ruv.png",
     "homepage": "https://ruv.unad.edu.co/ruvwp/",
     "stationUuid": "c017806d-d7ea-462b-9985-53d36c509c35",
-    "checkedAt": "2026-12-05T12:31:25.153Z",
+    "checkedAt": "2026-12-08T14:58:07.782Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Buenisima Stereo - Barranquilla",
-    "url": "https://centova.hostingelectrica.net/proxy/buenisim?mp=/stream",
+    "name": "Blu Radio Barranquilla / Caribe",
+    "url": "https://26643.live.streamtheworld.com/BLU_BARRANQUILLA_ADP.aac?dist=%2520blu_web",
     "country": "CO",
     "type": "actualidad",
     "tags": [
       "actualidad",
+      "atlántico",
       "barranquilla",
-      "cumbia",
-      "latina",
+      "blu radio barranquilla",
+      "blu radio caribe",
+      "caribe",
+      "colombia",
+      "informativa",
       "local",
-      "merengue",
       "noticias",
-      "salsa",
-      "tropical",
-      "vallenato"
+      "opinion",
+      "periodismo",
+      "regional",
+      "talk"
     ],
     "codec": "AAC+",
     "bitrate": 128,
     "language": "spanish",
-    "favicon": "https://cdn-profiles.tunein.com/s282344/images/logod.jpg?t=637553924160000000",
-    "homepage": "https://buenisimastereo.com/",
-    "stationUuid": "3d522215-ada8-4701-ab5c-4c4d33f41e17",
-    "checkedAt": "2026-12-05T12:31:25.542Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "favicon": "https://caracol-brightspot.s3.us-west-2.amazonaws.com/d8/ba/2f4320784bfe8c03586592092f12/logo-bluradio-dk-blanco-44.png",
+    "homepage": "https://www.bluradio.com/noticias/barranquilla",
+    "stationUuid": "941f8c4f-1c0f-46ef-9887-15a97c5f3625",
+    "checkedAt": "2026-12-08T14:58:08.359Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "La Voz De Dios",
@@ -314,7 +335,7 @@
     "favicon": null,
     "homepage": "https://americastereo.net/",
     "stationUuid": "3e9a4f18-6743-4d68-a9ca-1e34ee719a85",
-    "checkedAt": "2026-12-05T12:31:25.738Z",
+    "checkedAt": "2026-12-08T14:58:08.959Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -343,10 +364,41 @@
     "favicon": "https://cdn-profiles.tunein.com/s344903/images/logod.png?t=638868937610000000",
     "homepage": "https://africariberadio.epizy.com/?i=2",
     "stationUuid": "face192a-f2fa-4d05-98c9-86a62eea5e8b",
-    "checkedAt": "2026-12-05T12:31:26.646Z",
+    "checkedAt": "2026-12-08T14:58:09.349Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Blu Radio, señal nacional (HJCK, 89.9 MHz FM, Bogotá / HJN42, 96.3 MHz, San Martín, Meta / HJH87, 103.1 MHz, Paipa, Boyacá / HJOM, 1090 KHz, Cartagena de Indias / HJM47 103.1 MHz, Algeciras, Huila / HJQ43, 94.1 MHz, Bugalagrande, Valle del Cauca)",
+    "url": "http://26513.live.streamtheworld.com:3690/BLURADIO_SC",
+    "country": "CO",
+    "type": "armenian",
+    "tags": [
+      "armenian",
+      "bogotá",
+      "caribbean music",
+      "live sports",
+      "neiva",
+      "news",
+      "news radio",
+      "pereira",
+      "sports news",
+      "sports talk",
+      "talk radio",
+      "tunja",
+      "villavicencio"
+    ],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "spanish",
+    "favicon": "http://www.bluradio.com/favicon.ico",
+    "homepage": "http://www.bluradio.com/",
+    "stationUuid": "961f5a7a-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-08T14:58:11.735Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Tropical Bailable",
@@ -371,7 +423,7 @@
     "favicon": null,
     "homepage": "https://americastereo.net/",
     "stationUuid": "8e75a19e-5df0-46e1-bd73-2fdaea520a26",
-    "checkedAt": "2026-12-05T12:31:29.894Z",
+    "checkedAt": "2026-12-08T14:58:12.130Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -394,7 +446,7 @@
     "favicon": "https://static-media.streema.com/media/cache/f8/30/f8303b818fbdde3cefe418b0922b5ec7.jpg",
     "homepage": "https://zeno.fm/radio/la-max-baladas-rock/",
     "stationUuid": "be6f8737-882b-4b5f-aab7-5b28d52c7755",
-    "checkedAt": "2026-12-05T12:31:30.667Z",
+    "checkedAt": "2026-12-08T14:58:12.577Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -417,7 +469,7 @@
     "favicon": null,
     "homepage": "https://surf.aloncast.com/s/hits-collections-station",
     "stationUuid": "0c6ef528-5109-47f6-a457-15dfb9b0f354",
-    "checkedAt": "2026-12-05T12:31:31.389Z",
+    "checkedAt": "2026-12-08T14:58:13.517Z",
     "status": 502,
     "contentType": "text/plain;charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -440,7 +492,7 @@
     "favicon": "https://imgur.com/ayHCbGm.jpeg",
     "homepage": "https://americastereo.net/",
     "stationUuid": "3c578c2f-16ba-4291-8755-d45c9704be02",
-    "checkedAt": "2026-12-05T12:31:31.600Z",
+    "checkedAt": "2026-12-08T14:58:13.621Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -462,32 +514,30 @@
     "favicon": "https://play-lh.googleusercontent.com/kg45WMt36l4PqPjTwEDQeywQqTWyEouSnHPy2bP3p4nyIMy-yDyLeOaOrZia6TQCvJ6nNFFY7zu8N_lw49sE-Gc",
     "homepage": "https://eldoradoradio.cundinamarca.gov.co/",
     "stationUuid": "e318a674-0cef-47dd-a1d6-982c5eb8cadb",
-    "checkedAt": "2026-12-05T12:31:33.827Z",
+    "checkedAt": "2026-12-08T14:58:15.887Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
   },
   {
-    "name": "La Voz de Jesús",
-    "url": "https://stream-289.surfernetwork.com/phybdd3ph98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwaHliZGQzcGg5OHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlI2bmRhb2o4VFUyUjVDbVBIaGgxaFEiLCJpYXQiOjE3OTYxNjUyNzgsImV4cCI6MTc5NjE2NTMzOH0.X4gbnXDQBlgqyxWwG2gDAIqlNGXEXtWOUd9cjUEWm3c",
+    "name": "Candela Estéreo Bogotá (HJPU 101.9)",
+    "url": "http://26673.live.streamtheworld.com/CANDELAESTEREO_SC",
     "country": "CO",
-    "type": "bible",
+    "type": "bogota",
     "tags": [
-      "bible",
-      "cristiana",
-      "evangelio",
-      "gospel",
-      "religious"
+      "bogota",
+      "latin",
+      "latino"
     ],
     "codec": "MP3",
-    "bitrate": 128,
+    "bitrate": 96,
     "language": "spanish",
-    "favicon": "https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/VKCdFAaoUEMH8mHud0OZC8Puq_KfFFKE-kedmtJyE-Q/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHc5SVdMM3dnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHc1T0RHdUFnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY4MjY2MTU3OTAwMA.webp",
-    "homepage": "https://lavozdejesus.co/",
-    "stationUuid": "f055c571-6297-44c1-964f-ce5aba347598",
-    "checkedAt": "2026-12-05T12:31:34.963Z",
+    "favicon": "https://uploads.candelaestereo.com/1/2019/06/cropped-logo-candela-llama-100x100.png",
+    "homepage": "http://www.candelaestereo.com/",
+    "stationUuid": "9618c1b9-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-08T14:58:18.928Z",
     "status": 503,
-    "contentType": null,
+    "contentType": "text/html",
     "lastFailure": "HTTP 503"
   },
   {
@@ -510,36 +560,9 @@
     "favicon": "https://zeno.fm/_ipx/q_100&fit_cover&s_160x160/https://images.zeno.fm/gqC320ggeRScIdPalA1rOfEOT7_HTz1MR6qowwS4mD8/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJREE5UFNwa1FzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ2c2SnIyNmdrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2NDIyNzEzODAwMA.webp",
     "homepage": "https://zeno.fm/radio/idolos-del-pueblo/",
     "stationUuid": "016ffe84-aaaf-4f92-a90e-57e5cae3378c",
-    "checkedAt": "2026-12-05T12:31:36.213Z",
+    "checkedAt": "2026-12-08T14:58:19.029Z",
     "status": 404,
     "contentType": null,
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Edward Ortega Radio - Mas + Popular",
-    "url": "https://cloud11.vsgtech.co/proxy/maspopular/stream",
-    "country": "CO",
-    "type": "boleros",
-    "tags": [
-      "boleros",
-      "hits",
-      "mix",
-      "popular",
-      "rancheras",
-      "regional mexican",
-      "retro",
-      "tango",
-      "tropical"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://edwardortegaradio.com/radio/m14/assets/img/logo.png",
-    "homepage": "https://www.edwardortegaradio.com/",
-    "stationUuid": "a55482f5-0820-4d5d-aa8c-ce70633738d5",
-    "checkedAt": "2026-12-05T12:31:36.306Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -559,7 +582,7 @@
     "favicon": null,
     "homepage": "https://caracolgirardot.com/",
     "stationUuid": "db7174cb-dfc7-4cdf-a3bf-eba186cd0c42",
-    "checkedAt": "2026-12-05T12:31:36.710Z",
+    "checkedAt": "2026-12-08T14:58:19.555Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -582,10 +605,37 @@
     "favicon": null,
     "homepage": "https://lamradio.co/",
     "stationUuid": "a9c0fc7c-8de3-4eec-9106-0fafd43765f3",
-    "checkedAt": "2026-12-05T12:31:37.204Z",
+    "checkedAt": "2026-12-08T14:58:19.958Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "cima stereo 105.6 usiacurí",
+    "url": "https://stream.zeno.fm/mzphwbyrlezvv",
+    "country": "CO",
+    "type": "caribe",
+    "tags": [
+      "caribe",
+      "comunitaria",
+      "cristiana",
+      "crossover",
+      "latina",
+      "romántica",
+      "salsa",
+      "tropical",
+      "vallenato"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://zeno.fm/radio/cima-stereo/",
+    "stationUuid": "a695fb85-4e49-4cda-9eb8-e00a2a165f58",
+    "checkedAt": "2026-12-08T14:58:20.297Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Emisora Minuto de Dios Bogotá 107.9 FM",
@@ -606,7 +656,7 @@
     "favicon": "https://images.app.goo.gl/DY1eDCAb4VT2Yb6X7",
     "homepage": "https://minutodedios.fm/bogota/",
     "stationUuid": "07504685-0de1-4860-8b88-ac4f3f11baab",
-    "checkedAt": "2026-12-05T12:31:37.798Z",
+    "checkedAt": "2026-12-08T14:58:20.505Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -630,7 +680,7 @@
     "favicon": null,
     "homepage": "https://www.esplendor887.com/",
     "stationUuid": "82e561d2-2750-44ab-89f7-83ce9ac8beca",
-    "checkedAt": "2026-12-05T12:31:37.829Z",
+    "checkedAt": "2026-12-08T14:58:20.607Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -654,7 +704,7 @@
     "favicon": "https://www.arenosaestereo.com/wp-content/uploads/2022/10/favicon.png",
     "homepage": "https://www.arenosaestereo.com/",
     "stationUuid": "6bf64dea-4ccb-4869-8927-a55ed97a62cb",
-    "checkedAt": "2026-12-05T12:31:37.839Z",
+    "checkedAt": "2026-12-08T14:58:20.618Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -678,7 +728,7 @@
     "favicon": "https://madrigalfm.com/wp-content/uploads/elementor/thumbs/youtube-crossover-qjmsd48x8wrd3xveezze4h2jf5d9wu66ntirddnlxa.png",
     "homepage": "https://madrigalfm.com/",
     "stationUuid": "88d71c95-2aa4-4f62-907d-b7303b5181d9",
-    "checkedAt": "2026-12-05T12:31:38.275Z",
+    "checkedAt": "2026-12-08T14:58:21.014Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -700,7 +750,7 @@
     "favicon": null,
     "homepage": "https://americastereo.net/",
     "stationUuid": "06bb1bd0-99f4-4ddd-b06a-eac29e313724",
-    "checkedAt": "2026-12-05T12:31:38.497Z",
+    "checkedAt": "2026-12-08T14:58:21.265Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -726,14 +776,14 @@
     "favicon": null,
     "homepage": "http://emisora.caroycuervo.gov.co/",
     "stationUuid": "eb06299b-2d4f-11e8-91bf-52543be04c81",
-    "checkedAt": "2026-12-05T12:31:39.387Z",
+    "checkedAt": "2026-12-08T14:58:22.065Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
   },
   {
-    "name": "Canela Medellín",
-    "url": "https://stream.zeno.fm/8aznr4qa38quv",
+    "name": "Asunción Stereo",
+    "url": "https://emisora.ansangue.com:8030/radio.mp3",
     "country": "CO",
     "type": "co",
     "tags": [
@@ -744,13 +794,55 @@
     "codec": "MP3",
     "bitrate": 128,
     "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Canela+Medell%C3%ADn&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "favicon": "https://ui-avatars.com/api/?name=Asunci%C3%B3n+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://emisora.ansangue.com/",
+    "stationUuid": "ec67ac2d-003b-4e9e-9bea-76ff452c0b7e",
+    "checkedAt": "2026-12-08T14:58:24.564Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Azúcar Stereo",
+    "url": "https://stream.zeno.fm/z7xzagaqhmyvv",
+    "country": "CO",
+    "type": "co",
+    "tags": [
+      "co",
+      "colombia",
+      "south-america"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://ui-avatars.com/api/?name=Az%C3%BAcar+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
-    "stationUuid": "063a016a-aaba-4bb9-b287-cbed56fd3e5f",
-    "checkedAt": "2026-12-05T12:31:43.243Z",
+    "stationUuid": "29d63ef0-4fe0-47ec-b223-86c3fdd4137b",
+    "checkedAt": "2026-12-08T14:58:24.672Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Carbon Stereo",
+    "url": "https://play8.tikast.com:20004/stream",
+    "country": "CO",
+    "type": "co",
+    "tags": [
+      "co",
+      "colombia",
+      "south-america"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://ui-avatars.com/api/?name=Carbon+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://play8.tikast.com/",
+    "stationUuid": "2eb380bf-f61b-4af4-b3ab-7908e6bb5c64",
+    "checkedAt": "2026-12-08T14:58:26.269Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Flandes Stereo",
@@ -768,31 +860,10 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fjachmedia.com&size=128",
     "homepage": "https://jachmedia.com/",
     "stationUuid": "32085c1e-90ad-42f8-bdd6-8da09a8d53be",
-    "checkedAt": "2026-12-05T12:31:49.312Z",
+    "checkedAt": "2026-12-08T14:58:31.815Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "La Preferida Stereo",
-    "url": "https://stream.zeno.fm/9qpxrtdjwzuvv",
-    "country": "CO",
-    "type": "co",
-    "tags": [
-      "co",
-      "colombia",
-      "south-america"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=La+Preferida+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "323efb6f-b42e-4adf-ae6d-397b63f68dbf",
-    "checkedAt": "2026-12-05T12:31:56.129Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "La Z Radio",
@@ -810,14 +881,14 @@
     "favicon": "https://ui-avatars.com/api/?name=La+Z+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://vps-21956382.vps.ovh.ca/",
     "stationUuid": "01f46208-493c-44cd-9943-59ffd8f2eafe",
-    "checkedAt": "2026-12-05T12:31:59.342Z",
+    "checkedAt": "2026-12-08T14:58:41.278Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Mario En Tu Radio",
-    "url": "https://estructuraweb.com.co:9003/live",
+    "name": "Manantial stereo FM",
+    "url": "https://samuel.i-radio.co:9000/manantialstereo",
     "country": "CO",
     "type": "co",
     "tags": [
@@ -825,16 +896,16 @@
       "colombia",
       "south-america"
     ],
-    "codec": null,
-    "bitrate": 0,
+    "codec": "MP3",
+    "bitrate": 192,
     "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Mario+En+Tu+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://estructuraweb.com.co/",
-    "stationUuid": "d8ecf322-0076-4c70-9568-8327c4b42357",
-    "checkedAt": "2026-12-05T12:32:02.652Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "favicon": "https://ui-avatars.com/api/?name=Manantial+stereo+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://samuel.i-radio.co/",
+    "stationUuid": "33da4241-88a9-457a-a7ab-11cc50530387",
+    "checkedAt": "2026-12-08T14:58:42.569Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Play FM",
@@ -852,7 +923,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Play+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "20965e6e-f85d-4748-859e-a15d2759b4ea",
-    "checkedAt": "2026-12-05T12:32:07.031Z",
+    "checkedAt": "2026-12-08T14:58:48.289Z",
     "status": 416,
     "contentType": "text/html",
     "lastFailure": "HTTP 416"
@@ -873,7 +944,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Lenguerke&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://vps-21956382.vps.ovh.ca/",
     "stationUuid": "68440c8a-b457-45d5-9c52-bf6c3d5292f1",
-    "checkedAt": "2026-12-05T12:32:09.731Z",
+    "checkedAt": "2026-12-08T14:58:52.021Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -894,7 +965,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Monteria+Web&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "4149b39d-7705-4fb6-9b6e-e259480edd97",
-    "checkedAt": "2026-12-05T12:32:10.118Z",
+    "checkedAt": "2026-12-08T14:58:52.451Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -915,7 +986,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Voltio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://radio.lacasaradio.com/",
     "stationUuid": "dd558d4a-2964-498f-8541-34cf11cae6b3",
-    "checkedAt": "2026-12-05T12:32:12.318Z",
+    "checkedAt": "2026-12-08T14:58:55.087Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -936,7 +1007,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Zapatoca&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://vps-21956382.vps.ovh.ca/",
     "stationUuid": "6c7f64ea-07f3-4d91-a349-50ee324c37f5",
-    "checkedAt": "2026-12-05T12:32:12.458Z",
+    "checkedAt": "2026-12-08T14:58:55.314Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -957,14 +1028,14 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioenhd.com&size=128",
     "homepage": "https://radioenhd.com/",
     "stationUuid": "724699ed-68fb-4348-a4d5-e00f332e4aa6",
-    "checkedAt": "2026-12-05T12:32:14.077Z",
+    "checkedAt": "2026-12-08T14:58:56.954Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
   },
   {
-    "name": "Serranía Stereo",
-    "url": "https://estructuraweb.com.co:9174/live",
+    "name": "Sabambu FM",
+    "url": "https://mediacp15.rootservers.co:8024/live",
     "country": "CO",
     "type": "co",
     "tags": [
@@ -975,10 +1046,10 @@
     "codec": null,
     "bitrate": 0,
     "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Serran%C3%ADa+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://estructuraweb.com.co/",
-    "stationUuid": "93680c41-93db-49d3-bcbc-7f82c97d3338",
-    "checkedAt": "2026-12-05T12:32:15.575Z",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmediacp15.rootservers.co&size=128",
+    "homepage": "https://mediacp15.rootservers.co/",
+    "stationUuid": "5d03ae5d-b8aa-497d-b8b7-f25a4d85898a",
+    "checkedAt": "2026-12-08T14:58:57.122Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -999,7 +1070,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Uptc+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://uptcradio.uptc.edu.co/",
     "stationUuid": "e49e0104-0d18-40ef-89ce-b9abb34a6d84",
-    "checkedAt": "2026-12-05T12:32:18.596Z",
+    "checkedAt": "2026-12-08T14:59:01.509Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1020,7 +1091,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Vip+Estereo+Ranchenato&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "f76b15ac-c2cf-4f7a-b59a-c4e05b5272e2",
-    "checkedAt": "2026-12-05T12:32:19.645Z",
+    "checkedAt": "2026-12-08T14:59:02.587Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1047,10 +1118,33 @@
     "favicon": null,
     "homepage": "https://www.maravillastereo.com/",
     "stationUuid": "f7e61bb2-370f-44e4-8f92-e2c3a9fb2244",
-    "checkedAt": "2026-12-05T12:32:20.971Z",
+    "checkedAt": "2026-12-08T14:59:03.933Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Vibra Bogotá 104.9 FM",
+    "url": "http://26683.live.streamtheworld.com:3690/VIBRAAAC_SC",
+    "country": "CO",
+    "type": "colombian music",
+    "tags": [
+      "colombian music",
+      "latin music",
+      "pop",
+      "salsa",
+      "vallenato"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "spanish",
+    "favicon": null,
+    "homepage": "https://www.vibra.fm/",
+    "stationUuid": "36492a90-efa9-11e8-a471-52543be04c81",
+    "checkedAt": "2026-12-08T14:59:04.162Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "104.1 Emisora Comunitaria - La Radio de Todos",
@@ -1068,7 +1162,7 @@
     "favicon": "https://104florencia.co/wp-content/uploads/2021/09/104.1-sede-curiplaya-2048x996.jpg",
     "homepage": "https://104florencia.co/",
     "stationUuid": "da2ead9d-faec-45ed-a455-a19ce4e7ec9b",
-    "checkedAt": "2026-12-05T12:32:21.533Z",
+    "checkedAt": "2026-12-08T14:59:04.409Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1088,7 +1182,7 @@
     "favicon": null,
     "homepage": "https://www.colombia.com/radio/la-nueva-95.7-fm-bosconia-6174",
     "stationUuid": "1839a601-ec59-4303-a10e-22c46da9785b",
-    "checkedAt": "2026-12-05T12:32:22.015Z",
+    "checkedAt": "2026-12-08T14:59:04.901Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1110,29 +1204,10 @@
     "favicon": null,
     "homepage": "https://villanuevamia.com/",
     "stationUuid": "acd26ada-9deb-4db4-8af7-d0263dc7b9d2",
-    "checkedAt": "2026-12-05T12:32:22.262Z",
+    "checkedAt": "2026-12-08T14:59:05.253Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "La voz de Jesús",
-    "url": "https://stream-289.surfernetwork.com/phybdd3ph98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwaHliZGQzcGg5OHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imc1NzJvWXpxU08taTliTnZuUkRkckEiLCJpYXQiOjE3OTYxNzg1NjYsImV4cCI6MTc5NjE3ODYyNn0.cuZNPrL4G81zABNuZdND2iJ10PJa2qJ6Of15H2ojZIo",
-    "country": "CO",
-    "type": "country",
-    "tags": [
-      "country"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "https://zeno.fm/favicon.ico",
-    "homepage": "https://zeno.fm/radio/lavozdejesus",
-    "stationUuid": "e37f18e3-d58a-42c7-a452-4839b35d0442",
-    "checkedAt": "2026-12-05T12:32:22.473Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "radio ipuc",
@@ -1149,7 +1224,7 @@
     "favicon": null,
     "homepage": "https://ipuc.org.co/",
     "stationUuid": "d5e7c2c1-7c9c-44ff-b567-f457bf45ef3d",
-    "checkedAt": "2026-12-05T12:32:24.248Z",
+    "checkedAt": "2026-12-08T14:59:07.556Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1169,7 +1244,7 @@
     "favicon": null,
     "homepage": "https://www.emisoravidaabundantefm.com/",
     "stationUuid": "84b2a1eb-7b01-46de-bf38-021e73c26388",
-    "checkedAt": "2026-12-05T12:32:24.375Z",
+    "checkedAt": "2026-12-08T14:59:07.931Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1188,7 +1263,7 @@
     "favicon": "https://emisorascolombianas.online/logos/minuto-am-barranquilla.png",
     "homepage": "https://emisorascolombianas.online/minuto-am-barranquilla/",
     "stationUuid": "2a2c4e30-e20d-4f7f-b0ac-0dbcc5dfbe0c",
-    "checkedAt": "2026-12-05T12:32:24.483Z",
+    "checkedAt": "2026-12-08T14:59:07.958Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1207,7 +1282,7 @@
     "favicon": "https://emisorascolombianas.online/logos/minuto-bogota.png",
     "homepage": "https://emisorascolombianas.online/minuto-bogota/",
     "stationUuid": "1fd44011-2db5-4328-9e78-e1024151deda",
-    "checkedAt": "2026-12-05T12:32:24.533Z",
+    "checkedAt": "2026-12-08T14:59:07.962Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1231,34 +1306,10 @@
     "favicon": "https://alfastereo.com/wp-content/uploads/2022/04/cropped-favicon-180x180.gif",
     "homepage": "https://alfastereo.com/",
     "stationUuid": "aeb210e7-baf2-4db9-b607-8d6313d629c3",
-    "checkedAt": "2026-12-05T12:32:24.864Z",
+    "checkedAt": "2026-12-08T14:59:08.527Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Bacatá Stereo 94.4 FM",
-    "url": "http://radio25.virtualtronics.com:8356/;",
-    "country": "CO",
-    "type": "crossover",
-    "tags": [
-      "crossover",
-      "entretenimiento",
-      "noticias",
-      "popular",
-      "radio hablada",
-      "vallenato"
-    ],
-    "codec": "MP3",
-    "bitrate": 192,
-    "language": "spanish",
-    "favicon": "https://bacatastereo.com/wp-content/uploads/2021/12/LOGO-BACATA-ST_2-300x88.png",
-    "homepage": "https://bacatastereo.com/",
-    "stationUuid": "35a61920-d63b-4dad-8845-7c307ad01be3",
-    "checkedAt": "2026-12-05T12:32:25.762Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   },
   {
     "name": "Carbón Stereo 92.5  FM",
@@ -1281,7 +1332,7 @@
     "favicon": "https://carbonstereo.com/wp-content/uploads/logo-app.png",
     "homepage": "https://carbonstereo.com/",
     "stationUuid": "28c98fe3-666a-4007-b9de-929aecc04ce4",
-    "checkedAt": "2026-12-05T12:32:26.261Z",
+    "checkedAt": "2026-12-08T14:59:09.850Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1305,7 +1356,7 @@
     "favicon": null,
     "homepage": "http://cristalstereoisnos.com/",
     "stationUuid": "6eec283a-9758-473b-a480-37bd026ece48",
-    "checkedAt": "2026-12-05T12:32:26.685Z",
+    "checkedAt": "2026-12-08T14:59:10.231Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1328,7 +1379,7 @@
     "favicon": "https://cristalinacaqueta.com/static/base/images/cristalina-caqueta.png",
     "homepage": "https://cristalinacaqueta.com/",
     "stationUuid": "0a3cb7eb-9649-4f39-9764-3d01f366fe2b",
-    "checkedAt": "2026-12-05T12:32:26.732Z",
+    "checkedAt": "2026-12-08T14:59:10.323Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1351,7 +1402,7 @@
     "favicon": "https://cristalinacundinamarca.com/static/base/images/cristalinaMapa.png",
     "homepage": "https://cristalinacundinamarca.com/",
     "stationUuid": "70c3c3bc-86ed-4a6a-82b6-386634925250",
-    "checkedAt": "2026-12-05T12:32:26.776Z",
+    "checkedAt": "2026-12-08T14:59:10.365Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1374,7 +1425,7 @@
     "favicon": "https://cristalinahuila.com/static/base/images/cristalina-huila.png",
     "homepage": "https://cristalinahuila.com/",
     "stationUuid": "d79a1fe0-7df6-4a8a-b8fb-cafb59609a08",
-    "checkedAt": "2026-12-05T12:32:26.781Z",
+    "checkedAt": "2026-12-08T14:59:10.426Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1396,7 +1447,7 @@
     "favicon": "https://fiestastereo958.com/wp-content/uploads/2021/11/logobg-768x420.png",
     "homepage": "https://fiestastereo958.com/",
     "stationUuid": "7358db4b-dfbe-46a5-8b43-2d32ef6500f1",
-    "checkedAt": "2026-12-05T12:32:27.169Z",
+    "checkedAt": "2026-12-08T14:59:10.767Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1421,30 +1472,10 @@
     "favicon": "http://inrai.net/static/base/images/inrai/Hjdoblek%20Neiva-01.png",
     "homepage": "http://inrai.net/",
     "stationUuid": "94bf4a1e-bc4a-4f48-a292-f878f003d193",
-    "checkedAt": "2026-12-05T12:32:27.426Z",
+    "checkedAt": "2026-12-08T14:59:10.968Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "la 99.3 cuna de la libertad tame",
-    "url": "https://stream.zeno.fm/dzeqbnozlwqtv",
-    "country": "CO",
-    "type": "crossover",
-    "tags": [
-      "crossover",
-      "noticias"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://zeno.fm/radio/la-fm-99-3-cuna-de-la-libertad/",
-    "stationUuid": "4a88caaa-09da-4f98-a848-030f97635c2d",
-    "checkedAt": "2026-12-05T12:32:27.582Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "La Caqueteña 93.1 FM",
@@ -1464,7 +1495,7 @@
     "favicon": "https://lacaquetena.net/static/base/images/lacaquetena.png",
     "homepage": "https://lacaquetena.net/",
     "stationUuid": "ec3e6c0f-80ff-4bb5-be55-647acf6aaa4e",
-    "checkedAt": "2026-12-05T12:32:27.702Z",
+    "checkedAt": "2026-12-08T14:59:11.222Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1484,7 +1515,7 @@
     "favicon": null,
     "homepage": "https://www.lakzonastereo.com/",
     "stationUuid": "525b3316-c014-42aa-b439-92587690f2fc",
-    "checkedAt": "2026-12-05T12:32:27.933Z",
+    "checkedAt": "2026-12-08T14:59:11.596Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1507,7 +1538,7 @@
     "favicon": "https://zeno.fm/_ipx/_/https://images.zeno.fm/OTOequ7v_U7ZT9Yx_2t_75CPT9pF1wmELR8gkbBV-Kw/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMTFjYzlmY2YtNjA5OC00NTA5LTk0MDktZDhhNDk1ZGY2ZGZiL2ltYWdlLz91PTE2NjMzNjA4MDcwMDA.webp",
     "homepage": "https://zeno.fm/radio/la-mezcla-tambo/",
     "stationUuid": "5390d6d2-1135-4879-aabf-a9f936a158c7",
-    "checkedAt": "2026-12-05T12:32:28.096Z",
+    "checkedAt": "2026-12-08T14:59:11.638Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1530,7 +1561,7 @@
     "favicon": "https://zeno.fm/_ipx/_/https://images.zeno.fm/zsMB6oDkheCqExQtysJU21ucZG6O5YFXiPxcI-ct-FM/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNzg1ZWU3NmUtOTRhYy00NTY5LTllYWItMDQ2ZjI2NmY5NTRlL2ltYWdlLz91PTE2ODU4ODc0NjkwMDA.webp",
     "homepage": "https://zeno.fm/radio/la-radio-de-mi-gente/",
     "stationUuid": "cdf40694-36c5-4b5f-a377-5ed62adf0652",
-    "checkedAt": "2026-12-05T12:32:28.203Z",
+    "checkedAt": "2026-12-08T14:59:11.766Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1551,7 +1582,7 @@
     "favicon": null,
     "homepage": "https://streaminghd.co/user/lacostenaradio",
     "stationUuid": "1a5e7768-292e-4003-81dc-e5275ec14476",
-    "checkedAt": "2026-12-05T12:32:28.220Z",
+    "checkedAt": "2026-12-08T14:59:11.829Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1577,7 +1608,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/pediffaster.appspot.com/o/images%2FCopia%20de%20PUERTO%20BERR%C3%8DO%20STEREO%20(2).png?alt=media&token=f8abbbc3-5b7a-40a8-be96-448192764409",
     "homepage": "https://puertoberriostereo.com/",
     "stationUuid": "049440e9-046b-4edc-ae31-5d9d0203b1dd",
-    "checkedAt": "2026-12-05T12:32:29.279Z",
+    "checkedAt": "2026-12-08T14:59:12.948Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1603,29 +1634,7 @@
     "favicon": "https://static-media.streema.com/media/cache/9a/99/9a99efc835dc24c9f6ec654570165736.png",
     "homepage": "https://zeno.fm/radio/95_7-Radio_Policia_Sincelejo/",
     "stationUuid": "88624d9a-d694-4e03-98b3-7244531b6092",
-    "checkedAt": "2026-12-05T12:32:29.771Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "radio rodadero 1480 am",
-    "url": "https://server1.intermediacolombia.com:8132/stream",
-    "country": "CO",
-    "type": "crossover",
-    "tags": [
-      "crossover",
-      "deportes",
-      "noticias",
-      "romántica"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://www.radiorodadero1480am.com/",
-    "stationUuid": "6993458e-7966-4d1e-b89d-d41a3027bcc9",
-    "checkedAt": "2026-12-05T12:32:30.029Z",
+    "checkedAt": "2026-12-08T14:59:13.278Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1649,10 +1658,56 @@
     "favicon": "https://radiovoltio.com/wp-content/uploads/2025/08/cropped-Copia-de-dummy.png",
     "homepage": "https://radiovoltio.com/",
     "stationUuid": "d078ed78-75b3-49af-9bb2-017f589001fd",
-    "checkedAt": "2026-12-05T12:32:30.527Z",
+    "checkedAt": "2026-12-08T14:59:13.880Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "uniguajira stereo 89.3 riohacha",
+    "url": "https://play8.tikast.com/proxy/uniguajirafm?mp=/stream",
+    "country": "CO",
+    "type": "crossover",
+    "tags": [
+      "crossover",
+      "noticias",
+      "tropical",
+      "universitaria",
+      "vallenato"
+    ],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://uniguajira.edu.co/universidad-de-la-guajira/sintoniza-la-emisora-89-3-fm/",
+    "stationUuid": "f906341c-a1f0-493e-ad0d-3e8008566016",
+    "checkedAt": "2026-12-08T14:59:14.549Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "VIDA STEREO 94.5 FM",
+    "url": "http://radio40.virtualtronics.com:8044/;",
+    "country": "CO",
+    "type": "crossover",
+    "tags": [
+      "crossover",
+      "entretenimiento",
+      "music",
+      "popular",
+      "radio comunitaria"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "spanish",
+    "favicon": "https://cdn.onlineradiobox.com/img/l/4/140434.v2.png",
+    "homepage": "https://www.facebook.com/vidastereo94.5falan",
+    "stationUuid": "ad651bbc-93aa-44e8-8952-ea25c9332a49",
+    "checkedAt": "2026-12-08T14:59:14.582Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Yacopi Stereo 107.8 FM",
@@ -1678,7 +1733,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/4/135914.v4.png",
     "homepage": "https://radios.com.co/yacopi-stereo/",
     "stationUuid": "994c5727-28a0-4b93-b69f-3673ac2afb18",
-    "checkedAt": "2026-12-05T12:32:31.291Z",
+    "checkedAt": "2026-12-08T14:59:14.735Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1701,7 +1756,7 @@
     "favicon": null,
     "homepage": "https://americastereo.net/",
     "stationUuid": "58ade750-2707-4284-8804-ee5944e89abe",
-    "checkedAt": "2026-12-05T12:32:31.306Z",
+    "checkedAt": "2026-12-08T14:59:14.778Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1726,36 +1781,10 @@
     "favicon": "https://zeno.fm/_ipx/_/https://images.zeno.fm/TkxSUUlqpRvFKZDQs5A2nUuYTd3Op50aMzyyJQoHgwk/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ3c5ZnFxclFrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ3cxZDI1MndvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTczOTk5NjQ0MDAwMA.webp",
     "homepage": "https://zeno.fm/radio/namuy-wam-en-vivo/",
     "stationUuid": "32384b78-b3ca-444d-861f-ee5f03c8f7b2",
-    "checkedAt": "2026-12-05T12:32:31.970Z",
+    "checkedAt": "2026-12-08T14:59:15.422Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Radio Viva Fenix Ipiales (HJNM, 1220 kHz AM)",
-    "url": "https://radiolatina.info/8172/stream",
-    "country": "CO",
-    "type": "culture",
-    "tags": [
-      "culture",
-      "ipiales",
-      "live sports",
-      "local talk",
-      "music",
-      "news",
-      "regional music",
-      "sports news"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://www.radiovivafenix.com/cms/wp-content/uploads/2020/09/icon-2.png",
-    "homepage": "https://www.radiovivafenix.com/1220/",
-    "stationUuid": "c4e3962f-dd24-4a38-98fc-8496de562506",
-    "checkedAt": "2026-12-05T12:32:32.151Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Radio Viva Fenix Pasto (HJFV, 780 kHz AM)",
@@ -1778,10 +1807,33 @@
     "favicon": "https://www.radiovivafenix.com/cms/wp-content/uploads/2020/09/icon.png",
     "homepage": "https://www.radiovivafenix.com/780/",
     "stationUuid": "d0cd5868-d612-469e-a44d-61823d481023",
-    "checkedAt": "2026-12-05T12:32:32.377Z",
+    "checkedAt": "2026-12-08T14:59:15.789Z",
     "status": 503,
     "contentType": "text/html",
     "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Tres Fronteras FM 96.3",
+    "url": "https://play8.tikast.com/proxy/frontera?mp=/stream",
+    "country": "CO",
+    "type": "cumbia",
+    "tags": [
+      "cumbia",
+      "entretenimiento",
+      "mix",
+      "music",
+      "música variada"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://www.3fronterasfmradio.com/wp-content/uploads/elementor/thumbs/LOGO-3F-PNG-LQMS-p3ngmrnud40j5dek649ohivgou3rrwy4tlo65dnpd8.png",
+    "homepage": "https://www.3fronterasfmradio.com/",
+    "stationUuid": "befe7c65-05f2-4e49-9970-5ce484846899",
+    "checkedAt": "2026-12-08T14:59:16.119Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "DiscoRumba 95.4 FM",
@@ -1804,10 +1856,30 @@
     "favicon": null,
     "homepage": "http://www.discorumba.tk/",
     "stationUuid": "13399043-0b5a-460a-9405-d4ee93fc1a92",
-    "checkedAt": "2026-12-05T12:32:32.746Z",
+    "checkedAt": "2026-12-08T14:59:16.233Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "as radio 690 am",
+    "url": "https://26643.live.streamtheworld.com/AS_COLAAC.aac",
+    "country": "CO",
+    "type": "deportes",
+    "tags": [
+      "deportes",
+      "fútbol"
+    ],
+    "codec": "AAC+",
+    "bitrate": 56,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://colombia.as.com/",
+    "stationUuid": "52260cb2-a932-4863-b6db-f86904f80f04",
+    "checkedAt": "2026-12-08T14:59:16.711Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "AS radio 690 am",
@@ -1826,10 +1898,30 @@
     "favicon": null,
     "homepage": "https://colombia.as.com/",
     "stationUuid": "81c17c7a-8894-4b39-b4ea-624ecb001be6",
-    "checkedAt": "2026-12-05T12:32:33.385Z",
+    "checkedAt": "2026-12-08T14:59:16.820Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Radio Caracol FM (Bogotá)",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO_SC",
+    "country": "CO",
+    "type": "deportes",
+    "tags": [
+      "deportes",
+      "noticias"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": "spanish",
+    "favicon": "https://emisorascolombianas.online/logos/caracol-bogota.png",
+    "homepage": "https://emisorascolombianas.online/caracol-bogota/",
+    "stationUuid": "e814c225-a6cf-4576-9e06-f5bc6842e354",
+    "checkedAt": "2026-12-08T14:59:19.209Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Antena de los Andes 1520 AM",
@@ -1848,7 +1940,7 @@
     "favicon": null,
     "homepage": "https://antenadelosandes.com.co/player/",
     "stationUuid": "2839b65c-712b-4751-a13d-4e7ada6df3a4",
-    "checkedAt": "2026-12-05T12:32:36.628Z",
+    "checkedAt": "2026-12-08T14:59:21.845Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1869,10 +1961,10 @@
     "favicon": "https://xn--lacosteastereo-wnb.com/wp-content/uploads/2023/04/Portada-Pagina-Web-La-Costena-2023.png",
     "homepage": "https://xn--lacosteastereo-wnb.com/",
     "stationUuid": "500639f5-4b92-49e8-8ac1-280086d3c3e6",
-    "checkedAt": "2026-12-05T12:32:37.056Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
+    "checkedAt": "2026-12-08T14:59:22.989Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "JT 1",
@@ -1888,7 +1980,7 @@
     "favicon": "null",
     "homepage": "http://www.joventaoista.org/",
     "stationUuid": "5f34a9cc-9207-4227-86d0-b79eb04b5975",
-    "checkedAt": "2026-12-05T12:32:37.990Z",
+    "checkedAt": "2026-12-08T14:59:24.147Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1907,7 +1999,7 @@
     "favicon": "null",
     "homepage": "https://joventaoista.org/",
     "stationUuid": "9a524f99-36fd-4157-bdde-51ffe781185a",
-    "checkedAt": "2026-12-05T12:32:38.125Z",
+    "checkedAt": "2026-12-08T14:59:24.159Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1926,7 +2018,7 @@
     "favicon": "null",
     "homepage": "http://www.joventaoista.org/",
     "stationUuid": "2e730282-1c54-4000-921a-9864f35f3e29",
-    "checkedAt": "2026-12-05T12:32:38.219Z",
+    "checkedAt": "2026-12-08T14:59:24.229Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1945,7 +2037,7 @@
     "favicon": "null",
     "homepage": "http://www.joventaoista.org/",
     "stationUuid": "291a9300-4825-4a86-b704-9801c3a4e05a",
-    "checkedAt": "2026-12-05T12:32:38.388Z",
+    "checkedAt": "2026-12-08T14:59:24.242Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1964,7 +2056,7 @@
     "favicon": "https://www.vozdeetashtitlan.org/wp-content/uploads/2023/05/cropped-jsjsjsjs-1-180x180.png",
     "homepage": "http://www.vozdeetashtitlan.org/",
     "stationUuid": "14edaafc-fc6a-4e8b-af48-52eff16f2b11",
-    "checkedAt": "2026-12-05T12:32:38.527Z",
+    "checkedAt": "2026-12-08T14:59:24.460Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1983,10 +2075,33 @@
     "favicon": "null",
     "homepage": "http://www.vozdeetashtitlan.org/",
     "stationUuid": "7f67b018-a34e-4561-9473-848ab089399d",
-    "checkedAt": "2026-12-05T12:32:38.612Z",
+    "checkedAt": "2026-12-08T14:59:24.469Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "La Kalle",
+    "url": "http://26663.live.streamtheworld.com/LA_KALLE_SC",
+    "country": "CO",
+    "type": "folk music",
+    "tags": [
+      "folk music",
+      "local music",
+      "popular",
+      "ranchera",
+      "urban"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": null,
+    "homepage": "http://lakalle.bluradio.com/",
+    "stationUuid": "96318993-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-08T14:59:25.911Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Ecos del Combeima (HJNC, 790 kHz AM, Ibagué, Tolima)",
@@ -2006,7 +2121,7 @@
     "favicon": null,
     "homepage": "http://www.ecosdelcombeima.com/",
     "stationUuid": "603a1140-339c-11e8-bb9b-52543be04c81",
-    "checkedAt": "2026-12-05T12:32:40.258Z",
+    "checkedAt": "2026-12-08T14:59:25.915Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2026,10 +2141,33 @@
     "favicon": "https://crvradio.com.co/wp-content/uploads/2021/05/cropped-Faviconweb-180x180.png",
     "homepage": "https://crvradio.com.co/emisoras-2/",
     "stationUuid": "7eb07b47-238d-4beb-936e-c7359647fba6",
-    "checkedAt": "2026-12-05T12:32:40.261Z",
+    "checkedAt": "2026-12-08T14:59:25.955Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "La Voz de los Llaneros 106.3FM",
+    "url": "https://1063.meta.gov.co/",
+    "country": "CO",
+    "type": "government",
+    "tags": [
+      "government",
+      "information",
+      "local government",
+      "salsa",
+      "tropical"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://static-media.streema.com/media/cache/8d/bd/8dbdd33d18d2e6d5856eaaedf5bb3a21.jpg",
+    "homepage": "https://www.facebook.com/106.3fmoficial/",
+    "stationUuid": "760c67bf-657a-4fcf-b79f-d269111411c5",
+    "checkedAt": "2026-12-08T14:59:26.001Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Emisora Sarare Stereo 88.3 FM",
@@ -2049,7 +2187,7 @@
     "favicon": "https://sararestereo.net/wp-content/uploads/2019/01/logob.png",
     "homepage": "https://www.sararestereo.net/",
     "stationUuid": "c3f32e5b-dd02-4e56-9a5f-445ceacaf3b2",
-    "checkedAt": "2026-12-05T12:32:40.970Z",
+    "checkedAt": "2026-12-08T14:59:26.920Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2070,7 +2208,7 @@
     "favicon": null,
     "homepage": "https://www.akadiatech.com/radio/",
     "stationUuid": "3adaddff-b037-450b-9d30-13f26d97bd9c",
-    "checkedAt": "2026-12-05T12:32:41.080Z",
+    "checkedAt": "2026-12-08T14:59:26.957Z",
     "status": 503,
     "contentType": "text/html",
     "lastFailure": "HTTP 503"
@@ -2090,7 +2228,7 @@
     "favicon": "http://rimixradio.com/audio/img/paisa.ico",
     "homepage": "http://rimixradio.com/audio/paisa.html",
     "stationUuid": "96054151-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-05T12:32:41.358Z",
+    "checkedAt": "2026-12-08T14:59:27.180Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2113,10 +2251,30 @@
     "favicon": null,
     "homepage": "http://fantasticainternacional.com/",
     "stationUuid": "a9b873cb-33b2-11e8-bb9b-52543be04c81",
-    "checkedAt": "2026-12-05T12:32:43.284Z",
-    "status": 401,
+    "checkedAt": "2026-12-08T14:59:29.144Z",
+    "status": null,
     "contentType": null,
-    "lastFailure": "HTTP 401"
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "La 1070 de Radio Santa Fe (Q'Hubo Radio, HJCG, 1070 kHz, Bogotá)",
+    "url": "http://26653.live.streamtheworld.com/QHUBO_BOGOTAAAC_SC",
+    "country": "CO",
+    "type": "local music",
+    "tags": [
+      "local music",
+      "news"
+    ],
+    "codec": "AAC+",
+    "bitrate": 56,
+    "language": "spanish",
+    "favicon": null,
+    "homepage": "http://www.radiosantafe1070am.com/",
+    "stationUuid": "962a9490-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-08T14:59:29.153Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Alfa Stereo 106.3 FM",
@@ -2130,10 +2288,27 @@
     "favicon": null,
     "homepage": "https://alfastereo.com/",
     "stationUuid": "df2dbf15-26e8-48dc-bc3d-1bb231dc7383",
-    "checkedAt": "2026-12-05T12:32:45.157Z",
+    "checkedAt": "2026-12-08T14:59:31.284Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Candela Estéreo FM (Bogotá)",
+    "url": "https://26483.live.streamtheworld.com/CANDELAESTEREO_SC",
+    "country": "CO",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "spanish",
+    "favicon": "https://emisorascolombianas.online/logos/candela-bogota.png",
+    "homepage": "https://emisorascolombianas.online/candela-bogota/",
+    "stationUuid": "e8eab603-1477-45d9-b754-08e5a4b2a341",
+    "checkedAt": "2026-12-08T14:59:32.219Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Global Hits",
@@ -2147,7 +2322,7 @@
     "favicon": null,
     "homepage": "https://americastereo.net/",
     "stationUuid": "04f334b2-ce12-45f4-b7f1-b8f7d7e6b1aa",
-    "checkedAt": "2026-12-05T12:32:47.624Z",
+    "checkedAt": "2026-12-08T14:59:34.625Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2164,7 +2339,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/063/hjdoblek-neiva.5736aaca.png",
     "homepage": "https://hjdoblekhuila.com/",
     "stationUuid": "d773bba5-1ce3-4ad5-a8b9-afa04d9fc080",
-    "checkedAt": "2026-12-05T12:32:47.653Z",
+    "checkedAt": "2026-12-08T14:59:34.632Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2181,7 +2356,7 @@
     "favicon": null,
     "homepage": "https://americastereo.net/",
     "stationUuid": "a93caf61-5488-4ef6-810d-52253459a0f2",
-    "checkedAt": "2026-12-05T12:32:47.716Z",
+    "checkedAt": "2026-12-08T14:59:34.718Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2198,27 +2373,10 @@
     "favicon": "https://emisorascolombianas.online/logos/inciradio.png",
     "homepage": "https://emisorascolombianas.online/inciradio/",
     "stationUuid": "e8c7dc6f-6c91-46f2-9441-2558b2a1b78b",
-    "checkedAt": "2026-12-05T12:32:47.832Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "la fm 99.3 cuna de la libertad",
-    "url": "https://stream.zeno.fm/dzeqbnozlwqtv",
-    "country": "CO",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://zeno.fm/radio/la-fm-99-3-cuna-de-la-libertad/",
-    "stationUuid": "d2b75c18-b323-468f-b601-ff0416a77b91",
-    "checkedAt": "2026-12-05T12:32:48.208Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
+    "checkedAt": "2026-12-08T14:59:34.964Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "La O Latina",
@@ -2232,27 +2390,10 @@
     "favicon": null,
     "homepage": "https://americastereo.net/",
     "stationUuid": "8e80379a-45f5-4e2c-8463-3c787ab3bfee",
-    "checkedAt": "2026-12-05T12:32:48.211Z",
+    "checkedAt": "2026-12-08T14:59:35.660Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "La Voz de Jesús",
-    "url": "http://stream-289.surfernetwork.com/phybdd3ph98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwaHliZGQzcGg5OHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjZnZElMMkRJUWdPOGF5WVVvY0lYRUEiLCJpYXQiOjE3OTYxNjI3OTMsImV4cCI6MTc5NjE2Mjg1M30.mX0Nw786BqtXPK0jYdgYWBBUDJkgq9XnBIKKd2NtjnI",
-    "country": "CO",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "https://zeno.fm/favicon.ico",
-    "homepage": "https://zeno.fm/radio/lavozdejesus/",
-    "stationUuid": "74fdbf12-1f26-4299-84cb-c88f4043264d",
-    "checkedAt": "2026-12-05T12:32:48.461Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Radio Centro Cristiano Bogotá",
@@ -2266,7 +2407,7 @@
     "favicon": null,
     "homepage": "http://centrocristianobogota2819.epizy.com/",
     "stationUuid": "090652d1-c12d-45e0-9a8c-9b11a9ce559e",
-    "checkedAt": "2026-12-05T12:32:49.547Z",
+    "checkedAt": "2026-12-08T14:59:37.344Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2283,7 +2424,7 @@
     "favicon": null,
     "homepage": "https://www.radioonlinefusagasuga.com/index.html",
     "stationUuid": "6a4acd37-a63c-4724-ac52-81a5898c035b",
-    "checkedAt": "2026-12-05T12:32:49.926Z",
+    "checkedAt": "2026-12-08T14:59:38.064Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2300,7 +2441,7 @@
     "favicon": "https://radiovoltio.com/wp-content/uploads/2025/08/cropped-Copia-de-dummy.png",
     "homepage": "https://radiovoltio.com/",
     "stationUuid": "027645f5-6892-4c90-accf-42af167eb69e",
-    "checkedAt": "2026-12-05T12:32:50.705Z",
+    "checkedAt": "2026-12-08T14:59:39.220Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2317,7 +2458,7 @@
     "favicon": "https://i.postimg.cc/k4DgWGCw/LOGO-4K.png",
     "homepage": "https://streamcast.vitrinamusical.com/public/redencionstereo",
     "stationUuid": "7d27a2d7-ef49-4f46-907c-22b577fe9b67",
-    "checkedAt": "2026-12-05T12:32:50.825Z",
+    "checkedAt": "2026-12-08T14:59:39.532Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2334,7 +2475,7 @@
     "favicon": "https://i.postimg.cc/k4DgWGCw/LOGO-4K.png",
     "homepage": "https://streamcast.vitrinamusical.com/public/redencionstereo",
     "stationUuid": "2715fde0-2464-4343-b7a4-78d3e9ebd1f4",
-    "checkedAt": "2026-12-05T12:32:50.908Z",
+    "checkedAt": "2026-12-08T14:59:39.648Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2351,10 +2492,10 @@
     "favicon": null,
     "homepage": "https://www.cadena5.com.co/",
     "stationUuid": "067b3c01-3d7d-48cd-8291-1dec8596e3b7",
-    "checkedAt": "2026-12-05T12:32:50.912Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "checkedAt": "2026-12-08T14:59:39.651Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "San Sebastián stereo 107.0 fm",
@@ -2368,9 +2509,26 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/san-sebastian-estereo-1070-fm/",
     "stationUuid": "2458c4f7-5acb-4450-bf1d-3437a53be7cc",
-    "checkedAt": "2026-12-05T12:32:51.113Z",
+    "checkedAt": "2026-12-08T14:59:40.438Z",
     "status": 503,
     "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "W Radio",
+    "url": "http://26653.live.streamtheworld.com/WRADIO_SC",
+    "country": "CO",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": "español internacional",
+    "favicon": null,
+    "homepage": "http://wradio.com.co/",
+    "stationUuid": "7446613d-458d-4e0a-b14f-b51d1a7c1380",
+    "checkedAt": "2026-12-08T14:59:43.378Z",
+    "status": 503,
+    "contentType": "text/html",
     "lastFailure": "HTTP 503"
   },
   {
@@ -2388,7 +2546,7 @@
     "favicon": "https://sistemacardenal.com/wp-content/themes/enfold/images/layout/logo.png",
     "homepage": "https://sistemacardenal.com/",
     "stationUuid": "29ced94c-3733-4f80-b48d-b40eb6eb34d4",
-    "checkedAt": "2026-12-05T12:32:53.765Z",
+    "checkedAt": "2026-12-08T14:59:44.217Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2409,7 +2567,7 @@
     "favicon": "https://sistemacardenal.com/wp-content/themes/enfold/images/layout/logo.png",
     "homepage": "https://sistemacardenal.com/",
     "stationUuid": "3ccdb1ad-db62-4636-8207-78c3855de466",
-    "checkedAt": "2026-12-05T12:32:53.830Z",
+    "checkedAt": "2026-12-08T14:59:44.229Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2428,10 +2586,31 @@
     "favicon": null,
     "homepage": "https://vocesdelcorazon.net/",
     "stationUuid": "3efdacf0-4e57-466a-91e1-2c6eeb44d3eb",
-    "checkedAt": "2026-12-05T12:32:55.049Z",
+    "checkedAt": "2026-12-08T14:59:45.403Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "W Radio Colombia, Bogotá (HJCZ 690 AM; HJLN 99.9 MHz FM) Caracol Estéreo / Caracol Radio",
+    "url": "http://26653.live.streamtheworld.com/WRADIO_SC",
+    "country": "CO",
+    "type": "news",
+    "tags": [
+      "news",
+      "news and talk",
+      "talk radio"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": "spanish",
+    "favicon": "http://wradio.com.co/pf/resources/wradio-colombia/touch-icon-ipad.png?d=172",
+    "homepage": "http://wradio.com.co/",
+    "stationUuid": "961af0bd-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-08T14:59:45.819Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Melodía Stereo",
@@ -2448,7 +2627,7 @@
     "favicon": "https://emisorascolombianas.online/logos/melodia.png",
     "homepage": "https://emisorascolombianas.online/melodia/",
     "stationUuid": "ac010ed6-3c7d-4d38-8e26-672a5dd56778",
-    "checkedAt": "2026-12-05T12:32:57.146Z",
+    "checkedAt": "2026-12-08T14:59:47.078Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -2465,7 +2644,7 @@
     "favicon": "https://los40es00.epimg.net/static/LOS40/images/favicons/favicon.icon",
     "homepage": "https://los40.com.co/",
     "stationUuid": "0ba603ff-c395-4796-bfb6-d87773a98c7c",
-    "checkedAt": "2026-12-05T12:32:58.706Z",
+    "checkedAt": "2026-12-08T14:59:49.077Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2484,7 +2663,7 @@
     "favicon": "https://directory.shoutcast.com/img/logo.png",
     "homepage": "https://stream.zeno.fm/yywrc5afhigtv",
     "stationUuid": "c9993ae1-bfbb-49c9-ade7-b718ff295665",
-    "checkedAt": "2026-12-05T12:33:00.070Z",
+    "checkedAt": "2026-12-08T14:59:51.489Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2503,7 +2682,7 @@
     "favicon": null,
     "homepage": "https://masmusicaretro.wixsite.com/online",
     "stationUuid": "b6846adc-0062-452e-a3db-c95e52fbe225",
-    "checkedAt": "2026-12-05T12:33:00.899Z",
+    "checkedAt": "2026-12-08T14:59:52.535Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2523,7 +2702,7 @@
     "favicon": "https://imgur.com/ayHCbGm.jpeg",
     "homepage": "https://americastereo.net/",
     "stationUuid": "4799c2c5-0dba-421c-b5e8-8a19a3935f8c",
-    "checkedAt": "2026-12-05T12:33:00.928Z",
+    "checkedAt": "2026-12-08T14:59:52.564Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2542,7 +2721,7 @@
     "favicon": null,
     "homepage": "https://wwwradiofaro.radiostream123.com/",
     "stationUuid": "715a2d3f-e4e5-47c4-a8d5-9563f712b7bf",
-    "checkedAt": "2026-12-05T12:33:01.053Z",
+    "checkedAt": "2026-12-08T14:59:52.653Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2562,7 +2741,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/radio-faro/",
     "stationUuid": "9e0e5b05-7d71-43ed-9b0b-928daface0b9",
-    "checkedAt": "2026-12-05T12:33:01.169Z",
+    "checkedAt": "2026-12-08T14:59:52.659Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2581,7 +2760,7 @@
     "favicon": null,
     "homepage": "https://www.cardenalstereo.com/",
     "stationUuid": "8c47744b-44ce-48f5-9143-bbe9033d0e36",
-    "checkedAt": "2026-12-05T12:33:05.846Z",
+    "checkedAt": "2026-12-08T14:59:56.902Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
