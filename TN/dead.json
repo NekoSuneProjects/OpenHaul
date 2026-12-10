@@ -13,10 +13,10 @@
     "favicon": null,
     "homepage": "https://salafwayfm.ly/",
     "stationUuid": "82de94c3-12b1-49c1-b838-16d6a80603a1",
-    "checkedAt": "2026-12-08T16:02:12.327Z",
-    "status": 503,
-    "contentType": "text/html; charset=iso-8859-1",
-    "lastFailure": "HTTP 503"
+    "checkedAt": "2026-12-10T21:30:31.166Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "إذاعة محمد أيوب",
@@ -32,7 +32,7 @@
     "favicon": "https://mp3quran.net/img/logo2.png",
     "homepage": "https://mp3quran.net/",
     "stationUuid": "bff1ce8f-1bbf-435a-a54a-e111fa9f5ba6",
-    "checkedAt": "2026-12-08T16:02:12.342Z",
+    "checkedAt": "2026-12-10T21:30:31.176Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -51,7 +51,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "152061a2-15d6-4276-a959-cf55d3f3026a",
-    "checkedAt": "2026-12-08T16:02:12.395Z",
+    "checkedAt": "2026-12-10T21:30:31.209Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -70,7 +70,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "5ace1127-0af5-4000-ba34-72f8b9314062",
-    "checkedAt": "2026-12-08T16:02:12.554Z",
+    "checkedAt": "2026-12-10T21:30:31.414Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -87,10 +87,27 @@
     "favicon": "https://radiosbz.bfi-tech.fr/logo.svg",
     "homepage": "https://radiosbz.bfi-tech.fr/",
     "stationUuid": "e8676934-ceb6-47ce-8360-9a06a6f21fa3",
-    "checkedAt": "2026-12-08T16:02:13.599Z",
-    "status": 410,
-    "contentType": "application/json",
-    "lastFailure": "HTTP 410"
+    "checkedAt": "2026-12-10T21:30:32.360Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Express FM",
+    "url": "https://expressfm.ice.infomaniak.ch/expressfm-64.mp3",
+    "country": "TN",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": null,
+    "favicon": "https://radioexpressfm.com/wp-content/uploads/2022/02/cropped-logo-2-192x192.png",
+    "homepage": "https://radioexpressfm.com/",
+    "stationUuid": "822f968d-76e7-409a-b2d8-8e3f5fe595e9",
+    "checkedAt": "2026-12-10T21:30:32.391Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "الشيخ سعد الغامدي",
@@ -106,7 +123,7 @@
     "favicon": "null",
     "homepage": "https://qurango.net/radio/saad_alghamdi",
     "stationUuid": "c87ff033-7ac9-4975-91f8-a54d304e99bf",
-    "checkedAt": "2026-12-08T16:02:14.574Z",
+    "checkedAt": "2026-12-10T21:30:33.246Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"

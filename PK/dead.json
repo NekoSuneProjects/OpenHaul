@@ -1,5 +1,24 @@
 [
   {
+    "name": "AAN FM Radio 91.60 Khanewal",
+    "url": "http://fusion.shoutca.st:8266/stream",
+    "country": "PK",
+    "type": "1. pakistan 2. khanewal 3. aan fm 4. urdu 5. saraiki 6. punjabi 7. music 8. entertainment 9. news 10. talk 11. fm radio 12. pakistani radio 13. internet radio",
+    "tags": [
+      "1. pakistan 2. khanewal 3. aan fm 4. urdu 5. saraiki 6. punjabi 7. music 8. entertainment 9. news 10. talk 11. fm radio 12. pakistani radio 13. internet radio"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": "urdu/punjabi/seraiki",
+    "favicon": "https://avatars.githubusercontent.com/u/310042517?v=4",
+    "homepage": "https://aanfmradiokhanewal.github.io/AAN-FM-KHANEWAL",
+    "stationUuid": "de3ab22d-0553-4506-b364-f1e078144c20",
+    "checkedAt": "2026-12-10T21:20:17.053Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
     "name": "fm.92.",
     "url": "http://s47.myradiostream.com:12804/listen.m4a",
     "country": "PK",
@@ -13,33 +32,10 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "c51340b2-9fbc-4cea-8738-258b2a33d16d",
-    "checkedAt": "2026-12-08T15:50:46.813Z",
+    "checkedAt": "2026-12-10T21:20:17.633Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio One FM 91",
-    "url": "https://cc.vmakerhost.com/proxy/karachi?mp=/stream",
-    "country": "PK",
-    "type": "islamabad",
-    "tags": [
-      "islamabad",
-      "karachi",
-      "lahore",
-      "pakistan fm radio",
-      "radio one fm91"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "english,urdu",
-    "favicon": null,
-    "homepage": "https://fm91.com.pk/",
-    "stationUuid": "47efdce4-809f-4cd3-8e3c-85a2eabce1ef",
-    "checkedAt": "2026-12-08T15:50:47.548Z",
-    "status": 502,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 502"
   },
   {
     "name": "Aladin Radio Network",
@@ -53,7 +49,7 @@
     "favicon": null,
     "homepage": "http://aladinradio.com/",
     "stationUuid": "4a29dbc1-77e1-449a-b6b5-62e19f66a8fc",
-    "checkedAt": "2026-12-08T15:50:47.625Z",
+    "checkedAt": "2026-12-10T21:20:18.201Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -70,7 +66,7 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio/ilm-radio-renala/",
     "stationUuid": "8281a8d0-4d03-4e1f-96ea-dbae81e5bf28",
-    "checkedAt": "2026-12-08T15:50:49.075Z",
+    "checkedAt": "2026-12-10T21:20:19.782Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -90,32 +86,10 @@
     "favicon": "https://power99.live/static/images/logo.png",
     "homepage": "https://power99.live/",
     "stationUuid": "8a48cb73-a60c-4136-b223-95dc6e61b58b",
-    "checkedAt": "2026-12-08T15:50:49.981Z",
+    "checkedAt": "2026-12-10T21:20:20.773Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Radio One FM 91 Gwadar",
-    "url": "http://cc.vmakerhost.com:8147/stream",
-    "country": "PK",
-    "type": "music",
-    "tags": [
-      "music",
-      "news",
-      "radio one fm 91 gwadar",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "urdu",
-    "favicon": "https://fm91.com.pk/wp-content/uploads/2021/10/site-logo-2.png",
-    "homepage": "https://fm91.com.pk/",
-    "stationUuid": "d5144a6e-50c3-4dfb-a555-a82ff7756e19",
-    "checkedAt": "2026-12-08T15:50:50.060Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   },
   {
     "name": "Djlive",
@@ -133,10 +107,71 @@
     "favicon": "https://ui-avatars.com/api/?name=Djlive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "87b5923a-d5d4-4012-a904-faeedafe9cd2",
-    "checkedAt": "2026-12-08T15:50:50.215Z",
+    "checkedAt": "2026-12-10T21:20:20.959Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Jeay FM Larkana",
+    "url": "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream",
+    "country": "PK",
+    "type": "pakistan",
+    "tags": [
+      "pakistan",
+      "pk",
+      "rest-asia"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": "english,urdu",
+    "favicon": "https://ui-avatars.com/api/?name=Jeay+FM+Larkana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://ssl.rockhost.com/",
+    "stationUuid": "6fed7ffa-c8bb-499b-9692-4258b75f2110",
+    "checkedAt": "2026-12-10T21:20:21.134Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Awaz",
+    "url": "https://gujratfm105-awazradionetwork.radioca.st/stream",
+    "country": "PK",
+    "type": "pakistan",
+    "tags": [
+      "pakistan",
+      "pk",
+      "rest-asia"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "english,urdu",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Awaz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "80efa830-5b80-494f-af49-5a467dc3cdf0",
+    "checkedAt": "2026-12-10T21:20:21.528Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Pakistan D.I. Khan MW 711",
+    "url": "https://whmsonic.radio.gov.pk:7000/Dikhan",
+    "country": "PK",
+    "type": "public radio",
+    "tags": [
+      "public radio"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radio.gov.pk/",
+    "stationUuid": "a8067725-3d72-406f-828b-9ba72f638479",
+    "checkedAt": "2026-12-10T21:20:21.727Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Pakistan Karachi MW 639",
@@ -152,7 +187,7 @@
     "favicon": null,
     "homepage": "https://radio.gov.pk/",
     "stationUuid": "5a71813c-32f6-472e-8db1-51ccbe37cc19",
-    "checkedAt": "2026-12-08T15:50:51.164Z",
+    "checkedAt": "2026-12-10T21:20:21.836Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"

@@ -1,5 +1,99 @@
 [
   {
+    "name": "Free FM Ireland",
+    "url": "https://rocafmadrid.radioca.st/stream",
+    "country": "IE",
+    "type": "#free",
+    "tags": [
+      "#free",
+      "#freefm",
+      "80s",
+      "90s",
+      "free fm"
+    ],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "english,german,spanish",
+    "favicon": "https://3.bp.blogspot.com/-BTWauI1ML7o/XZOklz5WuRI/AAAAAAAAAeA/R8qBxhme8UEELRogqYOhtWG4p0BVhiwVgCK4BGAYYCw/s752/free%2Bancho.jpg",
+    "homepage": "http://freefmradio.net/",
+    "stationUuid": "ca8c736b-8547-46a3-a5ea-b5c729f4dbf4",
+    "checkedAt": "2026-12-10T20:25:09.833Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Freedom FM",
+    "url": "https://edge3.audioxi.com/FREEDOMFM",
+    "country": "IE",
+    "type": "00s",
+    "tags": [
+      "00s",
+      "2000s",
+      "90s",
+      "dance",
+      "pop",
+      "pop music",
+      "r&b",
+      "rock"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://mmo.aiircdn.com/606/655bcddbaa77f.png",
+    "homepage": "https://freedomfm.ie/",
+    "stationUuid": "aa9ee750-9e83-4360-89db-ab8f4c416a79",
+    "checkedAt": "2026-12-10T20:25:14.029Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Rewind",
+    "url": "https://christmasfm.cdnstream1.com/2551_128.mp3",
+    "country": "IE",
+    "type": "1960s",
+    "tags": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "classic hits",
+      "oldies"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://rewind.ie/",
+    "stationUuid": "ee4af689-2f0d-490b-93d2-e72180b76784",
+    "checkedAt": "2026-12-10T20:25:18.225Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "PlanetRadioie",
+    "url": "https://media.planetradio.ie/radio/8000/OnAir",
+    "country": "IE",
+    "type": "1960s and 1970s",
+    "tags": [
+      "1960s and 1970s",
+      "1980s hits",
+      "1990s hits",
+      "classic hits"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://planetradio.ie/",
+    "stationUuid": "ab60fa96-0abd-4896-9156-91874f8240d2",
+    "checkedAt": "2026-12-10T20:25:25.060Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
     "name": "Dublin's Q102 80s",
     "url": "http://wg.cdn.tibus.net/Q10280s",
     "country": "IE",
@@ -15,10 +109,259 @@
     "favicon": "https://cdn-profiles.tunein.com/s306851/images/logog.jpg",
     "homepage": "https://www.q102.ie/on-air/streams/q102-80s/",
     "stationUuid": "e2b4f407-6a8f-404e-a0bf-bed8cc8088c6",
-    "checkedAt": "2026-12-08T15:31:33.254Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-10T20:25:34.221Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "SUGUD RADIO – The Frequency of Life",
+    "url": "https://a4.asurahosting.com:8650/radio.mp3",
+    "country": "IE",
+    "type": "24/7",
+    "tags": [
+      "24/7",
+      "alternative",
+      "culture",
+      "human rights",
+      "indie",
+      "international",
+      "multilingual",
+      "original music",
+      "pop",
+      "protest music",
+      "rock",
+      "world music"
+    ],
+    "codec": "AAC",
+    "bitrate": 128,
+    "language": "english,french,german,italian",
+    "favicon": "https://sugud.org/wp-content/uploads/2025/12/11.jpg",
+    "homepage": "https://sugud.org/sugud-radio/",
+    "stationUuid": "bed40abd-3231-4408-9702-417be2bf81fe",
+    "checkedAt": "2026-12-10T20:25:37.553Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Clonmellon Community Radio",
+    "url": "https://eu8.fastcast4u.com/proxy/ccr?mp=/1",
+    "country": "IE",
+    "type": "60s",
+    "tags": [
+      "60s",
+      "70s",
+      "dance music",
+      "irish",
+      "irish music",
+      "local music",
+      "news talk",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://www.liveradio.ie/files/images/344781/resized/180x172c/clonmellon_community_radio.jpg",
+    "homepage": "https://www.clonmelloncommunityradio.com/",
+    "stationUuid": "1c33aa8c-bb01-412f-aa63-e94aa6c33770",
+    "checkedAt": "2026-12-10T20:25:44.412Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio Zodiac Ireland",
+    "url": "http://www.radioking.com/play/radio-zodiac-ireland",
+    "country": "IE",
+    "type": "60s",
+    "tags": [
+      "60s",
+      "70s",
+      "80s",
+      "90s",
+      "alternative",
+      "indie",
+      "music",
+      "new wave",
+      "punk",
+      "reggae",
+      "rock"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": "http://www.radiozodiac.com/",
+    "stationUuid": "92d157ae-2a18-11e8-91bf-52543be04c81",
+    "checkedAt": "2026-12-10T20:25:49.020Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "The Best Mix WNSR",
+    "url": "https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558",
+    "country": "IE",
+    "type": "60s",
+    "tags": [
+      "60s",
+      "70s",
+      "80s",
+      "90s",
+      "classic rock",
+      "gold"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://www.wnsr.ie/",
+    "stationUuid": "6017a8c8-d8e6-4d59-98a2-f1c4ca7f82b0",
+    "checkedAt": "2026-12-10T20:29:08.512Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Gem Radio New Wave",
+    "url": "https://gemradionw.radioca.st/;stream.nsv",
+    "country": "IE",
+    "type": "70's",
+    "tags": [
+      "70's",
+      "80's",
+      "new wave"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://cdn.onlineradiobox.com/img/l/3/111903.v1.png",
+    "homepage": "https://gemradio.webs.com/",
+    "stationUuid": "2e2e3729-2304-474c-a4d1-eeb91609f9bd",
+    "checkedAt": "2026-12-10T20:29:25.662Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Classic Hits 80s",
+    "url": "https://edge7.audioxi.com/CH80S",
+    "country": "IE",
+    "type": "80's",
+    "tags": [
+      "80's"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": null,
+    "favicon": "https://www.google.com/imgres?q=classic%20hits%2080%27s%20icon&imgurl=https%3A%2F%2Fstatic.mytuner.mobi%2Fmedia%2Ftvos_radios%2F935%2Fclassic-hits-80s.570a3c5f.png&imgrefurl=https%3A%2F%2Fwww.radio-ireland.com%2Fclassic-hits-80s&docid=y6gt-Cu1A1HPtM&tbnid=Hla6m0zY1ls_TM&vet=12ahUKEwjapfbv9NuKAxX4VEEAHWPxHa4QM3oECBUQAA..i&w=512&h=512&hcb=2&ved=2ahUKEwjapfbv9NuKAxX4VEEAHWPxHa4QM3oECBUQAA",
+    "homepage": "https://www.classichits.ie/classic-hits-80s/",
+    "stationUuid": "264a1e04-46a9-4f46-944d-ca65e1c2ff36",
+    "checkedAt": "2026-12-10T20:29:40.787Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Gem New Wave Radio",
+    "url": "https://gemradionw.radioca.st/;stream.nsv",
+    "country": "IE",
+    "type": "80's",
+    "tags": [
+      "80's"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/vJZNMZAyy6.png",
+    "homepage": "https://www.gemnewwave.com/",
+    "stationUuid": "14c2d4ae-4942-4bf6-bf38-d40dd484f841",
+    "checkedAt": "2026-12-10T20:29:54.311Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Today FM 80's",
+    "url": "https://edge3.audioxi.com/T80",
+    "country": "IE",
+    "type": "80's hits",
+    "tags": [
+      "80's hits"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": null,
+    "favicon": "https://www.todayfm.com/favicon.ico?v=11",
+    "homepage": "https://www.todayfm.com/",
+    "stationUuid": "51b12504-53a5-4a90-9cf0-097b0acfd891",
+    "checkedAt": "2026-12-10T20:30:05.924Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "GEM New Wave Radio",
+    "url": "http://95.217.34.48:8928/stream",
+    "country": "IE",
+    "type": "80s",
+    "tags": [
+      "80s",
+      "new wave"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://gemradio.webs.com/",
+    "stationUuid": "1a67978d-cf66-4bdf-b902-31017f9b5936",
+    "checkedAt": "2026-12-10T20:30:17.412Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Onic 80s",
+    "url": "https://live.onic.ie/stream-80s?_=184336",
+    "country": "IE",
+    "type": "80s",
+    "tags": [
+      "80s"
+    ],
+    "codec": "AAC",
+    "bitrate": 127,
+    "language": "english",
+    "favicon": "https://mmo.aiircdn.com/301/67eecd2991bb4.png",
+    "homepage": "https://www.onic.ie/player/onic-country/",
+    "stationUuid": "6ed98dba-c585-42a8-85de-a2b45e8b7d45",
+    "checkedAt": "2026-12-10T20:30:28.033Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Shuffle Radio",
+    "url": "https://artemis.streamerr.co/listen/shuffleradio/radio.mp3",
+    "country": "IE",
+    "type": "80s",
+    "tags": [
+      "80s",
+      "90s",
+      "classic hits",
+      "oldies",
+      "variety"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english",
+    "favicon": "https://www.shuffleradio.ie/wp-content/uploads/2022/09/shuffle-logo-500-500.png",
+    "homepage": "https://www.shuffleradio.ie/",
+    "stationUuid": "b5cf3dc7-88ce-4fec-b49b-b3512537fb74",
+    "checkedAt": "2026-12-10T20:30:41.522Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "C103 North",
@@ -32,7 +375,7 @@
     "favicon": "https://mm.aiircdn.com/619/5d5199be0aa8e.png",
     "homepage": "https://www.c103.ie/",
     "stationUuid": "e4e13330-27d5-4a5d-b1ac-f0fbd0fa2ca5",
-    "checkedAt": "2026-12-08T15:31:34.180Z",
+    "checkedAt": "2026-12-10T20:34:07.063Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -49,10 +392,10 @@
     "favicon": "https://live.one-tv.co.uk/api/station/dunnes_radio/art/d8d7c61e58f9056f63895313-1732469851.jpg",
     "homepage": "https://radio.dunnesroblox.com/",
     "stationUuid": "8b10bc8c-7bad-4ad3-88ff-9efaa5ddac42",
-    "checkedAt": "2026-12-08T15:31:34.242Z",
+    "checkedAt": "2026-12-10T20:34:09.119Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Dunnes Radio",
@@ -66,7 +409,7 @@
     "favicon": "https://radio.dunnesroblox.com/apple-touch-icon.png",
     "homepage": "https://radio.dunnesroblox.com/",
     "stationUuid": "9da200a9-3147-4516-a561-f515befe5d12",
-    "checkedAt": "2026-12-08T15:31:34.286Z",
+    "checkedAt": "2026-12-10T20:34:09.127Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -83,7 +426,7 @@
     "favicon": "https://radio.dunnesroblox.com/favicon.png",
     "homepage": "https://radio.dunnesroblox.com/",
     "stationUuid": "af74fb64-d4be-4016-b797-1f01b6488954",
-    "checkedAt": "2026-12-08T15:31:34.422Z",
+    "checkedAt": "2026-12-10T20:34:09.149Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -100,7 +443,7 @@
     "favicon": "https://mm.aiircdn.com/616/5d77b00deee6a.png",
     "homepage": "https://www.lmfm.ie/player/lmfms-country-express/",
     "stationUuid": "3d52191b-37c2-4be6-9b56-dc43b17f36a4",
-    "checkedAt": "2026-12-08T15:31:34.805Z",
+    "checkedAt": "2026-12-10T20:34:10.559Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -117,7 +460,7 @@
     "favicon": "https://www.midwestradio.ie/wp-content/uploads/2024/10/cropped-favicon-180x180.webp",
     "homepage": "https://www.midwestradio.ie/",
     "stationUuid": "857a2f2e-f359-4670-ba7b-1af835229428",
-    "checkedAt": "2026-12-08T15:31:34.969Z",
+    "checkedAt": "2026-12-10T20:34:11.618Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -134,7 +477,7 @@
     "favicon": "https://www.northernsound.ie/images/ns-white-green@2x.png",
     "homepage": "https://www.northernsound.ie/",
     "stationUuid": "75ed6b66-b3dd-4e52-b30b-70c0d4bda9e8",
-    "checkedAt": "2026-12-08T15:31:35.001Z",
+    "checkedAt": "2026-12-10T20:34:11.720Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -151,7 +494,7 @@
     "favicon": "https://www.wlrfm.com/images/ico/android-icon-192x192.png",
     "homepage": "https://www.wlrfm.com/",
     "stationUuid": "61d4ab97-5064-4601-88f9-574b249d0d9d",
-    "checkedAt": "2026-12-08T15:31:35.059Z",
+    "checkedAt": "2026-12-10T20:34:11.829Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -168,7 +511,7 @@
     "favicon": "https://www.radiokerry.ie/images/ico/apple-touch-icon.png",
     "homepage": "https://www.radiokerry.ie/",
     "stationUuid": "715cbead-94a7-482f-afca-192d6b63086f",
-    "checkedAt": "2026-12-08T15:31:35.119Z",
+    "checkedAt": "2026-12-10T20:34:11.840Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -185,7 +528,7 @@
     "favicon": "https://radiodns.mpbnl.nl/logos/crcfm/16x9.png",
     "homepage": "https://crcfm.ie/",
     "stationUuid": "eba63d9f-421e-4a75-9c57-f2d91ba0498b",
-    "checkedAt": "2026-12-08T15:31:35.346Z",
+    "checkedAt": "2026-12-10T20:34:12.827Z",
     "status": 521,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 521"
@@ -202,7 +545,7 @@
     "favicon": "https://crcfm.ie/uploads/1/4/7/7/147722784/published/crcfm-3d-logo.png?1713432061",
     "homepage": "https://crcfm.ie/",
     "stationUuid": "de02a774-ae5b-4a8a-a975-b8cadfc066fa",
-    "checkedAt": "2026-12-08T15:31:35.377Z",
+    "checkedAt": "2026-12-10T20:34:12.852Z",
     "status": 521,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 521"
@@ -219,7 +562,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/378/global-radio-cork-ireland.4122506e.jpg",
     "homepage": "http://globalradiocork.ie/",
     "stationUuid": "c7e252be-acba-4b9c-bf00-3dc5927a5584",
-    "checkedAt": "2026-12-08T15:31:35.414Z",
+    "checkedAt": "2026-12-10T20:34:13.334Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -236,7 +579,7 @@
     "favicon": null,
     "homepage": "http://icy-zurich.mpbnl.nl/pride.mp3",
     "stationUuid": "d1020686-dd9e-4e26-ab0c-39098224eac0",
-    "checkedAt": "2026-12-08T15:31:35.520Z",
+    "checkedAt": "2026-12-10T20:34:13.851Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -253,7 +596,7 @@
     "favicon": "https://www.mpbradio1.com/includes/png/logo.png",
     "homepage": "https://www.mpbradio1.com/player?station=1",
     "stationUuid": "ccb67f6e-cb99-43b9-85b9-f328be2e310f",
-    "checkedAt": "2026-12-08T15:31:35.562Z",
+    "checkedAt": "2026-12-10T20:34:13.915Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -270,7 +613,7 @@
     "favicon": "https://www.mpbradio1.com/images/logo.png",
     "homepage": "https://www.mpbradio1.com/#/",
     "stationUuid": "d601c46a-9607-421b-b9c2-341a580d082f",
-    "checkedAt": "2026-12-08T15:31:35.572Z",
+    "checkedAt": "2026-12-10T20:34:13.920Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -287,7 +630,7 @@
     "favicon": "https://www.mpbradio1.com/_next/image?url=%2Fincludes%2Fpng%2Flogo.png&w=256&q=75",
     "homepage": "https://www.mpbradio1.com/",
     "stationUuid": "2edd148f-c5cb-418e-b3b6-e45a68b5d016",
-    "checkedAt": "2026-12-08T15:31:35.668Z",
+    "checkedAt": "2026-12-10T20:34:14.047Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -304,7 +647,7 @@
     "favicon": "https://www.mpbradio1.com/_next/image?url=%2Fincludes%2Fpng%2Flogo.png&w=128&q=80",
     "homepage": "https://www.mpbradio1.com/",
     "stationUuid": "cbaff03f-5f1a-4b25-9822-900325aee353",
-    "checkedAt": "2026-12-08T15:31:35.680Z",
+    "checkedAt": "2026-12-10T20:34:14.214Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -321,7 +664,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/7/7597.v13.png",
     "homepage": "http://oceanfm.ie/",
     "stationUuid": "60381246-b0b2-4d46-988f-d4505633a55f",
-    "checkedAt": "2026-12-08T15:31:35.816Z",
+    "checkedAt": "2026-12-10T20:34:15.436Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -338,7 +681,7 @@
     "favicon": "https://www.southeastradio.ie/wp-content/uploads/2023/08/SER-logo-e1691589262592.png",
     "homepage": "https://www.southeastradio.ie/",
     "stationUuid": "136c419c-e745-4e5a-a225-10a98e9c4226",
-    "checkedAt": "2026-12-08T15:31:35.821Z",
+    "checkedAt": "2026-12-10T20:34:15.438Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -355,7 +698,7 @@
     "favicon": "https://www.southeastradio.ie/wp-content/uploads/2023/08/SER-logo-e1691589262592.png",
     "homepage": "https://www.southeastradio.ie/",
     "stationUuid": "cab0a989-f2a2-4f30-893e-4ffe1adb0bd0",
-    "checkedAt": "2026-12-08T15:31:35.906Z",
+    "checkedAt": "2026-12-10T20:34:15.546Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -372,7 +715,7 @@
     "favicon": null,
     "homepage": "http://svetur.intellmedia.lt:8282/tiesiogiai-32aac.m3u",
     "stationUuid": "c1c02921-c114-4233-a07e-37dbf913183f",
-    "checkedAt": "2026-12-08T15:31:36.612Z",
+    "checkedAt": "2026-12-10T20:34:16.746Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -395,7 +738,7 @@
     "favicon": "https://heartbeatfm.net/wp-content/uploads/2021/02/cropped-cropped-cropped-Heartbeat-Logo-Master-5.png",
     "homepage": "https://heartbeatfm.net/",
     "stationUuid": "d1796d3a-4e42-4393-85d8-0539e7d4a66f",
-    "checkedAt": "2026-12-08T15:31:37.003Z",
+    "checkedAt": "2026-12-10T20:34:17.840Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -417,7 +760,7 @@
     "favicon": "https://1drv.ms/i/c/0e918ab486233310/EQwy6f0ykkpMufi5iFQScLYBKyixBihc_7Thvs-KQkAlng?e=qMBtlm",
     "homepage": "https://heartbeatfm.net/",
     "stationUuid": "4c4f28cf-6102-4f62-bae4-55d125d2b548",
-    "checkedAt": "2026-12-08T15:31:37.036Z",
+    "checkedAt": "2026-12-10T20:34:17.852Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -436,7 +779,7 @@
     "favicon": "https://play-lh.googleusercontent.com/Oy2S0hLtVaIvtiXlbG6fxZCVEbQxGRjAD8ujOeJ2iSaaIjUhCk6uz5mB64577VjQ2-8",
     "homepage": "https://www.southeastradio.ie/",
     "stationUuid": "f81d5a73-e2b2-4550-8acb-6db1fd57b98a",
-    "checkedAt": "2026-12-08T15:31:37.043Z",
+    "checkedAt": "2026-12-10T20:34:18.115Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -456,7 +799,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/",
     "stationUuid": "9a5e572a-866c-449a-9efe-edf0bf84549f",
-    "checkedAt": "2026-12-08T15:31:37.144Z",
+    "checkedAt": "2026-12-10T20:34:18.464Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -476,7 +819,7 @@
     "favicon": null,
     "homepage": "https://8radio.com/listen/8radio320k/",
     "stationUuid": "6650bb57-12aa-41d3-8ae4-ed5dcf0909cd",
-    "checkedAt": "2026-12-08T15:31:37.194Z",
+    "checkedAt": "2026-12-10T20:34:18.849Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -497,7 +840,7 @@
     "favicon": "https://www.nova.ie/wp-content/uploads/2024/11/cropped-favicon-180x180.png",
     "homepage": "https://www.nova.ie/",
     "stationUuid": "5677bcd5-d83a-40d3-80d0-9378c0615ce6",
-    "checkedAt": "2026-12-08T15:31:37.608Z",
+    "checkedAt": "2026-12-10T20:34:21.119Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -517,7 +860,7 @@
     "favicon": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-120x120.png",
     "homepage": "https://linktr.ee/liveireland",
     "stationUuid": "4dd6db87-3ad7-4239-821d-602e837ed135",
-    "checkedAt": "2026-12-08T15:31:37.868Z",
+    "checkedAt": "2026-12-10T20:34:21.420Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -541,10 +884,10 @@
     "favicon": "https://banterfm.tech/assets/cast-logo.png",
     "homepage": "https://banterfm.tech/",
     "stationUuid": "79e66fb1-364b-4e59-8042-80e071e42ddb",
-    "checkedAt": "2026-12-08T15:31:37.873Z",
+    "checkedAt": "2026-12-10T20:34:21.917Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "RTÉ jr",
@@ -563,7 +906,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/",
     "stationUuid": "5aa8cdb3-aa51-49e2-a6ff-505a041e8a61",
-    "checkedAt": "2026-12-08T15:31:37.987Z",
+    "checkedAt": "2026-12-10T20:34:21.922Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -585,7 +928,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/rtejrradio/",
     "stationUuid": "76ec3bc1-29bb-475a-974a-995a00aea740",
-    "checkedAt": "2026-12-08T15:31:38.016Z",
+    "checkedAt": "2026-12-10T20:34:21.934Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -609,10 +952,10 @@
     "favicon": null,
     "homepage": "https://play.nova.ie/radio-player/#Radio",
     "stationUuid": "986d16e9-4a9c-46ac-82e3-ccad34a256d8",
-    "checkedAt": "2026-12-08T15:31:38.487Z",
-    "status": 404,
-    "contentType": null,
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-10T20:34:22.950Z",
+    "status": 521,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 521"
   },
   {
     "name": "The Best Mix WNSR",
@@ -628,7 +971,7 @@
     "favicon": null,
     "homepage": "http://www.wnsr.ie/",
     "stationUuid": "ba696136-3fcf-4591-ae4d-f31556b9b3b5",
-    "checkedAt": "2026-12-08T15:31:39.167Z",
+    "checkedAt": "2026-12-10T20:34:23.124Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -648,7 +991,7 @@
     "favicon": "https://imgur.com/a/sxDP2wB",
     "homepage": "https://thesoundofireland.com/",
     "stationUuid": "b3d731b8-8cb7-4d83-b155-1127ced9a346",
-    "checkedAt": "2026-12-08T15:31:39.217Z",
+    "checkedAt": "2026-12-10T20:34:23.222Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -669,7 +1012,7 @@
     "favicon": "https://allclassicalradio.ie/wp-content/uploads/2026/03/classical-logo-v4-e1774621469482.png",
     "homepage": "https://allclassicalradio.ie/",
     "stationUuid": "1ef58ed0-c850-4e48-821b-0b44941e6181",
-    "checkedAt": "2026-12-08T15:31:39.701Z",
+    "checkedAt": "2026-12-10T20:34:23.720Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -688,7 +1031,7 @@
     "favicon": null,
     "homepage": "https://clare.fm/",
     "stationUuid": "c671b4c7-36ee-4d7f-bbce-1c522411e4a6",
-    "checkedAt": "2026-12-08T15:31:39.902Z",
+    "checkedAt": "2026-12-10T20:34:23.878Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -712,7 +1055,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxALpojA6_c_nqosvJI3b2LLwJ6MGKikgDcJfZN1-Y50DSkcOs85m3W_JQ&s=10",
     "homepage": "https://thesoundofireland.com/",
     "stationUuid": "0ca65a53-46d4-4d8d-81cf-ff45a56ea50a",
-    "checkedAt": "2026-12-08T15:31:41.086Z",
+    "checkedAt": "2026-12-10T20:34:26.666Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -734,7 +1077,7 @@
     "favicon": null,
     "homepage": "https://cr.ie/",
     "stationUuid": "53034f42-4890-4318-bc14-0b7b68934d8e",
-    "checkedAt": "2026-12-08T15:31:41.191Z",
+    "checkedAt": "2026-12-10T20:34:28.076Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -755,7 +1098,7 @@
     "favicon": "http://www.irishcountrymusicradio.com/main/favicon.ico",
     "homepage": "http://www.irishcountrymusicradio.com/",
     "stationUuid": "96159761-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-08T15:31:42.245Z",
+    "checkedAt": "2026-12-10T20:34:29.367Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -776,7 +1119,7 @@
     "favicon": "https://www.radiokerry.ie/images/ico/apple-touch-icon.png",
     "homepage": "https://www.radiokerry.ie/",
     "stationUuid": "a15bdcf0-9689-44dc-b69f-1115453e48eb",
-    "checkedAt": "2026-12-08T15:31:42.539Z",
+    "checkedAt": "2026-12-10T20:34:29.463Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -798,7 +1141,7 @@
     "favicon": null,
     "homepage": "https://www.ucc.ie/en/983fm/",
     "stationUuid": "2292ed14-9af0-446a-9bc1-6e91a29b5aad",
-    "checkedAt": "2026-12-08T15:31:42.602Z",
+    "checkedAt": "2026-12-10T20:34:29.496Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -819,7 +1162,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/pulse/",
     "stationUuid": "54192068-303d-4f3d-9653-02a23f25feb9",
-    "checkedAt": "2026-12-08T15:31:42.966Z",
+    "checkedAt": "2026-12-10T20:34:29.986Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -838,10 +1181,29 @@
     "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio1-mixmingle.png",
     "homepage": "https://mpbradio1.com/",
     "stationUuid": "f5a7e8d6-f25f-42d5-ac96-fc42c42629bc",
-    "checkedAt": "2026-12-08T15:31:43.013Z",
+    "checkedAt": "2026-12-10T20:34:29.997Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "TodayFM 80s",
+    "url": "http://stream.audioxi.com/T80",
+    "country": "IE",
+    "type": "decades",
+    "tags": [
+      "decades"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "915bd41e-6637-4d3d-87ef-1ab70b38829e",
+    "checkedAt": "2026-12-10T20:34:30.881Z",
+    "status": 521,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 521"
   },
   {
     "name": "Deep House Radio",
@@ -857,7 +1219,7 @@
     "favicon": "https://static.wixstatic.com/media/da966a_f5f97999e9404436a2c30e3336a3e307~mv2.png/v1/fill/w_292,h_292,al_c,q_95,enc_avif,quality_auto/da966a_f5f97999e9404436a2c30e3336a3e307~mv2.png",
     "homepage": "https://www.deephouse-radio.com/",
     "stationUuid": "8604376b-3ba2-4ef3-90ca-12ba9bb66c58",
-    "checkedAt": "2026-12-08T15:31:45.200Z",
+    "checkedAt": "2026-12-10T20:34:31.107Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -880,10 +1242,10 @@
     "favicon": "https://www.nova.ie/favicon.ico",
     "homepage": "https://www.nova.ie/",
     "stationUuid": "391935f9-56f8-4a9a-9a31-47db3b36acec",
-    "checkedAt": "2026-12-08T15:31:46.047Z",
-    "status": 404,
-    "contentType": null,
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-10T20:34:32.415Z",
+    "status": 521,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 521"
   },
   {
     "name": "Sunshine 106.8",
@@ -899,7 +1261,7 @@
     "favicon": "http://www.liveradio.ie/files/images/109615/resized/140x134c/sunshine.jpg",
     "homepage": "http://www.sunshineradio.ie/",
     "stationUuid": "96156040-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-08T15:31:46.095Z",
+    "checkedAt": "2026-12-10T20:34:32.433Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -918,7 +1280,7 @@
     "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio2-ulster.png",
     "homepage": "https://mpbradio2.com/",
     "stationUuid": "a1c8b542-4fdd-4add-9b31-8b4fa50d8cfd",
-    "checkedAt": "2026-12-08T15:31:46.117Z",
+    "checkedAt": "2026-12-10T20:34:32.476Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -937,7 +1299,7 @@
     "favicon": null,
     "homepage": "http://www.opentempofm.com/",
     "stationUuid": "9615fc76-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-08T15:31:46.137Z",
+    "checkedAt": "2026-12-10T20:34:32.519Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -957,7 +1319,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/",
     "stationUuid": "ffb085ed-d817-44b4-ad8c-68bb933dfbee",
-    "checkedAt": "2026-12-08T15:31:46.252Z",
+    "checkedAt": "2026-12-10T20:34:32.660Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -978,7 +1340,7 @@
     "favicon": "https://www.galwaybayfm.ie/images/ico/apple-touch-icon.png",
     "homepage": "https://galwaybayfm.ie/",
     "stationUuid": "567c9759-6b33-4fd9-867d-73643955886f",
-    "checkedAt": "2026-12-08T15:31:46.849Z",
+    "checkedAt": "2026-12-10T20:34:33.216Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -999,10 +1361,31 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmy2.radiolize.com&size=128",
     "homepage": "https://my2.radiolize.com/",
     "stationUuid": "4c523e8f-d502-4300-b014-2b47681447b5",
-    "checkedAt": "2026-12-08T15:31:49.128Z",
+    "checkedAt": "2026-12-10T20:34:35.614Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "SPIN 1038",
+    "url": "https://stream.audioxi.com/SP",
+    "country": "IE",
+    "type": "ie",
+    "tags": [
+      "ie",
+      "ireland",
+      "western-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english,irish",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128",
+    "homepage": "https://audioxi.com/",
+    "stationUuid": "6624b961-c485-4509-b408-27d0828e3053",
+    "checkedAt": "2026-12-10T20:34:37.058Z",
+    "status": 521,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 521"
   },
   {
     "name": "Ocean FM Sligo",
@@ -1021,10 +1404,32 @@
     "favicon": null,
     "homepage": "https://www.oceanfm.ie/",
     "stationUuid": "b9433d92-e541-4eb6-8019-f22a07a967c8",
-    "checkedAt": "2026-12-08T15:31:50.631Z",
+    "checkedAt": "2026-12-10T20:34:37.448Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Off The Ball",
+    "url": "https://stream.audioxi.com/OTB?aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.premium=false",
+    "country": "IE",
+    "type": "ireland",
+    "tags": [
+      "ireland",
+      "sport",
+      "sports news",
+      "sports talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": null,
+    "favicon": "https://www.offtheball.com/images/logo-stacked-otb.svg?v1694182767",
+    "homepage": "https://www.offtheball.com/",
+    "stationUuid": "8207a7a8-9644-4088-9949-05a98709f159",
+    "checkedAt": "2026-12-10T20:34:37.467Z",
+    "status": 521,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 521"
   },
   {
     "name": "Absolute Irish Radio",
@@ -1040,10 +1445,10 @@
     "favicon": "https://images.squarespace-cdn.com/content/v1/5b584643c3c16a08ca110ca9/1534443146887-0XZ3DL6P3BTOPQ12SINO/favicon.ico?format=100w",
     "homepage": "https://www.absoluteirish.com/",
     "stationUuid": "ef141124-8536-4ada-bdf0-f30035d60cc7",
-    "checkedAt": "2026-12-08T15:31:50.881Z",
-    "status": 404,
-    "contentType": null,
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-10T20:34:37.549Z",
+    "status": 521,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 521"
   },
   {
     "name": "HeadWax Radio",
@@ -1059,7 +1464,7 @@
     "favicon": "https://www.wix.com/favicon.ico",
     "homepage": "https://www.headwaxradio.ie/",
     "stationUuid": "08d1d016-ff49-4e50-95be-e2ded8a32924",
-    "checkedAt": "2026-12-08T15:31:51.090Z",
+    "checkedAt": "2026-12-10T20:34:37.961Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1078,7 +1483,7 @@
     "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio2-easy.png",
     "homepage": "https://mpbradio2.com/",
     "stationUuid": "6462ecf8-d6ed-48ca-858a-50bef4d5616b",
-    "checkedAt": "2026-12-08T15:31:51.183Z",
+    "checkedAt": "2026-12-10T20:34:38.020Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1099,10 +1504,30 @@
     "favicon": "https://www.shannonside.ie/images/ico/apple-touch-icon.png",
     "homepage": "https://www.shannonside.ie/",
     "stationUuid": "a92805a8-1dc6-414b-8acb-676aac1857f6",
-    "checkedAt": "2026-12-08T15:31:51.310Z",
+    "checkedAt": "2026-12-10T20:34:38.269Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Northern Sound",
+    "url": "http://19983.live.streamtheworld.com/NORTHERN_SOUND_SC",
+    "country": "IE",
+    "type": "local radio",
+    "tags": [
+      "local radio",
+      "varied"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://assets.radioplayer.org/372/37235/600/600/la1azzs4.png",
+    "homepage": "https://www.northernsound.ie/",
+    "stationUuid": "f7bfc24e-d5b4-43f8-b9fd-cb501910d5c8",
+    "checkedAt": "2026-12-10T20:34:38.320Z",
+    "status": 503,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "West Limerick 102 fm",
@@ -1118,7 +1543,7 @@
     "favicon": null,
     "homepage": "https://www.westlimerick102fm.com/",
     "stationUuid": "a741e1d9-48c9-4ce2-88d0-5f91e1f3ed07",
-    "checkedAt": "2026-12-08T15:31:51.686Z",
+    "checkedAt": "2026-12-10T20:34:38.369Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1137,7 +1562,7 @@
     "favicon": null,
     "homepage": "https://clare.fm/",
     "stationUuid": "280ec340-9c64-498c-b78a-f8cef5418d80",
-    "checkedAt": "2026-12-08T15:31:51.917Z",
+    "checkedAt": "2026-12-10T20:34:38.649Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1154,7 +1579,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/4/32814.v10.png",
     "homepage": "https://onlineradiobox.com/ie/abc80s/?cs=ie.abc80s",
     "stationUuid": "fe8cc823-e90f-472f-853c-138b9c97c112",
-    "checkedAt": "2026-12-08T15:31:52.512Z",
+    "checkedAt": "2026-12-10T20:34:39.523Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1171,7 +1596,7 @@
     "favicon": "https://classicgoldradio.ie/wp-content/uploads/2024/07/Logo-Classic-Gold-02.png",
     "homepage": "https://classicgoldradio.ie/radiochannel/classic-gold-radio/",
     "stationUuid": "41e7bd44-7e41-4c6d-a11c-fbd491a08b5b",
-    "checkedAt": "2026-12-08T15:31:53.034Z",
+    "checkedAt": "2026-12-10T20:34:40.256Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1188,7 +1613,7 @@
     "favicon": null,
     "homepage": "https://www.ddmradio.com/",
     "stationUuid": "8af583b1-ac35-473b-8ff6-6f6f98e52202",
-    "checkedAt": "2026-12-08T15:31:53.235Z",
+    "checkedAt": "2026-12-10T20:34:40.588Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1205,7 +1630,7 @@
     "favicon": "https://static.wixstatic.com/media/da966a_f5f97999e9404436a2c30e3336a3e307~mv2.png/v1/crop/x_250,y_0,w_450,h_700/fill/w_249,h_387,al_c,q_95,enc_auto/da966a_f5f97999e9404436a2c30e3336a3e307~mv2.png",
     "homepage": "https://www.deephouse-radio.com/",
     "stationUuid": "42748806-83dc-4ed0-a9d9-1a87bc9bd339",
-    "checkedAt": "2026-12-08T15:31:53.394Z",
+    "checkedAt": "2026-12-10T20:34:40.745Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1222,7 +1647,7 @@
     "favicon": "https://mmo.aiircdn.com/286/6229c6697e623.png",
     "homepage": "https://www.eastcoast.fm/",
     "stationUuid": "a83622d1-76b1-4e2a-918d-c0d5f33a9a60",
-    "checkedAt": "2026-12-08T15:31:53.825Z",
+    "checkedAt": "2026-12-10T20:34:40.750Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -1239,7 +1664,7 @@
     "favicon": "https://www.galwaybayfm.ie/images/ico/apple-touch-icon.png",
     "homepage": "https://galwaybayfm.ie/",
     "stationUuid": "79198dfd-2eda-4c10-a055-4d4a0a92cc39",
-    "checkedAt": "2026-12-08T15:31:53.964Z",
+    "checkedAt": "2026-12-10T20:34:41.218Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1256,7 +1681,7 @@
     "favicon": "https://www.galwaybayfm.ie/images/ico/apple-touch-icon.png",
     "homepage": "https://galwaybayfm.ie/",
     "stationUuid": "05900159-7e68-4f27-8db0-ea66371329f5",
-    "checkedAt": "2026-12-08T15:31:53.994Z",
+    "checkedAt": "2026-12-10T20:34:41.232Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1273,7 +1698,7 @@
     "favicon": "https://www.radio.net/assets/fav/apple-touch-icon.png",
     "homepage": "https://www.radio.net/s/liveireland1",
     "stationUuid": "43385a94-e295-11e9-a8ba-52543be04c81",
-    "checkedAt": "2026-12-08T15:31:54.178Z",
+    "checkedAt": "2026-12-10T20:34:41.460Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1290,7 +1715,7 @@
     "favicon": "https://longwave.radioweb.co/upload/design/66f02b8663a098.94139347.png",
     "homepage": "https://longwave.radioweb.co/",
     "stationUuid": "f74aff65-d6ca-47b5-8832-c37ec9d8e522",
-    "checkedAt": "2026-12-08T15:31:54.234Z",
+    "checkedAt": "2026-12-10T20:34:41.464Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1307,7 +1732,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/9/131919.v5.png",
     "homepage": "https://one-tv.co.uk/radio/1/",
     "stationUuid": "34ad17ef-28ae-4da1-9966-3d04421562f8",
-    "checkedAt": "2026-12-08T15:31:54.329Z",
+    "checkedAt": "2026-12-10T20:34:41.558Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1324,7 +1749,7 @@
     "favicon": null,
     "homepage": "https://radiozender.mpbnetwerken.nl/pacificfm",
     "stationUuid": "f917a84a-14e4-4952-85cc-4ddaa3d48f5e",
-    "checkedAt": "2026-12-08T15:31:54.813Z",
+    "checkedAt": "2026-12-10T20:34:42.120Z",
     "status": 521,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 521"
@@ -1341,7 +1766,7 @@
     "favicon": null,
     "homepage": "https://radiozender.mpbnetwerken.nl/pacificfm-relax",
     "stationUuid": "5a6f3d45-4ecd-4bcb-a8b2-53304b1e9391",
-    "checkedAt": "2026-12-08T15:31:54.815Z",
+    "checkedAt": "2026-12-10T20:34:42.175Z",
     "status": 521,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 521"
@@ -1358,10 +1783,10 @@
     "favicon": "https://www.nova.ie/wp-content/uploads/2024/11/cropped-favicon-180x180.png",
     "homepage": "http://www.nova.ie/",
     "stationUuid": "406dbb8a-a581-11e9-a787-52543be04c81",
-    "checkedAt": "2026-12-08T15:31:55.032Z",
-    "status": 404,
-    "contentType": null,
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-10T20:34:42.558Z",
+    "status": 521,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 521"
   },
   {
     "name": "Radio NOVA 100",
@@ -1375,9 +1800,26 @@
     "favicon": "https://www.nova.ie/favicon.ico",
     "homepage": "https://www.nova.ie/",
     "stationUuid": "a19882a7-5f94-437c-949d-6a8fcbd69748",
-    "checkedAt": "2026-12-08T15:31:55.150Z",
+    "checkedAt": "2026-12-10T20:34:42.561Z",
     "status": 404,
     "contentType": null,
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Storm North East Ireland",
+    "url": "https://stormnortheast.com:8443/storm",
+    "country": "IE",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://stormnortheast.com/",
+    "stationUuid": "ba03ebeb-2dc2-41d2-bf07-093e4fe72a6d",
+    "checkedAt": "2026-12-10T20:34:44.152Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -1392,7 +1834,7 @@
     "favicon": "https://tippfm.com/wp-content/uploads/sites/20/Tippfm-Logo-Header-Retina.png",
     "homepage": "https://tippfm.com/",
     "stationUuid": "80bd9177-fc93-4e8f-bbfd-b930e092f24c",
-    "checkedAt": "2026-12-08T15:31:56.898Z",
+    "checkedAt": "2026-12-10T20:34:44.328Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1409,7 +1851,7 @@
     "favicon": "https://tippfm.com/wp-content/uploads/sites/20/Tippfm-Logo-Header-Retina.png",
     "homepage": "https://tippfm.com/",
     "stationUuid": "d583df03-fff1-42dd-86fa-abd27a604f61",
-    "checkedAt": "2026-12-08T15:31:56.952Z",
+    "checkedAt": "2026-12-10T20:34:44.342Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -1426,7 +1868,7 @@
     "favicon": null,
     "homepage": "https://www.ucc.ie/en/983fm/",
     "stationUuid": "e338a398-9b8e-452c-a414-f4c5118fc34d",
-    "checkedAt": "2026-12-08T15:31:57.231Z",
+    "checkedAt": "2026-12-10T20:34:44.571Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1443,7 +1885,7 @@
     "favicon": "https://westlimerick102fm.ie/wp-content/uploads/2025/03/WLLogo.png",
     "homepage": "https://westlimerick102fm.ie/",
     "stationUuid": "d144f537-691f-4e56-bb2c-1eeeefb15c20",
-    "checkedAt": "2026-12-08T15:31:57.253Z",
+    "checkedAt": "2026-12-10T20:34:44.633Z",
     "status": 503,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 503"
@@ -1460,7 +1902,7 @@
     "favicon": null,
     "homepage": "https://radiozender.mpbnetwerken.nl/westsideradio.mp3",
     "stationUuid": "df772d0c-b491-424a-adc0-b53c8b8397d6",
-    "checkedAt": "2026-12-08T15:31:57.261Z",
+    "checkedAt": "2026-12-10T20:34:44.730Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1479,7 +1921,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/2xm/",
     "stationUuid": "6df6b2c1-df3e-4c7f-bbad-8d24ca804046",
-    "checkedAt": "2026-12-08T15:31:57.476Z",
+    "checkedAt": "2026-12-10T20:34:45.036Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1496,7 +1938,7 @@
     "favicon": null,
     "homepage": "https://sc.mpbnl.nl/status-json.xsl",
     "stationUuid": "4eaebb66-e771-46fe-b5fc-43e4e8eb7316",
-    "checkedAt": "2026-12-08T15:31:57.883Z",
+    "checkedAt": "2026-12-10T20:34:45.440Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1513,7 +1955,7 @@
     "favicon": null,
     "homepage": "https://www.galwaybayfm.ie/",
     "stationUuid": "716f5390-1c0a-4806-b591-e2ec4d37b9d3",
-    "checkedAt": "2026-12-08T15:31:57.994Z",
+    "checkedAt": "2026-12-10T20:34:45.918Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1530,7 +1972,7 @@
     "favicon": null,
     "homepage": "https://ignoreradio.com/wp/",
     "stationUuid": "4d48a517-c85c-4b7c-95d4-dd76255d584b",
-    "checkedAt": "2026-12-08T15:31:58.016Z",
+    "checkedAt": "2026-12-10T20:34:46.019Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1547,7 +1989,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/gold/",
     "stationUuid": "66cd2c0b-5fbe-4e2f-a450-22d1340c108b",
-    "checkedAt": "2026-12-08T15:31:58.033Z",
+    "checkedAt": "2026-12-10T20:34:46.050Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -1564,7 +2006,7 @@
     "favicon": null,
     "homepage": "http://www.storm106.com/",
     "stationUuid": "5244704b-a8cf-407a-8ab2-3df781cc6e03",
-    "checkedAt": "2026-12-08T15:31:58.089Z",
+    "checkedAt": "2026-12-10T20:34:46.151Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1583,7 +2025,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "91d70d2b-5d1b-45d3-812c-0f5597890344",
-    "checkedAt": "2026-12-08T15:31:59.209Z",
+    "checkedAt": "2026-12-10T20:34:47.145Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1604,7 +2046,7 @@
     "favicon": "https://radiodns.mpbnl.nl/logos/mpb/radio1.png",
     "homepage": "https://mpbradio1.com",
     "stationUuid": "85038c56-31f9-455b-a4bd-e43a5264d51f",
-    "checkedAt": "2026-12-08T15:31:59.560Z",
+    "checkedAt": "2026-12-10T20:34:47.461Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1624,7 +2066,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/rte-radio1-extra/",
     "stationUuid": "6f467d39-ab94-4a53-bcbc-15b4ead18226",
-    "checkedAt": "2026-12-08T15:32:00.336Z",
+    "checkedAt": "2026-12-10T20:34:48.212Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1643,7 +2085,7 @@
     "favicon": null,
     "homepage": "https://www.rte.ie/radio/",
     "stationUuid": "f778f85a-b4b4-48e8-89a0-c62a083c8bcd",
-    "checkedAt": "2026-12-08T15:32:00.361Z",
+    "checkedAt": "2026-12-10T20:34:48.241Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1662,7 +2104,7 @@
     "favicon": null,
     "homepage": "https://96fm.ie/",
     "stationUuid": "cd81d32c-871f-4050-9534-80bc3e60c12b",
-    "checkedAt": "2026-12-08T15:32:00.362Z",
+    "checkedAt": "2026-12-10T20:34:48.267Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1681,7 +2123,7 @@
     "favicon": "http://www.liveradio.ie/files/images/101457/resized/140x134c/midwest_radio.jpg",
     "homepage": "http://www.midwestradio.ie/",
     "stationUuid": "96159c68-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-08T15:32:00.585Z",
+    "checkedAt": "2026-12-10T20:34:48.472Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1700,7 +2142,7 @@
     "favicon": null,
     "homepage": "https://www.goreyfm.ie/",
     "stationUuid": "f0d057a4-1071-42b9-a2fd-0b085743b360",
-    "checkedAt": "2026-12-08T15:32:00.644Z",
+    "checkedAt": "2026-12-10T20:34:48.549Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"

@@ -19,7 +19,7 @@
     "favicon": "http://delayerfm.com/images/logo-artistas.png",
     "homepage": "http://delayerfm.com/",
     "stationUuid": "cb9e8a53-3041-4f39-b5c0-d1d7f6046a7e",
-    "checkedAt": "2026-12-08T15:17:15.262Z",
+    "checkedAt": "2026-12-10T19:18:01.260Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -36,7 +36,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://lovefm.com.mx/",
     "stationUuid": "0bca4875-e669-45ae-aa05-4568fddcf5a5",
-    "checkedAt": "2026-12-08T15:17:15.266Z",
+    "checkedAt": "2026-12-10T19:18:01.264Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -58,10 +58,33 @@
     "favicon": "https://i.postimg.cc/VN707qV6/IMG-7115.jpg",
     "homepage": "https://www.juanluisperez.net/",
     "stationUuid": "a5546029-9d43-47e0-9212-bf756504452d",
-    "checkedAt": "2026-12-08T15:17:17.085Z",
+    "checkedAt": "2026-12-10T19:18:04.058Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Dial 670 AM (RD)",
+    "url": "https://node-08.zeno.fm/8wgv914262quv",
+    "country": "DO",
+    "type": "bachata",
+    "tags": [
+      "bachata",
+      "merengue",
+      "music",
+      "noticias",
+      "tropial"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "spanish",
+    "favicon": "https://i.imgur.com/JpHx8pH.png",
+    "homepage": "https://radiodialam.com/",
+    "stationUuid": "acd99387-38c3-4c01-99c6-be1e0b18ff9a",
+    "checkedAt": "2026-12-10T19:18:04.465Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Caricias FM",
@@ -80,7 +103,7 @@
     "favicon": null,
     "homepage": "http://cariciasfm.com/",
     "stationUuid": "13b147a6-3230-43fb-af54-1a4b41dedd63",
-    "checkedAt": "2026-12-08T15:17:17.914Z",
+    "checkedAt": "2026-12-10T19:18:05.257Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -101,14 +124,14 @@
     "favicon": "https://estacion977.com/assets/img/logoEstacion977_300_shd.png",
     "homepage": "https://estacion977.com/",
     "stationUuid": "13d3c0b4-4324-4118-ae58-14afc74490db",
-    "checkedAt": "2026-12-08T15:17:18.300Z",
+    "checkedAt": "2026-12-10T19:18:05.629Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
   },
   {
-    "name": "Festival 90.3 FM",
-    "url": "https://stream.zeno.fm/g0xb347pu4zuv",
+    "name": "Choco",
+    "url": "https://server2.prowifihost.com:7003/",
     "country": "DO",
     "type": "central-america",
     "tags": [
@@ -117,15 +140,15 @@
       "dominican-republic"
     ],
     "codec": "MP3",
-    "bitrate": 128,
+    "bitrate": 320,
     "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Festival+90.3+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "e01fb057-ea65-4629-bd2e-4199c6c89f8b",
-    "checkedAt": "2026-12-08T15:17:19.248Z",
-    "status": 503,
+    "favicon": "https://ui-avatars.com/api/?name=Choco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://server2.prowifihost.com/",
+    "stationUuid": "adb8127c-ed46-4e79-8fcb-c348c82993c6",
+    "checkedAt": "2026-12-10T19:18:06.179Z",
+    "status": null,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Quisqueya FM",
@@ -143,10 +166,52 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamfgh.com&size=128",
     "homepage": "https://streamfgh.com/",
     "stationUuid": "67b52540-cb20-4a1c-82f4-51e6a354b029",
-    "checkedAt": "2026-12-08T15:17:19.790Z",
+    "checkedAt": "2026-12-10T19:18:07.341Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Arca de Salvacion",
+    "url": "http://www.puertoplataradio.com:8000/",
+    "country": "DO",
+    "type": "central-america",
+    "tags": [
+      "central-america",
+      "do",
+      "dominican-republic"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fpuertoplataradio.com&size=128",
+    "homepage": "https://puertoplataradio.com/",
+    "stationUuid": "548332e0-86fd-4168-8ccd-46dbdcd9b255",
+    "checkedAt": "2026-12-10T19:18:07.432Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Dial",
+    "url": "https://stream.zeno.fm/8wgv914262quv",
+    "country": "DO",
+    "type": "central-america",
+    "tags": [
+      "central-america",
+      "do",
+      "dominican-republic"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "spanish",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Dial&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "4d3933fc-e228-4a90-bdfe-1cd6890e3ea0",
+    "checkedAt": "2026-12-10T19:18:07.636Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Exclusive Radio",
@@ -162,7 +227,7 @@
     "favicon": null,
     "homepage": "https://exclusiveradio.webradiosite.com/",
     "stationUuid": "42fa8a66-e458-4b31-b1db-7f33cd8657cd",
-    "checkedAt": "2026-12-08T15:17:20.839Z",
+    "checkedAt": "2026-12-10T19:18:08.515Z",
     "status": null,
     "contentType": null,
     "lastFailure": "Request cannot be constructed from a URL that includes credentials: https://exclusiveradio@gmx.com/"
@@ -183,7 +248,7 @@
     "favicon": null,
     "homepage": "https://www.renuevo897.com/",
     "stationUuid": "5f58c1c9-05c4-47fd-8794-fd8e16b46a25",
-    "checkedAt": "2026-12-08T15:17:21.167Z",
+    "checkedAt": "2026-12-10T19:18:08.795Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -206,7 +271,7 @@
     "favicon": "https://cdn-radiotime-logos.tunein.com/s134497g.png",
     "homepage": "http://azucar89fm.com/",
     "stationUuid": "763c2fa2-0acd-47df-b314-ecf2fb2c43ad",
-    "checkedAt": "2026-12-08T15:17:22.322Z",
+    "checkedAt": "2026-12-10T19:18:09.983Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -227,7 +292,7 @@
     "favicon": "https://nexhits.net/assets/favicon.png",
     "homepage": "https://nexhits.net/",
     "stationUuid": "5871af84-4d0c-4ddf-94d3-b3866c7ed9ba",
-    "checkedAt": "2026-12-08T15:17:22.356Z",
+    "checkedAt": "2026-12-10T19:18:10.141Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -248,7 +313,7 @@
     "favicon": "https://ritmohits.live/assets/favicon.png",
     "homepage": "https://ritmohits.live/",
     "stationUuid": "a7fc99a7-77e1-4443-8941-26de761669f6",
-    "checkedAt": "2026-12-08T15:17:22.544Z",
+    "checkedAt": "2026-12-10T19:18:10.306Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -267,7 +332,7 @@
     "favicon": null,
     "homepage": "https://cibaenafm.blogspot.com/",
     "stationUuid": "90110f22-5824-4290-ab9b-9353fd17c9f5",
-    "checkedAt": "2026-12-08T15:17:22.775Z",
+    "checkedAt": "2026-12-10T19:18:10.859Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -284,7 +349,7 @@
     "favicon": null,
     "homepage": "https://eztram.co/",
     "stationUuid": "6e3e2f9e-3dcf-454d-ab11-40c88d597d77",
-    "checkedAt": "2026-12-08T15:17:23.887Z",
+    "checkedAt": "2026-12-10T19:18:11.775Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -301,7 +366,7 @@
     "favicon": "https://genialfm.net/assets/default.jpg",
     "homepage": "https://genialfm.net/#site",
     "stationUuid": "77d9bfde-12fe-4af2-8b9b-e95862c4a616",
-    "checkedAt": "2026-12-08T15:17:24.127Z",
+    "checkedAt": "2026-12-10T19:18:11.982Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -318,7 +383,7 @@
     "favicon": "https://public-rf-upload.minhawebradio.net/97916/logo/176c2eafd9ce1606f1394360515906f6.png",
     "homepage": "https://naranjodulceradio.webradiosite.com/",
     "stationUuid": "ca9130ca-4f2d-4c2e-a96b-0b87d16e28ea",
-    "checkedAt": "2026-12-08T15:17:24.418Z",
+    "checkedAt": "2026-12-10T19:18:12.303Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -335,27 +400,10 @@
     "favicon": "https://admin.nexotuner.net/nexopro/nexo/public/images/1775045111logo.png",
     "homepage": "https://urbanhits.live/",
     "stationUuid": "51bb8e1e-1a34-47d0-9f4a-ce921b798245",
-    "checkedAt": "2026-12-08T15:17:25.622Z",
+    "checkedAt": "2026-12-10T19:18:13.473Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Vida FM",
-    "url": "https://servidor38.brlogic.com:7104/live",
-    "country": "DO",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": "español - latinoamerica",
-    "favicon": "https://public-rf-upload.minhawebradio.net/250198/favicon/44448f5b66f9ae307da50fa970d92a8c.png",
-    "homepage": "https://vida.siteradio.net/links",
-    "stationUuid": "dc3353c2-37d7-4e5b-b9ca-a20d3a313d3b",
-    "checkedAt": "2026-12-08T15:17:25.651Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Exclusive Radio",
@@ -369,7 +417,7 @@
     "favicon": null,
     "homepage": "https://exclusiveradio.webradiosite.com/",
     "stationUuid": "eb1caf32-9840-416b-a1cb-d6876aa09a02",
-    "checkedAt": "2026-12-08T15:17:26.748Z",
+    "checkedAt": "2026-12-10T19:18:14.503Z",
     "status": null,
     "contentType": null,
     "lastFailure": "Request cannot be constructed from a URL that includes credentials: https://exclusiveradio@gmx.com/"
@@ -386,7 +434,7 @@
     "favicon": "https://i.postimg.cc/VN707qV6/IMG-7115.jpg",
     "homepage": "https://www.juanluisperez.net/",
     "stationUuid": "ad41df66-f501-4006-bd1b-b14717e67557",
-    "checkedAt": "2026-12-08T15:17:26.749Z",
+    "checkedAt": "2026-12-10T19:18:14.506Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -405,7 +453,7 @@
     "favicon": "https://exaltacionfm.net/assets/favicon.ico",
     "homepage": "https://exaltacionfm.net/",
     "stationUuid": "77bfb337-829b-403b-a495-d962987eb6ad",
-    "checkedAt": "2026-12-08T15:17:27.392Z",
+    "checkedAt": "2026-12-10T19:18:15.175Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -424,28 +472,9 @@
     "favicon": "http://telemicro.com.do/favicon.ico",
     "homepage": "http://telemicro.com.do/web/",
     "stationUuid": "961b0346-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-08T15:17:27.725Z",
+    "checkedAt": "2026-12-10T19:18:15.489Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Ser Mejor Radio",
-    "url": "http://ca2.rcast.net:8068/;stream.mp3",
-    "country": "DO",
-    "type": "upbeat",
-    "tags": [
-      "upbeat"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://i0.wp.com/sermejorradio.net/wp-content/uploads/2017/12/cropped-512-01-1.png?fit=270%2C270",
-    "homepage": "http://sermejorradio.net/",
-    "stationUuid": "dcfacadc-91a3-11e8-a767-52543be04c81",
-    "checkedAt": "2026-12-08T15:17:27.932Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   }
 ]

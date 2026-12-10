@@ -1,5 +1,48 @@
 [
   {
+    "name": "U RADIO",
+    "url": "https://uradio-aac.ice.infomaniak.ch/uradio.aac",
+    "country": "MA",
+    "type": "2000s",
+    "tags": [
+      "2000s",
+      "80s",
+      "90s",
+      "hits",
+      "moroccans",
+      "morocco",
+      "music",
+      "pop music"
+    ],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": "arabic,french,moroccan arabic",
+    "favicon": "https://radiolive.ma/logos/u-radio.png",
+    "homepage": "https://radiolive.ma/station/u-radio/",
+    "stationUuid": "0bb1d938-2f1e-4ff5-8c43-2fa25ae65f68",
+    "checkedAt": "2026-12-10T21:07:21.064Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "U Dance",
+    "url": "https://udance.ice.infomaniak.ch/udance-128.aac",
+    "country": "MA",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radio.uradio.ma/",
+    "stationUuid": "787ca047-b18b-4430-b5cb-54628d77751e",
+    "checkedAt": "2026-12-10T21:07:21.070Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
     "name": "XGlite Radio FM Web Station",
     "url": "http://95.154.195.3:33087/",
     "country": "MA",
@@ -11,10 +54,31 @@
     "favicon": "https://xglite.blogspot.com",
     "homepage": "https://xglite.listen2myradio.com/",
     "stationUuid": "68ddcca4-fa29-49e0-97a1-182edd18f44a",
-    "checkedAt": "2026-12-08T15:37:49.787Z",
+    "checkedAt": "2026-12-10T21:07:21.072Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "RIM",
+    "url": "https://streaming.rimradio.ma/live",
+    "country": "MA",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "ma",
+      "morocco"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "arabic,berber,french",
+    "favicon": "https://ui-avatars.com/api/?name=RIM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "a4a6a651-b7e4-48b2-9b91-5b6d1a394d35",
+    "checkedAt": "2026-12-10T21:07:22.003Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Medina FM Andalou (128 kbps)",
@@ -32,7 +96,7 @@
     "favicon": "https://api.medinafm.ma/uploads/fbd01c81-1f43-4f10-8682-19738ca43aec-w320.webp",
     "homepage": "https://medinafm.ma/",
     "stationUuid": "3194ab53-148e-482c-b392-6b33ad40d9b1",
-    "checkedAt": "2026-12-08T15:37:50.823Z",
+    "checkedAt": "2026-12-10T21:07:22.248Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -51,7 +115,7 @@
     "favicon": "https://drive.google.com/file/d/1UCRLXymEBsuwoJVLF1VSsptvA_spPUeN/view?usp=drivesdk",
     "homepage": "https://xglite.listen2myradio.com/",
     "stationUuid": "00d94344-7f60-4f5d-9aee-dd917276c98d",
-    "checkedAt": "2026-12-08T15:37:50.838Z",
+    "checkedAt": "2026-12-10T21:07:22.394Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -72,10 +136,33 @@
     "favicon": null,
     "homepage": "https://xglite.listen2myradio.com/",
     "stationUuid": "4797d484-176c-4c96-949b-243fb0b0dccd",
-    "checkedAt": "2026-12-08T15:37:50.882Z",
+    "checkedAt": "2026-12-10T21:07:22.432Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Kabana Rooftop Marrakech",
+    "url": "https://stream.vibe-stream.com/kabana-rooftop-marrakech.mp3",
+    "country": "MA",
+    "type": "arabic grooves",
+    "tags": [
+      "arabic grooves",
+      "disco",
+      "electronic",
+      "house",
+      "live music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": null,
+    "favicon": "https://stream.vibe-stream.com/vibestream-logo.png",
+    "homepage": "https://www.vibe-stream.com/venue?id=kabana-rooftop-marrakech",
+    "stationUuid": "79ed8ddf-5e4d-4f4b-92e9-51dfbf899241",
+    "checkedAt": "2026-12-10T21:07:22.512Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Medi1 Tarab",
@@ -91,7 +178,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/fr/c/ca/Medi_1_TV_logo.png",
     "homepage": "http://www.medi1.com/",
     "stationUuid": "baae5280-6e91-421b-bc15-7ace366768e0",
-    "checkedAt": "2026-12-08T15:37:51.400Z",
+    "checkedAt": "2026-12-10T21:07:23.269Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -110,10 +197,29 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "566d6bd3-b87a-4ead-bdb0-732e6eb9d62a",
-    "checkedAt": "2026-12-08T15:37:51.451Z",
+    "checkedAt": "2026-12-10T21:07:23.310Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": ".إذاعة ماهر المعيقلي",
+    "url": "https://backup.qurango.net/radio/maher",
+    "country": "MA",
+    "type": "classical",
+    "tags": [
+      "classical"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "0a5237a4-2a7f-46f5-a23f-91ec1a370726",
+    "checkedAt": "2026-12-10T21:07:23.556Z",
+    "status": 500,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 500"
   },
   {
     "name": "Medi 1 Classique",
@@ -129,7 +235,7 @@
     "favicon": "https://www.medi1.com/favicon.ico",
     "homepage": "https://www.medi1.com/fr/webradio/Classique",
     "stationUuid": "4c6f8571-6e70-42d5-a4a6-669003ad1cee",
-    "checkedAt": "2026-12-08T15:37:51.939Z",
+    "checkedAt": "2026-12-10T21:07:23.811Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -148,10 +254,10 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "e300baf5-e1e2-4ba8-b4ff-6d029d5a0a99",
-    "checkedAt": "2026-12-08T15:37:51.944Z",
-    "status": 503,
-    "contentType": "text/html; charset=iso-8859-1",
-    "lastFailure": "HTTP 503"
+    "checkedAt": "2026-12-10T21:07:23.827Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "MRC:-Radio Adwaa MaZika 5",
@@ -167,7 +273,7 @@
     "favicon": null,
     "homepage": "https://stream.zeno.fm/ezxx195gq2zuv",
     "stationUuid": "653dea16-ffe4-4db9-8744-427bb37d83ee",
-    "checkedAt": "2026-12-08T15:37:52.281Z",
+    "checkedAt": "2026-12-10T21:07:24.335Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -186,7 +292,7 @@
     "favicon": null,
     "homepage": "http://www.medi1.com/webradio/8#",
     "stationUuid": "93c1a1a6-5571-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-08T15:37:52.993Z",
+    "checkedAt": "2026-12-10T21:07:25.000Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -210,7 +316,7 @@
     "favicon": null,
     "homepage": "https://aswatalweb.com/",
     "stationUuid": "1c1de83b-2d27-4ae2-920c-98a56df016b6",
-    "checkedAt": "2026-12-08T15:37:53.108Z",
+    "checkedAt": "2026-12-10T21:07:25.203Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -227,7 +333,7 @@
     "favicon": null,
     "homepage": "https://www.medi1.com/webradio/2#",
     "stationUuid": "96ccc468-1a6f-11e8-a334-52543be04c81",
-    "checkedAt": "2026-12-08T15:37:53.713Z",
+    "checkedAt": "2026-12-10T21:07:25.863Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -244,7 +350,7 @@
     "favicon": null,
     "homepage": "http://www.medi1.com/webradio/3#",
     "stationUuid": "7c1bdaa1-56a8-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-08T15:37:53.767Z",
+    "checkedAt": "2026-12-10T21:07:25.922Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -261,7 +367,7 @@
     "favicon": "https://snrtlive.ma/sites/default/files/2024-02/logo-snrtnews2_2.png",
     "homepage": "https://snrtlive.ma/ar/alidaa-alwatania",
     "stationUuid": "4d8de7d2-1fc1-4f70-974c-12100d0fd68c",
-    "checkedAt": "2026-12-08T15:37:54.622Z",
+    "checkedAt": "2026-12-10T21:07:26.893Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -280,7 +386,7 @@
     "favicon": "https://static.yabiladi.com/images_new/logo_2_yab.png?4",
     "homepage": "https://www.yabiladi.com/radio/",
     "stationUuid": "0caedaf7-ecd4-4bd8-96e9-082b79a19d90",
-    "checkedAt": "2026-12-08T15:37:54.639Z",
+    "checkedAt": "2026-12-10T21:07:26.914Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -299,7 +405,7 @@
     "favicon": "https://static.yabiladi.com/images_new/logo_2_yab.png?4",
     "homepage": "https://www.yabiladi.com/radio/",
     "stationUuid": "9d874da9-550c-4176-a595-8ee83e0c72bc",
-    "checkedAt": "2026-12-08T15:37:54.713Z",
+    "checkedAt": "2026-12-10T21:07:26.921Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

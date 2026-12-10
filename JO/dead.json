@@ -13,7 +13,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "be44cca7-0196-4d6d-a424-976ef9aea37e",
-    "checkedAt": "2026-12-08T15:36:06.208Z",
+    "checkedAt": "2026-12-10T21:04:59.465Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -32,7 +32,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "42f0f2b1-a1fc-4252-9e94-5a5e6c467c2d",
-    "checkedAt": "2026-12-08T15:36:06.437Z",
+    "checkedAt": "2026-12-10T21:05:00.160Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -53,7 +53,7 @@
     "favicon": "https://qaribmedia.com/wp-content/uploads/2025/12/Radio-Albalad-1.png",
     "homepage": "https://ammannet.net/",
     "stationUuid": "3be19fbf-2052-42df-b9c8-75f8976de44f",
-    "checkedAt": "2026-12-08T15:36:06.454Z",
+    "checkedAt": "2026-12-10T21:05:00.222Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -73,7 +73,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/5/152975.v1.png",
     "homepage": "https://tareqalnasser.com/",
     "stationUuid": "be7f08cc-260f-47ca-a172-b3493239e2a6",
-    "checkedAt": "2026-12-08T15:36:06.684Z",
+    "checkedAt": "2026-12-10T21:05:01.030Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -90,10 +90,44 @@
     "favicon": null,
     "homepage": "http://melody-fm.com/",
     "stationUuid": "86d361d0-1f51-4f99-a6a7-cc4d5821ad02",
-    "checkedAt": "2026-12-08T15:36:06.894Z",
+    "checkedAt": "2026-12-10T21:05:01.458Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Mazaj FM",
+    "url": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3",
+    "country": "JO",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": null,
+    "favicon": "https://cdn.onlineradiobox.com/img/l/6/43386.v10.png",
+    "homepage": "http://www.mazaj.fm/",
+    "stationUuid": "d04217b3-11be-4f7e-b6d7-8e238ca27efa",
+    "checkedAt": "2026-12-10T21:05:01.463Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Mazaj FM",
+    "url": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3",
+    "country": "JO",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": null,
+    "favicon": "https://static2.mytuner.mobi/media/tvos_radios/Zt3E6eRGGn.png",
+    "homepage": "http://mazaj.fm/",
+    "stationUuid": "79feed6a-4975-4bf1-995c-822e0f41426b",
+    "checkedAt": "2026-12-10T21:05:01.660Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Melody Jordan 91.1 FM",
@@ -107,7 +141,7 @@
     "favicon": "https://melody-fm.com/img/logo.png",
     "homepage": "https://melody-fm.com/#",
     "stationUuid": "6d33a55b-bf18-4bfc-a99e-63c6c5769eae",
-    "checkedAt": "2026-12-08T15:36:07.101Z",
+    "checkedAt": "2026-12-10T21:05:01.664Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -124,7 +158,7 @@
     "favicon": "https://melody-fm.com/favicon.ico",
     "homepage": "https://melody-fm.com/",
     "stationUuid": "bed29a95-e782-44ce-ac83-1b176670053e",
-    "checkedAt": "2026-12-08T15:36:07.221Z",
+    "checkedAt": "2026-12-10T21:05:01.743Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -143,7 +177,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "e11e3435-1724-4c4c-a708-af3ddbeedf4a",
-    "checkedAt": "2026-12-08T15:36:07.867Z",
+    "checkedAt": "2026-12-10T21:05:02.579Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
