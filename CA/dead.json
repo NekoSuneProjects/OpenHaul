@@ -18,7 +18,7 @@
     "favicon": "https://riverwood-radio.online/logo.png",
     "homepage": "https://riverwood-radio.online/",
     "stationUuid": "dbd16432-a8ba-4c90-aaec-63941ce50eee",
-    "checkedAt": "2026-12-10T18:44:37.141Z",
+    "checkedAt": "2026-12-11T20:02:10.018Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -40,7 +40,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "c4eebc1a-067e-4ef1-a98b-3b3965d0bf57",
-    "checkedAt": "2026-12-10T18:44:37.672Z",
+    "checkedAt": "2026-12-11T20:02:10.523Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -64,7 +64,7 @@
     "favicon": "https://edfm.nl/SFM00.png",
     "homepage": "https://streemlion.com/",
     "stationUuid": "cd4d298b-92f2-4e69-b267-e1ee2366f7e8",
-    "checkedAt": "2026-12-10T18:44:41.077Z",
+    "checkedAt": "2026-12-11T20:02:14.088Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -88,7 +88,7 @@
     "favicon": "https://img1.wsimg.com/isteam/ip/9d29ea06-52d6-4da1-9c9f-84b8db103726/favicon/c28c8ed0-d3d5-438d-93f3-7fd8015bdd0b/e1d32447-b76f-4870-a3c5-908c87f43492.png/:/rs=w:24,h:24,m",
     "homepage": "https://canaryradio.ca/",
     "stationUuid": "b545e20b-56bf-4a38-8bc3-690a4183a8e9",
-    "checkedAt": "2026-12-10T18:44:42.116Z",
+    "checkedAt": "2026-12-11T20:02:14.740Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -107,7 +107,7 @@
     "favicon": "https://atomic-fm.netlify.app/og.png",
     "homepage": "https://atomic-fm.netlify.app/",
     "stationUuid": "ed400355-581e-4eac-a4b5-e89d859e2954",
-    "checkedAt": "2026-12-10T18:44:43.366Z",
+    "checkedAt": "2026-12-11T20:02:16.031Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -131,10 +131,10 @@
     "favicon": "https://93problems.com/radio/logos/learn-security-300.png",
     "homepage": "https://93problems.com/radio#learn-security",
     "stationUuid": "c0dc861c-ceb3-4152-b110-fddaf36156a4",
-    "checkedAt": "2026-12-10T18:44:43.513Z",
-    "status": 503,
+    "checkedAt": "2026-12-11T20:02:16.106Z",
+    "status": 429,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "HTTP 429"
   },
   {
     "name": "93 Radio — Nachrichten (Deutsch)",
@@ -154,56 +154,10 @@
     "favicon": "https://93problems.com/radio/logos/news-de-300.png",
     "homepage": "https://93problems.com/radio#news-de",
     "stationUuid": "ccd582b9-f34b-46fe-ab79-d7fb64d9d21c",
-    "checkedAt": "2026-12-10T18:44:43.577Z",
-    "status": 503,
+    "checkedAt": "2026-12-11T20:02:16.134Z",
+    "status": 429,
     "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "93 Radio — Noticias (Español)",
-    "url": "https://93problems.com/api/radio/news-es/stream.aac",
-    "country": "CA",
-    "type": "93 radio",
-    "tags": [
-      "93 radio",
-      "educational",
-      "music",
-      "news",
-      "noticias"
-    ],
-    "codec": null,
-    "bitrate": 0,
-    "language": "spanish",
-    "favicon": "https://93problems.com/radio/logos/news-es-300.png",
-    "homepage": "https://93problems.com/radio#news-es",
-    "stationUuid": "c6717c2e-6d75-4bcc-bc56-70b1c2bff068",
-    "checkedAt": "2026-12-10T18:44:43.865Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "93 Radio — Notícias (Português)",
-    "url": "https://93problems.com/api/radio/news-pt/stream.aac",
-    "country": "CA",
-    "type": "93 radio",
-    "tags": [
-      "93 radio",
-      "educational",
-      "music",
-      "news",
-      "notícias"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "portuguese",
-    "favicon": "https://93problems.com/radio/logos/news-pt-300.png",
-    "homepage": "https://93problems.com/radio#news-pt",
-    "stationUuid": "8fef3943-9592-4eae-b6c2-4ba108196cf0",
-    "checkedAt": "2026-12-10T18:44:43.868Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "HTTP 429"
   },
   {
     "name": "93 Radio — Новини (Українська)",
@@ -223,10 +177,56 @@
     "favicon": "https://93problems.com/radio/logos/news-uk-300.png",
     "homepage": "https://93problems.com/radio#news-uk",
     "stationUuid": "59d2ccc4-6d02-4d60-adf1-1770c1aeb7d4",
-    "checkedAt": "2026-12-10T18:44:43.872Z",
-    "status": 503,
+    "checkedAt": "2026-12-11T20:02:16.423Z",
+    "status": 429,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "HTTP 429"
+  },
+  {
+    "name": "93 Radio — Новости (Русский)",
+    "url": "https://93problems.com/api/radio/news-ru/stream.aac",
+    "country": "CA",
+    "type": "93 radio",
+    "tags": [
+      "93 radio",
+      "educational",
+      "music",
+      "news",
+      "новости"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "russian",
+    "favicon": "https://93problems.com/radio/logos/news-ru-300.png",
+    "homepage": "https://93problems.com/radio#news-ru",
+    "stationUuid": "c029ad2d-8e51-408e-8430-e49e4600d5ce",
+    "checkedAt": "2026-12-11T20:02:16.426Z",
+    "status": 429,
+    "contentType": null,
+    "lastFailure": "HTTP 429"
+  },
+  {
+    "name": "93 Radio — ニュース (日本語)",
+    "url": "https://93problems.com/api/radio/news-ja/stream.aac",
+    "country": "CA",
+    "type": "93 radio",
+    "tags": [
+      "93 radio",
+      "educational",
+      "music",
+      "news",
+      "ニュース"
+    ],
+    "codec": "AAC",
+    "bitrate": 128,
+    "language": "japanese",
+    "favicon": "https://93problems.com/radio/logos/news-ja-300.png",
+    "homepage": "https://93problems.com/radio#news-ja",
+    "stationUuid": "d111eee1-bc28-4821-a6ec-724e0f6732dc",
+    "checkedAt": "2026-12-11T20:02:16.613Z",
+    "status": 429,
+    "contentType": null,
+    "lastFailure": "HTTP 429"
   },
   {
     "name": "Boulevard BLVD 102.1 Quebec",
@@ -240,7 +240,7 @@
     "favicon": "https://www.blvd.fm/img/logoBLVD.png",
     "homepage": "https://www.blvd.fm/",
     "stationUuid": "6a0f5eff-b77e-4d35-a038-37ff522473bb",
-    "checkedAt": "2026-12-10T18:44:44.327Z",
+    "checkedAt": "2026-12-11T20:02:16.770Z",
     "status": 404,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 404"
@@ -257,7 +257,7 @@
     "favicon": "http://www.internationalpaganradio.com/favicon.ico",
     "homepage": "http://www.internationalpaganradio.com/",
     "stationUuid": "41d2d31f-3b64-4e30-a719-8b0eb3dd8883",
-    "checkedAt": "2026-12-10T18:44:46.043Z",
+    "checkedAt": "2026-12-11T20:02:18.526Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -274,7 +274,7 @@
     "favicon": null,
     "homepage": "https://radionovatoronto.ca/",
     "stationUuid": "f55c444d-464f-4890-9145-66ad98bcc253",
-    "checkedAt": "2026-12-10T18:44:46.699Z",
+    "checkedAt": "2026-12-11T20:02:19.342Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -291,7 +291,7 @@
     "favicon": null,
     "homepage": "https://www.jamminvibeznetwork.ca/",
     "stationUuid": "e1a93ae8-934b-49df-a564-8966cbc27844",
-    "checkedAt": "2026-12-10T18:44:47.479Z",
+    "checkedAt": "2026-12-11T20:02:20.060Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -308,10 +308,27 @@
     "favicon": null,
     "homepage": "http://xrm.fm/",
     "stationUuid": "f6f61183-380a-41b2-bfdf-ccfffb3d099a",
-    "checkedAt": "2026-12-10T18:44:47.883Z",
+    "checkedAt": "2026-12-11T20:02:20.359Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "107.5 Dave FM",
+    "url": "http://live.leanstream.co/CJDVFM",
+    "country": "CA",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 57,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://1075daverocks.com/",
+    "stationUuid": "cdf0a0b3-7ea9-4bda-9e72-489ff3765e15",
+    "checkedAt": "2026-12-11T20:02:20.626Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "88.7 The Ghoat",
@@ -325,7 +342,7 @@
     "favicon": null,
     "homepage": "https://theghoat.ca/",
     "stationUuid": "3b97dc04-bb7d-4184-8047-c4d009d4be95",
-    "checkedAt": "2026-12-10T18:44:48.577Z",
+    "checkedAt": "2026-12-11T20:02:20.852Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -342,7 +359,7 @@
     "favicon": null,
     "homepage": "https://theghoat.ca/",
     "stationUuid": "788b4e4e-6ccb-43a4-a290-a8e970ed5383",
-    "checkedAt": "2026-12-10T18:44:48.628Z",
+    "checkedAt": "2026-12-11T20:02:21.069Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -359,7 +376,7 @@
     "favicon": "https://kitchener.citynews.ca/wp-content/themes/citynews-2023/src/images/favicon.ico",
     "homepage": "https://kitchener.citynews.ca/",
     "stationUuid": "61e7160f-6a62-4888-9315-15458934c875",
-    "checkedAt": "2026-12-10T18:44:52.359Z",
+    "checkedAt": "2026-12-11T20:02:24.855Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -376,7 +393,7 @@
     "favicon": "http://radioadminassets.rogersdigitalmedia.com/uploads/CityNews_957_Vertical_Secondary_RGB.png",
     "homepage": "https://halifax.citynews.ca/",
     "stationUuid": "7893b26d-11d0-4b72-959e-633f72c473c5",
-    "checkedAt": "2026-12-10T18:44:52.425Z",
+    "checkedAt": "2026-12-11T20:02:24.889Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -393,7 +410,7 @@
     "favicon": "https://vancouver.citynews.ca/wp-content/blogs.dir/sites/9/2023/04/20/Listen-Live-1130.png",
     "homepage": "https://vancouver.citynews.ca/",
     "stationUuid": "22466337-94b4-41ff-bba6-0493fe2f395a",
-    "checkedAt": "2026-12-10T18:44:52.664Z",
+    "checkedAt": "2026-12-11T20:02:25.032Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -410,7 +427,7 @@
     "favicon": "https://cdn.radiostreamlive.com/v1/logos/radioitaliacanada.png",
     "homepage": "https://www.radioitaliacanada.com/",
     "stationUuid": "435fed02-9e7e-40d8-8efd-091142207a0e",
-    "checkedAt": "2026-12-10T18:44:58.982Z",
+    "checkedAt": "2026-12-11T20:02:31.697Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -427,7 +444,7 @@
     "favicon": null,
     "homepage": "https://streemlion.com/",
     "stationUuid": "175ba22f-d8a1-4253-b81f-2a11260a8c50",
-    "checkedAt": "2026-12-10T18:44:59.826Z",
+    "checkedAt": "2026-12-11T20:02:32.567Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -444,7 +461,7 @@
     "favicon": "https://www.theroadandtheradio.com/wp-content/uploads/2020/06/a_rr_top-banner-1.png",
     "homepage": "https://www.theroadandtheradio.com/",
     "stationUuid": "1b2b524d-f850-414f-8a8d-cb95671670fa",
-    "checkedAt": "2026-12-10T18:45:00.426Z",
+    "checkedAt": "2026-12-11T20:02:33.033Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -461,10 +478,51 @@
     "favicon": "https://chatbot.chekkit.io/api/webchat/avatar-image/ec0c91273043fd108eb2c6ff60062ca6fKpSkDxmeB4Mg49rz282QSoSuKg1UOnhM27M8jJhQI8=",
     "homepage": "https://z1035.com/",
     "stationUuid": "4042d7f0-928c-4a2b-9854-ebedee0eec30",
-    "checkedAt": "2026-12-10T18:45:00.589Z",
+    "checkedAt": "2026-12-11T20:02:33.230Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "CIFA 104.1 FM",
+    "url": "https://stream2.statsradio.com:8080/stream",
+    "country": "CA",
+    "type": "acadian",
+    "tags": [
+      "acadian",
+      "community radio"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "35efe848-f986-4026-843d-27edd7818b75",
+    "checkedAt": "2026-12-11T20:02:33.494Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "CFPL-FM 95.9 \"FM96\" London, ON",
+    "url": "http://live.leanstream.co/CFPLFM-MP3",
+    "country": "CA",
+    "type": "active rock",
+    "tags": [
+      "active rock",
+      "commercial",
+      "london"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://fm96.com/wp-content/uploads/sites/10/2018/02/cropped-fm96_512x51211.png?w=180",
+    "homepage": "http://www.fm96.com/",
+    "stationUuid": "9620f1c0-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:02:34.485Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "96.5 The Breeze",
@@ -480,10 +538,31 @@
     "favicon": null,
     "homepage": "https://965thebreeze.com/",
     "stationUuid": "c7efed1a-2d75-4997-b10e-f1bf78342143",
-    "checkedAt": "2026-12-10T18:45:03.465Z",
+    "checkedAt": "2026-12-11T20:02:35.967Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "CFGX 99.9 Sarnia, ON",
+    "url": "http://live.leanstream.co/CFGXFM",
+    "country": "CA",
+    "type": "adult contemporary",
+    "tags": [
+      "adult contemporary",
+      "commercial",
+      "sarnia"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "english",
+    "favicon": "http://foxfm.com/favicon.ico",
+    "homepage": "http://foxfm.com/",
+    "stationUuid": "9620e1eb-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:02:36.204Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "ENERGIE 98.9 Quebec",
@@ -502,7 +581,7 @@
     "favicon": "https://www.radio.net/175/chik.png",
     "homepage": "https://www.radioenergie.ca/quebec",
     "stationUuid": "01f6948f-dd44-4f82-a28a-4f9eedfe27cd",
-    "checkedAt": "2026-12-10T18:45:08.588Z",
+    "checkedAt": "2026-12-11T20:02:40.611Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -524,7 +603,7 @@
     "favicon": "https://www.radio.net/175/chik.png",
     "homepage": "https://www.radioenergie.ca/quebec",
     "stationUuid": "987db88d-c510-483e-b1b8-7193ad6fe953",
-    "checkedAt": "2026-12-10T18:45:08.598Z",
+    "checkedAt": "2026-12-11T20:02:40.653Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -543,7 +622,7 @@
     "favicon": null,
     "homepage": "http://www.virgin.ca/",
     "stationUuid": "3334e3ee-38dc-4d5c-ae84-b75eac1c2d52",
-    "checkedAt": "2026-12-10T18:45:10.409Z",
+    "checkedAt": "2026-12-11T20:02:42.506Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -566,7 +645,7 @@
     "favicon": "https://files.catbox.moe/r5yc9a.png",
     "homepage": "https://www.mix97fm.ca/",
     "stationUuid": "034f7bb9-cf06-4dad-b9ae-2e48d7cff8d9",
-    "checkedAt": "2026-12-10T18:45:10.655Z",
+    "checkedAt": "2026-12-11T20:02:42.805Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -591,7 +670,7 @@
     "favicon": "https://aimixradio.com/favicon-192x192.png",
     "homepage": "https://aimixradio.com/",
     "stationUuid": "41624b74-cc4e-4e38-98af-432f556bf123",
-    "checkedAt": "2026-12-10T18:45:11.073Z",
+    "checkedAt": "2026-12-11T20:02:43.315Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -616,7 +695,7 @@
     "favicon": "https://radiointernet.ca/wp-content/themes/radiointernet-v2221/assets/images/favicon/apple-touch-icon.png",
     "homepage": "https://radiointernet.ca/",
     "stationUuid": "173c574d-13bd-4b86-8fcd-f5f4d739c254",
-    "checkedAt": "2026-12-10T18:45:11.141Z",
+    "checkedAt": "2026-12-11T20:02:43.374Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -639,59 +718,9 @@
     "favicon": null,
     "homepage": "https://tripletail.blueberry.coffee/",
     "stationUuid": "c7330135-c1a4-47af-be78-cf2ef1333a68",
-    "checkedAt": "2026-12-10T18:45:12.600Z",
+    "checkedAt": "2026-12-11T20:02:45.003Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "CHCR 102.9 / 104.5 FM \"Canadian Homegrown Community Radio\" Killaloe, Ontario",
-    "url": "https://canada1.reliastream.com/proxy/canadian?mp=/stream",
-    "country": "CA",
-    "type": "alternative / indie",
-    "tags": [
-      "alternative / indie",
-      "bluegrass",
-      "blues",
-      "community radio",
-      "country",
-      "folk",
-      "gospel",
-      "local music",
-      "rock"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "english",
-    "favicon": "https://chcr.org/content/images/2025/07/chcrlogo-1.jpg",
-    "homepage": "https://chcr.org/",
-    "stationUuid": "3b98729a-8355-42f1-bcba-742e5e5eac33",
-    "checkedAt": "2026-12-10T18:45:12.760Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Stoke FM",
-    "url": "https://streams.radiomast.io/fa7ff97e-4b53-4cc8-939c-43aadc971a4c",
-    "country": "CA",
-    "type": "alternative / indie",
-    "tags": [
-      "alternative / indie",
-      "alternative rock",
-      "canada",
-      "indie rock",
-      "rock"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "english",
-    "favicon": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn-radiotime-logos.tunein.com%2Fs153007g.png&f=1&nofb=1&ipt=88391582953467c80e27c7ffe9826b751569df49aefcad3b82774cf8c70f3161&ipo=images",
-    "homepage": "https://stokefm.com/",
-    "stationUuid": "6c93e0eb-453a-46a9-93ec-743d4b4add3e",
-    "checkedAt": "2026-12-10T18:45:12.863Z",
-    "status": 404,
-    "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -713,7 +742,7 @@
     "favicon": "https://psoup.art/favicon.ico",
     "homepage": "https://psoup.art/machine/?utm_source=radio-browser",
     "stationUuid": "b30754c1-48f7-44a8-be1c-401de492f4a7",
-    "checkedAt": "2026-12-10T18:45:13.978Z",
+    "checkedAt": "2026-12-11T20:02:46.431Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -734,7 +763,7 @@
     "favicon": null,
     "homepage": "http://www.folkdupradio.com/",
     "stationUuid": "8954dc29-188b-4f0c-812e-113db7588d9a",
-    "checkedAt": "2026-12-10T18:45:14.107Z",
+    "checkedAt": "2026-12-11T20:02:46.647Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -756,7 +785,7 @@
     "favicon": "https://highwaycountryradio.com/logo/favicon.png",
     "homepage": "https://highwaycountryradio.com/",
     "stationUuid": "e1acc817-4627-40dc-a688-7078917df20c",
-    "checkedAt": "2026-12-10T18:45:14.137Z",
+    "checkedAt": "2026-12-11T20:02:46.713Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -776,7 +805,7 @@
     "favicon": null,
     "homepage": "http://cftafm.com/site/",
     "stationUuid": "961b7a33-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:45:14.187Z",
+    "checkedAt": "2026-12-11T20:02:46.738Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -796,7 +825,7 @@
     "favicon": "https://apolloonlinemedia.com/wp-content/uploads/2026/08/778517693_941946058938255_3780205730403680737_n.jpg",
     "homepage": "http://colemac1.wixsite.com/kool96internetradio",
     "stationUuid": "754ec37e-1e2d-4db6-acc6-8b42a6508754",
-    "checkedAt": "2026-12-10T18:45:14.425Z",
+    "checkedAt": "2026-12-11T20:02:46.898Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -834,10 +863,30 @@
     "favicon": "https://static.wixstatic.com/media/f361b3_f977feb1ff14484cb53e8bf0fbff1801~mv2.jpg",
     "homepage": "https://100-greatest-network.torontocast.stream/",
     "stationUuid": "3795035a-41ee-4387-b134-ccc271bcf772",
-    "checkedAt": "2026-12-10T18:45:15.333Z",
+    "checkedAt": "2026-12-11T20:02:48.312Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Calm Radio - Bach",
+    "url": "http://streams.calmradio.com:6828/stream",
+    "country": "CA",
+    "type": "bach",
+    "tags": [
+      "bach",
+      "classical"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png",
+    "homepage": "https://www.calmradio.com/",
+    "stationUuid": "962ece3f-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:02:48.337Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "LOVE MOMENTS RADIO",
@@ -854,7 +903,7 @@
     "favicon": "https://radiosuitenetwork.torontocast.stream/favicon.ico",
     "homepage": "https://radiosuitenetwork.torontocast.stream/love-moments-radio/",
     "stationUuid": "16373acf-2f7a-4124-9a9c-e0f2fb6e859f",
-    "checkedAt": "2026-12-10T18:45:15.589Z",
+    "checkedAt": "2026-12-11T20:02:48.567Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -890,10 +939,31 @@
     "favicon": "https://static.wixstatic.com/media/f361b3_f977feb1ff14484cb53e8bf0fbff1801~mv2.jpg",
     "homepage": "https://100-greatest-network.torontocast.stream/",
     "stationUuid": "89b63085-db05-4c2b-86a4-ee2f17ed2018",
-    "checkedAt": "2026-12-10T18:45:15.680Z",
+    "checkedAt": "2026-12-11T20:02:48.741Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "CHAY 93.1 \"Fresh Radio\" Barrie, ON",
+    "url": "http://live.leanstream.co/CHAYFM-MP3",
+    "country": "CA",
+    "type": "barrie",
+    "tags": [
+      "barrie",
+      "commercial",
+      "hot adult contemporary"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://931freshradio.ca/wp-content/uploads/sites/25/2018/02/cropped-fresh_f_512x512.png?w=180",
+    "homepage": "http://www.931freshradio.ca/",
+    "stationUuid": "9621c2a8-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:02:49.099Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "CJLX 91.3 \"91X\" Loyalist College - Belleville, ON",
@@ -911,7 +981,7 @@
     "favicon": null,
     "homepage": "http://91x.fm/",
     "stationUuid": "962017af-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:45:16.731Z",
+    "checkedAt": "2026-12-11T20:02:49.668Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -936,7 +1006,7 @@
     "favicon": "https://www.zoomerradio.ca/a87f2ca4683f924e053065867a6c6731.jpg",
     "homepage": "https://www.zoomerradio.ca/",
     "stationUuid": "930eb078-9676-47ce-8b09-bc4edfaf6778",
-    "checkedAt": "2026-12-10T18:45:17.327Z",
+    "checkedAt": "2026-12-11T20:02:50.551Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -960,7 +1030,7 @@
     "favicon": "https://www.mlbstatic.com/team-logos/435.svg",
     "homepage": "https://www.mlb.com/milb/vancouver/",
     "stationUuid": "9d98ca8e-c35a-4705-b5ae-0aa77c4f9c2b",
-    "checkedAt": "2026-12-10T18:45:18.075Z",
+    "checkedAt": "2026-12-11T20:02:51.792Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -982,7 +1052,7 @@
     "favicon": "http://www.dylanradio.com/ico/dylanradio128.png",
     "homepage": "http://www.dylanradio.com/",
     "stationUuid": "9622d4e4-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:45:20.409Z",
+    "checkedAt": "2026-12-11T20:02:54.739Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1002,7 +1072,7 @@
     "favicon": null,
     "homepage": "https://bpmsports.ca/",
     "stationUuid": "14233fa9-59d6-4e49-bb75-b38b0d417a0b",
-    "checkedAt": "2026-12-10T18:45:21.472Z",
+    "checkedAt": "2026-12-11T20:02:55.661Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1022,10 +1092,56 @@
     "favicon": "https://bpmsports.ca/wp-content/themes/bpmsports-pro/img/91,9.svg",
     "homepage": "https://bpmsports.ca/",
     "stationUuid": "f56bbbdd-9331-4796-89fe-41c51c6aa01c",
-    "checkedAt": "2026-12-10T18:45:21.508Z",
+    "checkedAt": "2026-12-11T20:02:55.687Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio 925",
+    "url": "https://3-144-96-209.sslip.io/radio925.mp3",
+    "country": "CA",
+    "type": "business",
+    "tags": [
+      "business",
+      "inspirational",
+      "success stories",
+      "talk"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://theopenhouse.world/",
+    "stationUuid": "ada34a63-5960-4a8b-a0bc-52d8f4e1c621",
+    "checkedAt": "2026-12-11T20:02:56.958Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "CHQR 770 (Calgary, AB)",
+    "url": "http://live.leanstream.co/CHQRAM",
+    "country": "CA",
+    "type": "calgary",
+    "tags": [
+      "calgary",
+      "information",
+      "local news",
+      "news",
+      "news talk",
+      "traffic"
+    ],
+    "codec": "AAC+",
+    "bitrate": 57,
+    "language": "english",
+    "favicon": "https://globalnews.ca/wp-content/themes/shaw-globalnews/_img/pwa/news_square-144.png",
+    "homepage": "http://www.newstalk770.com/",
+    "stationUuid": "962103f8-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:02:58.198Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "UMFM 101.5 (CJUM)",
@@ -1044,7 +1160,7 @@
     "favicon": "https://umfm.com/favicon.ico",
     "homepage": "https://umfm.com/",
     "stationUuid": "ae1ac708-5658-4b15-8efb-9234daf08779",
-    "checkedAt": "2026-12-10T18:45:26.879Z",
+    "checkedAt": "2026-12-11T20:03:00.763Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1064,7 +1180,7 @@
     "favicon": "https://ui-avatars.com/api/?name=106.5+The+Breeze&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "2dcc250c-3794-4bc9-a86e-97b1da1d6e0d",
-    "checkedAt": "2026-12-10T18:45:28.770Z",
+    "checkedAt": "2026-12-11T20:03:02.801Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -1084,31 +1200,30 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fshout.acadiewebradio.ca&size=128",
     "homepage": "https://shout.acadiewebradio.ca/",
     "stationUuid": "aec13144-d973-409c-9aed-8666c8948221",
-    "checkedAt": "2026-12-10T18:45:30.356Z",
+    "checkedAt": "2026-12-11T20:03:04.673Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "All Hits 680 kHz (AM) Toronto",
-    "url": "https://s11.myradiostream.com/25118/listen.mp3",
+    "name": "CFND",
+    "url": "https://ca.publicssl.net/8002/",
     "country": "CA",
     "type": "canada",
     "tags": [
       "canada",
-      "canadian",
-      "ontario"
+      "canadian"
     ],
     "codec": "MP3",
     "bitrate": 128,
     "language": "english",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fs11.myradiostream.com&size=128",
-    "homepage": "https://s11.myradiostream.com/",
-    "stationUuid": "7e5db7b7-c5b7-4a03-b6ce-4c0bd7dc6cb7",
-    "checkedAt": "2026-12-10T18:45:30.536Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fca.publicssl.net&size=128",
+    "homepage": "https://ca.publicssl.net/",
+    "stationUuid": "fe16c866-567f-4897-b749-cac97b9e0ec1",
+    "checkedAt": "2026-12-11T20:03:07.206Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "CFQR 600",
@@ -1128,7 +1243,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/en/5/57/CFQR_600_logo.png",
     "homepage": "https://cfqr600.com/",
     "stationUuid": "7bff7f20-e5e4-46bc-a4b7-6b5868bbcdaa",
-    "checkedAt": "2026-12-10T18:45:33.229Z",
+    "checkedAt": "2026-12-11T20:03:07.428Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1148,7 +1263,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fs2.stationplaylist.com&size=128",
     "homepage": "https://s2.stationplaylist.com/",
     "stationUuid": "e8547939-e34e-4f53-ab2b-e57cc8373518",
-    "checkedAt": "2026-12-10T18:45:36.575Z",
+    "checkedAt": "2026-12-11T20:03:10.466Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1168,10 +1283,30 @@
     "favicon": "https://ui-avatars.com/api/?name=Gravity+House&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "b7bf8261-6b39-4bfe-bff7-7f551ab81d22",
-    "checkedAt": "2026-12-10T18:45:38.106Z",
+    "checkedAt": "2026-12-11T20:03:11.922Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "ITALY RVRmusic",
+    "url": "https://italymusic.stream.laut.fm/italymusic",
+    "country": "CA",
+    "type": "canada",
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fitalymusic.stream.laut.fm&size=128",
+    "homepage": "https://italymusic.stream.laut.fm/",
+    "stationUuid": "43098a06-7a83-4171-8aec-0d1dab0c77b3",
+    "checkedAt": "2026-12-11T20:03:13.079Z",
+    "status": 404,
+    "contentType": "audio/mpeg",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Ma Radio Country",
@@ -1189,10 +1324,30 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmaradiocountry.net&size=128",
     "homepage": "https://maradiocountry.net/",
     "stationUuid": "4a9969de-f7df-488d-8b4a-847c4a294eb1",
-    "checkedAt": "2026-12-10T18:45:40.371Z",
+    "checkedAt": "2026-12-11T20:03:14.082Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Elysium",
+    "url": "https://elysium320-arcadiagroup.radioca.st/stream",
+    "country": "CA",
+    "type": "canada",
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "english",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Elysium&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "1c4bd68d-216f-4dd2-8b67-237b914c37c3",
+    "checkedAt": "2026-12-11T20:03:17.769Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Western",
@@ -1209,14 +1364,54 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2F949fm.ca&size=128",
     "homepage": "https://949fm.ca/",
     "stationUuid": "01a6aeb4-e0aa-450f-955a-862679cfdeef",
-    "checkedAt": "2026-12-10T18:45:44.736Z",
+    "checkedAt": "2026-12-11T20:03:18.425Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Stoke",
-    "url": "https://streams.radiomast.io/fa7ff97e-4b53-4cc8-939c-43aadc971a4c?referer=onlinetingfm",
+    "name": "SpearFM",
+    "url": "https://rblxfmthebeat.stream.laut.fm/rblxfmthebeat",
+    "country": "CA",
+    "type": "canada",
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Frblxfmthebeat.stream.laut.fm&size=128",
+    "homepage": "https://rblxfmthebeat.stream.laut.fm/",
+    "stationUuid": "c338fc69-ca2c-4e41-87d5-7678101f3908",
+    "checkedAt": "2026-12-11T20:03:19.627Z",
+    "status": 404,
+    "contentType": "audio/mpeg",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "World Hits (Today's Top Hits) CA",
+    "url": "https://stream.zeno.fm/kvtau8d18qruv",
+    "country": "CA",
+    "type": "canada",
+    "tags": [
+      "canada",
+      "canadian"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://ui-avatars.com/api/?name=World+Hits+%28Today%27s+Top+Hits%29+CA&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "cc0e52a6-b070-412f-85ea-23120dcbf6f5",
+    "checkedAt": "2026-12-11T20:03:21.820Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Y91.9",
+    "url": "https://durhamradio.streamb.live/SB00429",
     "country": "CA",
     "type": "canada",
     "tags": [
@@ -1224,15 +1419,15 @@
       "canadian"
     ],
     "codec": "AAC",
-    "bitrate": 128,
+    "bitrate": 98,
     "language": "english",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiomast.io&size=128",
-    "homepage": "https://radiomast.io/",
-    "stationUuid": "1a221457-e8dc-45c5-811a-245e28add33f",
-    "checkedAt": "2026-12-10T18:45:45.890Z",
-    "status": 503,
-    "contentType": "text/html; charset=UTF-8",
-    "lastFailure": "HTTP 503"
+    "favicon": "https://ui-avatars.com/api/?name=Y91.9&background=c8102e&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "1888e26e-d9be-49cc-98a5-d5fde7c7ed6d",
+    "checkedAt": "2026-12-11T20:03:21.991Z",
+    "status": 502,
+    "contentType": null,
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Addicted 2 Oldies Music Radio Canada's #1 RETRO Radio",
@@ -1251,7 +1446,7 @@
     "favicon": null,
     "homepage": "https://liveonlineradio.net/es/addicted-2-oldies-music",
     "stationUuid": "5263a80d-4569-474a-9590-ae5fbf8fe919",
-    "checkedAt": "2026-12-10T18:45:48.495Z",
+    "checkedAt": "2026-12-11T20:03:22.126Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1271,7 +1466,7 @@
     "favicon": "https://cfim.ca/wp-content/uploads/2017/04/favicon.png",
     "homepage": "http://www.cfim.ca/",
     "stationUuid": "962035b1-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:45:48.726Z",
+    "checkedAt": "2026-12-11T20:03:22.363Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1291,7 +1486,7 @@
     "favicon": "https://www.jamz403.com/uploads/1/1/9/3/119384173/jamz403-draft-1-01-01_6.png",
     "homepage": "https://www.jamz403.com/",
     "stationUuid": "6e48be78-6c48-420d-9190-a7efad7bff6a",
-    "checkedAt": "2026-12-10T18:45:48.954Z",
+    "checkedAt": "2026-12-11T20:03:22.592Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1314,10 +1509,32 @@
     "favicon": "https://liveonlineradio.net/wp-content/uploads/2017/02/Forest-Green-Radio-100x47.jpg",
     "homepage": "http://www.forestgreenradio.ca/",
     "stationUuid": "4abe67bd-cd14-418e-88c3-284f1ef8c487",
-    "checkedAt": "2026-12-10T18:45:49.688Z",
+    "checkedAt": "2026-12-11T20:03:23.368Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "CKUE \"Cool 95.1\" Chatham, ON",
+    "url": "http://live.leanstream.co/CKUEFM",
+    "country": "CA",
+    "type": "chatham",
+    "tags": [
+      "chatham",
+      "chatham-kent",
+      "commercial",
+      "variety hits"
+    ],
+    "codec": "AAC+",
+    "bitrate": 47,
+    "language": "english",
+    "favicon": "http://chatham.coolradio.ca/favicon.ico",
+    "homepage": "http://chatham.coolradio.ca/",
+    "stationUuid": "962207e4-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:24.198Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "#100 BEST IBIZA DEEP HOUSE",
@@ -1352,10 +1569,32 @@
     "favicon": "https://static.wixstatic.com/media/f361b3_cf8747dc2b804de09c56359c324dd1f5~mv2.jpg",
     "homepage": "https://zeno.fm/radio/100-best-ibiza-deep-house-/",
     "stationUuid": "64d74c72-025e-4cea-8a32-906812691731",
-    "checkedAt": "2026-12-10T18:45:50.454Z",
+    "checkedAt": "2026-12-11T20:03:24.208Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Nightscreen Radio",
+    "url": "https://nightscreenradio.stream.laut.fm/nightscreen_radio?uuid=c44f168b-dbb9-d46b-92a1-372b5b735c4b&t302",
+    "country": "CA",
+    "type": "chill",
+    "tags": [
+      "chill",
+      "lofi",
+      "smooth jazz",
+      "vaporwave"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://assets.laut.fm/3893e003b8517c2d76dcccab795a9561?t=_120x120",
+    "homepage": "https://colemac1.wixsite.com/oldies106toronto/nightscreen-radio",
+    "stationUuid": "54e1fcdb-5da3-4a44-aeb5-a0a54d549bc3",
+    "checkedAt": "2026-12-11T20:03:24.211Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "SerrebiRadio",
@@ -1378,7 +1617,7 @@
     "favicon": "https://radio.serrebiradio.com/static/uploads/logo.png",
     "homepage": "https://serrebiradio.com/",
     "stationUuid": "67059f58-9ce8-43bd-a0e2-9f304017508d",
-    "checkedAt": "2026-12-10T18:45:51.471Z",
+    "checkedAt": "2026-12-11T20:03:25.202Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1400,7 +1639,7 @@
     "favicon": "https://i.imgur.com/Nt3hlNv.png",
     "homepage": "https://harvesters.fm/",
     "stationUuid": "e4db9326-7f4f-4d52-a792-bc70fa95af6a",
-    "checkedAt": "2026-12-10T18:45:52.619Z",
+    "checkedAt": "2026-12-11T20:03:26.522Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1420,7 +1659,7 @@
     "favicon": "https://assets.godcaster.fm/image_321_1766079914.png",
     "homepage": "https://www.inspire.fm/",
     "stationUuid": "fccdf1da-21c1-46cf-aabf-d28934b0b965",
-    "checkedAt": "2026-12-10T18:45:54.409Z",
+    "checkedAt": "2026-12-11T20:03:27.933Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1439,7 +1678,7 @@
     "favicon": "https://i.ibb.co/LP19k2L/images.png",
     "homepage": "https://christmas-crooners.com/",
     "stationUuid": "3aaa685e-3d96-468a-8275-b1af715c1330",
-    "checkedAt": "2026-12-10T18:45:54.533Z",
+    "checkedAt": "2026-12-11T20:03:28.439Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1459,7 +1698,7 @@
     "favicon": "https://i.ibb.co/X5X3TYP/logo.png",
     "homepage": "https://www.xmasmelody.com/",
     "stationUuid": "a4c2329a-a408-4071-b6e8-571eaeea25ec",
-    "checkedAt": "2026-12-10T18:45:54.545Z",
+    "checkedAt": "2026-12-11T20:03:28.460Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1481,7 +1720,7 @@
     "favicon": null,
     "homepage": "http://www.cinemix.us/",
     "stationUuid": "fd48d941-5a7f-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-10T18:45:55.788Z",
+    "checkedAt": "2026-12-11T20:03:29.817Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1501,7 +1740,7 @@
     "favicon": "https://d3nqdsuv3agd2n.cloudfront.net/eyJidWNrZXQiOiJzdWJtaXRodWIiLCJrZXkiOiJpbWFnZXMvb3JpZ2luYWwvU0h2cDJpYzU4YTltNTI5dTkvbmV3LWlzdnYxLWNvbG9ycy0xNTg5MjI2NDcwNDY3LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6IjUwMCIsImhlaWdodCI6IjUwMCIsImZpdCI6ImNvbnRhaW4ifX19",
     "homepage": "https://www.illsoundvibe.com/",
     "stationUuid": "ac77128b-ad60-4d8a-ab6e-97297324e578",
-    "checkedAt": "2026-12-10T18:45:56.475Z",
+    "checkedAt": "2026-12-11T20:03:30.556Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1521,30 +1760,30 @@
     "favicon": null,
     "homepage": "https://cfqr600.com/",
     "stationUuid": "4510efc3-6eb8-4365-9ca2-1eb191a964cd",
-    "checkedAt": "2026-12-10T18:45:57.451Z",
+    "checkedAt": "2026-12-11T20:03:31.425Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
   },
   {
-    "name": "CHAB 800 Moose Jaw, SK",
-    "url": "https://goldenwest.leanstream.co/CHABAM",
+    "name": "CHKS-FM \"Cool 106.3\" Sarnia, ON",
+    "url": "http://live.leanstream.co/CHKSFM",
     "country": "CA",
     "type": "classic hits",
     "tags": [
       "classic hits",
-      "oldies"
+      "new format new branding"
     ],
     "codec": "AAC+",
-    "bitrate": 63,
+    "bitrate": 48,
     "language": "english",
-    "favicon": "https://www.discovermoosejaw.com/assets/moosejaw/apple-icon-120x120-9fddb1210edd41b14dd6000f7e44807e167f825861131cece2137bcb690ba59d.png",
-    "homepage": "https://www.discovermoosejaw.com/chab",
-    "stationUuid": "7115947a-0474-4e0f-9717-d6a03c33c3e2",
-    "checkedAt": "2026-12-10T18:45:57.690Z",
-    "status": 502,
-    "contentType": null,
-    "lastFailure": "HTTP 502"
+    "favicon": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7c/CHKS_Cool_106.3_logo.jpg/150px-CHKS_Cool_106.3_logo.jpg",
+    "homepage": "https://sarnia.coolradio.ca/",
+    "stationUuid": "a21e19e0-4b74-404c-bf73-124c8af8073b",
+    "checkedAt": "2026-12-11T20:03:32.213Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "Retro Pop Hits 70s 80s 90s",
@@ -1560,7 +1799,7 @@
     "favicon": null,
     "homepage": "https://directory.shoutcast.com/",
     "stationUuid": "3da20042-f76f-4fd4-a0ef-2edb7d0cb4b1",
-    "checkedAt": "2026-12-10T18:46:02.546Z",
+    "checkedAt": "2026-12-11T20:03:36.460Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1581,10 +1820,32 @@
     "favicon": "https://www.3313.ca/favicon.png",
     "homepage": "https://www.3313.ca/",
     "stationUuid": "2b62c04f-05cf-4254-9ba5-da6e11329de0",
-    "checkedAt": "2026-12-10T18:46:03.019Z",
+    "checkedAt": "2026-12-11T20:03:37.180Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "CFMI 101.1 \"Rock 101\" New Westminster, BC",
+    "url": "http://live.leanstream.co/CFMIFM-MP3",
+    "country": "CA",
+    "type": "classic rock",
+    "tags": [
+      "classic rock",
+      "commercial",
+      "new westminster",
+      "vancouver"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://rock101.com/wp-content/uploads/sites/22/2018/01/cropped-fm-logos_512x512_rock101.png?w=180",
+    "homepage": "http://www.rock101.com/",
+    "stationUuid": "96212e65-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:37.213Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "Chom 97.7 Spirit of rock",
@@ -1600,7 +1861,7 @@
     "favicon": null,
     "homepage": "http://www.chom.com/",
     "stationUuid": "008972f0-eb54-4018-8eab-757ed6a60126",
-    "checkedAt": "2026-12-10T18:46:03.315Z",
+    "checkedAt": "2026-12-11T20:03:37.484Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -1620,7 +1881,28 @@
     "favicon": "https://d6vbkv8rsyksv.cloudfront.net/prod/logos/cjay-92/logo.svg",
     "homepage": "https://www.cjay92.com/",
     "stationUuid": "be367e86-9987-488c-b857-583238054f3c",
-    "checkedAt": "2026-12-10T18:46:03.773Z",
+    "checkedAt": "2026-12-11T20:03:37.848Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CKLO \"Free 98.1\" London, ON",
+    "url": "http://live.leanstream.co/CKLOFM",
+    "country": "CA",
+    "type": "classic rock",
+    "tags": [
+      "classic rock",
+      "commercial",
+      "london"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "english",
+    "favicon": null,
+    "homepage": "http://free981.com/",
+    "stationUuid": "960e5645-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:38.547Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1639,7 +1921,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "bb6fd5e1-d0e4-4bb8-ba34-e3411685b6dd",
-    "checkedAt": "2026-12-10T18:46:06.773Z",
+    "checkedAt": "2026-12-11T20:03:41.089Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1658,7 +1940,7 @@
     "favicon": "http://www.radioclassique.ca/upload/design/5d1cc4fcaad749.59987287.png",
     "homepage": "http://www.radioclassique.ca/",
     "stationUuid": "67e27262-337b-43ca-b501-91f19c43310c",
-    "checkedAt": "2026-12-10T18:46:06.806Z",
+    "checkedAt": "2026-12-11T20:03:41.109Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1677,7 +1959,7 @@
     "favicon": "http://www.radioclassique.ca/upload/design/5d1cc4fcaad749.59987287.png",
     "homepage": "http://www.radioclassique.ca/",
     "stationUuid": "f76b8625-7cc5-4fe3-ba11-de80c6563d6a",
-    "checkedAt": "2026-12-10T18:46:06.854Z",
+    "checkedAt": "2026-12-11T20:03:41.119Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1696,7 +1978,7 @@
     "favicon": "http://www.radioclassique.ca/upload/design/5d1cc4fcaad749.59987287.png",
     "homepage": "http://www.radioclassique.ca/",
     "stationUuid": "5f651c17-5579-4a6a-b5ff-90a663dab4bd",
-    "checkedAt": "2026-12-10T18:46:06.879Z",
+    "checkedAt": "2026-12-11T20:03:41.127Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1715,7 +1997,7 @@
     "favicon": "http://www.radioclassique.ca/upload/design/5d1cc4fcaad749.59987287.png",
     "homepage": "http://www.radioclassique.ca/",
     "stationUuid": "4dcb69d2-1b10-4831-9d4f-363133b9b022",
-    "checkedAt": "2026-12-10T18:46:06.928Z",
+    "checkedAt": "2026-12-11T20:03:41.168Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1734,7 +2016,7 @@
     "favicon": null,
     "homepage": "https://classicalfm.ca/",
     "stationUuid": "23ec9d2e-0f3c-447b-8fd6-59ff96b89813",
-    "checkedAt": "2026-12-10T18:46:07.249Z",
+    "checkedAt": "2026-12-11T20:03:41.437Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1755,7 +2037,7 @@
     "favicon": "https://www.radioclassique.ca/upload/5d7f91e07dcae6.18591349.ico",
     "homepage": "https://www.radioclassique.ca/",
     "stationUuid": "265a40b6-8e96-4102-8ea7-26d162f970ca",
-    "checkedAt": "2026-12-10T18:46:07.307Z",
+    "checkedAt": "2026-12-11T20:03:41.577Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1790,7 +2072,7 @@
     "favicon": "https://static.wixstatic.com/media/f361b3_cf8747dc2b804de09c56359c324dd1f5~mv2.jpg",
     "homepage": "https://zeno.fm/radio/100-best-ibiza-deep-house-/",
     "stationUuid": "7cecc2a0-6167-49fa-aad5-abcfec674430",
-    "checkedAt": "2026-12-10T18:46:08.044Z",
+    "checkedAt": "2026-12-11T20:03:42.210Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1814,7 +2096,7 @@
     "favicon": "https://image.live365.com/download/b5ea21d3-84d7-4701-a227-ef73d6cc437d.png/400/image.webp",
     "homepage": "https://youtube.com/@dirkmackmusic",
     "stationUuid": "fbff9826-5453-412b-a6cb-b1b1bdcf554a",
-    "checkedAt": "2026-12-10T18:46:08.064Z",
+    "checkedAt": "2026-12-11T20:03:42.323Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1834,7 +2116,7 @@
     "favicon": "http://www.cignfm.ca/favicon.ico",
     "homepage": "http://www.cignfm.ca/",
     "stationUuid": "96194714-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:08.631Z",
+    "checkedAt": "2026-12-11T20:03:42.674Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1854,10 +2136,75 @@
     "favicon": null,
     "homepage": "http://broadcasting.niagaracollege.ca/content/Radio/CRNCTheHeat.aspx",
     "stationUuid": "962cf641-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:09.334Z",
+    "checkedAt": "2026-12-11T20:03:43.529Z",
     "status": 400,
     "contentType": "text/html",
     "lastFailure": "HTTP 400"
+  },
+  {
+    "name": "CFNY 102.1 Toronto, ON (AAC+)",
+    "url": "http://live.leanstream.co/CFNYFM",
+    "country": "CA",
+    "type": "commercial",
+    "tags": [
+      "commercial",
+      "rock",
+      "toronto"
+    ],
+    "codec": "AAC+",
+    "bitrate": 57,
+    "language": "english",
+    "favicon": "https://edge.ca/wp-content/uploads/sites/5/2017/12/cropped-fm-logos_512x512_edge.png?w=180",
+    "homepage": "http://www.edge.ca/",
+    "stationUuid": "961aee5d-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:45.001Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CHYR \"MIX 96.7\" Leamington, ON",
+    "url": "http://live.leanstream.co/CHYRFM",
+    "country": "CA",
+    "type": "commercial",
+    "tags": [
+      "commercial",
+      "hot adult contemporary",
+      "leamington",
+      "windsor"
+    ],
+    "codec": "AAC+",
+    "bitrate": 47,
+    "language": "english",
+    "favicon": "http://mix967.ca/favicon.ico",
+    "homepage": "http://mix967.ca/",
+    "stationUuid": "9621347f-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:46.833Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CJSP/CJWF \"Windsor's Country 95.9 & 92.7\" Leamington, ON",
+    "url": "http://live.leanstream.co/CJWFFM",
+    "country": "CA",
+    "type": "commercial",
+    "tags": [
+      "commercial",
+      "country",
+      "leamington",
+      "windsor"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "english",
+    "favicon": "http://country959.com/favicon.ico",
+    "homepage": "http://country959.com/",
+    "stationUuid": "96211a65-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:48.236Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "CKBL 92.9 \"The Bull\" Saskatoon, SK",
@@ -1875,7 +2222,51 @@
     "favicon": null,
     "homepage": "http://www.929thebullrocks.com/",
     "stationUuid": "962237a2-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:14.400Z",
+    "checkedAt": "2026-12-11T20:03:48.729Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CKDK 103.9 \"Country 104\" Woodstock, ON",
+    "url": "http://live.leanstream.co/CKDKFM-MP3",
+    "country": "CA",
+    "type": "commercial",
+    "tags": [
+      "commercial",
+      "country",
+      "london",
+      "woodstock"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://country104.com/wp-content/uploads/sites/14/2018/01/country104-small-placeholder.png?w=180",
+    "homepage": "http://www.country104.com/",
+    "stationUuid": "96217384-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:48.905Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CKQB \"JUMP! 106.9\" Ottawa, ON",
+    "url": "http://live.leanstream.co/CKQBFM",
+    "country": "CA",
+    "type": "commercial",
+    "tags": [
+      "commercial",
+      "contemporary hits",
+      "ottawa",
+      "top 40"
+    ],
+    "codec": "AAC+",
+    "bitrate": 57,
+    "language": "english",
+    "favicon": "https://jumpradio.ca/wp-content/uploads/sites/15/2019/09/cropped-jump2019_512x512_v1.png?w=180",
+    "homepage": "http://www.jumpradio.ca/",
+    "stationUuid": "9622018a-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:03:49.413Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1895,7 +2286,7 @@
     "favicon": "https://d4mt18vwj73wk.cloudfront.net/stationImage/2024-04-02T22:30:36Z-1024x1024.jpeg",
     "homepage": "https://bside.radio/",
     "stationUuid": "8ef5c517-0ff4-4fd1-b411-202a5451bccd",
-    "checkedAt": "2026-12-10T18:46:16.055Z",
+    "checkedAt": "2026-12-11T20:03:50.515Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1916,7 +2307,7 @@
     "favicon": "https://cfnj.net/wp-content/uploads/2020/10/cropped-favicon-cfnj-180x180.png",
     "homepage": "http://cfnj.net/",
     "stationUuid": "962094d4-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:16.080Z",
+    "checkedAt": "2026-12-11T20:03:50.548Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1935,7 +2326,7 @@
     "favicon": null,
     "homepage": "https://www.cfbsradio.ca/",
     "stationUuid": "7227432b-753c-4ff1-9269-c76084bec985",
-    "checkedAt": "2026-12-10T18:46:16.657Z",
+    "checkedAt": "2026-12-11T20:03:51.084Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1954,7 +2345,7 @@
     "favicon": "https://www.radio-acton.com/wp-content/uploads/2020/11/cropped-radio-acton-103-7-180x180.png",
     "homepage": "http://www.radio-acton.com/1037/",
     "stationUuid": "960a990b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:16.766Z",
+    "checkedAt": "2026-12-11T20:03:51.438Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1973,7 +2364,7 @@
     "favicon": "https://www.chga.fm/app/themes/webit/assets/img/logo__app.png",
     "homepage": "http://www.chga.fm/",
     "stationUuid": "961bc33b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:17.607Z",
+    "checkedAt": "2026-12-11T20:03:52.299Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1993,7 +2384,7 @@
     "favicon": "https://chipfm.com/wp-content/uploads/2022/05/cropped-chip-favicon-1-180x180.png",
     "homepage": "http://www.chipfm.com/",
     "stationUuid": "961afdea-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:17.738Z",
+    "checkedAt": "2026-12-11T20:03:52.408Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2014,7 +2405,7 @@
     "favicon": "https://chuo.fm/wp-content/uploads/2025/02/cropped-cropped-chuologo_colour-1024x1024-1-removebg-preview-180x180.png",
     "homepage": "https://chuo.fm/",
     "stationUuid": "d1ab9390-99e0-4e04-87d9-9d20a7967d87",
-    "checkedAt": "2026-12-10T18:46:18.057Z",
+    "checkedAt": "2026-12-11T20:03:52.570Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2034,7 +2425,7 @@
     "favicon": null,
     "homepage": "http://www.ciut.fm/",
     "stationUuid": "96182301-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:18.770Z",
+    "checkedAt": "2026-12-11T20:03:53.326Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2054,7 +2445,7 @@
     "favicon": null,
     "homepage": "http://radiogaspesie.ca/",
     "stationUuid": "96163370-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:19.095Z",
+    "checkedAt": "2026-12-11T20:03:53.707Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2074,7 +2465,7 @@
     "favicon": "https://static.wixstatic.com/media/1a119b_f590bb9c89e543c0820a224faf51b81c~mv2.jpg",
     "homepage": "https://www.cjroradio.com/",
     "stationUuid": "6a4eea29-5178-4b3a-ba69-03905c53e5b6",
-    "checkedAt": "2026-12-10T18:46:19.115Z",
+    "checkedAt": "2026-12-11T20:03:53.798Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2093,7 +2484,7 @@
     "favicon": "https://muskokaradio.com/apple-icon-120x120.png",
     "homepage": "https://muskokaradio.com/",
     "stationUuid": "e29e510f-1efe-40cb-8e6f-3c8bfd17fbab",
-    "checkedAt": "2026-12-10T18:46:19.356Z",
+    "checkedAt": "2026-12-11T20:03:53.934Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2115,7 +2506,48 @@
     "favicon": "https://www.radioregent.com/images/radioregent_web.png",
     "homepage": "https://www.radioregent.com/",
     "stationUuid": "008babb9-7908-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:20.572Z",
+    "checkedAt": "2026-12-11T20:03:55.101Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CING-FM \"Energy 95.3\" Hamilton, ON (MP3 Stream)",
+    "url": "http://live.leanstream.co/CINGFM-MP3",
+    "country": "CA",
+    "type": "corus media",
+    "tags": [
+      "corus media",
+      "hot adult contemporary",
+      "rebranded new format"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Energy953_CING-FM_2019.png/250px-Energy953_CING-FM_2019.png",
+    "homepage": "https://energy953radio.ca/",
+    "stationUuid": "0b63b14d-0ee2-4811-a410-e2d0785f7ad3",
+    "checkedAt": "2026-12-11T20:03:56.667Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CHOK 103.9 FM & 1070 AM  \"Country CHOK\" Sarnia, ON  (MP3 Stream)",
+    "url": "http://live.leanstream.co/CHOKAM-MP3",
+    "country": "CA",
+    "type": "country",
+    "tags": [
+      "country",
+      "new format"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "english",
+    "favicon": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bf/CHOK_103.9_Country_logo.png/150px-CHOK_103.9_Country_logo.png",
+    "homepage": "https://www.chok.com/",
+    "stationUuid": "b5da18c1-a9f2-4624-8c23-f3f9eff36e83",
+    "checkedAt": "2026-12-11T20:03:58.706Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -2134,7 +2566,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/CKFU_100.1FtStJohn_logo.png/220px-CKFU_100.1FtStJohn_logo.png",
     "homepage": "https://moosefm.ca/",
     "stationUuid": "0572a07d-74a3-4497-b592-5817a3e0067b",
-    "checkedAt": "2026-12-10T18:46:26.302Z",
+    "checkedAt": "2026-12-11T20:04:01.312Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -2153,7 +2585,7 @@
     "favicon": "https://www.cochranenow.com/assets/cochrane/apple-icon-120x120-6dda98b749d5a38d2a952959a88a7ef7a8f49728c35e0fbd1033df1b4dfdb8e8.png",
     "homepage": "https://www.cochranenow.com/",
     "stationUuid": "9b7b8653-f4ce-4f44-a54f-f9d7818bad1a",
-    "checkedAt": "2026-12-10T18:46:27.378Z",
+    "checkedAt": "2026-12-11T20:04:02.215Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2174,7 +2606,7 @@
     "favicon": null,
     "homepage": "https://stream3.hosting-quebec.ca/radio/rcmv-radio",
     "stationUuid": "c57fd059-ff80-4f79-82c4-aad96cb6a584",
-    "checkedAt": "2026-12-10T18:46:27.617Z",
+    "checkedAt": "2026-12-11T20:04:02.589Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2195,10 +2627,57 @@
     "favicon": "https://drive.google.com/file/d/13EvaMh-BpK862KPfoMYRFOCQXliXwnU8/view?usp=share_link",
     "homepage": "https://lightningcountry.com/",
     "stationUuid": "01f1edfa-ec19-4521-9051-0b3ece53c3e3",
-    "checkedAt": "2026-12-10T18:46:27.972Z",
+    "checkedAt": "2026-12-11T20:04:02.781Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "OFW Live",
+    "url": "https://3-144-96-209.sslip.io/ofw.mp3",
+    "country": "CA",
+    "type": "dedications",
+    "tags": [
+      "dedications",
+      "filipino",
+      "music",
+      "ofw",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "english,filipino",
+    "favicon": null,
+    "homepage": "https://tambayan.app/",
+    "stationUuid": "adf1ae82-4c5f-48fa-a959-4d7448aec2c7",
+    "checkedAt": "2026-12-11T20:04:03.657Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Gravity House",
+    "url": "http://176.9.7.145:8114/stream",
+    "country": "CA",
+    "type": "deep house",
+    "tags": [
+      "deep house",
+      "house",
+      "indie house",
+      "nu disco",
+      "raw house",
+      "soulful house"
+    ],
+    "codec": "AAC+",
+    "bitrate": 160,
+    "language": null,
+    "favicon": "https://www.facebook.com/photo/?fbid=716722897081796&set=pb.100062322762567.-2207520000",
+    "homepage": "https://www.facebook.com/GravityWebRadio",
+    "stationUuid": "fc8f76bf-a63b-4f17-8d7d-63c69c6b19ed",
+    "checkedAt": "2026-12-11T20:04:03.740Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Scratch Radio",
@@ -2218,7 +2697,7 @@
     "favicon": "https://img.freepik.com/premium-psd/vinyl-record-isolated-white-background-png_1034016-13491.jpg",
     "homepage": "http://24.87.64.59:8000/status.xsl",
     "stationUuid": "3dd6c5a0-47e1-4c96-baf2-7223de3c56cd",
-    "checkedAt": "2026-12-10T18:46:29.435Z",
+    "checkedAt": "2026-12-11T20:04:04.405Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2238,7 +2717,7 @@
     "favicon": "https://www.steinbachonline.com/assets/steinbach/apple-icon-120x120-6767276e47057473b84ed93a19287bbfb4e07d804c11e3f550ec628ac6aa7159.png",
     "homepage": "https://www.steinbachonline.com/am1250",
     "stationUuid": "8a7d71f3-8675-4d04-b8c7-234bca82d866",
-    "checkedAt": "2026-12-10T18:46:29.456Z",
+    "checkedAt": "2026-12-11T20:04:04.537Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2259,10 +2738,74 @@
     "favicon": null,
     "homepage": "https://alfreds-radio.alxtheprogrammer.chatgpt.site/",
     "stationUuid": "c8d7b6b1-e738-43fb-94d6-def4eac89a31",
-    "checkedAt": "2026-12-10T18:46:29.611Z",
+    "checkedAt": "2026-12-11T20:04:04.772Z",
     "status": 410,
     "contentType": "application/json",
     "lastFailure": "HTTP 410"
+  },
+  {
+    "name": "Level Up",
+    "url": "https://3-144-96-209.sslip.io/levelup.mp3",
+    "country": "CA",
+    "type": "education",
+    "tags": [
+      "education",
+      "lessons",
+      "self improvement",
+      "talk"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://theopenhouse.world/",
+    "stationUuid": "3cb2f608-92b1-4b9b-acc2-c93aee79bce5",
+    "checkedAt": "2026-12-11T20:04:05.532Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "toronto global radio - euro",
+    "url": "https://london-dedicated.myautodj.com:3199/proxy/euro/stream",
+    "country": "CA",
+    "type": "eurodance",
+    "tags": [
+      "eurodance"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": "http://www.torontoglobalradio.com/",
+    "stationUuid": "f15155aa-1d12-4ab1-b2bf-d29a21fe4c7d",
+    "checkedAt": "2026-12-11T20:04:07.053Z",
+    "status": 400,
+    "contentType": null,
+    "lastFailure": "HTTP 400"
+  },
+  {
+    "name": "Radio 143",
+    "url": "https://3-144-96-209.sslip.io/radio143.mp3",
+    "country": "CA",
+    "type": "filipino",
+    "tags": [
+      "filipino",
+      "ofw",
+      "philippines",
+      "variety",
+      "world music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "english,tagalog",
+    "favicon": null,
+    "homepage": "https://tambayan.app/",
+    "stationUuid": "f0759035-79dd-413b-b28a-df9b2225c0ca",
+    "checkedAt": "2026-12-11T20:04:13.422Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Fighting Game Community Radio",
@@ -2278,7 +2821,7 @@
     "favicon": "https://www.fgcast.com/wp-content/uploads/2024/03/cropped-FGCast_Logo_SiteLogo_background.png",
     "homepage": "https://radio.fgcast.com/",
     "stationUuid": "f3e803e7-63ed-47ca-8b87-c19d99394193",
-    "checkedAt": "2026-12-10T18:46:36.118Z",
+    "checkedAt": "2026-12-11T20:04:14.101Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2297,7 +2840,7 @@
     "favicon": "https://www.fgcast.com/wp-content/uploads/2024/03/cropped-FGCast_Logo_SiteLogo_background.png",
     "homepage": "https://radio.fgcast.com/",
     "stationUuid": "c744b894-2744-44a7-afbf-ec6b915ff454",
-    "checkedAt": "2026-12-10T18:46:36.145Z",
+    "checkedAt": "2026-12-11T20:04:14.104Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2316,7 +2859,7 @@
     "favicon": "https://www.fgcast.com/wp-content/uploads/2024/03/cropped-FGCast_Logo_SiteLogo_background.png",
     "homepage": "https://radio.fgcast.com/",
     "stationUuid": "5b7bddb3-d077-40c4-af97-eba0dc161ecb",
-    "checkedAt": "2026-12-10T18:46:36.148Z",
+    "checkedAt": "2026-12-11T20:04:14.106Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2336,7 +2879,7 @@
     "favicon": null,
     "homepage": "https://vocm.com/",
     "stationUuid": "99c2564b-fbdf-4d03-9d14-30fb318e170b",
-    "checkedAt": "2026-12-10T18:46:36.221Z",
+    "checkedAt": "2026-12-11T20:04:14.219Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2356,7 +2899,7 @@
     "favicon": null,
     "homepage": "https://vocm.com/",
     "stationUuid": "e804638f-c105-46e4-8723-1cc3145d9ca3",
-    "checkedAt": "2026-12-10T18:46:36.536Z",
+    "checkedAt": "2026-12-11T20:04:14.624Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2378,7 +2921,7 @@
     "favicon": null,
     "homepage": "https://www.themixtaperadio.ca/",
     "stationUuid": "4fe81cab-f94e-411e-838b-a5d5cc0b0787",
-    "checkedAt": "2026-12-10T18:46:37.819Z",
+    "checkedAt": "2026-12-11T20:04:15.849Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2398,7 +2941,7 @@
     "favicon": "https://i.imgur.com/C43ZApv.png",
     "homepage": "https://oldies.halloweenradio.net/",
     "stationUuid": "3acd889d-802f-4ee7-acdf-3ac25328c11b",
-    "checkedAt": "2026-12-10T18:46:38.412Z",
+    "checkedAt": "2026-12-11T20:04:16.777Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2417,10 +2960,30 @@
     "favicon": "https://www.discoverestevan.com/assets/estevan/apple-icon-120x120-f8f5ffce46fde2a81bc7d12d2d7b2f7c9b9e4b90b20d1b1e4a52d8695bd675d4.png",
     "homepage": "https://www.discoverestevan.com/sun102",
     "stationUuid": "ab7b7d8a-dc8f-47df-933c-ae286548bff6",
-    "checkedAt": "2026-12-10T18:46:39.712Z",
+    "checkedAt": "2026-12-11T20:04:18.755Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "CKWS 104.3 \"Fresh Radio\" Kingston, ON",
+    "url": "http://live.leanstream.co/CKWSFM?args=web_01",
+    "country": "CA",
+    "type": "hot adult contemporary",
+    "tags": [
+      "hot adult contemporary",
+      "kingston"
+    ],
+    "codec": "AAC+",
+    "bitrate": 57,
+    "language": "english",
+    "favicon": "https://1043freshradio.ca/wp-content/uploads/sites/13/2018/02/cropped-fresh_f_512x512.png?w=180",
+    "homepage": "http://www.1043freshradio.ca/",
+    "stationUuid": "96220a11-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:04:21.482Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "J-Idols Project Radio",
@@ -2442,7 +3005,7 @@
     "favicon": "https://prosamcloudcore.blob.core.windows.net/stationlogos/83605-NewLogo3i2.png",
     "homepage": "https://www.j-popprojectradio.com/",
     "stationUuid": "8a5914fd-5ec7-44a9-bace-f4bc68de775c",
-    "checkedAt": "2026-12-10T18:46:42.311Z",
+    "checkedAt": "2026-12-11T20:04:21.855Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2462,7 +3025,7 @@
     "favicon": null,
     "homepage": "https://nuxalkradio.com/",
     "stationUuid": "f8f1dd31-2218-4676-89c0-f5303fbb97c5",
-    "checkedAt": "2026-12-10T18:46:42.750Z",
+    "checkedAt": "2026-12-11T20:04:22.234Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2482,30 +3045,10 @@
     "favicon": "https://zuiai.tv/zb_users/upload/2025/3/2025032080056921.jpg",
     "homepage": "https://www.am1430.com/splash.php",
     "stationUuid": "91f020ef-6aed-4a7f-a50f-18be42eb33f2",
-    "checkedAt": "2026-12-10T18:46:42.898Z",
+    "checkedAt": "2026-12-11T20:04:22.617Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "CHMB FM1320华侨之声网络音乐台",
-    "url": "https://stream.radiojar.com/60sqadqu97zuv.mp3",
-    "country": "CA",
-    "type": "internet radio",
-    "tags": [
-      "internet radio",
-      "music"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese",
-    "favicon": "https://zuiai.tv/zb_users/upload/2025/7/2025072600997125.jpg",
-    "homepage": "https://am1320.com/",
-    "stationUuid": "1f89fac0-c65e-4b1c-9591-7affcb48bd3a",
-    "checkedAt": "2026-12-10T18:46:43.675Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Radio Italia Canada",
@@ -2523,7 +3066,7 @@
     "favicon": "https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico",
     "homepage": "http://www.radioitaliacanada.com/",
     "stationUuid": "9628e1e8-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:43.725Z",
+    "checkedAt": "2026-12-11T20:04:23.075Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2543,7 +3086,7 @@
     "favicon": null,
     "homepage": "https://asiadreamradio.torontocast.stream/stations/en/index.html",
     "stationUuid": "9642c326-1073-48cc-ab7d-070ac21b2f75",
-    "checkedAt": "2026-12-10T18:46:44.065Z",
+    "checkedAt": "2026-12-11T20:04:23.443Z",
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 404"
@@ -2565,7 +3108,7 @@
     "favicon": null,
     "homepage": "https://www.shoutcastnet.com/",
     "stationUuid": "f0006991-7940-4055-b93d-1bf6d8906cc9",
-    "checkedAt": "2026-12-10T18:46:44.536Z",
+    "checkedAt": "2026-12-11T20:04:23.809Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2584,7 +3127,7 @@
     "favicon": "https://static.wixstatic.com/media/2f97ed_435f0f87b6c447c8839a2e4ffbf59d1d~mv2.png/v1/fill/w_202,h_119,al_c,lg_1,q_85,enc_avif,quality_auto/image_2026-09-11_173757385.png",
     "homepage": "http://colemac1.wixsite.com/kool96internetradio",
     "stationUuid": "cd080c4d-3b87-4a0a-b3f3-724ed7dabcf4",
-    "checkedAt": "2026-12-10T18:46:44.919Z",
+    "checkedAt": "2026-12-11T20:04:24.334Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2603,7 +3146,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8a0ca2ea-3043-4d01-b74e-db7efb6dbb49",
-    "checkedAt": "2026-12-10T18:46:48.452Z",
+    "checkedAt": "2026-12-11T20:04:28.090Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2623,7 +3166,7 @@
     "favicon": "https://media.bpmsports.ca/2023/08/cropped-android-chrome-512x512-1-180x180.png",
     "homepage": "https://919sport.ca/",
     "stationUuid": "964e7a2b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:46:48.662Z",
+    "checkedAt": "2026-12-11T20:04:28.235Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2640,7 +3183,7 @@
     "favicon": null,
     "homepage": "http://canada1.reliastream.com:8011/stream",
     "stationUuid": "1a4da093-9f8a-4e92-b4ce-b63412308202",
-    "checkedAt": "2026-12-10T18:46:50.311Z",
+    "checkedAt": "2026-12-11T20:04:29.894Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2657,7 +3200,7 @@
     "favicon": null,
     "homepage": "https://altarsandatmosphere.com/",
     "stationUuid": "ef79a2a3-cc7d-455d-9384-27c3c590827a",
-    "checkedAt": "2026-12-10T18:46:50.540Z",
+    "checkedAt": "2026-12-11T20:04:29.987Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2674,7 +3217,7 @@
     "favicon": "https://media.live365.com/download/2483f575-609c-4901-962c-337022c03f09.png",
     "homepage": "https://player.live365.com/AlternativeRockVarietyMEGASHUFFLE",
     "stationUuid": "1b856f2c-379f-4a5e-b511-e5174dc69df5",
-    "checkedAt": "2026-12-10T18:46:50.652Z",
+    "checkedAt": "2026-12-11T20:04:30.056Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2691,7 +3234,7 @@
     "favicon": "https://media.bpmsports.ca/2023/05/BPM_Sports_logo_main.svg",
     "homepage": "https://bpmsports.ca/",
     "stationUuid": "4b3578d5-32a7-4225-b7ca-22780f61781a",
-    "checkedAt": "2026-12-10T18:46:51.005Z",
+    "checkedAt": "2026-12-11T20:04:30.315Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2708,7 +3251,7 @@
     "favicon": "https://chuo.fm/wp-content/uploads/2025/02/cropped-cropped-chuologo_colour-1024x1024-1-removebg-preview-180x180.png",
     "homepage": "https://chuo.fm/",
     "stationUuid": "3ddcdd47-5840-4b4e-b88c-ca52291d3e20",
-    "checkedAt": "2026-12-10T18:46:53.093Z",
+    "checkedAt": "2026-12-11T20:04:32.663Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2725,7 +3268,7 @@
     "favicon": "https://chyz.ca/wp-content/themes/chyz/assets/img/favicon/apple-touch-icon.png",
     "homepage": "https://chyz.ca/",
     "stationUuid": "1ba50866-6cab-4f81-85d3-f1de7418fc7a",
-    "checkedAt": "2026-12-10T18:46:53.557Z",
+    "checkedAt": "2026-12-11T20:04:33.094Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2742,7 +3285,7 @@
     "favicon": null,
     "homepage": "https://www.smithersradio.com/",
     "stationUuid": "47a3cead-9390-49b6-97fa-a6167b226c7a",
-    "checkedAt": "2026-12-10T18:46:53.567Z",
+    "checkedAt": "2026-12-11T20:04:33.207Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2759,7 +3302,7 @@
     "favicon": "https://www.cjnu.ca/wp-content/uploads/2015/04/cropped-favicon-192x192.png",
     "homepage": "https://www.cjnu.ca/",
     "stationUuid": "308b8099-1876-4088-8465-bde6c10a8c28",
-    "checkedAt": "2026-12-10T18:46:54.117Z",
+    "checkedAt": "2026-12-11T20:04:33.748Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2776,7 +3319,7 @@
     "favicon": "null",
     "homepage": "https://www.ckrl.qc.ca/",
     "stationUuid": "bd459810-3f85-4407-b99d-f9228169be78",
-    "checkedAt": "2026-12-10T18:46:54.415Z",
+    "checkedAt": "2026-12-11T20:04:33.871Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2793,7 +3336,7 @@
     "favicon": "https://countryradio.musicbox4friends.com/favicon.ico",
     "homepage": "https://countryradio.musicbox4friends.com/",
     "stationUuid": "4481723d-2101-4b87-8c42-fbc13463ffc6",
-    "checkedAt": "2026-12-10T18:46:55.571Z",
+    "checkedAt": "2026-12-11T20:04:35.023Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2810,7 +3353,7 @@
     "favicon": null,
     "homepage": "https://countryradio.musicbox4friends.com/",
     "stationUuid": "e02bf35d-d30d-4310-9f64-30626fc046fb",
-    "checkedAt": "2026-12-10T18:46:55.577Z",
+    "checkedAt": "2026-12-11T20:04:35.033Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2827,7 +3370,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/eaknkj8g5znt.jpg",
     "homepage": "https://metalshoprocks.torontocast.stream/listen-hair-band-radio/",
     "stationUuid": "e0295c93-67a8-4ac1-a367-8898c91df97a",
-    "checkedAt": "2026-12-10T18:46:57.144Z",
+    "checkedAt": "2026-12-11T20:04:36.481Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2844,7 +3387,7 @@
     "favicon": null,
     "homepage": "https://metalshoprocks.torontocast.stream/listen-hair-band-radio/",
     "stationUuid": "c4069ab4-9f76-4e2a-b991-0d5b81cd4579",
-    "checkedAt": "2026-12-10T18:46:57.162Z",
+    "checkedAt": "2026-12-11T20:04:36.498Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2861,7 +3404,7 @@
     "favicon": "https://highwaycountryradio.com/logo/favicon.png",
     "homepage": "https://highwaycountryradio.com/",
     "stationUuid": "6c01acde-1b25-4f2a-a759-acd6a73334dd",
-    "checkedAt": "2026-12-10T18:46:57.177Z",
+    "checkedAt": "2026-12-11T20:04:36.513Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2878,7 +3421,7 @@
     "favicon": null,
     "homepage": "https://streaming.live365.com/a84523",
     "stationUuid": "bbc69b2d-c1e5-47f2-b629-0227ca5555a1",
-    "checkedAt": "2026-12-10T18:46:57.198Z",
+    "checkedAt": "2026-12-11T20:04:36.516Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2895,7 +3438,7 @@
     "favicon": null,
     "homepage": "https://hyperion.fm/",
     "stationUuid": "251333eb-7190-40f5-b406-8aee950908cf",
-    "checkedAt": "2026-12-10T18:46:57.496Z",
+    "checkedAt": "2026-12-11T20:04:36.706Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -2912,7 +3455,7 @@
     "favicon": null,
     "homepage": "https://hyperion.fm/",
     "stationUuid": "d0f75b05-f85c-4a6a-8920-bbaecf1c9b3c",
-    "checkedAt": "2026-12-10T18:46:57.502Z",
+    "checkedAt": "2026-12-11T20:04:36.766Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2929,7 +3472,7 @@
     "favicon": null,
     "homepage": "https://irishradio.ca/",
     "stationUuid": "cea7b406-f523-4b1c-9739-c85d8e25a255",
-    "checkedAt": "2026-12-10T18:46:57.739Z",
+    "checkedAt": "2026-12-11T20:04:37.097Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2946,7 +3489,7 @@
     "favicon": null,
     "homepage": "https://quincy.torontocast.com/",
     "stationUuid": "e6abc3fe-e422-44d5-9f63-6e107bf3e8ac",
-    "checkedAt": "2026-12-10T18:46:59.501Z",
+    "checkedAt": "2026-12-11T20:04:38.810Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2963,7 +3506,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/hzzf6srryewc.png",
     "homepage": "https://metalshoprocks.torontocast.stream/listen-metal-shop/",
     "stationUuid": "ba65b1bb-3a20-48bb-9cee-7d627491e35a",
-    "checkedAt": "2026-12-10T18:46:59.530Z",
+    "checkedAt": "2026-12-11T20:04:38.828Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2980,7 +3523,7 @@
     "favicon": null,
     "homepage": "https://nrzfm1.nrzfmgroup.com/",
     "stationUuid": "d93102aa-baad-4037-b601-f398b44e1312",
-    "checkedAt": "2026-12-10T18:47:00.047Z",
+    "checkedAt": "2026-12-11T20:04:39.270Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2997,7 +3540,7 @@
     "favicon": "https://www.radioclassique.ca/upload/players/5e3c73634ad240.25659406.png",
     "homepage": "https://www.radioclassique.ca/",
     "stationUuid": "20e82658-9064-4f68-9225-291955cc5be3",
-    "checkedAt": "2026-12-10T18:47:00.365Z",
+    "checkedAt": "2026-12-11T20:04:39.657Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3014,7 +3557,7 @@
     "favicon": null,
     "homepage": "https://radiohappysound.com/",
     "stationUuid": "6e8e7cd8-f352-4ab2-8bad-079ebc097213",
-    "checkedAt": "2026-12-10T18:47:00.588Z",
+    "checkedAt": "2026-12-11T20:04:39.991Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3031,7 +3574,7 @@
     "favicon": "https://mmo.aiircdn.com/593/618af1cea6049.png",
     "homepage": "https://www.revolutionradio.com/",
     "stationUuid": "e38a0ef4-21a4-477d-9ed4-2f7c54a2e18d",
-    "checkedAt": "2026-12-10T18:47:01.128Z",
+    "checkedAt": "2026-12-11T20:04:40.458Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3048,7 +3591,7 @@
     "favicon": "https://riverwood-radio.online/logo.png",
     "homepage": "https://riverwood-radio.online/",
     "stationUuid": "7f14599a-8e79-4e71-bad1-743696b57988",
-    "checkedAt": "2026-12-10T18:47:01.447Z",
+    "checkedAt": "2026-12-11T20:04:40.809Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3065,7 +3608,7 @@
     "favicon": "https://silentwave.onrender.com/static/favicon.ico",
     "homepage": "https://silentwave.onrender.com/",
     "stationUuid": "528cd8ba-b52b-4130-989c-10d510337d0a",
-    "checkedAt": "2026-12-10T18:47:02.366Z",
+    "checkedAt": "2026-12-11T20:04:41.696Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3082,7 +3625,7 @@
     "favicon": "https://www.slowradio.com/img/social/slowradio.jpg",
     "homepage": "https://en.slowradio.com/",
     "stationUuid": "dec9196a-6170-4d08-9d9a-da63281e226a",
-    "checkedAt": "2026-12-10T18:47:02.428Z",
+    "checkedAt": "2026-12-11T20:04:41.745Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3099,7 +3642,7 @@
     "favicon": "https://static-media.streema.com/media/cache/b3/82/b3824cc597f63e09fcb2dc819fe8adde.jpg",
     "homepage": "http://57yearsofsoulmusicradio.com/",
     "stationUuid": "064c853b-5c75-4d1a-b3a0-4274f70a0b45",
-    "checkedAt": "2026-12-10T18:47:02.854Z",
+    "checkedAt": "2026-12-11T20:04:42.094Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3116,7 +3659,7 @@
     "favicon": null,
     "homepage": "https://kingdom.lifestyle/",
     "stationUuid": "b5f81560-c81e-4c52-8afa-f785f29090fc",
-    "checkedAt": "2026-12-10T18:47:03.363Z",
+    "checkedAt": "2026-12-11T20:04:42.622Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -3133,7 +3676,7 @@
     "favicon": null,
     "homepage": "https://kingdom.lifestyle/",
     "stationUuid": "44c0f840-a1ea-4bcf-9635-97a2b002c44a",
-    "checkedAt": "2026-12-10T18:47:03.436Z",
+    "checkedAt": "2026-12-11T20:04:42.697Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -3150,7 +3693,7 @@
     "favicon": "https://media.live365.com/download/14190ee9-23b8-4946-9ef8-60208015df10.png",
     "homepage": "https://player.live365.com/TheEDMMegashuffle",
     "stationUuid": "0b006883-9448-41e6-976d-a1c8c50f8178",
-    "checkedAt": "2026-12-10T18:47:03.492Z",
+    "checkedAt": "2026-12-11T20:04:42.772Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3167,7 +3710,7 @@
     "favicon": null,
     "homepage": "https://lynxradionetwork.com/",
     "stationUuid": "3592ea81-fbbe-4640-9fe4-4215ae6259cd",
-    "checkedAt": "2026-12-10T18:47:03.657Z",
+    "checkedAt": "2026-12-11T20:04:42.930Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3186,7 +3729,7 @@
     "favicon": null,
     "homepage": "https://radiocina.com/",
     "stationUuid": "7f5617e2-bd70-493e-9fcb-eb1a596a95de",
-    "checkedAt": "2026-12-10T18:47:06.476Z",
+    "checkedAt": "2026-12-11T20:04:45.978Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3205,7 +3748,7 @@
     "favicon": null,
     "homepage": "https://cmr24.net/",
     "stationUuid": "7074da83-945c-4ac0-b8dd-a763678bab84",
-    "checkedAt": "2026-12-10T18:47:06.893Z",
+    "checkedAt": "2026-12-11T20:04:46.374Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3226,7 +3769,7 @@
     "favicon": null,
     "homepage": "http://www.am1470.com/home_c.php",
     "stationUuid": "7cd90466-6a01-11e9-af37-52543be04c81",
-    "checkedAt": "2026-12-10T18:47:06.932Z",
+    "checkedAt": "2026-12-11T20:04:46.392Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -3247,7 +3790,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Fairchild_Radio_AM1470_Logo.svg/220px-Fairchild_Radio_AM1470_Logo.svg.png",
     "homepage": "http://www.am1470.com/english/",
     "stationUuid": "dfef8a31-b08c-42ec-b724-16290e214087",
-    "checkedAt": "2026-12-10T18:47:06.998Z",
+    "checkedAt": "2026-12-11T20:04:46.397Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -3268,7 +3811,7 @@
     "favicon": "https://cfnj.net/wp-content/uploads/2020/10/cropped-favicon-cfnj-180x180.png",
     "homepage": "http://www.cfnj.net/",
     "stationUuid": "962d5f17-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T18:47:07.338Z",
+    "checkedAt": "2026-12-11T20:04:46.818Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3287,29 +3830,10 @@
     "favicon": "https://www.radioclassique.ca/upload/5d7f91e07dcae6.18591349.ico",
     "homepage": "https://www.radioclassique.ca/",
     "stationUuid": "4cf0c172-5202-4dc8-a19c-e3492a0022c8",
-    "checkedAt": "2026-12-10T18:47:07.783Z",
+    "checkedAt": "2026-12-11T20:04:47.204Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "CFLZ-FM 101.1 \"More FM 101\" Fort Erie, ON",
-    "url": "http://cflz.streamon.fm:8000/CFLZ-48k.aac",
-    "country": "CA",
-    "type": "music 70s 80s 90s",
-    "tags": [
-      "music 70s 80s 90s"
-    ],
-    "codec": "AAC+",
-    "bitrate": 48,
-    "language": null,
-    "favicon": "https://mm.aiircdn.com/471/5b88fe0b4fc9f.png",
-    "homepage": "https://www.101morefm.ca/",
-    "stationUuid": "dc48087d-69af-4a2f-88ea-dde3d34b04f0",
-    "checkedAt": "2026-12-10T18:47:08.021Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "840 CFSX",
@@ -3327,7 +3851,7 @@
     "favicon": null,
     "homepage": "https://vocm.com/",
     "stationUuid": "e0b88ac7-2ec9-4caa-ab8e-69333ca2b2f6",
-    "checkedAt": "2026-12-10T18:47:09.484Z",
+    "checkedAt": "2026-12-11T20:04:48.691Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3347,10 +3871,29 @@
     "favicon": null,
     "homepage": "https://none.com/",
     "stationUuid": "117dab3c-3e9e-431e-b9f0-1f73202ba9f5",
-    "checkedAt": "2026-12-10T18:47:11.381Z",
+    "checkedAt": "2026-12-11T20:04:50.501Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "CHED 630 \"Global News Radio\" Edmonton, AB",
+    "url": "http://live.leanstream.co/CHEDAM",
+    "country": "CA",
+    "type": "news talk",
+    "tags": [
+      "news talk"
+    ],
+    "codec": "AAC+",
+    "bitrate": 57,
+    "language": "english",
+    "favicon": "https://globalnews.ca/wp-content/themes/shaw-globalnews/assets/dist/images/logo-black.svg",
+    "homepage": "https://globalnews.ca/radio/630ched/",
+    "stationUuid": "73be8818-caaf-42a9-b7e3-66275ffa460a",
+    "checkedAt": "2026-12-11T20:04:50.756Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "Classic Oldies Mix",
@@ -3364,7 +3907,7 @@
     "favicon": "https://static.wixstatic.com/media/35392d_c0a318a60f574c479f819ac4a3dfcb6a~mv2.png/v1/fill/w_295,h_132,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Jammin%20Vibez%202025_edited_edited_edited.png",
     "homepage": "https://www.jamminvibeznetwork.ca/Jammin%20Vibez%202025_edited_edited_edited.png",
     "stationUuid": "ac10c346-8ed4-4e26-abb9-2fe1cf241123",
-    "checkedAt": "2026-12-10T18:47:11.715Z",
+    "checkedAt": "2026-12-11T20:04:50.845Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3381,7 +3924,7 @@
     "favicon": "https://static.wixstatic.com/media/35392d_c0a318a60f574c479f819ac4a3dfcb6a~mv2.png/v1/fill/w_304,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Jammin%20Vibez%202025_edited_edited_edited.png",
     "homepage": "https://www.jamminvibeznetwork.ca/live-radio",
     "stationUuid": "bcd7bec5-1833-40de-9777-c5bb744ab8fa",
-    "checkedAt": "2026-12-10T18:47:11.781Z",
+    "checkedAt": "2026-12-11T20:04:50.893Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3400,7 +3943,7 @@
     "favicon": "https://riverwood-radio.online/logo.png",
     "homepage": "https://riverwood-radio.online/",
     "stationUuid": "7c7a7005-6d4d-491d-8e1e-126a48a22c48",
-    "checkedAt": "2026-12-10T18:47:13.268Z",
+    "checkedAt": "2026-12-11T20:04:51.898Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3417,7 +3960,7 @@
     "favicon": "https://i.iheart.com/v3/surl/aHR0cHM6Ly9pLmloZWFydC5jb20vdjMvcmUvYXNzZXRzLnN0cmVhbXMvNjdmOTMxYmFkNDNlYTQ1MWFmYTBjNDUx?cacheable=true&ops=ratio%281%2C1%29%2Cscale%28166%2C0%29&sn=eGtleWJhc2UyMDIxMTExMDq22WlIT8FIZmhMhYNN3R0vKiXbZQuOf8SZFivgMvONYw%3D%3D&surrogate=1cOXl179JY-syhxYSCX6Q1ukM8fpR64K-EYmLHpSOU-LjcYRMyWuL17fUmb3tjq91_rFpaaOllQMOQzf_h01a4kCDmAb5DrTb7ltRXsqFCdxp80k8ybzypQfSBlYyyaTACcXN5wsuigWEybY4QbYf_exBF6ddFrt-3fOAZ5N2bdzMEk-KC1BTAOz55CxhdBwxj5sOE9nSQC_mm3W",
     "homepage": "https://www.iheart.com/",
     "stationUuid": "7bd92252-1900-49af-b5ce-0b5dc0687a67",
-    "checkedAt": "2026-12-10T18:47:13.563Z",
+    "checkedAt": "2026-12-11T20:04:52.102Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3434,7 +3977,7 @@
     "favicon": null,
     "homepage": "https://www.virginradio.ca/toronto/",
     "stationUuid": "630f8e79-1ac0-46bd-9309-58cc2e3bc2a6",
-    "checkedAt": "2026-12-10T18:47:13.743Z",
+    "checkedAt": "2026-12-11T20:04:52.282Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -3451,7 +3994,7 @@
     "favicon": null,
     "homepage": "https://cbc.ca/",
     "stationUuid": "e7762c02-3889-42a1-8363-e84c6c313a8d",
-    "checkedAt": "2026-12-10T18:47:13.866Z",
+    "checkedAt": "2026-12-11T20:04:52.595Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3468,7 +4011,7 @@
     "favicon": null,
     "homepage": "https://www.chum1045.com/",
     "stationUuid": "c6fa0b44-d316-437c-9a27-1f69d224ba74",
-    "checkedAt": "2026-12-10T18:47:14.145Z",
+    "checkedAt": "2026-12-11T20:04:52.745Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -3485,7 +4028,7 @@
     "favicon": null,
     "homepage": "https://www.chum1045.com/",
     "stationUuid": "5de36de5-0eae-4d36-812e-e223033dff45",
-    "checkedAt": "2026-12-10T18:47:14.435Z",
+    "checkedAt": "2026-12-11T20:04:52.761Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -3502,7 +4045,7 @@
     "favicon": null,
     "homepage": "https://www.radioenergie.ca/montreal/",
     "stationUuid": "a37e38c8-ab5f-4036-a3d2-2d6d5bd8c88c",
-    "checkedAt": "2026-12-10T18:47:14.979Z",
+    "checkedAt": "2026-12-11T20:04:53.372Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3519,7 +4062,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "468e0311-245c-418b-b21c-d6b8b0c823ae",
-    "checkedAt": "2026-12-10T18:47:15.145Z",
+    "checkedAt": "2026-12-11T20:04:53.436Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3536,7 +4079,7 @@
     "favicon": null,
     "homepage": "https://chimplabx.com/",
     "stationUuid": "6c80fa92-0e92-4426-8186-a3f66594b3f7",
-    "checkedAt": "2026-12-10T18:47:15.722Z",
+    "checkedAt": "2026-12-11T20:04:53.955Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3553,7 +4096,7 @@
     "favicon": null,
     "homepage": "https://www.rebel1017.com/",
     "stationUuid": "c175edfd-9cbf-4d01-b21d-9623cf264e50",
-    "checkedAt": "2026-12-10T18:47:15.849Z",
+    "checkedAt": "2026-12-11T20:04:54.065Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3570,7 +4113,7 @@
     "favicon": null,
     "homepage": "https://www.rougefm.ca/mauricie/",
     "stationUuid": "4ca52b52-7720-4f9d-a7c9-13c433d8cc9a",
-    "checkedAt": "2026-12-10T18:47:15.948Z",
+    "checkedAt": "2026-12-11T20:04:54.150Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3587,7 +4130,7 @@
     "favicon": null,
     "homepage": "https://www.rougefm.ca/montreal/",
     "stationUuid": "dbdc69e0-db08-4cf9-849a-8bba0fc549e1",
-    "checkedAt": "2026-12-10T18:47:16.023Z",
+    "checkedAt": "2026-12-11T20:04:54.350Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3604,7 +4147,7 @@
     "favicon": null,
     "homepage": "http://piaware.localdomain/",
     "stationUuid": "7e848392-16a2-40a4-b253-a5e5910a3cc8",
-    "checkedAt": "2026-12-10T18:47:16.081Z",
+    "checkedAt": "2026-12-11T20:04:54.400Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3621,7 +4164,7 @@
     "favicon": "https://www.iheart.com/public/assets/favicon.ico",
     "homepage": "https://www.iheart.com/live/tsn-690-7450",
     "stationUuid": "4758873a-167a-43b8-a3ef-566bedb29dc4",
-    "checkedAt": "2026-12-10T18:47:16.244Z",
+    "checkedAt": "2026-12-11T20:04:54.438Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3641,7 +4184,7 @@
     "favicon": "https://cfls92.com/wp-content/uploads/2020/04/cropped-cfls_logo-32x32.png",
     "homepage": "https://cfls92.com/",
     "stationUuid": "bd762e66-871a-4a94-be87-cd86f72e50b4",
-    "checkedAt": "2026-12-10T18:47:16.263Z",
+    "checkedAt": "2026-12-11T20:04:54.507Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3660,7 +4203,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "ee1aa6f0-4f8f-49bd-857c-a218b8700e6b",
-    "checkedAt": "2026-12-10T18:47:16.671Z",
+    "checkedAt": "2026-12-11T20:04:55.039Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -3679,7 +4222,7 @@
     "favicon": null,
     "homepage": "https://am1320.com/",
     "stationUuid": "33f5d3e5-3d55-4026-94b4-a74bf62ad13c",
-    "checkedAt": "2026-12-10T18:47:17.808Z",
+    "checkedAt": "2026-12-11T20:04:56.045Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -3698,7 +4241,7 @@
     "favicon": "null",
     "homepage": "http://www.ckrl.qc.ca/",
     "stationUuid": "0270611c-8d2d-4888-aff9-c52d1a4c167e",
-    "checkedAt": "2026-12-10T18:47:17.874Z",
+    "checkedAt": "2026-12-11T20:04:56.151Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3717,7 +4260,7 @@
     "favicon": "https://cfim.ca/wp-content/uploads/2017/04/favicon.png",
     "homepage": "https://cfim.ca/",
     "stationUuid": "c9ec1a8c-0e64-4e8b-969c-982c59905b43",
-    "checkedAt": "2026-12-10T18:47:17.974Z",
+    "checkedAt": "2026-12-11T20:04:56.257Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3736,7 +4279,7 @@
     "favicon": null,
     "homepage": "https://ciaufm.ca/",
     "stationUuid": "a68c5a77-214b-4df1-b7e0-850159f18f6c",
-    "checkedAt": "2026-12-10T18:47:17.981Z",
+    "checkedAt": "2026-12-11T20:04:56.325Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3755,7 +4298,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CIBL_101%2C5_logo.png/220px-CIBL_101%2C5_logo.png",
     "homepage": "https://www.cibl1015.ca/",
     "stationUuid": "932a45ba-30b6-4f2a-9d54-3e13f007636d",
-    "checkedAt": "2026-12-10T18:47:17.999Z",
+    "checkedAt": "2026-12-11T20:04:56.357Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3774,29 +4317,10 @@
     "favicon": null,
     "homepage": "https://radioanticosti.com/",
     "stationUuid": "672fc701-545b-4fa1-a848-914df91b4b17",
-    "checkedAt": "2026-12-10T18:47:18.100Z",
+    "checkedAt": "2026-12-11T20:04:56.453Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "CHMX \"Play 92.1\" Regina, SK",
-    "url": "http://chmx.streamon.fm/stream/CHMX-64k.aac",
-    "country": "CA",
-    "type": "rhythmic adult contemporary",
-    "tags": [
-      "rhythmic adult contemporary"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "english",
-    "favicon": "https://media.socastsrm.com/wordpress/wp-content/blogs.dir/2664/files/2022/11/play921col-logo-for-videos-1024x575.png",
-    "homepage": "https://www.play92.ca/",
-    "stationUuid": "9c3bcc0e-c08b-4a71-a702-aa8f0f41ec19",
-    "checkedAt": "2026-12-10T18:47:19.408Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "CIDC-FM \"Z-103.5\" Orangeville, ON",
@@ -3812,7 +4336,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Z103.5_Logo_April_2021.png",
     "homepage": "https://z1035.com/",
     "stationUuid": "1ccb37e2-3500-4501-94d3-2d1f657e06db",
-    "checkedAt": "2026-12-10T18:47:19.499Z",
+    "checkedAt": "2026-12-11T20:04:57.753Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -3831,7 +4355,7 @@
     "favicon": null,
     "homepage": "https://www.chom.com/",
     "stationUuid": "f3b0a546-5fb5-4da6-8e78-ea744846fa90",
-    "checkedAt": "2026-12-10T18:47:19.939Z",
+    "checkedAt": "2026-12-11T20:04:58.158Z",
     "status": 403,
     "contentType": null,
     "lastFailure": "HTTP 403"
@@ -3851,7 +4375,7 @@
     "favicon": null,
     "homepage": "https://www.fm93.com/",
     "stationUuid": "eaf2674e-13f9-4835-9e55-6f8044b46c67",
-    "checkedAt": "2026-12-10T18:47:20.277Z",
+    "checkedAt": "2026-12-11T20:04:58.462Z",
     "status": 410,
     "contentType": "text/html",
     "lastFailure": "HTTP 410"
@@ -3870,29 +4394,10 @@
     "favicon": null,
     "homepage": "https://springsteenradio.com/",
     "stationUuid": "afca8d67-d27e-4203-a030-8cd871fcf640",
-    "checkedAt": "2026-12-10T18:47:20.818Z",
+    "checkedAt": "2026-12-11T20:04:58.836Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Spiderwebradio",
-    "url": "https://streaming.live365.com/a48113",
-    "country": "CA",
-    "type": "rock classic rock modern rock alternative rock alternative indie",
-    "tags": [
-      "rock classic rock modern rock alternative rock alternative indie"
-    ],
-    "codec": "MP3",
-    "bitrate": 192,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://spiderwebradio.com/",
-    "stationUuid": "cc33894c-0f86-488f-b427-f266600147c2",
-    "checkedAt": "2026-12-10T18:47:20.855Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
   },
   {
     "name": "DylanRadio",
@@ -3908,7 +4413,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRmIjGIby4nsW5a3JHXyCouoxm1UTwMQHLjuM94Ho26UHmG6riQ1PsiV4&s=10",
     "homepage": "http://www.dylanradio.com/mobile/",
     "stationUuid": "832e2f4a-bfb0-45df-9155-45381f47693a",
-    "checkedAt": "2026-12-10T18:47:21.866Z",
+    "checkedAt": "2026-12-11T20:04:59.601Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3927,7 +4432,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRmIjGIby4nsW5a3JHXyCouoxm1UTwMQHLjuM94Ho26UHmG6riQ1PsiV4&s=10",
     "homepage": "http://www.dylanradio.com/stream/",
     "stationUuid": "fd956356-6cba-47f2-9b3f-54b5969f8b15",
-    "checkedAt": "2026-12-10T18:47:21.883Z",
+    "checkedAt": "2026-12-11T20:04:59.675Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3946,7 +4451,7 @@
     "favicon": "https://media.bpmsports.ca/2023/08/cropped-android-chrome-512x512-1-180x180.png",
     "homepage": "http://www.bpmsports.ca/",
     "stationUuid": "2b379e0f-2db6-49b5-ab06-c90dce68e162",
-    "checkedAt": "2026-12-10T18:47:23.897Z",
+    "checkedAt": "2026-12-11T20:05:01.343Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3965,7 +4470,7 @@
     "favicon": "https://static.themebuilder.aws.arc.pub/bellmediainc/1741638442172.svg",
     "homepage": "https://www.tsn.ca/radio/montreal-690/",
     "stationUuid": "e0719232-41dd-4c3b-bb1f-9bcf7f6d7758",
-    "checkedAt": "2026-12-10T18:47:25.026Z",
+    "checkedAt": "2026-12-11T20:05:02.113Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -3984,7 +4489,7 @@
     "favicon": "null",
     "homepage": "http://www.ckrl.qc.ca/",
     "stationUuid": "96f7c331-5f22-4c25-8456-6e8037ff67c1",
-    "checkedAt": "2026-12-10T18:47:25.593Z",
+    "checkedAt": "2026-12-11T20:05:02.730Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4003,7 +4508,7 @@
     "favicon": "https://techno.fm/images/logos/logo_80px.png",
     "homepage": "https://techno.fm/radio",
     "stationUuid": "590a2463-4587-4ebf-b4fb-fe9cf68b92ef",
-    "checkedAt": "2026-12-10T18:47:26.590Z",
+    "checkedAt": "2026-12-11T20:05:03.566Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4023,7 +4528,7 @@
     "favicon": "https://www.virginradio.ca/favicon.ico",
     "homepage": "https://www.virginradio.ca/vancouver.html",
     "stationUuid": "08711a3d-c5e5-44d4-8460-78d4d475aab8",
-    "checkedAt": "2026-12-10T18:47:26.622Z",
+    "checkedAt": "2026-12-11T20:05:03.632Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -4042,7 +4547,7 @@
     "favicon": null,
     "homepage": "https://www.radiosouvenirsfm.com/",
     "stationUuid": "1bf12c86-9541-4aca-bd65-407b494ee3cd",
-    "checkedAt": "2026-12-10T18:47:28.567Z",
+    "checkedAt": "2026-12-11T20:05:06.022Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4061,7 +4566,7 @@
     "favicon": "https://www.musicbox4friends.com/wp-content/uploads/2020/01/cropped-musicbox2-1-180x180.png",
     "homepage": "https://www.musicbox4friends.com/",
     "stationUuid": "98c6f012-ffb6-4575-b090-0957e6b188b0",
-    "checkedAt": "2026-12-10T18:47:28.635Z",
+    "checkedAt": "2026-12-11T20:05:06.071Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

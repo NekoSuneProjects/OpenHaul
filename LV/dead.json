@@ -11,7 +11,7 @@
     "favicon": "https://latvijasradio.lsm.lv/public/assets/userfiles/logo/LR1-logo-RGB-square.png",
     "homepage": "https://lr1.lsm.lv/lv/lr1/",
     "stationUuid": "3401278e-9dac-45fe-aabf-9178b65fcd64",
-    "checkedAt": "2026-12-10T21:06:45.153Z",
+    "checkedAt": "2026-12-11T20:43:01.896Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -28,7 +28,7 @@
     "favicon": "https://latvijasradio.lsm.lv/public/assets/userfiles/logo/LR3-logo-RGB-square.png",
     "homepage": "https://klasika.lsm.lv/lv/lr3/",
     "stationUuid": "7c488516-a286-4309-bdbf-fa49af85220e",
-    "checkedAt": "2026-12-10T21:06:45.181Z",
+    "checkedAt": "2026-12-11T20:43:02.032Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -55,7 +55,30 @@
     "favicon": null,
     "homepage": "http://www.naba.lv/",
     "stationUuid": "9609d503-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T21:06:51.288Z",
+    "checkedAt": "2026-12-11T20:43:08.191Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "LOUNGE FM",
+    "url": "https://stream.loungefm.lv:8443/lounge",
+    "country": "LV",
+    "type": "bossa nova",
+    "tags": [
+      "bossa nova",
+      "chill out",
+      "downtempo",
+      "jazz",
+      "lounge"
+    ],
+    "codec": "AAC+",
+    "bitrate": 192,
+    "language": "latvian",
+    "favicon": null,
+    "homepage": "https://loungefm.lv/en/",
+    "stationUuid": "c23e29c7-3f3f-413f-8593-890b0e4ff144",
+    "checkedAt": "2026-12-11T20:43:08.316Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -76,31 +99,10 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZRsZ-GV51S6hs4kQcT_QaM1BKdoGfqAomjATuY0XgZQ444zqfiw",
     "homepage": "http://klasika.lsm.lv/lv/lr3/",
     "stationUuid": "962cc9c5-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T21:06:52.431Z",
+    "checkedAt": "2026-12-11T20:43:09.149Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "EHR Superhits (Radio SuperHits)",
-    "url": "https://27943.live.streamtheworld.com/EHR_SUPERHITS.mp3",
-    "country": "LV",
-    "type": "dance",
-    "tags": [
-      "dance",
-      "pop",
-      "top 40"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "latvian",
-    "favicon": null,
-    "homepage": "https://www.ehr.fm/radio/super-hits",
-    "stationUuid": "68f999b4-d585-4631-aa53-55ebbf5925e7",
-    "checkedAt": "2026-12-10T21:06:52.548Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "European Hit Radio - Fitness",
@@ -118,30 +120,10 @@
     "favicon": null,
     "homepage": "https://www.ehr.fm/online-radio/fitness",
     "stationUuid": "89832063-5184-4490-8487-2f0c03bfdc6e",
-    "checkedAt": "2026-12-10T21:06:52.761Z",
+    "checkedAt": "2026-12-11T20:43:09.513Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Latviešu Hiti Deju Hiti",
-    "url": "https://28933.live.streamtheworld.com/LATVIESU_HITI_DEJU_HITIAAC.aac",
-    "country": "LV",
-    "type": "dance",
-    "tags": [
-      "dance",
-      "pop"
-    ],
-    "codec": "AAC+",
-    "bitrate": 96,
-    "language": "latvian",
-    "favicon": null,
-    "homepage": "https://www.ehr.fm/online-radio/janu-ballite",
-    "stationUuid": "0e5f49ea-6b96-43d0-b70f-ad17879348ca",
-    "checkedAt": "2026-12-10T21:06:53.748Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Latvijas Radio - LR2",
@@ -159,7 +141,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Latvijas+Radio+-+LR2&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://5a44e5b800a41.streamlock.net/",
     "stationUuid": "5f5cd6f9-b14a-4a4a-ba95-7c8e15ae1fe8",
-    "checkedAt": "2026-12-10T21:06:58.077Z",
+    "checkedAt": "2026-12-11T20:43:14.854Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -180,10 +162,30 @@
     "favicon": "https://ui-avatars.com/api/?name=OMH+-+Our+Music+History+Since+1980&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "ab62d484-0748-478b-9c45-457cc02fbf24",
-    "checkedAt": "2026-12-10T21:06:58.142Z",
+    "checkedAt": "2026-12-11T20:43:14.948Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Nordic Chillout Indie",
+    "url": "https://listen.radioking.com/radio/768542/stream/835766",
+    "country": "LV",
+    "type": "indie pop",
+    "tags": [
+      "indie pop",
+      "rock chillout music"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": null,
+    "favicon": "https://indie.nordichilloutradio.com/wp-content/themes/indie-chillout-main/media/apple-touch-icon.png",
+    "homepage": "https://indie.nordichilloutradio.com/",
+    "stationUuid": "50c2a5f5-0abc-488f-add9-6c3374f7b0b6",
+    "checkedAt": "2026-12-11T20:43:22.127Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Latvijas Radio 1",
@@ -202,7 +204,7 @@
     "favicon": "http://lr1.lsm.lv/favicon/lr1-favicon-180x180.png",
     "homepage": "http://lr1.lsm.lv/lv/lr1/",
     "stationUuid": "962cd16b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T21:07:05.688Z",
+    "checkedAt": "2026-12-11T20:43:22.899Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -223,7 +225,7 @@
     "favicon": "http://lr2.lsm.lv/favicon/lr2-favicon-180x180.png",
     "homepage": "http://lr2.lsm.lv/lv/lr2/",
     "stationUuid": "962cd570-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T21:07:05.803Z",
+    "checkedAt": "2026-12-11T20:43:23.050Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -243,7 +245,7 @@
     "favicon": "http://lr4.lsm.lv/favicon/lr4-favicon-180x180.png",
     "homepage": "http://lr4.lsm.lv/lv/lr4/",
     "stationUuid": "962ce060-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-10T21:07:05.870Z",
+    "checkedAt": "2026-12-11T20:43:23.206Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -260,7 +262,7 @@
     "favicon": null,
     "homepage": "https://pieci.lv//lv/lr5/",
     "stationUuid": "2d916da8-1d21-44a8-b1cb-2457216714ad",
-    "checkedAt": "2026-12-10T21:07:08.777Z",
+    "checkedAt": "2026-12-11T20:43:26.501Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -277,7 +279,7 @@
     "favicon": "http://lr1mp1.latvijasradio.lv:8012/",
     "homepage": "http://lr1mp1.latvijasradio.lv:8012/",
     "stationUuid": "a7f8f2b4-956b-43b5-acad-5f8cb97a2beb",
-    "checkedAt": "2026-12-10T21:07:08.922Z",
+    "checkedAt": "2026-12-11T20:43:26.613Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -294,7 +296,7 @@
     "favicon": "http://lr2mp1.latvijasradio.lv:8002/",
     "homepage": "http://lr2mp1.latvijasradio.lv:8002/",
     "stationUuid": "1dfc5caa-eca5-4446-8a99-929d9639ed6f",
-    "checkedAt": "2026-12-10T21:07:08.938Z",
+    "checkedAt": "2026-12-11T20:43:26.658Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -311,7 +313,24 @@
     "favicon": "http://lr4mp1.latvijasradio.lv:8020/",
     "homepage": "http://lr4mp1.latvijasradio.lv:8020/",
     "stationUuid": "7d09bca3-4141-48d0-9f81-7510499f8b2e",
-    "checkedAt": "2026-12-10T21:07:09.012Z",
+    "checkedAt": "2026-12-11T20:43:26.668Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio 7",
+    "url": "http://stream.radio7.lv:8024/Radio7",
+    "country": "LV",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "latvian",
+    "favicon": "https://radio7.lv/wp-content/uploads/2021/03/cropped-radio7-symbol-180x180.png",
+    "homepage": "http://radio7.lv/",
+    "stationUuid": "962cf025-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-11T20:43:26.769Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -328,47 +347,10 @@
     "favicon": "https://pik.lv/wp-content/uploads/2019/03/cropped-fav_pik-180x180.jpg",
     "homepage": "https://pik.lv/",
     "stationUuid": "c604cca3-5d67-43d3-acd6-0fbabe86b358",
-    "checkedAt": "2026-12-10T21:07:09.151Z",
+    "checkedAt": "2026-12-11T20:43:26.947Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Retro FM",
-    "url": "https://23613.live.streamtheworld.com/RETRO_FM.mp3",
-    "country": "LV",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "https://retrofm.lv/files/logo_01.png",
-    "homepage": "https://retrofm.lv/",
-    "stationUuid": "4e2439db-4312-4331-b89e-1b000dc7bd4d",
-    "checkedAt": "2026-12-10T21:07:09.398Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "EHR+ RU Top 40",
-    "url": "https://23543.live.streamtheworld.com/EHR_RU_TOP_40AAC.aac",
-    "country": "LV",
-    "type": "pop",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "codec": "AAC+",
-    "bitrate": 96,
-    "language": "russian",
-    "favicon": null,
-    "homepage": "https://www.ehr.fm/online-radio/ru-top-40",
-    "stationUuid": "90dbd48c-cddb-429f-b145-89f7a4fa0684",
-    "checkedAt": "2026-12-10T21:07:12.027Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Latvijas Radio 5",
@@ -384,7 +366,7 @@
     "favicon": "https://lr5.lsm.lv/public/assets/design/pieci/logo.svg",
     "homepage": "https://pieci.lv/",
     "stationUuid": "99e555df-712e-4991-9184-b12d6f7347ed",
-    "checkedAt": "2026-12-10T21:07:13.871Z",
+    "checkedAt": "2026-12-11T20:43:34.006Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -403,7 +385,7 @@
     "favicon": null,
     "homepage": "https://www.ehr.fm/",
     "stationUuid": "4eb37cd9-cca8-453d-bf14-9d8aba81fb7d",
-    "checkedAt": "2026-12-10T21:07:15.540Z",
+    "checkedAt": "2026-12-11T20:43:35.651Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -422,7 +404,7 @@
     "favicon": "https://pik.lv/wp-content/uploads/2019/03/cropped-fav_pik-180x180.jpg",
     "homepage": "https://pik.lv/",
     "stationUuid": "7a4567af-530b-41c0-a93f-416ac1dbb111",
-    "checkedAt": "2026-12-10T21:07:15.591Z",
+    "checkedAt": "2026-12-11T20:43:35.882Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"

@@ -18,7 +18,29 @@
     "favicon": "https://glowlinks.net/the-glow-network.png",
     "homepage": "https://glowlinks.net/radio",
     "stationUuid": "11c07bdc-4fc3-4ee7-af17-f8eb1db7493c",
-    "checkedAt": "2026-12-10T21:07:21.091Z",
+    "checkedAt": "2026-12-11T20:43:41.716Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Smile FM",
+    "url": "https://sonicssl.namehost.ro/8050/;",
+    "country": "MD",
+    "type": "chr",
+    "tags": [
+      "chr",
+      "hits",
+      "pop",
+      "top40"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "romanian",
+    "favicon": null,
+    "homepage": "https://www.smilefm.md/",
+    "stationUuid": "c63563c8-edc3-4bb5-9962-63375bb4d6ad",
+    "checkedAt": "2026-12-11T20:43:42.601Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -37,7 +59,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "9a608389-3cae-4614-8768-2561f18472f7",
-    "checkedAt": "2026-12-10T21:07:22.156Z",
+    "checkedAt": "2026-12-11T20:43:42.709Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -58,32 +80,10 @@
     "favicon": "https://ui-avatars.com/api/?name=%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://ruradio.md/",
     "stationUuid": "25ec11cb-4f7a-42cc-8728-6856cf442ea2",
-    "checkedAt": "2026-12-10T21:07:23.339Z",
+    "checkedAt": "2026-12-11T20:43:43.576Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Dar",
-    "url": "https://radiodar.md/stream.php",
-    "country": "MD",
-    "type": "folk",
-    "tags": [
-      "folk",
-      "news",
-      "pop",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "romanian",
-    "favicon": "https://radiodar.md/assets/logo.png",
-    "homepage": "https://radiodar.md/",
-    "stationUuid": "f9aa87c1-a788-4c69-b9df-1c0beb36d293",
-    "checkedAt": "2026-12-10T21:07:23.482Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radio Moldova",
@@ -101,7 +101,7 @@
     "favicon": "https://radiomoldova.md/apple-touch-icon.png",
     "homepage": "https://radiomoldova.md/",
     "stationUuid": "ff73092b-7efe-464b-b70c-51c771058dc1",
-    "checkedAt": "2026-12-10T21:07:23.523Z",
+    "checkedAt": "2026-12-11T20:43:43.719Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -120,7 +120,7 @@
     "favicon": null,
     "homepage": "http://drivefm.md/",
     "stationUuid": "78160e93-0a17-49ff-9903-7f97c0e501c5",
-    "checkedAt": "2026-12-10T21:07:23.819Z",
+    "checkedAt": "2026-12-11T20:43:44.017Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -137,7 +137,7 @@
     "favicon": "https://glowlinks.net/the-glow-network.png",
     "homepage": "https://glowlinks.net/radio",
     "stationUuid": "1cf33481-5bc1-4e66-a95f-9d5278542df1",
-    "checkedAt": "2026-12-10T21:07:24.101Z",
+    "checkedAt": "2026-12-11T20:43:44.300Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -154,7 +154,7 @@
     "favicon": null,
     "homepage": "http://imago.fm/",
     "stationUuid": "e9680f99-116f-43a4-aba5-f1d3bb54edc9",
-    "checkedAt": "2026-12-10T21:07:24.116Z",
+    "checkedAt": "2026-12-11T20:43:44.315Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -171,7 +171,7 @@
     "favicon": "https://www.miculsamaritean.com/favicon.png",
     "homepage": "https://www.miculsamaritean.com/",
     "stationUuid": "220e3f38-4f2b-402a-af1a-350e82aaddcb",
-    "checkedAt": "2026-12-10T21:07:24.199Z",
+    "checkedAt": "2026-12-11T20:43:44.400Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"

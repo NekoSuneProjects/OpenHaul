@@ -1,5 +1,45 @@
 [
   {
+    "name": "live",
+    "url": "http://audio.megashare.store/live1",
+    "country": "IQ",
+    "type": "ali",
+    "tags": [
+      "ali"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "arabi",
+    "favicon": "null",
+    "homepage": "http://audio.megashare.store/live1",
+    "stationUuid": "020eea9a-1952-44ba-a188-157596d43d73",
+    "checkedAt": "2026-12-11T20:39:41.640Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Alseraj Radio Quran",
+    "url": "http://192.99.170.8:5550/stream",
+    "country": "IQ",
+    "type": "alseraj radio quran",
+    "tags": [
+      "alseraj radio quran",
+      "quran radio",
+      "quran station"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "arabic",
+    "favicon": "https://cdn.raddio.net/storage/photos/229793/dd4r5adb3503ef462370861608_100x100.webp",
+    "homepage": "https://raddio.net/229793-alseraj-radio-quran",
+    "stationUuid": "59f4eecd-7193-4bc3-8bc3-c1463d92b22d",
+    "checkedAt": "2026-12-11T20:39:41.641Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
     "name": "Al rasheed fm )Kirkuk)",
     "url": "https://streaming.shoutcast.com/alrasheed-kirkuk",
     "country": "IQ",
@@ -15,7 +55,7 @@
     "favicon": null,
     "homepage": "https://www.alrasheedfm.com/",
     "stationUuid": "b0d990d7-167a-44a1-830e-35dedaa2982d",
-    "checkedAt": "2026-12-10T21:03:12.374Z",
+    "checkedAt": "2026-12-11T20:39:41.681Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -34,7 +74,7 @@
     "favicon": "https://mp3quran.net/img/logo2.png",
     "homepage": "https://mp3quran.net/",
     "stationUuid": "d3434153-afc3-4bdc-a98b-51ddca3990f1",
-    "checkedAt": "2026-12-10T21:03:12.625Z",
+    "checkedAt": "2026-12-11T20:39:41.915Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -54,7 +94,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/d/d2/WAAR_TV_HD.png",
     "homepage": "https://waarmedia.com/en/WAAR_Radio/",
     "stationUuid": "f236ce08-8acd-4190-8133-799e5ab02afe",
-    "checkedAt": "2026-12-10T21:03:12.863Z",
+    "checkedAt": "2026-12-11T20:39:42.109Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -76,7 +116,7 @@
     "favicon": null,
     "homepage": "https://www.waarmedia.com/live-radio",
     "stationUuid": "82dfb2fd-4c20-4cf3-b023-26e32ae38b55",
-    "checkedAt": "2026-12-10T21:03:13.449Z",
+    "checkedAt": "2026-12-11T20:39:42.356Z",
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 404"
@@ -97,27 +137,10 @@
     "favicon": "https://commons.wikimedia.org/wiki/File:Rudaw_Media_Network.jpg",
     "homepage": "https://www.rudaw.net/english",
     "stationUuid": "98e58b0a-e3e0-4833-b585-418c7cd7e204",
-    "checkedAt": "2026-12-10T21:03:13.661Z",
+    "checkedAt": "2026-12-11T20:39:42.732Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Shafaq radio",
-    "url": "https://radio.shafaq.com/radio",
-    "country": "IQ",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://www.shafaq.com/ar",
-    "stationUuid": "fa5ae1db-2562-433b-9bcb-10a4165b5a89",
-    "checkedAt": "2026-12-10T21:03:13.911Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radio Duhok FM",
@@ -133,7 +156,7 @@
     "favicon": null,
     "homepage": "https://www.radioduhok.com/",
     "stationUuid": "b8ab13a0-938d-4600-92bc-44d2a85b13ae",
-    "checkedAt": "2026-12-10T21:03:15.343Z",
+    "checkedAt": "2026-12-11T20:39:43.374Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

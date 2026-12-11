@@ -1,5 +1,26 @@
 [
   {
+    "name": "MFM Tunisie",
+    "url": "https://mfmtunisie.toutech.net/mfmlive",
+    "country": "TN",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "tn",
+      "tunisia"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "arabic,french",
+    "favicon": "https://ui-avatars.com/api/?name=MFM+Tunisie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://mfmtunisie.toutech.net/",
+    "stationUuid": "5581b3e0-266f-435d-add6-4e8d3b369abf",
+    "checkedAt": "2026-12-11T21:06:09.937Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
     "name": "إذاعة طريق السلف",
     "url": "https://airtime.salafwayfm.ly/",
     "country": "TN",
@@ -13,7 +34,7 @@
     "favicon": null,
     "homepage": "https://salafwayfm.ly/",
     "stationUuid": "82de94c3-12b1-49c1-b838-16d6a80603a1",
-    "checkedAt": "2026-12-10T21:30:31.166Z",
+    "checkedAt": "2026-12-11T21:06:11.080Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -32,7 +53,7 @@
     "favicon": "https://mp3quran.net/img/logo2.png",
     "homepage": "https://mp3quran.net/",
     "stationUuid": "bff1ce8f-1bbf-435a-a54a-e111fa9f5ba6",
-    "checkedAt": "2026-12-10T21:30:31.176Z",
+    "checkedAt": "2026-12-11T21:06:11.095Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -51,10 +72,29 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "152061a2-15d6-4276-a959-cf55d3f3026a",
-    "checkedAt": "2026-12-10T21:30:31.209Z",
+    "checkedAt": "2026-12-11T21:06:11.099Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "إذاعة ميراث الأنبياء",
+    "url": "https://radio.al7eah.net/8028/;",
+    "country": "TN",
+    "type": "classical",
+    "tags": [
+      "classical"
+    ],
+    "codec": "MP3",
+    "bitrate": 32,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "12a6599c-f8bf-47c6-9f92-19b2dd189ebb",
+    "checkedAt": "2026-12-11T21:06:11.101Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "تكبيرات العيد",
@@ -70,7 +110,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "5ace1127-0af5-4000-ba34-72f8b9314062",
-    "checkedAt": "2026-12-10T21:30:31.414Z",
+    "checkedAt": "2026-12-11T21:06:11.363Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -87,26 +127,9 @@
     "favicon": "https://radiosbz.bfi-tech.fr/logo.svg",
     "homepage": "https://radiosbz.bfi-tech.fr/",
     "stationUuid": "e8676934-ceb6-47ce-8360-9a06a6f21fa3",
-    "checkedAt": "2026-12-10T21:30:32.360Z",
+    "checkedAt": "2026-12-11T21:06:12.323Z",
     "status": 404,
     "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Express FM",
-    "url": "https://expressfm.ice.infomaniak.ch/expressfm-64.mp3",
-    "country": "TN",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 64,
-    "language": null,
-    "favicon": "https://radioexpressfm.com/wp-content/uploads/2022/02/cropped-logo-2-192x192.png",
-    "homepage": "https://radioexpressfm.com/",
-    "stationUuid": "822f968d-76e7-409a-b2d8-8e3f5fe595e9",
-    "checkedAt": "2026-12-10T21:30:32.391Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -123,7 +146,7 @@
     "favicon": "null",
     "homepage": "https://qurango.net/radio/saad_alghamdi",
     "stationUuid": "c87ff033-7ac9-4975-91f8-a54d304e99bf",
-    "checkedAt": "2026-12-10T21:30:33.246Z",
+    "checkedAt": "2026-12-11T21:06:13.141Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"

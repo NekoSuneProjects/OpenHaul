@@ -17,7 +17,7 @@
     "favicon": null,
     "homepage": "https://flavaradioandtv.com/",
     "stationUuid": "7f5bc9bf-6987-4644-aed2-c64c6e20805b",
-    "checkedAt": "2026-12-10T21:57:41.910Z",
+    "checkedAt": "2026-12-11T21:34:02.061Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -38,7 +38,7 @@
     "favicon": null,
     "homepage": "https://kasamaradio.com/",
     "stationUuid": "9a4b7c3f-f637-46e8-b915-2c755e475fd1",
-    "checkedAt": "2026-12-10T21:57:41.911Z",
+    "checkedAt": "2026-12-11T21:34:02.063Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -59,7 +59,7 @@
     "favicon": null,
     "homepage": "https://kfmmansa.radio12345.com/",
     "stationUuid": "581d323f-0fe1-4aae-8cb8-f26815897284",
-    "checkedAt": "2026-12-10T21:57:42.448Z",
+    "checkedAt": "2026-12-11T21:34:03.654Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -80,7 +80,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "87559094-0e45-49ad-ba5b-7b6cd2f7917c",
-    "checkedAt": "2026-12-10T21:57:43.249Z",
+    "checkedAt": "2026-12-11T21:34:05.129Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -100,7 +100,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "96cc99eb-4cc4-49bc-a04a-8297c2b61a54",
-    "checkedAt": "2026-12-10T21:57:43.518Z",
+    "checkedAt": "2026-12-11T21:34:05.521Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -119,7 +119,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "558541ab-0279-4c48-886c-e2b6c4560e45",
-    "checkedAt": "2026-12-10T21:57:43.653Z",
+    "checkedAt": "2026-12-11T21:34:05.669Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -140,30 +140,31 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/elite-radio-6kfs/",
     "stationUuid": "c03e168e-69d4-4877-a31b-3f782c3f65f5",
-    "checkedAt": "2026-12-10T21:57:43.905Z",
+    "checkedAt": "2026-12-11T21:34:05.856Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "Choma Maanu Radio Station",
-    "url": "https://s26.myradiostream.com:22860/listen.mp3/;",
+    "name": "Parliament Radio",
+    "url": "https://streamer.parliament.gov.zm:9446/;",
     "country": "ZM",
     "type": "news",
     "tags": [
       "news",
+      "politics",
       "talk"
     ],
     "codec": "MP3",
-    "bitrate": 96,
+    "bitrate": 48,
     "language": "english",
     "favicon": null,
-    "homepage": "https://choma-maanu-radio-station.mdn.live/",
-    "stationUuid": "fc0a82e8-02fa-4dc2-a4ba-56e8e30f4213",
-    "checkedAt": "2026-12-10T21:57:44.326Z",
-    "status": 401,
+    "homepage": "https://www.parliament.gov.zm/",
+    "stationUuid": "ad6251f9-d345-4ecf-8b40-59af404e9cd2",
+    "checkedAt": "2026-12-11T21:34:07.347Z",
+    "status": null,
     "contentType": null,
-    "lastFailure": "HTTP 401"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Sky FM Zambia",
@@ -180,7 +181,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4924e50c-2d24-4235-97bb-9677f6d50cfb",
-    "checkedAt": "2026-12-10T21:57:45.120Z",
+    "checkedAt": "2026-12-11T21:34:07.524Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -201,7 +202,7 @@
     "favicon": null,
     "homepage": "https://tutaradio.com/",
     "stationUuid": "eb76e7a2-25b7-4fb5-8415-8f39b938aee9",
-    "checkedAt": "2026-12-10T21:57:45.255Z",
+    "checkedAt": "2026-12-11T21:34:07.626Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

@@ -11,7 +11,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/",
     "stationUuid": "694b32bf-8463-493b-86c5-1e7c818f1b59",
-    "checkedAt": "2026-12-10T18:28:15.852Z",
+    "checkedAt": "2026-12-11T19:46:24.403Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -32,7 +32,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Tradita&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "14f584b9-f8e5-4bd1-8899-be6cbe518b9a",
-    "checkedAt": "2026-12-10T18:28:16.559Z",
+    "checkedAt": "2026-12-11T19:46:25.209Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -53,7 +53,7 @@
     "favicon": null,
     "homepage": "https://extravaganza-radio.com/",
     "stationUuid": "9fb0abb6-a53d-43e7-ae61-34b79bb1e258",
-    "checkedAt": "2026-12-10T18:28:18.139Z",
+    "checkedAt": "2026-12-11T19:46:26.540Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -75,32 +75,31 @@
     "favicon": null,
     "homepage": "https://pulsefm.al/",
     "stationUuid": "207b21a1-b67e-4b52-9582-0db71b29fcdc",
-    "checkedAt": "2026-12-10T18:28:18.223Z",
+    "checkedAt": "2026-12-11T19:46:26.565Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "ArgusRadio",
-    "url": "https://stream.argusradio.net/radio.mp3",
+    "name": "Radio Klea",
+    "url": "http://uk21freenew.listen2myradio.com:23300/;",
     "country": "AL",
-    "type": "deep house",
+    "type": "ethnic",
     "tags": [
-      "deep house",
-      "downtempo",
-      "melodic house",
-      "organic house"
+      "ethnic",
+      "news",
+      "talk"
     ],
     "codec": "MP3",
-    "bitrate": 192,
-    "language": "english",
-    "favicon": "https://argusradio.net/static/uploads/branding/argus_logo.png",
-    "homepage": "https://argusradio.net/public/argusradio",
-    "stationUuid": "b87b9635-7424-4643-aa1b-3cb7246608ab",
-    "checkedAt": "2026-12-10T18:28:18.258Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "bitrate": 96,
+    "language": "albanian",
+    "favicon": null,
+    "homepage": "https://radioklea.radio12345.com/",
+    "stationUuid": "face265e-8a7c-44ba-9bc8-e38452c86a3c",
+    "checkedAt": "2026-12-11T19:46:26.823Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Intradio",
@@ -117,7 +116,7 @@
     "favicon": null,
     "homepage": "https://intradio.live/",
     "stationUuid": "bbe507a3-14d6-400f-9b3f-8420266bcb9e",
-    "checkedAt": "2026-12-10T18:28:19.136Z",
+    "checkedAt": "2026-12-11T19:46:27.494Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -137,30 +136,10 @@
     "favicon": null,
     "homepage": "https://www.oranews.tv/",
     "stationUuid": "c2caf164-c2bf-4eac-a719-ce6bd6cf25cb",
-    "checkedAt": "2026-12-10T18:28:19.889Z",
+    "checkedAt": "2026-12-11T19:46:28.236Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "Radio Positive Gold FM",
-    "url": "https://positivealtradio.streamguys1.com/positivegold",
-    "country": "AL",
-    "type": "pop",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "codec": "AAC",
-    "bitrate": 64,
-    "language": "english",
-    "favicon": null,
-    "homepage": "https://positivegoldmedia.com/",
-    "stationUuid": "43cdac35-c852-4322-9610-570459579d08",
-    "checkedAt": "2026-12-10T18:28:20.168Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "sasaram",
@@ -174,7 +153,7 @@
     "favicon": null,
     "homepage": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio075/chunklist.m3u8",
     "stationUuid": "e439aa52-203a-4f83-a8e4-995d5c90f554",
-    "checkedAt": "2026-12-10T18:28:20.206Z",
+    "checkedAt": "2026-12-11T19:46:28.502Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
