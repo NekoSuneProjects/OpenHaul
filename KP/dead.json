@@ -13,7 +13,7 @@
     "favicon": "http://www.kcna.kp/assets/img/home/mark.png",
     "homepage": "http://www.kcna.kp/kp",
     "stationUuid": "87978669-6d37-4a17-8333-fc43d5c2fc08",
-    "checkedAt": "2026-12-11T20:41:59.944Z",
+    "checkedAt": "2026-12-12T19:24:39.925Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -34,7 +34,7 @@
     "favicon": null,
     "homepage": "http://www.gnu.rep.kp/",
     "stationUuid": "dd8772a9-0f3e-4903-a138-0da1af91c4bf",
-    "checkedAt": "2026-12-11T20:42:00.668Z",
+    "checkedAt": "2026-12-12T19:24:40.249Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -54,7 +54,7 @@
     "favicon": "https://vok.rep.kp/resources/img/logo_k.png",
     "homepage": "https://vok.rep.kp/",
     "stationUuid": "4248dc89-1aad-4f6a-a17f-07e82be242c6",
-    "checkedAt": "2026-12-11T20:42:00.708Z",
+    "checkedAt": "2026-12-12T19:24:40.563Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -76,7 +76,7 @@
     "favicon": null,
     "homepage": "https://koryofront.org/",
     "stationUuid": "833d2024-0f2e-41f8-b0d8-16fe5849480f",
-    "checkedAt": "2026-12-11T20:42:00.763Z",
+    "checkedAt": "2026-12-12T19:24:40.591Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -95,10 +95,27 @@
     "favicon": "https://www.vok.rep.kp/resources/img/logo_k.png",
     "homepage": "https://www.vok.rep.kp/index.php/home/main/ch",
     "stationUuid": "feb8130a-faf9-419f-9027-777a480bef7b",
-    "checkedAt": "2026-12-11T20:42:00.768Z",
+    "checkedAt": "2026-12-12T19:24:40.615Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
+  },
+  {
+    "name": "KCBS-3",
+    "url": "https://live.koryocdn.org/kcbs3/index.m3u8",
+    "country": "KP",
+    "type": "UNKNOWN",
+    "tags": [],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "korean",
+    "favicon": "http://www.kcna.co.jp/images/flag-dprk.gif",
+    "homepage": "http://www.kcna.kp/en",
+    "stationUuid": "c9a39010-c75e-416d-82e8-44e1058d33b3",
+    "checkedAt": "2026-12-12T19:24:40.654Z",
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "Korean Central Broadcasting System (KCBS)",
@@ -112,7 +129,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ad/Korean_Central_Television_2005.svg/1280px-Korean_Central_Television_2005.svg.png",
     "homepage": "http://vok.rep.kp/",
     "stationUuid": "5eff646d-3027-45f0-a4a3-2ff90b789339",
-    "checkedAt": "2026-12-11T20:42:00.921Z",
+    "checkedAt": "2026-12-12T19:24:40.667Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

@@ -16,10 +16,54 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "32cf0f3d-65db-4fa9-8fbb-4cb2efe4fbb9",
-    "checkedAt": "2026-12-11T20:06:08.570Z",
+    "checkedAt": "2026-12-12T18:48:36.081Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Bonne Nouvelle",
+    "url": "https://radiobonnenouvelle2.ice.infomaniak.ch/radiobonnenouvelle2-96.mp3",
+    "country": "CM",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "gospel",
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://www.radiobonnenouvelle.org/",
+    "stationUuid": "e7a23f81-f41a-4bee-b58c-3846d1b627a1",
+    "checkedAt": "2026-12-12T18:48:37.149Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Vie Nouvelle",
+    "url": "https://lafrequencedevie.ice.infomaniak.ch/lafrequencedevie-64.mp3",
+    "country": "CM",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "gospel",
+      "religious",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://radiovienouvelle.com/",
+    "stationUuid": "b4e1a053-e139-4e21-b11e-ccc3b31fd87a",
+    "checkedAt": "2026-12-12T18:48:37.491Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Equinoxe Radio",
@@ -35,7 +79,7 @@
     "favicon": null,
     "homepage": "http://www.radioequinoxe.com/",
     "stationUuid": "332f6491-d62d-48a4-b44a-fa8020896949",
-    "checkedAt": "2026-12-11T20:06:10.103Z",
+    "checkedAt": "2026-12-12T18:48:37.947Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -56,7 +100,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "04ca502e-2841-4568-a378-3df4fcbada2b",
-    "checkedAt": "2026-12-11T20:06:10.161Z",
+    "checkedAt": "2026-12-12T18:48:38.020Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -76,7 +120,7 @@
     "favicon": "https://radioenlignefrance.com/storage/radios/6885/8855/conversions/DkvJakmCUOOuVMaiESwrtRtXbTOkl6-metaQ1JUVi1SYWRpby5qcGc=--lg.webp",
     "homepage": "https://www.crtv.cm/",
     "stationUuid": "964b07c5-d89d-4b37-b5f1-dfddbac876c5",
-    "checkedAt": "2026-12-11T20:06:10.338Z",
+    "checkedAt": "2026-12-12T18:48:38.217Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -96,10 +140,10 @@
     "favicon": null,
     "homepage": "https://crtv.cm/",
     "stationUuid": "14f6e67f-a6bd-4829-b6d0-08550a53ec17",
-    "checkedAt": "2026-12-11T20:06:10.399Z",
-    "status": 503,
+    "checkedAt": "2026-12-12T18:48:38.251Z",
+    "status": null,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Dream FM",
@@ -117,7 +161,7 @@
     "favicon": null,
     "homepage": "https://dir.rcast.net/players/244422",
     "stationUuid": "50e84985-0372-4270-a16b-053aac9ecbbf",
-    "checkedAt": "2026-12-11T20:06:10.501Z",
+    "checkedAt": "2026-12-12T18:48:38.350Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -137,7 +181,7 @@
     "favicon": null,
     "homepage": "https://skyfmcameroon.com/",
     "stationUuid": "0c8b8cd4-0b04-442b-8fe5-dda559a31903",
-    "checkedAt": "2026-12-11T20:06:10.889Z",
+    "checkedAt": "2026-12-12T18:48:38.843Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -157,7 +201,7 @@
     "favicon": null,
     "homepage": "https://crtv.cm/radio/suellaba-fm",
     "stationUuid": "20cd420b-3af1-451a-9d79-5c0c3ae13f67",
-    "checkedAt": "2026-12-11T20:06:10.969Z",
+    "checkedAt": "2026-12-12T18:48:38.863Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"

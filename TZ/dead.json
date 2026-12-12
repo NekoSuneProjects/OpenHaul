@@ -15,10 +15,31 @@
     "favicon": "https://ui-avatars.com/api/?name=ABM+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "f7cef009-3a30-4270-846d-c9906820732e",
-    "checkedAt": "2026-12-11T21:07:16.591Z",
+    "checkedAt": "2026-12-12T19:50:42.731Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Nuru Naiangaze Radio",
+    "url": "https://a2.asurahosting.com:6110/radio.mp3",
+    "country": "TZ",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "tanzania",
+      "tz"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=Nuru+Naiangaze+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://a2.asurahosting.com/",
+    "stationUuid": "c3c00a68-a23c-43ca-b0a2-130096a1ae60",
+    "checkedAt": "2026-12-12T19:50:44.525Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "Shammah Fm",
@@ -36,10 +57,31 @@
     "favicon": "https://ui-avatars.com/api/?name=Shammah+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "3b4f1f4e-7630-40bb-8f43-c613238b8366",
-    "checkedAt": "2026-12-11T21:07:18.921Z",
+    "checkedAt": "2026-12-12T19:50:44.920Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Ukombozi Fm Geita",
+    "url": "https://a12.asurahosting.com/listen/ukombozi_fm_geita/radio.mp3",
+    "country": "TZ",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "tanzania",
+      "tz"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=Ukombozi+Fm+Geita&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://a12.asurahosting.com/",
+    "stationUuid": "57d4d7f9-01af-4993-a100-9a5193034d68",
+    "checkedAt": "2026-12-12T19:50:45.222Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "street One radio",
@@ -59,7 +101,7 @@
     "favicon": null,
     "homepage": "https://streetoneradiotz.blogspot.com/",
     "stationUuid": "71c1fb57-34bf-4501-a2db-730ff9bf3a90",
-    "checkedAt": "2026-12-11T21:07:22.161Z",
+    "checkedAt": "2026-12-12T19:50:45.520Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -81,7 +123,7 @@
     "favicon": "https://www.dropbox.com/scl/fi/x7vljyzk9rkibiwmq1364/IMG-20261018-WA8046.jpg",
     "homepage": "https://makiemaxinstaller.blogspot.com/",
     "stationUuid": "bdc5ea78-cd94-4408-884e-34fd64647dcc",
-    "checkedAt": "2026-12-11T21:07:22.682Z",
+    "checkedAt": "2026-12-12T19:50:46.020Z",
     "status": 503,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 503"
@@ -98,7 +140,7 @@
     "favicon": "https://crownmedia.co.tz/wp-content/uploads/2024/04/CROWN-FM.jpg",
     "homepage": "https://crownmedia.co.tz/crownfm/",
     "stationUuid": "c96b7e9a-6da9-4ab6-8a9c-c0d87938dd5f",
-    "checkedAt": "2026-12-11T21:07:23.095Z",
+    "checkedAt": "2026-12-12T19:50:46.430Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -115,7 +157,7 @@
     "favicon": "http://radiongamia.com/favicon.ico",
     "homepage": "http://radiongamia.com/",
     "stationUuid": "22772c9d-86fd-4825-b98d-3883c48e31ad",
-    "checkedAt": "2026-12-11T21:07:23.552Z",
+    "checkedAt": "2026-12-12T19:50:47.030Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

@@ -1,5 +1,39 @@
 [
   {
+    "name": "AXR Manila",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_MANILA.mp3",
+    "country": "SG",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://www.axr.online/",
+    "stationUuid": "a31df372-cfc9-430e-86b4-cc8e289f4d7d",
+    "checkedAt": "2026-12-12T19:48:17.883Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AXR Singapore",
+    "url": "http://27253.live.streamtheworld.com/AXR_SINGAPORE_SC",
+    "country": "SG",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": "https://content.audiospace.co/stations/210/files/Logos/final_designlogostandart-01.png",
+    "homepage": "http://www.axr.online/",
+    "stationUuid": "4859de0e-6ddc-4e85-8a32-70c392d80439",
+    "checkedAt": "2026-12-12T19:48:18.188Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
     "name": "UPDATED 88.3JIA Cantonese Song",
     "url": "https://28163.live.streamtheworld.com/HARRYS_S02.mp3?tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&burst-time=15&sbmid=aa4d01da-0541-4d7c-cec5-cdd0758f7ea7",
     "country": "SG",
@@ -11,10 +45,30 @@
     "favicon": "https://kakee.sg/images/camokakislibraries/kakee-reskin/img-kakee-logo.png",
     "homepage": "https://kakee.sg/",
     "stationUuid": "aeeff4da-ef06-4562-b1ba-47cdac547889",
-    "checkedAt": "2026-12-11T21:04:49.632Z",
+    "checkedAt": "2026-12-12T19:48:18.810Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "AXR Singapore",
+    "url": "http://singaporestream.axr.online/",
+    "country": "SG",
+    "type": "news",
+    "tags": [
+      "news",
+      "sport"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "english",
+    "favicon": null,
+    "homepage": "http://axr.co/",
+    "stationUuid": "4001c109-50a2-490c-aa90-5e2687155697",
+    "checkedAt": "2026-12-12T19:48:18.941Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "CNA938",
@@ -30,7 +84,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4a4760a9-da09-4a12-9962-d9d7b545099c",
-    "checkedAt": "2026-12-11T21:04:50.225Z",
+    "checkedAt": "2026-12-12T19:48:19.333Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"

@@ -18,10 +18,10 @@
     "favicon": "https://forensedigital.gt/sinai.png",
     "homepage": "https://venezuela.gt/",
     "stationUuid": "90fc5942-0bd5-4743-9184-d6c93ac7f08d",
-    "checkedAt": "2026-12-11T20:35:07.068Z",
+    "checkedAt": "2026-12-12T19:17:37.109Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Observatorio OGDI Guatemala",
@@ -42,10 +42,10 @@
     "favicon": "https://www.forensedigital.gt/ogdi.png",
     "homepage": "https://ogdi.org/",
     "stationUuid": "c94ad96a-be86-4f2d-9b99-cfb5f709a1fc",
-    "checkedAt": "2026-12-11T20:35:07.574Z",
+    "checkedAt": "2026-12-12T19:17:37.571Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "LOVE FM: All you need is Love / Clásicos del pop",
@@ -59,7 +59,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://lovefm.com.mx/",
     "stationUuid": "d02c9870-3580-4f3d-8ab1-9366335a712d",
-    "checkedAt": "2026-12-11T20:35:08.460Z",
+    "checkedAt": "2026-12-12T19:17:38.345Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -71,12 +71,12 @@
     "type": "AAC+",
     "tags": [],
     "codec": "AAC+",
-    "bitrate": 128,
+    "bitrate": 144,
     "language": null,
     "favicon": "https://i0.wp.com/astroradiogt.com/wp-content/uploads/2021/08/cropped-cropped-Banner-1.jpg?fit=180%2C180&ssl=1",
     "homepage": "https://astroradiogt.com/",
     "stationUuid": "7e163da0-4b78-4f0f-ad3c-162f55bba2b4",
-    "checkedAt": "2026-12-11T20:35:08.611Z",
+    "checkedAt": "2026-12-12T19:17:38.503Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -102,7 +102,7 @@
     "favicon": "https://statics-v3.streema.com/static/img/radios/profile_background_default_380.abf7abe7e86a.jpg",
     "homepage": "https://www.medios.gt/elcomandante",
     "stationUuid": "4f20bac8-09d8-4a2d-bb1f-bdd9a25826a4",
-    "checkedAt": "2026-12-11T20:35:09.420Z",
+    "checkedAt": "2026-12-12T19:17:39.503Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -123,7 +123,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+La+Poderosa+Guatemala&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "90fb7df1-5c9f-4b7e-bee5-f71467cf37cf",
-    "checkedAt": "2026-12-11T20:35:11.188Z",
+    "checkedAt": "2026-12-12T19:17:41.375Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -156,7 +156,7 @@
     "favicon": null,
     "homepage": "https://hxcn.org/",
     "stationUuid": "3937fafd-c085-4df4-80a0-ef320443a99a",
-    "checkedAt": "2026-12-11T20:35:11.587Z",
+    "checkedAt": "2026-12-12T19:17:42.274Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -179,7 +179,7 @@
     "favicon": null,
     "homepage": "https://www.forensedigital.gt/",
     "stationUuid": "4a8e1e3e-a125-4183-a66d-e747a8ddb9fe",
-    "checkedAt": "2026-12-11T20:35:12.250Z",
+    "checkedAt": "2026-12-12T19:17:43.171Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -203,7 +203,7 @@
     "favicon": "https://www.forensedigital.gt/criollisima.png",
     "homepage": "https://venezuela.gt/",
     "stationUuid": "747fb7f0-2177-404b-8cb1-ec6f1b739622",
-    "checkedAt": "2026-12-11T20:35:12.829Z",
+    "checkedAt": "2026-12-12T19:17:43.720Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -225,7 +225,7 @@
     "favicon": "https://www.forensedigital.gt/gaita.png",
     "homepage": "https://venezuela.gt/",
     "stationUuid": "81cbbe74-985e-41c5-b6af-6ee9ce8bbd94",
-    "checkedAt": "2026-12-11T20:35:12.841Z",
+    "checkedAt": "2026-12-12T19:17:43.739Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -242,7 +242,7 @@
     "favicon": null,
     "homepage": "https://arcaradiohd.com/radioplayer/index.html",
     "stationUuid": "37749565-26fc-491c-981e-1e8434bb2fb1",
-    "checkedAt": "2026-12-11T20:35:14.378Z",
+    "checkedAt": "2026-12-12T19:17:45.571Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -259,10 +259,27 @@
     "favicon": "https://www.futuraradio.com.gt/assets/img/futura_923.png",
     "homepage": "https://www.futuraradio.com.gt/#/",
     "stationUuid": "3a4bea5a-1aa1-4e73-bc6c-50737a4558f5",
-    "checkedAt": "2026-12-11T20:35:14.927Z",
+    "checkedAt": "2026-12-12T19:17:46.111Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Maranatha Stereo Amen",
+    "url": "https://server.radiogs.net:7042/;",
+    "country": "GT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://cdn-radiotime-logos.tunein.com/s201805q.png",
+    "homepage": "https://tunein.com/radio/Maranatha-Stereo-Amen-s201805/",
+    "stationUuid": "9f9f270f-4338-42f9-9e39-fb41ffba9c8a",
+    "checkedAt": "2026-12-12T19:17:46.307Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Aires Radio Musica Xela",
@@ -278,7 +295,7 @@
     "favicon": "https://www.appcreator24.com/srv/imgs/gen/309761_ico.png?v=28",
     "homepage": "https://aires.radiostream321.com/",
     "stationUuid": "12dcec60-9b7c-4144-8053-a7b754f2092b",
-    "checkedAt": "2026-12-11T20:35:15.725Z",
+    "checkedAt": "2026-12-12T19:17:47.073Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

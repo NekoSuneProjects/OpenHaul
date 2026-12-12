@@ -20,7 +20,7 @@
     "favicon": "https://www.ilef.ankara.edu.tr/wp-content/uploads/sites/264/2020/10/loginlogo.png",
     "homepage": "https://www.ilef.ankara.edu.tr/radyoilef/",
     "stationUuid": "dd10f037-269c-42e0-9bfb-c22726aa8a7c",
-    "checkedAt": "2026-12-11T21:06:14.627Z",
+    "checkedAt": "2026-12-12T19:49:41.635Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -40,7 +40,7 @@
     "favicon": null,
     "homepage": "https://radyonostaljininsesi.blogspot.com/",
     "stationUuid": "1acd6cf8-b847-455e-82fc-ae914199ed40",
-    "checkedAt": "2026-12-11T21:06:15.230Z",
+    "checkedAt": "2026-12-12T19:49:42.116Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -57,10 +57,10 @@
     "favicon": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png",
     "homepage": "https://www.alemfm.com/",
     "stationUuid": "10f4ee63-82fa-413f-a862-14556d5f95b8",
-    "checkedAt": "2026-12-11T21:06:16.302Z",
-    "status": 503,
-    "contentType": "text/html; charset=us-ascii",
-    "lastFailure": "HTTP 503"
+    "checkedAt": "2026-12-12T19:49:43.062Z",
+    "status": 404,
+    "contentType": null,
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "ALEM FM",
@@ -74,10 +74,10 @@
     "favicon": "https://cdn.alemfm.com/resize/407x430/BroadcasterImages/alemprogramsizbuyuk.png",
     "homepage": "https://www.alemfm.com/",
     "stationUuid": "3fa95d90-9b20-4c4c-91c9-1c556f55a084",
-    "checkedAt": "2026-12-11T21:06:16.308Z",
-    "status": 503,
-    "contentType": "text/html; charset=us-ascii",
-    "lastFailure": "HTTP 503"
+    "checkedAt": "2026-12-12T19:49:43.080Z",
+    "status": 404,
+    "contentType": null,
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Ortaca FM",
@@ -91,78 +91,10 @@
     "favicon": null,
     "homepage": "http://www.ortacafm.com.tr/",
     "stationUuid": "9a66018c-6875-4d19-aeac-7fa1a719580e",
-    "checkedAt": "2026-12-11T21:06:17.952Z",
+    "checkedAt": "2026-12-12T19:49:44.739Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radyo Gol",
-    "url": "https://edge1.radyotvonline.net/shoutcast/play/radyogol",
-    "country": "TR",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "turkish",
-    "favicon": "null",
-    "homepage": "https://edge1.radyotvonline.net/shoutcast/play/radyogol",
-    "stationUuid": "87c44288-3030-4e9f-b5af-62fc254fa3f9",
-    "checkedAt": "2026-12-11T21:06:18.828Z",
-    "status": 503,
-    "contentType": "text/html; charset=us-ascii",
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "radyo viva",
-    "url": "https://radyoviva.radyotvonline.net/radyovivaaac",
-    "country": "TR",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://radyoviva.radyotvonline.net/radyovivaaac",
-    "stationUuid": "5c2e0bf5-9635-49e7-80aa-9dbc9793bea3",
-    "checkedAt": "2026-12-11T21:06:18.997Z",
-    "status": 503,
-    "contentType": "text/html; charset=us-ascii",
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "Radyo Viva",
-    "url": "https://edge1.radyotvonline.net/shoutcast/play/radyoviva",
-    "country": "TR",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "https://demo.radyoviva.com.tr/wp-content/uploads/2020/06/radyo-viva.png",
-    "homepage": "https://www.radyoviva.com.tr/",
-    "stationUuid": "989cc154-83bc-4f61-9b42-2ecb3b3739ed",
-    "checkedAt": "2026-12-11T21:06:19.013Z",
-    "status": 503,
-    "contentType": "text/html; charset=us-ascii",
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "Show radio",
-    "url": "https://edge1.radyotvonline.net/shoutcast/play/showradyo",
-    "country": "TR",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://showradyo.com.tr/",
-    "stationUuid": "f403a658-16a9-4d39-a00a-2897c0c7aa05",
-    "checkedAt": "2026-12-11T21:06:19.122Z",
-    "status": 503,
-    "contentType": "text/html; charset=us-ascii",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Slow Turk",
@@ -176,7 +108,7 @@
     "favicon": "https://www.slowturk.com.tr/_next/image?url=https%3A%2F%2Fassets.blupoint.io%2Fimg%2F85%2F330x175%2F6410d8c4310c17000763c62b&w=256&q=75",
     "homepage": "https://www.slowturk.com.tr/",
     "stationUuid": "19af1cc7-2094-401c-9aa5-47402cb5fe39",
-    "checkedAt": "2026-12-11T21:06:19.158Z",
+    "checkedAt": "2026-12-12T19:49:46.008Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -193,7 +125,7 @@
     "favicon": "https://www.slowturk.com.tr/_next/image?url=https%3A%2F%2Fassets.blupoint.io%2Fimg%2F85%2F330x175%2F6410d8c4310c17000763c62b&w=256&q=75",
     "homepage": "https://www.slowturk.com.tr/",
     "stationUuid": "d2dba30c-5bb6-4e65-bd5c-a5de71566b17",
-    "checkedAt": "2026-12-11T21:06:19.210Z",
+    "checkedAt": "2026-12-12T19:49:46.017Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -210,7 +142,7 @@
     "favicon": "https://www.slowturk.com.tr/_next/image?url=https%3A%2F%2Fassets.blupoint.io%2Fimg%2F85%2F330x175%2F6410d8c4310c17000763c62b&w=256&q=75",
     "homepage": "https://www.slowturk.com.tr/",
     "stationUuid": "0d42ef06-c0a4-46f0-a4dd-d5455594c610",
-    "checkedAt": "2026-12-11T21:06:19.239Z",
+    "checkedAt": "2026-12-12T19:49:46.092Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -227,7 +159,7 @@
     "favicon": "https://www.slowturk.com.tr/_next/image?url=https%3A%2F%2Fassets.blupoint.io%2Fimg%2F85%2F330x175%2F6410d8c4310c17000763c62b&w=256&q=75",
     "homepage": "https://www.slowturk.com.tr/",
     "stationUuid": "97f3bb39-24a0-461d-b282-b0ccae5a12c4",
-    "checkedAt": "2026-12-11T21:06:19.244Z",
+    "checkedAt": "2026-12-12T19:49:46.173Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -244,7 +176,7 @@
     "favicon": null,
     "homepage": "https://karnaval.com/radyolar/babyjoy",
     "stationUuid": "df2f2915-1fe3-4aad-9aff-bcbe5bd2298c",
-    "checkedAt": "2026-12-11T21:06:19.679Z",
+    "checkedAt": "2026-12-12T19:49:46.523Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -261,7 +193,7 @@
     "favicon": null,
     "homepage": "http://live.radyofenerbahce.org/html5/",
     "stationUuid": "6cc1ec36-e315-4191-ba52-2c4cb79b3a5f",
-    "checkedAt": "2026-12-11T21:06:20.144Z",
+    "checkedAt": "2026-12-12T19:49:47.016Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -278,7 +210,7 @@
     "favicon": "https://metrofm.com.tr/favicon.ico",
     "homepage": "https://metrofm.com.tr/",
     "stationUuid": "434b73f8-2fc5-40e5-af3c-254b6d603d08",
-    "checkedAt": "2026-12-11T21:06:21.092Z",
+    "checkedAt": "2026-12-12T19:49:48.000Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -295,7 +227,7 @@
     "favicon": null,
     "homepage": "https://numberone.com.tr/",
     "stationUuid": "5509836d-9ca5-4584-bd61-86298fa725b4",
-    "checkedAt": "2026-12-11T21:06:21.199Z",
+    "checkedAt": "2026-12-12T19:49:48.121Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -312,7 +244,7 @@
     "favicon": null,
     "homepage": "https://www.numberone.com.tr/",
     "stationUuid": "0934aa26-d212-441c-a47e-474c3f289bab",
-    "checkedAt": "2026-12-11T21:06:21.223Z",
+    "checkedAt": "2026-12-12T19:49:48.205Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -329,7 +261,7 @@
     "favicon": null,
     "homepage": "https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2f95dcb16_1/playlist.m3u8",
     "stationUuid": "4ee9a854-2f52-43d7-8707-31bed53cb19a",
-    "checkedAt": "2026-12-11T21:06:21.238Z",
+    "checkedAt": "2026-12-12T19:49:48.215Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -346,7 +278,7 @@
     "favicon": null,
     "homepage": "https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2f95dcb16_1/playlist.m3u8",
     "stationUuid": "ce6b6ddb-db52-4dfe-ab54-23bee667744e",
-    "checkedAt": "2026-12-11T21:06:21.276Z",
+    "checkedAt": "2026-12-12T19:49:48.333Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -363,7 +295,7 @@
     "favicon": null,
     "homepage": "https://radiocom.80.yayin.com.tr/",
     "stationUuid": "b4d477b5-fc04-4841-9822-549a9c519ff3",
-    "checkedAt": "2026-12-11T21:06:22.063Z",
+    "checkedAt": "2026-12-12T19:49:49.379Z",
     "status": 404,
     "contentType": "text/plain",
     "lastFailure": "HTTP 404"
@@ -380,7 +312,7 @@
     "favicon": null,
     "homepage": "https://radyo34.radyotvonline.net/radyo34",
     "stationUuid": "4b6dc119-dcef-4a8c-876e-e7a112cb1da0",
-    "checkedAt": "2026-12-11T21:06:22.794Z",
+    "checkedAt": "2026-12-12T19:49:50.264Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -397,7 +329,7 @@
     "favicon": null,
     "homepage": "http://afyonarmonihaber.com/",
     "stationUuid": "4a070d1f-2f41-42dc-adac-c2282788ddec",
-    "checkedAt": "2026-12-11T21:06:23.620Z",
+    "checkedAt": "2026-12-12T19:49:51.131Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -414,7 +346,7 @@
     "favicon": null,
     "homepage": "https://www.radyogunes.com/",
     "stationUuid": "268c3674-cf72-4b55-b1c0-1571808cd6ec",
-    "checkedAt": "2026-12-11T21:06:24.663Z",
+    "checkedAt": "2026-12-12T19:49:52.174Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -431,7 +363,7 @@
     "favicon": null,
     "homepage": "https://yayin.radyoliva.com:3068/stream",
     "stationUuid": "41b114b6-5da8-4deb-bc5a-61ffdfa5c7f1",
-    "checkedAt": "2026-12-11T21:06:24.887Z",
+    "checkedAt": "2026-12-12T19:49:52.388Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -448,7 +380,7 @@
     "favicon": "https://www.radyonetordu.com/tr/wp-content/uploads/2017/03/radionetlogoson150.png",
     "homepage": "https://www.radyonetordu.com/tr/kunye",
     "stationUuid": "ab10c41c-9833-4937-9af7-6edc5c90f027",
-    "checkedAt": "2026-12-11T21:06:25.776Z",
+    "checkedAt": "2026-12-12T19:49:53.265Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -465,7 +397,7 @@
     "favicon": null,
     "homepage": "https://sssx.radyosfer.com/tutkuradyo/",
     "stationUuid": "783e1011-b7a8-4efb-ad39-de7593b442b7",
-    "checkedAt": "2026-12-11T21:06:27.374Z",
+    "checkedAt": "2026-12-12T19:49:54.928Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -488,7 +420,7 @@
     "favicon": null,
     "homepage": "https://www.mavigeceradyosu.com.tr/",
     "stationUuid": "aefd5bff-0644-47c2-8d97-7e590b92871d",
-    "checkedAt": "2026-12-11T21:06:30.470Z",
+    "checkedAt": "2026-12-12T19:49:57.535Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -512,7 +444,7 @@
     "favicon": null,
     "homepage": "http://ilef.ankara.edu.tr/radyoilef/",
     "stationUuid": "962886df-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T21:06:30.743Z",
+    "checkedAt": "2026-12-12T19:49:57.784Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -533,7 +465,7 @@
     "favicon": "http://www.otomobil.com.tr/wp-content/uploads/2012/04/RADYO_TRAFIK_1.jpg",
     "homepage": "http://radyotrafik.com/",
     "stationUuid": "960e285b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T21:06:30.755Z",
+    "checkedAt": "2026-12-12T19:49:57.813Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -552,7 +484,7 @@
     "favicon": "https://www.adafm.com.tr/favicon.png",
     "homepage": "https://www.adafm.com.tr/",
     "stationUuid": "290eaa34-a405-4844-9351-607053e6012c",
-    "checkedAt": "2026-12-11T21:06:30.972Z",
+    "checkedAt": "2026-12-12T19:49:58.142Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -578,34 +510,10 @@
     "favicon": "https://lazuri.app/apple-icon.png",
     "homepage": "https://lazuri.app/radyo",
     "stationUuid": "cc710820-4042-4fb8-adbc-ede52199055c",
-    "checkedAt": "2026-12-11T21:06:32.264Z",
+    "checkedAt": "2026-12-12T19:49:59.224Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Hedgehog Radio",
-    "url": "https://stream.hedgehogradio.com/radio.mp3",
-    "country": "TR",
-    "type": "atmospheric",
-    "tags": [
-      "atmospheric",
-      "darkwave",
-      "doom metal",
-      "gothic metal",
-      "progressive metal",
-      "symphonic metal"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "english",
-    "favicon": "https://hedgehogradio.com/public/art/avatar-400.png",
-    "homepage": "https://hedgehogradio.com/",
-    "stationUuid": "b1760e2d-260e-477e-a31a-87028d4a44ff",
-    "checkedAt": "2026-12-11T21:06:32.370Z",
-    "status": 530,
-    "contentType": "text/html; charset=UTF-8",
-    "lastFailure": "HTTP 530"
   },
   {
     "name": "irvess",
@@ -625,7 +533,7 @@
     "favicon": "https://irvess.com/assets/img/icon-512.png",
     "homepage": "https://irvess.com/",
     "stationUuid": "0677809b-7a09-4151-9aaa-78021b566ed6",
-    "checkedAt": "2026-12-11T21:06:32.372Z",
+    "checkedAt": "2026-12-12T19:49:59.373Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -648,33 +556,10 @@
     "favicon": "https://www.damlachat.com/icon-512.png",
     "homepage": "https://www.damlachat.com/",
     "stationUuid": "271f0513-9d02-46c4-a541-aaa919b64421",
-    "checkedAt": "2026-12-11T21:06:32.693Z",
+    "checkedAt": "2026-12-12T19:49:59.737Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
-  },
-  {
-    "name": "FG 93.8 (Future Generation) mp3 128k",
-    "url": "https://edge1.radyotvonline.net/shoutcast/play/fg",
-    "country": "TR",
-    "type": "chill-out",
-    "tags": [
-      "chill-out",
-      "edm",
-      "no ads",
-      "progressive",
-      "trance"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "english",
-    "favicon": "https://i1.sndcdn.com/avatars-6lAdUGxB5DjlvwWt-6IBY7g-t200x200.jpg",
-    "homepage": "https://www.futuregeneration.net/",
-    "stationUuid": "f0be7682-2aab-45b6-b66a-d4380897a6bc",
-    "checkedAt": "2026-12-11T21:06:32.727Z",
-    "status": 503,
-    "contentType": "text/html; charset=us-ascii",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Can Tv",
@@ -690,7 +575,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "b484174d-2580-4740-894d-7c5f98c4c1fa",
-    "checkedAt": "2026-12-11T21:06:33.577Z",
+    "checkedAt": "2026-12-12T19:50:00.474Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -709,7 +594,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "38909aea-a9a4-45aa-b149-51c3fffdeba1",
-    "checkedAt": "2026-12-11T21:06:33.741Z",
+    "checkedAt": "2026-12-12T19:50:00.599Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -728,7 +613,7 @@
     "favicon": null,
     "homepage": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
     "stationUuid": "7eb0b049-9a60-4acb-9cc0-22074d6aee8a",
-    "checkedAt": "2026-12-11T21:06:33.915Z",
+    "checkedAt": "2026-12-12T19:50:00.827Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -748,7 +633,7 @@
     "favicon": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic-media.streema.com%2Fmedia%2Fcache%2F67%2F92%2F67927d9794c4535218ca4dfc85e58c1c.jpg&f=1&nofb=1&ipt=199dd090ea0b2d9b521c7b84cc0e2838c2b42aacd8a2ff4a04f2ea06a32ae0b6",
     "homepage": "http://eskiweb.radyo.itu.edu.tr/v1/klasik/index.html",
     "stationUuid": "6d8f8858-7f5f-4223-956a-73ecd2b23b21",
-    "checkedAt": "2026-12-11T21:06:33.938Z",
+    "checkedAt": "2026-12-12T19:50:00.838Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -767,7 +652,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "2b6a1628-dce1-48c4-bafc-9e2a37c25bd4",
-    "checkedAt": "2026-12-11T21:06:34.273Z",
+    "checkedAt": "2026-12-12T19:50:01.357Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -786,10 +671,33 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "3bc2e65e-76da-4b32-89f6-0fde42ec19c0",
-    "checkedAt": "2026-12-11T21:06:34.445Z",
+    "checkedAt": "2026-12-12T19:50:01.544Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Tarsus FM",
+    "url": "https://tarsusfm.80.yayin.com.tr//stream",
+    "country": "TR",
+    "type": "country music",
+    "tags": [
+      "country music",
+      "musiki",
+      "regional music",
+      "regional radio",
+      "türkü"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "türkish",
+    "favicon": "https://tarsusfm.com.tr/favicon.ico",
+    "homepage": "https://tarsusfm.com.tr/",
+    "stationUuid": "ea36dc14-cf97-4e57-b0e0-9b21a52344e6",
+    "checkedAt": "2026-12-12T19:50:02.347Z",
+    "status": 404,
+    "contentType": "text/plain; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "KURAN ve TÜRKÇE MEAL",
@@ -807,7 +715,7 @@
     "favicon": "http://baser.org/Kuran.jpg",
     "homepage": "http://baser.org/",
     "stationUuid": "d7e6ec7b-7ea8-4442-b046-c2a149b24c7f",
-    "checkedAt": "2026-12-11T21:06:35.400Z",
+    "checkedAt": "2026-12-12T19:50:02.611Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -826,7 +734,7 @@
     "favicon": "http://baser.org/favicon.ico",
     "homepage": "http://baser.org/",
     "stationUuid": "c0aa78c7-8461-4c36-a85a-b651f2f5fa39",
-    "checkedAt": "2026-12-11T21:06:35.413Z",
+    "checkedAt": "2026-12-12T19:50:02.613Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -850,7 +758,7 @@
     "favicon": null,
     "homepage": "https://www.semerkandradyo.com.tr/",
     "stationUuid": "e88f008a-4fc6-11e9-a4d7-52543be04c81",
-    "checkedAt": "2026-12-11T21:06:35.453Z",
+    "checkedAt": "2026-12-12T19:50:02.627Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -875,7 +783,7 @@
     "favicon": "https://www.radyodinle.one/img/205x205/igdir-fm.jpg",
     "homepage": "https://www.facebook.com/IGDIR.FM",
     "stationUuid": "306a62ba-58c5-4eec-bc21-d5a8718ac458",
-    "checkedAt": "2026-12-11T21:06:36.554Z",
+    "checkedAt": "2026-12-12T19:50:03.713Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -895,7 +803,7 @@
     "favicon": "https://www.canliradyodinle.fm/wp-content/uploads/gol-radyo.jpg",
     "homepage": "https://bingolradyo.com/",
     "stationUuid": "a2d61d9a-9ddd-4838-8d4a-ed950c48d861",
-    "checkedAt": "2026-12-11T21:06:36.837Z",
+    "checkedAt": "2026-12-12T19:50:04.217Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -917,7 +825,7 @@
     "favicon": "https://halkinsesiradyo.org/wp-content/uploads/2024/12/WhatsApp-Image-2023-06-02-at-18.26.17.webp",
     "homepage": "https://halkinsesiradyo.org/",
     "stationUuid": "51ed1268-f5f2-48cf-8b8c-529f2a872384",
-    "checkedAt": "2026-12-11T21:06:36.891Z",
+    "checkedAt": "2026-12-12T19:50:04.270Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -936,32 +844,32 @@
     "favicon": null,
     "homepage": "https://radyoyalova.com/",
     "stationUuid": "2724a1ac-9f70-40b7-bba9-f75325e56faf",
-    "checkedAt": "2026-12-11T21:06:37.616Z",
+    "checkedAt": "2026-12-12T19:50:04.910Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
   },
   {
-    "name": "Radyo Yaren",
-    "url": "https://sslyayin.radyoyayini.com:7097/stream",
+    "name": "Yaren FM",
+    "url": "https://yarenfmn.80.yayin.com.tr//stream",
     "country": "TR",
-    "type": "folk",
+    "type": "folk music",
     "tags": [
-      "folk",
-      "oyun havası",
-      "türk halk müziği",
+      "folk music",
+      "local radio",
+      "regional music",
       "türkü"
     ],
-    "codec": "AAC+",
-    "bitrate": 96,
+    "codec": "MP3",
+    "bitrate": 128,
     "language": "turkish",
-    "favicon": null,
-    "homepage": "https://radyoyaren.com.tr/",
-    "stationUuid": "f98e9c03-6014-4a91-b19d-a44e13130d7a",
-    "checkedAt": "2026-12-11T21:06:37.661Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
+    "favicon": "https://tarsusfm.com.tr/favicon.ico",
+    "homepage": "https://tarsusfm.com.tr/",
+    "stationUuid": "1cc2e54d-0843-4606-b86c-5947908b27b0",
+    "checkedAt": "2026-12-12T19:50:05.416Z",
+    "status": 404,
+    "contentType": "text/plain; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "SZC",
@@ -982,7 +890,7 @@
     "favicon": null,
     "homepage": "https://www.szctv.com.tr/",
     "stationUuid": "8c399031-7342-47b7-b8e5-b6690dc9e9a0",
-    "checkedAt": "2026-12-11T21:06:38.246Z",
+    "checkedAt": "2026-12-12T19:50:05.643Z",
     "status": 404,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 404"
@@ -1003,7 +911,7 @@
     "favicon": null,
     "homepage": "https://firatfm.com.tr/",
     "stationUuid": "ec87d8d3-757c-41cd-b7de-c313adbc0f84",
-    "checkedAt": "2026-12-11T21:06:38.547Z",
+    "checkedAt": "2026-12-12T19:50:06.119Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1023,7 +931,7 @@
     "favicon": null,
     "homepage": "https://www.radyo2000.com.tr/",
     "stationUuid": "2fe55dc1-e247-424a-be5d-575ee46f21e2",
-    "checkedAt": "2026-12-11T21:06:38.661Z",
+    "checkedAt": "2026-12-12T19:50:06.217Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1044,7 +952,7 @@
     "favicon": null,
     "homepage": "https://www.cagrifm.com.tr/",
     "stationUuid": "58424e47-51db-41e6-9042-efcbdc9c1a2d",
-    "checkedAt": "2026-12-11T21:06:39.044Z",
+    "checkedAt": "2026-12-12T19:50:06.618Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1063,7 +971,7 @@
     "favicon": null,
     "homepage": "https://acsradyo.com/",
     "stationUuid": "c9e14543-dbaf-4173-9d3a-68344f1a1776",
-    "checkedAt": "2026-12-11T21:06:39.297Z",
+    "checkedAt": "2026-12-12T19:50:06.925Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1082,7 +990,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "c7dadc87-3c43-46f5-aa24-91e0fa9a7643",
-    "checkedAt": "2026-12-11T21:06:39.376Z",
+    "checkedAt": "2026-12-12T19:50:07.012Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1101,7 +1009,7 @@
     "favicon": "https://www.canliradyolardinle.com/img/205x205/bizim-iller-radyo.jpg",
     "homepage": "http://www.bizimiller.com.tr/",
     "stationUuid": "c361e986-4575-46c4-8021-4867daf1868e",
-    "checkedAt": "2026-12-11T21:06:40.406Z",
+    "checkedAt": "2026-12-12T19:50:08.044Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1120,7 +1028,7 @@
     "favicon": "https://www.canliradyolardinle.com/img/205x205/bizim-iller-radyo.jpg",
     "homepage": "http://www.bizimiller.com.tr/",
     "stationUuid": "2bacf060-eea9-4464-96f0-b229357944d2",
-    "checkedAt": "2026-12-11T21:06:40.414Z",
+    "checkedAt": "2026-12-12T19:50:08.073Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1139,7 +1047,7 @@
     "favicon": "https://www.canliradyolardinle.com/img/205x205/bizim-iller-radyo.jpg",
     "homepage": "http://yayin.yayindakiler.com:4078/home.html?sid=1",
     "stationUuid": "3280070b-d541-4f37-9b5f-43491f422bd0",
-    "checkedAt": "2026-12-11T21:06:40.528Z",
+    "checkedAt": "2026-12-12T19:50:08.095Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1158,7 +1066,7 @@
     "favicon": "https://www.canliradyolardinle.com/img/205x205/bizim-iller-radyo.jpg",
     "homepage": "http://yayin.yayindakiler.com:4078/index.html?sid=1",
     "stationUuid": "3db5c582-d185-4aa8-a97a-cb0d83485052",
-    "checkedAt": "2026-12-11T21:06:40.530Z",
+    "checkedAt": "2026-12-12T19:50:08.178Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1177,7 +1085,7 @@
     "favicon": "https://www.canliradyolardinle.com/img/205x205/bizim-iller-radyo.jpg",
     "homepage": "https://soundcloud.com/bizimillerradyo",
     "stationUuid": "8ec988d7-1eff-41d9-828a-fd53fc15eeb0",
-    "checkedAt": "2026-12-11T21:06:40.534Z",
+    "checkedAt": "2026-12-12T19:50:08.211Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1196,7 +1104,7 @@
     "favicon": "https://www.canliradyolardinle.com/img/205x205/bizim-iller-radyo.jpg",
     "homepage": "http://bizimiller.com.tr/",
     "stationUuid": "3d26a253-3461-4f37-a462-18a75d1e6d4c",
-    "checkedAt": "2026-12-11T21:06:40.585Z",
+    "checkedAt": "2026-12-12T19:50:08.230Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1215,7 +1123,7 @@
     "favicon": "https://www.canliradyodinle.fm/wp-content/uploads/safak-radyo-kayseri.jpg",
     "homepage": "http://www.safakradyo.com/",
     "stationUuid": "d9eb277b-f0d6-4c02-aeaa-273521944bec",
-    "checkedAt": "2026-12-11T21:06:40.885Z",
+    "checkedAt": "2026-12-12T19:50:08.525Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1238,7 +1146,7 @@
     "favicon": null,
     "homepage": "http://modyan.com/",
     "stationUuid": "9056e9ee-3859-11e8-bb9b-52543be04c81",
-    "checkedAt": "2026-12-11T21:06:41.042Z",
+    "checkedAt": "2026-12-12T19:50:08.654Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1255,7 +1163,7 @@
     "favicon": null,
     "homepage": "https://sssx.radyosfer.com/banazdostfm/stream",
     "stationUuid": "982901c7-0d99-4dc7-b0d4-868df964e13f",
-    "checkedAt": "2026-12-11T21:06:42.489Z",
+    "checkedAt": "2026-12-12T19:50:10.049Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1272,7 +1180,7 @@
     "favicon": null,
     "homepage": "https://sssx.radyosfer.com/burdurfm/stream",
     "stationUuid": "b21891f2-2a92-4497-9e02-c8b103968f31",
-    "checkedAt": "2026-12-11T21:06:42.764Z",
+    "checkedAt": "2026-12-12T19:50:10.460Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1289,7 +1197,7 @@
     "favicon": null,
     "homepage": "https://radyo.yayin.com.tr:5926/",
     "stationUuid": "38c54239-74cd-4472-93b0-93bdd6b9d55b",
-    "checkedAt": "2026-12-11T21:06:43.080Z",
+    "checkedAt": "2026-12-12T19:50:10.760Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1306,7 +1214,7 @@
     "favicon": "https://www.damarturkfm.com/favicon.ico",
     "homepage": "https://www.damarturkfm.com/",
     "stationUuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
-    "checkedAt": "2026-12-11T21:06:43.442Z",
+    "checkedAt": "2026-12-12T19:50:11.148Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1323,7 +1231,7 @@
     "favicon": null,
     "homepage": "https://www.radyodeniz.com.tr/",
     "stationUuid": "12d61660-cf20-4261-b4a5-84cb7a429404",
-    "checkedAt": "2026-12-11T21:06:43.942Z",
+    "checkedAt": "2026-12-12T19:50:12.226Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1340,7 +1248,7 @@
     "favicon": null,
     "homepage": "https://stream.radiojar.com/cg24hdbwa0hvv",
     "stationUuid": "577aa633-ae8e-4452-9eee-7d98d39e721f",
-    "checkedAt": "2026-12-11T21:06:44.596Z",
+    "checkedAt": "2026-12-12T19:50:12.603Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1357,7 +1265,7 @@
     "favicon": null,
     "homepage": "https://edizfm.com/",
     "stationUuid": "c2286de3-0486-4243-a1b9-44e858537f49",
-    "checkedAt": "2026-12-11T21:06:44.720Z",
+    "checkedAt": "2026-12-12T19:50:12.704Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1374,7 +1282,7 @@
     "favicon": null,
     "homepage": "https://ssl16.ozelip.com/asistan/stream/914fcb8228b91c6fe05b3bd0fa85299c",
     "stationUuid": "1118ceba-eda2-4079-8972-55a9d2632404",
-    "checkedAt": "2026-12-11T21:06:45.287Z",
+    "checkedAt": "2026-12-12T19:50:13.362Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1391,7 +1299,7 @@
     "favicon": null,
     "homepage": "https://canli.radyogenclik.com:9000/",
     "stationUuid": "89d50a21-18fa-483e-bfa6-1cee8519866e",
-    "checkedAt": "2026-12-11T21:06:45.847Z",
+    "checkedAt": "2026-12-12T19:50:13.695Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1408,7 +1316,7 @@
     "favicon": null,
     "homepage": "https://sssx.radyosfer.com/gurbetcifm/",
     "stationUuid": "2819a537-4bb1-4ace-9e46-6d878293facf",
-    "checkedAt": "2026-12-11T21:06:46.035Z",
+    "checkedAt": "2026-12-12T19:50:13.950Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1425,7 +1333,7 @@
     "favicon": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic-media.streema.com%2Fmedia%2Fcache%2F67%2F92%2F67927d9794c4535218ca4dfc85e58c1c.jpg&f=1&nofb=1&ipt=199dd090ea0b2d9b521c7b84cc0e2838c2b42aacd8a2ff4a04f2ea06a32ae0b6",
     "homepage": "http://eskiweb.radyo.itu.edu.tr/v1/klasik/index.html",
     "stationUuid": "23f34553-6c06-46dd-9fe8-99cf0807c112",
-    "checkedAt": "2026-12-11T21:06:46.828Z",
+    "checkedAt": "2026-12-12T19:50:14.621Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1442,7 +1350,7 @@
     "favicon": "https://kampusfm.gumushane.edu.tr/media/thumbnails/kampusfm_logo.png.1400x270_q100.png",
     "homepage": "https://kampusfm.gumushane.edu.tr/",
     "stationUuid": "6c5a88c9-c1e3-407d-b3ba-07f8e07370ca",
-    "checkedAt": "2026-12-11T21:06:48.835Z",
+    "checkedAt": "2026-12-12T19:50:15.687Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1459,10 +1367,27 @@
     "favicon": "https://i.ibb.co/0jL5ZynT/logo.png",
     "homepage": "https://stream.casthost.net/",
     "stationUuid": "d79acec3-f4c0-4b48-b030-8071d67d4181",
-    "checkedAt": "2026-12-11T21:06:48.935Z",
+    "checkedAt": "2026-12-12T19:50:15.821Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "KENT RADYO",
+    "url": "https://anadolu.liderhost.com.tr:10906/",
+    "country": "TR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://kentradyomersin.com/",
+    "stationUuid": "7ae6b7bf-8629-4024-a9a8-ce62099b3b7e",
+    "checkedAt": "2026-12-12T19:50:16.042Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "KLAS RADİO TURKEY",
@@ -1476,10 +1401,10 @@
     "favicon": null,
     "homepage": "https://anadolu.liderhost.com.tr:10929/",
     "stationUuid": "429d64ec-d941-4b51-ac44-5f20e95f2f79",
-    "checkedAt": "2026-12-11T21:06:50.894Z",
+    "checkedAt": "2026-12-12T19:50:17.173Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "KURAN VE MEAL",
@@ -1493,7 +1418,7 @@
     "favicon": "http://baser.org/favicon.ico",
     "homepage": "http://baser.org/",
     "stationUuid": "1ded7dfc-ef59-43ff-a982-b48e1cda3e6a",
-    "checkedAt": "2026-12-11T21:06:51.151Z",
+    "checkedAt": "2026-12-12T19:50:17.665Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1510,7 +1435,7 @@
     "favicon": null,
     "homepage": "https://radio.lateradio.live/;",
     "stationUuid": "d2735526-f82d-43e2-85b2-15f56504c889",
-    "checkedAt": "2026-12-11T21:06:51.222Z",
+    "checkedAt": "2026-12-12T19:50:17.719Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1527,7 +1452,7 @@
     "favicon": null,
     "homepage": "https://radyoserver3.okeylisans.com:14000/8552/;",
     "stationUuid": "ca65951c-408b-43cc-be1e-b4633c4bca64",
-    "checkedAt": "2026-12-11T21:06:51.474Z",
+    "checkedAt": "2026-12-12T19:50:18.666Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1544,7 +1469,7 @@
     "favicon": "https://yt3.googleusercontent.com/ZzE0NDKojssDQUdsUHRN_wamUGEcw1Btzx8hno612Nxm-OLAtm_7KS1fjHlA7K9Pac3Y0etR8Q=s900-c-k-c0x00ffffff-no-rj",
     "homepage": "http://radyo.mersin.edu.tr/",
     "stationUuid": "2909d57b-e94f-40e6-b0a1-4bf870461e39",
-    "checkedAt": "2026-12-11T21:06:51.908Z",
+    "checkedAt": "2026-12-12T19:50:19.148Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1561,7 +1486,7 @@
     "favicon": "https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_884.png?v=5",
     "homepage": "https://omuradyo.com.tr/canliyayin.asp",
     "stationUuid": "da32fe6d-2c0d-4ffa-bf9d-b408e077417c",
-    "checkedAt": "2026-12-11T21:06:52.478Z",
+    "checkedAt": "2026-12-12T19:50:19.725Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1578,7 +1503,7 @@
     "favicon": null,
     "homepage": "https://live.sinirsizhost.com/8036/stream",
     "stationUuid": "33f6ba1e-b11d-4df5-9b80-b1ba2faf9211",
-    "checkedAt": "2026-12-11T21:06:52.683Z",
+    "checkedAt": "2026-12-12T19:50:19.915Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1595,7 +1520,24 @@
     "favicon": null,
     "homepage": "https://anadolu.liderhost.com.tr:10921/;",
     "stationUuid": "8e8dddce-50c3-4684-b51c-2dab05736a65",
-    "checkedAt": "2026-12-11T21:06:52.900Z",
+    "checkedAt": "2026-12-12T19:50:20.163Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "RADYO B",
+    "url": "https://radyob.ozelip.com.tr/8042/stream",
+    "country": "TR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radyob.ozelip.com.tr/8042/stream",
+    "stationUuid": "137a4a3f-7685-4616-917a-dfb001b7a90d",
+    "checkedAt": "2026-12-12T19:50:22.250Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1612,7 +1554,7 @@
     "favicon": null,
     "homepage": "https://sssx.radyosfer.com/radyocaglar/stream",
     "stationUuid": "d373a4a9-0328-42f7-832a-e4b3282da042",
-    "checkedAt": "2026-12-11T21:06:54.828Z",
+    "checkedAt": "2026-12-12T19:50:22.461Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1629,7 +1571,7 @@
     "favicon": "https://www.davulalan.com/wp-content/uploads/2025/11/Radyo-Davualan-1.png",
     "homepage": "https://www.davulalan.com/tarihimiz",
     "stationUuid": "5e805017-9d5e-440e-a3a4-da12878fb17f",
-    "checkedAt": "2026-12-11T21:06:55.009Z",
+    "checkedAt": "2026-12-12T19:50:22.621Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1646,7 +1588,7 @@
     "favicon": null,
     "homepage": "https://anadolu.liderhost.com.tr:8358/",
     "stationUuid": "0a79a954-3e10-49a0-956c-9a7318e3bc04",
-    "checkedAt": "2026-12-11T21:06:55.325Z",
+    "checkedAt": "2026-12-12T19:50:22.985Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1663,7 +1605,7 @@
     "favicon": "https://pazargencradyo.com/images/genc_logo.png",
     "homepage": "https://pazargencradyo.com/",
     "stationUuid": "3e8dd945-bb10-47d8-b380-4c41f118bac8",
-    "checkedAt": "2026-12-11T21:06:55.398Z",
+    "checkedAt": "2026-12-12T19:50:23.087Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1680,7 +1622,7 @@
     "favicon": null,
     "homepage": "http://radyogercek.com/",
     "stationUuid": "710f33b9-d5b3-4b3e-be13-29215a69ee01",
-    "checkedAt": "2026-12-11T21:06:55.479Z",
+    "checkedAt": "2026-12-12T19:50:23.161Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1697,7 +1639,7 @@
     "favicon": "https://radyogokturk.com/dinle/doc/avatar.jpg",
     "homepage": "https://www.radyogokturk.com/",
     "stationUuid": "38233bd5-104c-420e-af33-7af24b90ec67",
-    "checkedAt": "2026-12-11T21:06:55.498Z",
+    "checkedAt": "2026-12-12T19:50:23.165Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1714,7 +1656,7 @@
     "favicon": null,
     "homepage": "https://radyo.yayindakiler.com:4118/",
     "stationUuid": "950a337b-ced9-4966-bc23-34c1e5ecf865",
-    "checkedAt": "2026-12-11T21:06:55.587Z",
+    "checkedAt": "2026-12-12T19:50:23.232Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1731,7 +1673,7 @@
     "favicon": null,
     "homepage": "https://radyo.yayindakiler.com:4118/",
     "stationUuid": "ff44edd5-1e07-48ba-9a83-38435811660e",
-    "checkedAt": "2026-12-11T21:06:55.591Z",
+    "checkedAt": "2026-12-12T19:50:23.246Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1748,7 +1690,7 @@
     "favicon": "null",
     "homepage": "https://radyokarabali.net/",
     "stationUuid": "0e086ad4-2575-4437-b6db-796770537ea5",
-    "checkedAt": "2026-12-11T21:06:55.699Z",
+    "checkedAt": "2026-12-12T19:50:23.366Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1765,7 +1707,7 @@
     "favicon": null,
     "homepage": "https://yayin.radiolight.net:8005/live",
     "stationUuid": "3812453c-cfdc-4686-a797-41c4ae384c6a",
-    "checkedAt": "2026-12-11T21:06:55.772Z",
+    "checkedAt": "2026-12-12T19:50:23.433Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1782,7 +1724,7 @@
     "favicon": null,
     "homepage": "https://megaradyoiskenderun.ozelip.com/8024/stream",
     "stationUuid": "73e22b2e-7d9e-4f69-a9fd-4d8675579aea",
-    "checkedAt": "2026-12-11T21:06:55.896Z",
+    "checkedAt": "2026-12-12T19:50:23.592Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1799,7 +1741,7 @@
     "favicon": null,
     "homepage": "https://live.sinirsizhost.com/8042/stream",
     "stationUuid": "4d48c1bd-ec23-40ac-bdf2-000255a053bc",
-    "checkedAt": "2026-12-11T21:06:55.967Z",
+    "checkedAt": "2026-12-12T19:50:23.613Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1816,7 +1758,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "943a244d-171c-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T21:06:56.332Z",
+    "checkedAt": "2026-12-12T19:50:24.006Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1833,7 +1775,7 @@
     "favicon": null,
     "homepage": "https://sssx.radyosfer.com/tokatfm/stream",
     "stationUuid": "9172c11e-e995-4f64-8a64-86abbaf8466d",
-    "checkedAt": "2026-12-11T21:06:57.125Z",
+    "checkedAt": "2026-12-12T19:50:24.647Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1850,7 +1792,7 @@
     "favicon": null,
     "homepage": "https://stream.zeno.fm/528but9e7motv",
     "stationUuid": "cb004a3a-8480-484a-b449-322363901e39",
-    "checkedAt": "2026-12-11T21:06:57.213Z",
+    "checkedAt": "2026-12-12T19:50:24.841Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1867,7 +1809,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "2adbdfbb-1b24-479d-b956-f175c4bb2590",
-    "checkedAt": "2026-12-11T21:06:57.522Z",
+    "checkedAt": "2026-12-12T19:50:25.094Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1884,7 +1826,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "5483caa9-b021-4351-94d5-0da5649e3f11",
-    "checkedAt": "2026-12-11T21:06:57.534Z",
+    "checkedAt": "2026-12-12T19:50:25.097Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1901,7 +1843,7 @@
     "favicon": "http://miracfm.com/",
     "homepage": "https://www.miracfm.com/index.php",
     "stationUuid": "8dd5c769-27eb-403b-bcb0-c4da623cf84c",
-    "checkedAt": "2026-12-11T21:06:59.027Z",
+    "checkedAt": "2026-12-12T19:50:26.188Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1921,7 +1863,7 @@
     "favicon": "https://www.canliradyodinle.fm/wp-content/uploads/koroglu-fm.jpg",
     "homepage": "https://www.canliradyodinle.fm/radyo-cal?type=shouthtml&radyoid=8278&yayinno=1",
     "stationUuid": "1a1ade69-4796-4185-9793-ea9ca970ce02",
-    "checkedAt": "2026-12-11T21:06:59.595Z",
+    "checkedAt": "2026-12-12T19:50:26.754Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1940,7 +1882,7 @@
     "favicon": null,
     "homepage": "https://www.numberone.com.tr/2015/12/17/nr1-turk-fm-dinle-canli-radyo-dinle/",
     "stationUuid": "4bead555-fefa-401b-b9e1-e5f525c714b8",
-    "checkedAt": "2026-12-11T21:06:59.624Z",
+    "checkedAt": "2026-12-12T19:50:26.779Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1961,7 +1903,7 @@
     "favicon": null,
     "homepage": "https://www.virginradioturkiye.com/",
     "stationUuid": "5eb594b6-e2b3-4468-b6c5-79d5036cf736",
-    "checkedAt": "2026-12-11T21:07:01.046Z",
+    "checkedAt": "2026-12-12T19:50:28.082Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1980,7 +1922,7 @@
     "favicon": "https://teosfm.com/favicon.ico",
     "homepage": "https://teosfm.com/",
     "stationUuid": "cb88da85-37d9-4d62-ad11-e9b8a7fd5b75",
-    "checkedAt": "2026-12-11T21:07:01.324Z",
+    "checkedAt": "2026-12-12T19:50:28.333Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2001,7 +1943,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radyo+2000&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "4f034c01-55a1-485e-8151-59d05f2645f1",
-    "checkedAt": "2026-12-11T21:07:03.065Z",
+    "checkedAt": "2026-12-12T19:50:30.123Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2020,7 +1962,7 @@
     "favicon": "http://www.radyo.itu.edu.tr/Sitefinity/WebsiteTemplates/GenelTemplate/App_Themes/ITUGenelTemplate/Images/favicon.ico",
     "homepage": "http://www.radyo.itu.edu.tr/",
     "stationUuid": "39e9fafe-85ca-422b-b448-20f47c67c47c",
-    "checkedAt": "2026-12-11T21:07:05.223Z",
+    "checkedAt": "2026-12-12T19:50:31.759Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2039,7 +1981,7 @@
     "favicon": null,
     "homepage": "http://www.radyospor.com/",
     "stationUuid": "960e5bb2-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T21:07:05.614Z",
+    "checkedAt": "2026-12-12T19:50:32.098Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2058,10 +2000,27 @@
     "favicon": null,
     "homepage": "https://www.instagram.com/alanyafm106/",
     "stationUuid": "df45d115-f1ee-4467-b6c8-b8b9115e909b",
-    "checkedAt": "2026-12-11T21:07:06.207Z",
+    "checkedAt": "2026-12-12T19:50:32.439Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "DateLine IP",
+    "url": "https://stream.datelineip.com/hls/datelineip/live.m3u8",
+    "country": "TR",
+    "type": "UNKNOWN",
+    "tags": [],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://www.datelineip.com/",
+    "stationUuid": "4e441be5-8124-43d8-984a-319413392c3d",
+    "checkedAt": "2026-12-12T19:50:33.311Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "EGE KAMPÜS",
@@ -2075,7 +2034,7 @@
     "favicon": null,
     "homepage": "https://stream.ege.edu.tr/hls/rek.m3u8",
     "stationUuid": "38a8e550-3a2e-476d-86b3-5016a4a5ee6a",
-    "checkedAt": "2026-12-11T21:07:07.253Z",
+    "checkedAt": "2026-12-12T19:50:33.488Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2092,7 +2051,7 @@
     "favicon": null,
     "homepage": "https://live.radyofenomen.com/fenomenrap/abr/fenomenrap/128/chunks.m3u8",
     "stationUuid": "bd54a457-92ce-433c-aab6-f625518dbbad",
-    "checkedAt": "2026-12-11T21:07:07.592Z",
+    "checkedAt": "2026-12-12T19:50:33.747Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2109,7 +2068,7 @@
     "favicon": "https://www.ligradyo.com.tr/assets/img/ligradyo-apple-touch-icon.png",
     "homepage": "https://www.ligradyo.com.tr/",
     "stationUuid": "d220e7fc-cfc3-48c0-895a-ec109709936d",
-    "checkedAt": "2026-12-11T21:07:07.689Z",
+    "checkedAt": "2026-12-12T19:50:33.942Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2126,7 +2085,7 @@
     "favicon": null,
     "homepage": "https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e3ed520608_1/playlist.m3u8",
     "stationUuid": "a415514b-30e0-4d07-9b0f-9e13c4b5af9f",
-    "checkedAt": "2026-12-11T21:07:07.692Z",
+    "checkedAt": "2026-12-12T19:50:33.999Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2143,7 +2102,7 @@
     "favicon": null,
     "homepage": "https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e3e06878b9_1/playlist.m3u8",
     "stationUuid": "584e9b87-5d40-486e-a35f-c3e93974ce62",
-    "checkedAt": "2026-12-11T21:07:07.728Z",
+    "checkedAt": "2026-12-12T19:50:34.115Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2160,7 +2119,7 @@
     "favicon": "https://cdn.powergroup.com.tr/image/100x100/powerapp/channels/v3/inverse/logo_37.png?v=716",
     "homepage": "https://www.powerapp.com.tr/",
     "stationUuid": "c7cca8f9-2e40-4f3e-9834-be8bc2bad704",
-    "checkedAt": "2026-12-11T21:07:07.754Z",
+    "checkedAt": "2026-12-12T19:50:34.162Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2177,7 +2136,7 @@
     "favicon": "https://cdn.powergroup.com.tr/image/100x100/powerapp/channels/v3/inverse/logo_37.png?v=716",
     "homepage": "https://www.powerapp.com.tr/",
     "stationUuid": "dd307ed2-052d-4373-85c6-24f15f96d89c",
-    "checkedAt": "2026-12-11T21:07:07.889Z",
+    "checkedAt": "2026-12-12T19:50:34.172Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2194,7 +2153,7 @@
     "favicon": null,
     "homepage": "https://semerkandradyo.com.tr/",
     "stationUuid": "2072d084-1863-4c73-ad67-2b5a0ab5fe70",
-    "checkedAt": "2026-12-11T21:07:08.051Z",
+    "checkedAt": "2026-12-12T19:50:34.517Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"

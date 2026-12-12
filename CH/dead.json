@@ -16,7 +16,7 @@
     "favicon": null,
     "homepage": "https://www.flashbackfm.ch/",
     "stationUuid": "aa5f5294-8a35-4844-9294-92e4659b13d7",
-    "checkedAt": "2026-12-11T20:05:17.054Z",
+    "checkedAt": "2026-12-12T18:47:45.211Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -37,7 +37,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/00s",
     "stationUuid": "a44d0646-bdf8-43fb-9633-aa18e7e3f098",
-    "checkedAt": "2026-12-11T20:05:17.178Z",
+    "checkedAt": "2026-12-12T18:47:45.354Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -58,7 +58,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/10s",
     "stationUuid": "1592a3e3-5d08-4301-a588-b9e0901f6cf8",
-    "checkedAt": "2026-12-11T20:05:17.316Z",
+    "checkedAt": "2026-12-12T18:47:45.473Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -79,7 +79,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/",
     "stationUuid": "f7e1ac7c-2fcf-4e09-992b-82eec6428886",
-    "checkedAt": "2026-12-11T20:05:17.384Z",
+    "checkedAt": "2026-12-12T18:47:45.538Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -104,7 +104,7 @@
     "favicon": "https://flowstateradio.net/assets/img/station/chill-logo-128.png",
     "homepage": "https://flowstateradio.net/",
     "stationUuid": "390cacf0-a566-40e2-bb7c-d67259210662",
-    "checkedAt": "2026-12-11T20:05:17.407Z",
+    "checkedAt": "2026-12-12T18:47:45.553Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -129,7 +129,7 @@
     "favicon": "https://flowstateradio.net/assets/img/station/classical-logo-128.png",
     "homepage": "https://flowstateradio.net/",
     "stationUuid": "99c52d95-e7a5-480e-8c41-3a2b88ff8f7a",
-    "checkedAt": "2026-12-11T20:05:17.432Z",
+    "checkedAt": "2026-12-12T18:47:45.580Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -154,10 +154,32 @@
     "favicon": "https://flowstateradio.net/assets/img/station/house-logo-128.png",
     "homepage": "https://flowstateradio.net/",
     "stationUuid": "deac0e99-2625-4925-bec7-a817d2800048",
-    "checkedAt": "2026-12-11T20:05:17.464Z",
+    "checkedAt": "2026-12-12T18:47:45.627Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "KTfm Geneva - THE BEST OF 70'S AND 80'S",
+    "url": "https://ktfm.ice.infomaniak.ch/ktfm-high.mp3",
+    "country": "CH",
+    "type": "70s",
+    "tags": [
+      "70s",
+      "70s disco",
+      "80s",
+      "disco"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://i0.wp.com/ktfm-radio.ch/wp-content/uploads/2019/12/KTFM-1.png?fit=50%2C50&ssl=1",
+    "homepage": "https://ktfm-radio.ch/",
+    "stationUuid": "0a29e7a5-96b9-45a6-a8e5-86611b2f31ff",
+    "checkedAt": "2026-12-12T18:47:45.837Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Energy 80s",
@@ -175,7 +197,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/80s",
     "stationUuid": "8d71fbe2-1037-4438-9a39-e091675dbec9",
-    "checkedAt": "2026-12-11T20:05:18.029Z",
+    "checkedAt": "2026-12-12T18:47:46.166Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -196,7 +218,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/90s",
     "stationUuid": "a69b2d8f-c9e9-4f91-9e79-48e466ea6746",
-    "checkedAt": "2026-12-11T20:05:18.358Z",
+    "checkedAt": "2026-12-12T18:47:46.532Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -213,10 +235,10 @@
     "favicon": "https://luxradio.ch/wp-content/uploads/2022/03/Logo-Colour.png",
     "homepage": "https://luxradio.ch/",
     "stationUuid": "33c26dd3-284e-42aa-8491-7eff1e082c47",
-    "checkedAt": "2026-12-11T20:05:20.030Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-12T18:47:48.150Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "GDS.FM",
@@ -237,33 +259,10 @@
     "favicon": "http://www.gds.fm/_nuxt/icons/icon_64x64.96821f.png",
     "homepage": "http://www.gds.fm/",
     "stationUuid": "96147651-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:21.139Z",
+    "checkedAt": "2026-12-12T18:47:49.187Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "hifreaksradio",
-    "url": "https://stream.laut.fm/hifreaksradio",
-    "country": "CH",
-    "type": "alternative",
-    "tags": [
-      "alternative",
-      "indie",
-      "rock",
-      "songwriter",
-      "world music"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "english,german",
-    "favicon": null,
-    "homepage": "https://laut.fm/",
-    "stationUuid": "a3fa1510-b4ce-4766-9104-cc6b26a42e5a",
-    "checkedAt": "2026-12-11T20:05:21.556Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Rockit Radio Switzerland",
@@ -281,7 +280,7 @@
     "favicon": null,
     "homepage": "https://rockitradio.ch/",
     "stationUuid": "55c8f804-a7d3-4601-9188-0bc3896e7896",
-    "checkedAt": "2026-12-11T20:05:21.804Z",
+    "checkedAt": "2026-12-12T18:47:49.956Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -304,31 +303,10 @@
     "favicon": "https://radio.texoplex.ch/favicon.png",
     "homepage": "https://radio.texoplex.ch/",
     "stationUuid": "80c7e209-f2ec-4d4f-9860-8289449490d8",
-    "checkedAt": "2026-12-11T20:05:21.966Z",
+    "checkedAt": "2026-12-12T18:47:50.091Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "CHANNEL21 - The Radio Station",
-    "url": "https://stream.laut.fm/aor",
-    "country": "CH",
-    "type": "aor",
-    "tags": [
-      "aor",
-      "classic rock",
-      "rock"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "english",
-    "favicon": null,
-    "homepage": "https://radio-channel21.com/",
-    "stationUuid": "8f42e588-f690-4693-893b-879ab085ac36",
-    "checkedAt": "2026-12-11T20:05:22.343Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "ai-musicworld",
@@ -346,7 +324,7 @@
     "favicon": null,
     "homepage": "https://s6.citrus3.com/public/ai-musicworld",
     "stationUuid": "24187e3c-be59-46cc-892b-6f6202eab7ec",
-    "checkedAt": "2026-12-11T20:05:22.358Z",
+    "checkedAt": "2026-12-12T18:47:50.383Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -367,7 +345,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/balkanhits",
     "stationUuid": "719fa4a4-494e-4d33-9c7a-e128a2ac23f9",
-    "checkedAt": "2026-12-11T20:05:22.455Z",
+    "checkedAt": "2026-12-12T18:47:50.922Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -389,597 +367,10 @@
     "favicon": null,
     "homepage": "https://energy.ch/channels/love",
     "stationUuid": "bc147bb4-0e12-4ff6-9dea-b35a3879cc4e",
-    "checkedAt": "2026-12-11T20:05:22.699Z",
+    "checkedAt": "2026-12-12T18:47:50.985Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Rock The Blues",
-    "url": "http://stream.laut.fm/rock-the-blues",
-    "country": "CH",
-    "type": "blues",
-    "tags": [
-      "blues",
-      "rock"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "german",
-    "favicon": null,
-    "homepage": "http://laut.fm/rock-the-blues",
-    "stationUuid": "40ca8034-5373-11e8-a4d1-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:23.051Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "1000 Indie",
-    "url": "https://stream.laut.fm/1000indie",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "a21013ad-4f15-4c19-a7a0-231ac85f9ed2",
-    "checkedAt": "2026-12-11T20:05:23.539Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Ahuga!",
-    "url": "https://stream.laut.fm/ahuga",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "c287afd0-0e0e-4c28-b77f-c8f42413a786",
-    "checkedAt": "2026-12-11T20:05:23.605Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "AlpineBeats",
-    "url": "https://radioredcastle.stream.laut.fm/radioredcastle",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "b6f2c71c-3d96-469c-a228-41ec0ebb7f1d",
-    "checkedAt": "2026-12-11T20:05:23.661Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Amacup Radio",
-    "url": "https://stream.laut.fm/amacup",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "b5a3e002-aa9e-4b84-9557-74ae2e79d6ee",
-    "checkedAt": "2026-12-11T20:05:23.691Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Anticr3w",
-    "url": "https://anticr3w.stream.laut.fm/anticr3w",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "cec4d053-f88a-474b-9a3d-cd70d3b30430",
-    "checkedAt": "2026-12-11T20:05:23.787Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Auraton",
-    "url": "https://auraton.stream.laut.fm/_a_u_r_a_t_o_n_",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "0baf4c2d-9edf-4315-ae15-ac2afadaefa9",
-    "checkedAt": "2026-12-11T20:05:23.792Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "COUNTRY MUSIC",
-    "url": "https://countrymusic.stream.laut.fm/countrymusic",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "7de185e1-75b2-4633-848d-64e0bca3d563",
-    "checkedAt": "2026-12-11T20:05:23.861Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Dance Music",
-    "url": "https://stream.laut.fm/dancemusic",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "afbf46f7-f0e2-4f12-b188-fa8e03ef3895",
-    "checkedAt": "2026-12-11T20:05:23.863Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "DerKimiHD",
-    "url": "https://stream.laut.fm/derkimihd",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "aa913844-a02e-4f0e-a3e8-f3796b90661d",
-    "checkedAt": "2026-12-11T20:05:23.888Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "ElektroWorship",
-    "url": "https://stream.laut.fm/elektroworship",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "8a226ed8-4e7f-412f-9350-5ee7941f845e",
-    "checkedAt": "2026-12-11T20:05:23.915Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Energy22",
-    "url": "https://energy22.stream.laut.fm/energy22",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "f5b9f49b-fb6b-4725-b99f-18a2a8cdf333",
-    "checkedAt": "2026-12-11T20:05:23.987Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Fännis FM",
-    "url": "https://faennisfm.stream.laut.fm/faennisfm?t302=2026-12-01_13-31-49&uuid=7e947e26-0942-d0b4-306f-7e965696a1ba",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "ebbc750a-a101-4cb1-a337-e2f48c1b53ae",
-    "checkedAt": "2026-12-11T20:05:23.994Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "GetDeep",
-    "url": "https://stream.laut.fm/getdeep",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "98a653a3-1128-4e6e-bccf-a6f2fe04ca25",
-    "checkedAt": "2026-12-11T20:05:24.344Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Hitradio Z",
-    "url": "https://stream.laut.fm/hitradioz",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "4458498d-811b-4acc-9835-d17250c23d56",
-    "checkedAt": "2026-12-11T20:05:24.419Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "House Delights",
-    "url": "https://stream.laut.fm/housedelights",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "cf3fac91-4694-4c7a-bcfe-3be71942edb2",
-    "checkedAt": "2026-12-11T20:05:24.422Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "La Triperie Radio",
-    "url": "https://latriperie.stream.laut.fm/latriperie",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "329a167a-7b83-4cb3-a7cf-7068b8e65db1",
-    "checkedAt": "2026-12-11T20:05:25.049Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "LoveWord Radio Expansion RBSW 3",
-    "url": "https://loveworldradio-rbsw3.stream.laut.fm/loveworldradio-rbsw3?t302=2026-12-11_15-03-22&uuid=3f57af87-87dd-dac4-a782-94a72821a024",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "c88d3691-37c5-4b1e-9592-9fed5c6b00d0",
-    "checkedAt": "2026-12-11T20:05:25.126Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "MakeNoise",
-    "url": "https://makenoisech.stream.laut.fm/makenoisech",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "1c269ea1-71b9-4f1d-aa93-839eef76d35b",
-    "checkedAt": "2026-12-11T20:05:25.179Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Monstraudio Radio",
-    "url": "https://stream.laut.fm/monstraudio",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "7afdc27b-d436-487b-b3a5-c482726ef98b",
-    "checkedAt": "2026-12-11T20:05:25.337Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Open Classics",
-    "url": "https://openclassics.stream.laut.fm/openclassics",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "6576b7d0-1340-4919-9bc2-b9e657382f58",
-    "checkedAt": "2026-12-11T20:05:25.396Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Pineapple Juice",
-    "url": "https://pineapplejuice.stream.laut.fm/pineapplejuice",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "8d2533b4-e9f8-40f7-b897-db57a8532de1",
-    "checkedAt": "2026-12-11T20:05:25.440Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "PixelTecRadio",
-    "url": "https://pixeltelev.stream.laut.fm/pixeltelev",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "c3a7a44a-7716-4bac-b854-4f31e4a11e55",
-    "checkedAt": "2026-12-11T20:05:25.522Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Playhits",
-    "url": "https://stream.laut.fm/playhits",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "87500cea-4854-4c51-8ceb-f5b873ab6b8d",
-    "checkedAt": "2026-12-11T20:05:25.539Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Psytrancelicious",
-    "url": "https://stream.laut.fm/psytrancelicious",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "aa15f25e-59bb-4630-93ea-dcca30ef1e69",
-    "checkedAt": "2026-12-11T20:05:25.932Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio 3D",
-    "url": "https://stream.laut.fm/radio3d",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "79640200-a888-4ade-b3c5-e1bab1618976",
-    "checkedAt": "2026-12-11T20:05:25.988Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Bärner Schlagerwelt",
-    "url": "https://laedi.stream.laut.fm/laedi?uuid=b51ea29d-d273-abbf-b376-7e334f8e5b99&t302=2026-12-01_13-32-51",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "4f7bb230-0335-4b95-b447-badd1157a113",
-    "checkedAt": "2026-12-11T20:05:26.021Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio BaselEins",
-    "url": "https://stream.laut.fm/radiosounds",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "3ed719b1-0cf4-4485-8955-d55bebaec758",
-    "checkedAt": "2026-12-11T20:05:26.066Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio HR",
@@ -997,325 +388,10 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "63b9a878-4299-4788-b281-192b05805c6c",
-    "checkedAt": "2026-12-11T20:05:27.050Z",
+    "checkedAt": "2026-12-12T18:47:55.703Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "Radio Nova",
-    "url": "https://stream.laut.fm/radionova",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "73ae34e6-c87a-44c0-a724-3829d0d7b4c3",
-    "checkedAt": "2026-12-11T20:05:27.418Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Phoenix",
-    "url": "https://stream.laut.fm/radio-phoenix",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "6ddfbb8e-978e-4298-9920-7d06beab24dc",
-    "checkedAt": "2026-12-11T20:05:27.475Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Powersound",
-    "url": "https://radio-powersound.stream.laut.fm/radio-powersound",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "671f2611-19b5-447a-9123-9ebc6e835ff0",
-    "checkedAt": "2026-12-11T20:05:27.533Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio SchlagerTime",
-    "url": "https://stream.laut.fm/schlagertime",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "08b60d1f-cefd-41a9-b90a-ca0c7f8c923d",
-    "checkedAt": "2026-12-11T20:05:27.638Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Sidi",
-    "url": "https://stream.laut.fm/radiosidi",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "3241c586-3c39-402a-b2ea-fef5c828e951",
-    "checkedAt": "2026-12-11T20:05:27.697Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Spotlight",
-    "url": "https://stream.laut.fm/spotlight",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "b40f3168-8fa4-422f-951d-88d896520345",
-    "checkedAt": "2026-12-11T20:05:27.698Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "RBSW 4 Surprise Radio",
-    "url": "https://stream.laut.fm/rbsw4-surpriseradio",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "6a506d24-9c11-4cf4-af35-6c8961de33dd",
-    "checkedAt": "2026-12-11T20:05:28.062Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Rock and Roll",
-    "url": "https://stream.laut.fm/rockandrollradio",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "b6aec184-894a-4bfa-ad95-c25a09e21c78",
-    "checkedAt": "2026-12-11T20:05:28.384Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Rock Music",
-    "url": "https://stream.laut.fm/rock-music",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "4871a5e7-31c6-4082-872f-c770b6d4ee28",
-    "checkedAt": "2026-12-11T20:05:28.399Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Swiss Biker Week",
-    "url": "http://swissbikerradio.ice.infomaniak.ch/swissbikerradio-128.mp3",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "c7d0c92a-3353-421e-9df7-fc0bcee9b369",
-    "checkedAt": "2026-12-11T20:05:28.772Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Swiss-Radio",
-    "url": "https://swiss-radio.stream.laut.fm/swiss-radio",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "ee381f2a-0b0c-46b3-9356-98349147a10d",
-    "checkedAt": "2026-12-11T20:05:28.774Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Thrash or Die",
-    "url": "https://stream.laut.fm/thrashordie",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "53ea096a-7b5b-4c80-b7d3-3d7ac72a44bc",
-    "checkedAt": "2026-12-11T20:05:28.796Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Thurgauer-Rundfunk",
-    "url": "https://stream.laut.fm/thurgauerrundfunk",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "dc3be406-a23f-4e3f-9d36-3e69c7720e38",
-    "checkedAt": "2026-12-11T20:05:28.817Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Webradio 4313",
-    "url": "https://stream.laut.fm/4313",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "73fa7a75-4723-4adc-b3bc-e482460f53bc",
-    "checkedAt": "2026-12-11T20:05:29.283Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Zone",
-    "url": "https://stream.laut.fm/zone",
-    "country": "CH",
-    "type": "ch",
-    "tags": [
-      "ch",
-      "switzerland",
-      "western-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french,german,italian",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "0b3962de-22c6-440b-8ffa-44e94f19560a",
-    "checkedAt": "2026-12-11T20:05:29.750Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Energy Hits",
@@ -1333,7 +409,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/hits",
     "stationUuid": "c08240c8-af6d-4216-a57b-d3708a909d5d",
-    "checkedAt": "2026-12-11T20:05:29.914Z",
+    "checkedAt": "2026-12-12T18:47:58.194Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1354,7 +430,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/top30",
     "stationUuid": "4fedf6c8-4bd3-46ed-8c70-a291588c4eef",
-    "checkedAt": "2026-12-11T20:05:29.939Z",
+    "checkedAt": "2026-12-12T18:47:58.246Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1374,7 +450,7 @@
     "favicon": "http://www.radio-henrides.net/henri.jpg",
     "homepage": "http://www.radio-henrides.net/",
     "stationUuid": "0300ba77-b93b-478f-bc59-775a2ca34125",
-    "checkedAt": "2026-12-11T20:05:30.551Z",
+    "checkedAt": "2026-12-12T18:47:58.517Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1395,7 +471,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/metime",
     "stationUuid": "66f8e511-2695-4c7e-846c-d89089cc1aaa",
-    "checkedAt": "2026-12-11T20:05:30.672Z",
+    "checkedAt": "2026-12-12T18:47:58.577Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1416,7 +492,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/lounge",
     "stationUuid": "b20f15e2-b1ed-4b99-8338-de2aed805d2a",
-    "checkedAt": "2026-12-11T20:05:31.054Z",
+    "checkedAt": "2026-12-12T18:47:58.820Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1435,7 +511,7 @@
     "favicon": null,
     "homepage": "https://antennejesus.live/",
     "stationUuid": "6f774e8a-12d1-4835-acfe-9d398075aaed",
-    "checkedAt": "2026-12-11T20:05:31.972Z",
+    "checkedAt": "2026-12-12T18:47:59.426Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1457,7 +533,7 @@
     "favicon": null,
     "homepage": "https://transmiss.ion.ovh/public/alta",
     "stationUuid": "19c92ecb-4a0e-4e5e-bd6e-8a9c40b83d93",
-    "checkedAt": "2026-12-11T20:05:31.978Z",
+    "checkedAt": "2026-12-12T18:47:59.544Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1479,7 +555,7 @@
     "favicon": null,
     "homepage": "https://transmiss.ion.ovh/public/alta",
     "stationUuid": "ac5fdde2-5bc3-435a-a016-37e93dfe79bc",
-    "checkedAt": "2026-12-11T20:05:31.987Z",
+    "checkedAt": "2026-12-12T18:47:59.562Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1498,7 +574,7 @@
     "favicon": "https://www.mnr.ch/favicon.ico",
     "homepage": "https://www.mnr.ch/audio/",
     "stationUuid": "e25f32ee-e4f7-4e50-a67f-a98948eb20d5",
-    "checkedAt": "2026-12-11T20:05:32.088Z",
+    "checkedAt": "2026-12-12T18:47:59.662Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1517,7 +593,7 @@
     "favicon": "https://www.mnr.ch/favicon.ico",
     "homepage": "https://www.mnr.ch/radio/",
     "stationUuid": "446160e9-ec70-4499-bba4-bd56f5c0d75c",
-    "checkedAt": "2026-12-11T20:05:32.090Z",
+    "checkedAt": "2026-12-12T18:47:59.671Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1536,7 +612,7 @@
     "favicon": null,
     "homepage": "https://www.mnr.ch/audio/informationen/",
     "stationUuid": "5b111b59-820c-46ca-aae1-09edb5a75067",
-    "checkedAt": "2026-12-11T20:05:32.106Z",
+    "checkedAt": "2026-12-12T18:47:59.732Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1557,7 +633,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/xmas",
     "stationUuid": "d6190674-e1ff-43ea-b083-3f0ac151dc4a",
-    "checkedAt": "2026-12-11T20:05:32.477Z",
+    "checkedAt": "2026-12-12T18:47:59.898Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1578,7 +654,7 @@
     "favicon": "https://ams3.digitaloceanspaces.com/digris-website/media/_s/channel/logo/radiologisch-6854b30d1340a4f9.png",
     "homepage": "https://www.radiologisch.ch/",
     "stationUuid": "a5f5387b-addb-401a-b12a-44a93934aad5",
-    "checkedAt": "2026-12-11T20:05:35.788Z",
+    "checkedAt": "2026-12-12T18:48:02.386Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1597,7 +673,7 @@
     "favicon": "https://www.drift.fm/wp-content/uploads/2020/06/Drift-FM_Logo_transparent_400px_00c8007a1_1367.png",
     "homepage": "https://www.drift.fm/",
     "stationUuid": "613afd76-188c-479b-9585-edddc1059a17",
-    "checkedAt": "2026-12-11T20:05:36.232Z",
+    "checkedAt": "2026-12-12T18:48:02.911Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -1618,7 +694,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/dance",
     "stationUuid": "e9ec1f8c-fd79-4ef1-bc05-cb66ca91bddd",
-    "checkedAt": "2026-12-11T20:05:37.101Z",
+    "checkedAt": "2026-12-12T18:48:03.469Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1639,7 +715,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/partyvibes",
     "stationUuid": "6902ace3-1584-4bec-ab05-bd3ec079c541",
-    "checkedAt": "2026-12-11T20:05:37.167Z",
+    "checkedAt": "2026-12-12T18:48:03.597Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1660,7 +736,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/summervibes",
     "stationUuid": "49cfe0cf-a290-427f-a2ce-2b33cd389f3f",
-    "checkedAt": "2026-12-11T20:05:37.269Z",
+    "checkedAt": "2026-12-12T18:48:03.697Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1681,7 +757,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/workout",
     "stationUuid": "14c3dae2-7440-4c25-a06b-6b016136b867",
-    "checkedAt": "2026-12-11T20:05:37.285Z",
+    "checkedAt": "2026-12-12T18:48:03.986Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1702,7 +778,7 @@
     "favicon": null,
     "homepage": "https://liv3r-radio-broadcas-oq7b.bolt.host/s/radio-play",
     "stationUuid": "ad3e3b66-bdae-43e7-a261-96d78eea0fe3",
-    "checkedAt": "2026-12-11T20:05:38.701Z",
+    "checkedAt": "2026-12-12T18:48:05.200Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -1726,7 +802,7 @@
     "favicon": null,
     "homepage": "http://radio-gaba.ddns.net:8000/",
     "stationUuid": "101612cf-7aab-46ea-95c5-899216c8478c",
-    "checkedAt": "2026-12-11T20:05:39.237Z",
+    "checkedAt": "2026-12-12T18:48:05.885Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1747,7 +823,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/german",
     "stationUuid": "2ae52f01-4ecc-43f0-8300-98cfa689fd9f",
-    "checkedAt": "2026-12-11T20:05:39.255Z",
+    "checkedAt": "2026-12-12T18:48:05.889Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1768,7 +844,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/strassenrap",
     "stationUuid": "9a60f7bd-cafd-4606-a6f3-d2457c08e3de",
-    "checkedAt": "2026-12-11T20:05:39.259Z",
+    "checkedAt": "2026-12-12T18:48:05.910Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1787,7 +863,7 @@
     "favicon": null,
     "homepage": "https://www.crans-montana.radio/",
     "stationUuid": "e31e2db4-5b41-4318-8665-62b0b244f85f",
-    "checkedAt": "2026-12-11T20:05:39.477Z",
+    "checkedAt": "2026-12-12T18:48:06.152Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1808,7 +884,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/friendsandcooking",
     "stationUuid": "5bec34f2-fb05-4caf-9d75-060e80f1904c",
-    "checkedAt": "2026-12-11T20:05:39.932Z",
+    "checkedAt": "2026-12-12T18:48:06.680Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1829,7 +905,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/womxn",
     "stationUuid": "90992b23-b318-4155-b35f-3faa48c68165",
-    "checkedAt": "2026-12-11T20:05:40.718Z",
+    "checkedAt": "2026-12-12T18:48:07.733Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1848,10 +924,10 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "20fbab1c-c68e-4676-8d48-e4626027ca29",
-    "checkedAt": "2026-12-11T20:05:40.821Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-12T18:48:07.820Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Global Sport  - Vaud",
@@ -1869,7 +945,7 @@
     "favicon": "https://www.globalsport.ch/uploads/images/illustrations/Logos%20Cantons/btn-vaud.png",
     "homepage": "https://www.globalsport.ch/",
     "stationUuid": "6d88394a-e6b9-4a7d-8f74-dfa047325b23",
-    "checkedAt": "2026-12-11T20:05:40.948Z",
+    "checkedAt": "2026-12-12T18:48:07.870Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1890,7 +966,7 @@
     "favicon": "https://www.globalsport.ch/uploads/images/illustrations/Logos%20Cantons/btn-suisse.png",
     "homepage": "https://www.globalsport.ch/",
     "stationUuid": "1e28b81b-2900-4f68-a633-bb6c68481fae",
-    "checkedAt": "2026-12-11T20:05:40.963Z",
+    "checkedAt": "2026-12-12T18:48:07.919Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1909,7 +985,7 @@
     "favicon": null,
     "homepage": "https://radiochablais.ch/",
     "stationUuid": "11a84a23-4d3c-4575-81b7-fdac6224145a",
-    "checkedAt": "2026-12-11T20:05:40.984Z",
+    "checkedAt": "2026-12-12T18:48:07.924Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1928,7 +1004,7 @@
     "favicon": null,
     "homepage": "http://www.1.fm/",
     "stationUuid": "962a8995-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:41.068Z",
+    "checkedAt": "2026-12-12T18:48:08.079Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1951,7 +1027,7 @@
     "favicon": "http://www.swissgroove.ch/favicon.ico",
     "homepage": "http://www.swissgroove.ch/en/home-en/",
     "stationUuid": "52245352-266f-11ea-aa0c-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:41.312Z",
+    "checkedAt": "2026-12-12T18:48:08.372Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1972,7 +1048,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/urban",
     "stationUuid": "85dd540e-52c7-4456-870b-36e6f291e08b",
-    "checkedAt": "2026-12-11T20:05:41.946Z",
+    "checkedAt": "2026-12-12T18:48:08.934Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1993,7 +1069,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/atwork",
     "stationUuid": "49d1c93c-2430-4faf-9fb7-fcce18ed930b",
-    "checkedAt": "2026-12-11T20:05:42.430Z",
+    "checkedAt": "2026-12-12T18:48:09.430Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2014,7 +1090,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/italy",
     "stationUuid": "b7ab94f9-8c01-4de8-82e3-5e2acf8b3b46",
-    "checkedAt": "2026-12-11T20:05:42.437Z",
+    "checkedAt": "2026-12-12T18:48:09.583Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2034,7 +1110,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/pop",
     "stationUuid": "d1f95cda-424e-475d-a3e5-1da87f0ad66d",
-    "checkedAt": "2026-12-11T20:05:42.669Z",
+    "checkedAt": "2026-12-12T18:48:09.865Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2053,7 +1129,7 @@
     "favicon": null,
     "homepage": "https://www.flashbackfm.ch/",
     "stationUuid": "a92a107d-3326-4d46-b7c1-d127b630bdfe",
-    "checkedAt": "2026-12-11T20:05:44.244Z",
+    "checkedAt": "2026-12-12T18:48:11.282Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2074,29 +1150,10 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/latin",
     "stationUuid": "63e5d4bc-e9a8-4f1d-9cd3-f8d1269c3a1d",
-    "checkedAt": "2026-12-11T20:05:44.662Z",
+    "checkedAt": "2026-12-12T18:48:11.753Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Ahuga laut.fm",
-    "url": "http://stream.laut.fm/ahuga",
-    "country": "CH",
-    "type": "liedermacher",
-    "tags": [
-      "liedermacher"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "german",
-    "favicon": null,
-    "homepage": "https://laut.fm/ahuga",
-    "stationUuid": "4b407263-550e-46c9-82dc-c26a69a8c51e",
-    "checkedAt": "2026-12-11T20:05:44.872Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Morcote International",
@@ -2114,7 +1171,7 @@
     "favicon": "https://www.radiomorcoteinternational.com/favicon.ico",
     "homepage": "https://www.radiomorcoteinternational.com/",
     "stationUuid": "738d12b5-50e6-4de1-af01-146bedb559ec",
-    "checkedAt": "2026-12-11T20:05:46.383Z",
+    "checkedAt": "2026-12-12T18:48:13.608Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2131,7 +1188,7 @@
     "favicon": "https://images.squarespace-cdn.com/content/v1/5a75373c0abd0477ecae0c31/1518981860699-X30XJ79SGJOI0E6ZFMD2/DM4.jpg?format=750w",
     "homepage": "https://soundtouch.tailb8e360.ts.net:8443/",
     "stationUuid": "ca8543db-e8b7-415c-974c-f47194822624",
-    "checkedAt": "2026-12-11T20:05:47.615Z",
+    "checkedAt": "2026-12-12T18:48:15.147Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2148,7 +1205,7 @@
     "favicon": null,
     "homepage": "https://flowstateradio.net/",
     "stationUuid": "769cea15-d547-4ec7-99a4-92060a9d79e9",
-    "checkedAt": "2026-12-11T20:05:47.971Z",
+    "checkedAt": "2026-12-12T18:48:15.446Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2165,27 +1222,10 @@
     "favicon": "https://pinkradio.com/images/pinkradio-logo.png",
     "homepage": "https://pinkradio.com/",
     "stationUuid": "1354ac93-e91e-43e0-8e84-69a48565e340",
-    "checkedAt": "2026-12-11T20:05:50.240Z",
+    "checkedAt": "2026-12-12T18:48:17.986Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "PsytranceRadio",
-    "url": "http://laut.fm/psytrancelicious",
-    "country": "CH",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "http://localhost:4173/#v=2&lat=47.2950&lon=7.7762&alt=1706&heading=360&pitch=-90&roll=0&style=normal&bloom=0&sharpen=1&bi=200&bv=2&si=65&hud=tactical&hv=1&dm=OFF&dd=50&da=elastic&kf=7&ko=1&cr=0&sc=1&scf=11&map=osm&l=r&lo=f.e.1_r.v.63_s.c.d_0.s.30_k.o.n&ui=c.c.1_c.p.0_l.c.1_l.p.0_d.c.0_v.c.1_i.c.0_t.c.1_r.c.0_s.c.1_g.c.0_p.c.1_m.c.0",
-    "stationUuid": "13d1edf6-3931-40d6-9d83-aab7cba28480",
-    "checkedAt": "2026-12-11T20:05:50.460Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Chablais Rock'n'Blues",
@@ -2199,7 +1239,7 @@
     "favicon": "https://www.radiochablais.ch/images/site/radiochablais1.png",
     "homepage": "https://radiochablais.ch/",
     "stationUuid": "599b513a-a386-40d7-b3ef-191790fab777",
-    "checkedAt": "2026-12-11T20:05:51.209Z",
+    "checkedAt": "2026-12-12T18:48:18.938Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2216,27 +1256,10 @@
     "favicon": null,
     "homepage": "https://stream.zeno.fm/d0xobhere89uv",
     "stationUuid": "65667ae6-5354-4133-b53f-ee5fce69951c",
-    "checkedAt": "2026-12-11T20:05:51.910Z",
+    "checkedAt": "2026-12-12T18:48:19.506Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Radio Zürich Nord",
-    "url": "https://bayern.streampanel.cloud:11145/stream",
-    "country": "CH",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://bayern.streampanel.cloud:11145/stream",
-    "stationUuid": "2b96ded7-dcf5-4a27-bfd8-2ad09295b0e0",
-    "checkedAt": "2026-12-11T20:05:52.475Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radiopolis",
@@ -2250,7 +1273,7 @@
     "favicon": null,
     "homepage": "http://radiopolis.ch/",
     "stationUuid": "70c5b03c-4d0d-44ae-915e-7392efd9f17e",
-    "checkedAt": "2026-12-11T20:05:53.134Z",
+    "checkedAt": "2026-12-12T18:48:20.922Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2267,27 +1290,10 @@
     "favicon": null,
     "homepage": "https://radiopolis.xyz/",
     "stationUuid": "6c7f8e0b-42f7-4238-9f78-615a8d65f7f6",
-    "checkedAt": "2026-12-11T20:05:53.162Z",
+    "checkedAt": "2026-12-12T18:48:20.951Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Rock the Blues",
-    "url": "http://stream.laut.fm/rock-the-blues",
-    "country": "CH",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "5ecfdf6b-aa03-445f-8831-c02600dd02d9",
-    "checkedAt": "2026-12-11T20:05:53.634Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "RTS Option Musique",
@@ -2301,7 +1307,7 @@
     "favicon": "https://www.rts.ch/hbv7/static/images/favicon/rts/180x180.png",
     "homepage": "https://www.rts.ch/",
     "stationUuid": "a8405754-81f9-45d2-8bb9-f0facec1e232",
-    "checkedAt": "2026-12-11T20:05:53.748Z",
+    "checkedAt": "2026-12-12T18:48:21.659Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2318,7 +1324,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6JBVVbZWL_axDfJukuYpkvsRk9l0_jaZ_EliBhQDCIQ",
     "homepage": "https://thaalam.ch/",
     "stationUuid": "312cab02-8265-40f1-ae12-0288462771ee",
-    "checkedAt": "2026-12-11T20:05:54.193Z",
+    "checkedAt": "2026-12-12T18:48:21.994Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2335,7 +1341,7 @@
     "favicon": null,
     "homepage": "http://www.vibracionlatina.ch/",
     "stationUuid": "96133755-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:54.452Z",
+    "checkedAt": "2026-12-12T18:48:22.281Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2352,7 +1358,7 @@
     "favicon": null,
     "homepage": "http://www.vibration108.ch/player/vibrationchansonfrancaise/",
     "stationUuid": "96133d92-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:54.840Z",
+    "checkedAt": "2026-12-12T18:48:22.402Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2369,7 +1375,7 @@
     "favicon": null,
     "homepage": "https://www.vibration108.ch/",
     "stationUuid": "d18ccdde-508f-11e8-a4d1-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:54.857Z",
+    "checkedAt": "2026-12-12T18:48:22.551Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2386,7 +1392,7 @@
     "favicon": null,
     "homepage": "http://vibrationgayradio.ch/",
     "stationUuid": "96133ae8-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:55.013Z",
+    "checkedAt": "2026-12-12T18:48:22.719Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2403,7 +1409,7 @@
     "favicon": null,
     "homepage": "https://www.vibration108.ch/",
     "stationUuid": "13f04dc6-5090-11e8-a4d1-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:55.107Z",
+    "checkedAt": "2026-12-12T18:48:22.795Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2420,7 +1426,7 @@
     "favicon": "https://radiochablais.ch/images/xradiochablais1.png.pagespeed.ic.p3soqp385z.png",
     "homepage": "http://www.vibration108.ch/player/vibrationsofthits/",
     "stationUuid": "961338cb-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:58.241Z",
+    "checkedAt": "2026-12-12T18:48:22.946Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2437,7 +1443,7 @@
     "favicon": "http://www.vibration108.ch/wp-content/uploads/2014/06/favicon.jpg",
     "homepage": "http://www.vibration108.ch/player/vibrationzenrelax/",
     "stationUuid": "96133c49-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-11T20:05:59.209Z",
+    "checkedAt": "2026-12-12T18:48:25.987Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2454,7 +1460,7 @@
     "favicon": "http://transmiss.ion.ovh/api/station/volnadavida/art/e8c237f255cb9ca7df3a9da1",
     "homepage": "http://transmiss.ion.ovh/public/volnadavida",
     "stationUuid": "5754a7d4-fa77-41c3-afaa-c364dfa1eafb",
-    "checkedAt": "2026-12-11T20:06:01.341Z",
+    "checkedAt": "2026-12-12T18:48:27.712Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -2471,7 +1477,7 @@
     "favicon": "http://transmiss.ion.ovh/api/station/volnadavida/art/e8c237f255cb9ca7df3a9da1",
     "homepage": "http://transmiss.ion.ovh/listen/volnadavida/radio.mp3",
     "stationUuid": "c6d504a1-353b-4dbb-9170-f2b861092bd5",
-    "checkedAt": "2026-12-11T20:06:01.444Z",
+    "checkedAt": "2026-12-12T18:48:27.827Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -2492,7 +1498,7 @@
     "favicon": "https://energy.ch/ech-new/images/ech/apple-touch-icon.png",
     "homepage": "https://energy.ch/channels/madeinswitzerland",
     "stationUuid": "da87ac88-84a1-4ce5-8721-db98928f0b2e",
-    "checkedAt": "2026-12-11T20:06:02.846Z",
+    "checkedAt": "2026-12-12T18:48:29.763Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2509,7 +1515,7 @@
     "favicon": "https://kisscollector.ch/favicon.ico",
     "homepage": "https://kisscollector.ch/",
     "stationUuid": "2e7a82c7-2edb-4bf6-ab90-05d9efc23dfb",
-    "checkedAt": "2026-12-11T20:06:03.464Z",
+    "checkedAt": "2026-12-12T18:48:30.939Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2526,7 +1532,7 @@
     "favicon": "https://luxradio.ch/wp-content/uploads/2022/03/Logo-Colour.png",
     "homepage": "https://luxradio.ch/",
     "stationUuid": "0f42b130-e1dd-4ed4-982e-92659b038780",
-    "checkedAt": "2026-12-11T20:06:03.562Z",
+    "checkedAt": "2026-12-12T18:48:30.945Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2543,7 +1549,7 @@
     "favicon": "https://rockstarradio.ch/favicon.ico",
     "homepage": "https://rockstarradio.ch/",
     "stationUuid": "c742461b-af8e-4442-a742-bc2ac04858f7",
-    "checkedAt": "2026-12-11T20:06:03.915Z",
+    "checkedAt": "2026-12-12T18:48:31.270Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2560,7 +1566,7 @@
     "favicon": "https://www.urbnradio.ch/favicon.ico",
     "homepage": "https://www.urbnradio.ch/",
     "stationUuid": "ffe3ebaa-62ce-443d-a30f-029b70ee0757",
-    "checkedAt": "2026-12-11T20:06:03.926Z",
+    "checkedAt": "2026-12-12T18:48:31.288Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2577,7 +1583,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8f5c68be-fa76-4a90-a65d-63c1e9b8beec",
-    "checkedAt": "2026-12-11T20:06:04.304Z",
+    "checkedAt": "2026-12-12T18:48:31.639Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2594,7 +1600,7 @@
     "favicon": "https://play.radioplayer.org/de/live/NzU2fjEwOQ",
     "homepage": "https://www.google.com/goto?url=CAEScwHrOzAVqbBv0yUsQIIFrQz9qMuClBh3_yznyJo_WoIY9pncNyA0I_zth2GQ52La5D2LVeMkjpdnOrtRmcDqLhY0qOdu1NPie-A7PxzyQxsXw0pM2ZvUFdcbpwpUCtBYNRz21hoEnFkWDWfwQYhIgVnYugo",
     "stationUuid": "65527d2f-e945-49f6-92b9-7e9942735fd2",
-    "checkedAt": "2026-12-11T20:06:04.567Z",
+    "checkedAt": "2026-12-12T18:48:31.933Z",
     "status": 500,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 500"
@@ -2611,7 +1617,7 @@
     "favicon": "https://pomona.ch",
     "homepage": "https://pomona.ch/rro",
     "stationUuid": "970c9ae8-91aa-4c42-bd3e-8f5ad3779830",
-    "checkedAt": "2026-12-11T20:06:04.667Z",
+    "checkedAt": "2026-12-12T18:48:32.055Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -2628,47 +1634,9 @@
     "favicon": "https://i.postimg.cc/65yNqgVf/IMG-9927.png",
     "homepage": null,
     "stationUuid": "1240cf26-a051-4015-8eba-905bce167fc8",
-    "checkedAt": "2026-12-11T20:06:04.694Z",
+    "checkedAt": "2026-12-12T18:48:32.060Z",
     "status": 404,
     "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "RADIO ROTATION",
-    "url": "http://radio-rotation.stream.laut.fm/radio-rotation?t302=2026-12-11_12-48-21&uuid=8c7e338f-8457-b5c1-64fc-a63434a52db3",
-    "country": "CH",
-    "type": "pop",
-    "tags": [
-      "pop"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "https://www.wix.com/favicon.ico",
-    "homepage": "https://www.radiorotation.ch/",
-    "stationUuid": "0d0162ec-0ce4-449f-8f2c-948d64a7a1e9",
-    "checkedAt": "2026-12-11T20:06:05.229Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radioswiss",
-    "url": "http://stream.laut.fm/radioswiss",
-    "country": "CH",
-    "type": "pop",
-    "tags": [
-      "pop"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://laut.fm/",
-    "stationUuid": "b27224c6-7bb0-49cb-8ca2-aa9afe42d112",
-    "checkedAt": "2026-12-11T20:06:05.466Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
     "lastFailure": "HTTP 404"
   },
   {
@@ -2686,47 +1654,9 @@
     "favicon": null,
     "homepage": "https://www.yesfm.ch/",
     "stationUuid": "17c03213-cc95-441c-adfc-35d11858e432",
-    "checkedAt": "2026-12-11T20:06:05.582Z",
+    "checkedAt": "2026-12-12T18:48:32.878Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Pineapple Juice",
-    "url": "http://stream.laut.fm/pineapplejuice",
-    "country": "CH",
-    "type": "rock",
-    "tags": [
-      "rock"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://laut.fm/pineapplejuice",
-    "stationUuid": "9e22008d-ce5c-43b9-a81f-cea56e57da6b",
-    "checkedAt": "2026-12-11T20:06:06.026Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Pineapplejuice",
-    "url": "http://stream.laut.fm/pineapplejuice",
-    "country": "CH",
-    "type": "rock",
-    "tags": [
-      "rock"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://laut.fm/pineapplejuice",
-    "stationUuid": "414493f3-4e29-4ebd-a8be-0097668a9f50",
-    "checkedAt": "2026-12-11T20:06:06.035Z",
-    "status": 404,
-    "contentType": "audio/mpeg",
     "lastFailure": "HTTP 404"
   },
   {
@@ -2743,7 +1673,7 @@
     "favicon": "https://images.ctfassets.net/ydbd72j4j18y/1n7IFHTNPGwwdaRvOXbkmm/ed901e780ac9352ef5e23b882882f40d/Rockit_Logo_2021_Claim_noBorder_2021.png",
     "homepage": "https://rockitradio.ch/",
     "stationUuid": "ea857055-0db9-4fee-a63b-3faa079719dc",
-    "checkedAt": "2026-12-11T20:06:06.168Z",
+    "checkedAt": "2026-12-12T18:48:33.414Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2763,7 +1693,7 @@
     "favicon": "https://images.ctfassets.net/ydbd72j4j18y/46vWTuMBPTvLoDQmXicDqH/927ea1bef074c7b2257571581d8d5a0d/schlager-radio_smart-app-banner_500x500px.jpg",
     "homepage": "https://schlagerradio.ch/",
     "stationUuid": "ef4690d1-9b6b-4284-8019-1b664ce477b5",
-    "checkedAt": "2026-12-11T20:06:07.071Z",
+    "checkedAt": "2026-12-12T18:48:34.364Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

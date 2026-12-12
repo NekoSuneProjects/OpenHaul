@@ -11,7 +11,7 @@
     "favicon": null,
     "homepage": "https://www.cbs.co.kr/",
     "stationUuid": "fb8a911e-e106-43fa-af7e-9a2da7779164",
-    "checkedAt": "2026-12-11T20:42:01.380Z",
+    "checkedAt": "2026-12-12T19:24:41.779Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -28,7 +28,7 @@
     "favicon": null,
     "homepage": "http://www.cbs.co.kr/",
     "stationUuid": "499d1484-b8ce-4ec4-827d-e18ea9ef997a",
-    "checkedAt": "2026-12-11T20:42:01.382Z",
+    "checkedAt": "2026-12-12T19:24:41.779Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -45,9 +45,26 @@
     "favicon": null,
     "homepage": "https://www.cbs.co.kr/",
     "stationUuid": "9686c674-268e-46b6-b8e3-c80df26733fd",
-    "checkedAt": "2026-12-11T20:42:01.383Z",
+    "checkedAt": "2026-12-12T19:24:41.780Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "CPBC",
+    "url": "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNjI1NDMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzYTgwNGFmOC1kMjk4LTRiZWYtYTJkNi01MTA1N2E1Yjg5MmIiLCJpYXQiOjE3OTcwMTkzNDN9.Dre47jYCqWMiK---KV3Jap9qIemuSnKQOZKOIZA6yTM",
+    "country": "KR",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 192,
+    "language": "korean",
+    "favicon": null,
+    "homepage": "https://www.cpbc.co.kr/",
+    "stationUuid": "38b5da3e-1859-47f3-9fb3-38e34741a84a",
+    "checkedAt": "2026-12-12T19:24:42.181Z",
+    "status": 403,
+    "contentType": "text/html",
     "lastFailure": "HTTP 403"
   },
   {
@@ -62,7 +79,7 @@
     "favicon": null,
     "homepage": "http://www.imbc.com/",
     "stationUuid": "fc4c247a-7f66-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-12-11T20:42:04.594Z",
+    "checkedAt": "2026-12-12T19:24:46.537Z",
     "status": 400,
     "contentType": "text/html",
     "lastFailure": "HTTP 400"
@@ -79,7 +96,24 @@
     "favicon": null,
     "homepage": "https://m.imbc.com/RadioMain",
     "stationUuid": "730d9f95-57a3-4eec-94a2-ed270baa64c8",
-    "checkedAt": "2026-12-11T20:42:04.755Z",
+    "checkedAt": "2026-12-12T19:24:46.762Z",
+    "status": 400,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 400"
+  },
+  {
+    "name": "MBC FM4U",
+    "url": "https://minimw.imbc.com/dmfm/_definst_/mfm.stream/playlist.m3u8?_lsu_sa_=64E1C21953E73B14E54195D138E16243851D37E59B04C2193F6065a416AC34A676a103753C525A4230753F11DCb6C1A5DC36038C9C5DC6A0750C5B07D990724BA1DA9BDDC67D25A1B77EA63C83EDA4E480F5E6E7AC64A8C6EFA35394B83C93A5F0EFF95F18107D70BEBBB14977AC173D",
+    "country": "KR",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 65,
+    "language": "korean",
+    "favicon": "https://img.imbc.com/commons/2018/image/radio/logo-fm4u.png",
+    "homepage": "https://www.imbc.com/broad/radio/index.html",
+    "stationUuid": "fb5a5ee0-e612-4a2a-ac84-1a1abe24b8c4",
+    "checkedAt": "2026-12-12T19:24:47.054Z",
     "status": 400,
     "contentType": "text/html",
     "lastFailure": "HTTP 400"
@@ -96,7 +130,7 @@
     "favicon": "http://img.imbc.com/commons/2018/image/comm2018noti/meta_mbc.png",
     "homepage": "http://www.imbc.com/",
     "stationUuid": "8f6a0b47-7be2-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-12-11T20:42:05.961Z",
+    "checkedAt": "2026-12-12T19:24:47.059Z",
     "status": 400,
     "contentType": "text/html",
     "lastFailure": "HTTP 400"
@@ -113,7 +147,24 @@
     "favicon": null,
     "homepage": "https://www.imbc.com/",
     "stationUuid": "01335461-d022-4ad8-9fbc-1bd3ef534def",
-    "checkedAt": "2026-12-11T20:42:06.015Z",
+    "checkedAt": "2026-12-12T19:24:47.083Z",
+    "status": 400,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 400"
+  },
+  {
+    "name": "MBC 표준FM",
+    "url": "https://minisw.imbc.com/dsfm/_definst_/sfm.stream/playlist.m3u8?_lsu_sa_=69F1D41F033D3E64D240054A3521544A350E34953D0FC26135F015a986993F36F5a103CE3E322D4240DB31E189bE815529B8C8B9E20A790831D0B0E118B098DF8429CFF21FE86D40C501E1D8163BB212984111C5B48FD3FAB9AFA8E6CEE7BE0A45927505A4F04EB0B2BE37B1F2AA2FCE",
+    "country": "KR",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 65,
+    "language": "korea",
+    "favicon": "https://img.imbc.com/commons/2018/image/radio/logo-fm.png",
+    "homepage": "https://www.imbc.com/broad/radio/index.html",
+    "stationUuid": "eb78a0e8-2ec8-419d-9c2b-65b93b9b3875",
+    "checkedAt": "2026-12-12T19:24:47.777Z",
     "status": 400,
     "contentType": "text/html",
     "lastFailure": "HTTP 400"
@@ -130,7 +181,24 @@
     "favicon": null,
     "homepage": "https://www.sbs.co.kr/",
     "stationUuid": "e6bc48f7-7be2-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-12-11T20:42:06.583Z",
+    "checkedAt": "2026-12-12T19:24:48.392Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "SBS Power FM",
+    "url": "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNDIwMTAsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjkwY2EyMjFlLWM3NzMtNGEyOC04M2VlLTI0NGMzOTgyOTRlMyIsImlhdCI6MTc5Njk5ODgxMH0.90g3JWoGy70gXaUnV7UC51ztkQnCjjvHnQ7wld5zTac",
+    "country": "KR",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 146,
+    "language": "korean",
+    "favicon": null,
+    "homepage": "https://www.sbs.co.kr/",
+    "stationUuid": "1cc29b79-7be3-11e9-aa30-52543be04c81",
+    "checkedAt": "2026-12-12T19:24:49.109Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -147,7 +215,7 @@
     "favicon": "https://i.namu.wiki/i/wE8ctxBgDNrvE75YkixFYh_mhDl86XOQSjoonKqrjBGZxo0fhwUJrxQUUSySyfNY75r7JkInYRHtJYcIuYZQOp8oAu_TP_2Nz1GYM-7U5qapvnBGvCdbreLjzUt3QzcbsHk5q-9Lq_XrmZiVmXEzeg.webp",
     "homepage": "https://programs.sbs.co.kr/radio/gorealra/main",
     "stationUuid": "e92d7180-deb5-48d1-aad1-0ae79d208672",
-    "checkedAt": "2026-12-11T20:42:08.159Z",
+    "checkedAt": "2026-12-12T19:24:50.011Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -164,7 +232,7 @@
     "favicon": "https://i.namu.wiki/i/uBkG4VyySwNyuhhIweoJBYxpYlj-8pPr4cZcZn6tPGuWe1CNMtWxB-UaqiTHVkmByVdNGejCH4yWx9iD-mKumqpFWzrlf-W2tLw5CUbhjVPeblUQ4s8Vu5uFK7EIK3fxLAsRhGbc6qLsPjfazGG35g.svg",
     "homepage": "https://www.sbs.co.kr/radio?div=gnb_m",
     "stationUuid": "3ccd3863-904a-4603-aa72-df1eb51f7422",
-    "checkedAt": "2026-12-11T20:42:08.210Z",
+    "checkedAt": "2026-12-12T19:24:50.610Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -181,7 +249,41 @@
     "favicon": "https://i.namu.wiki/i/SJqnJMkJ4hqUVZujqUo0cjBMDaKb-xyguSQeYht_usDm2ytAUmv1Su0RI00VJlMh1wUhZPZ83qzE17UYGYiK4h0gAlJqEJhDQxJGLugZ4YEKbCvFjP07wyV3GvkSNBNv-13iQhfxAh4zohJ4XIWroA.svg",
     "homepage": "https://www.sbs.co.kr/radio?div=gnb_pc",
     "stationUuid": "bb2806c3-49c2-499a-9ff2-4b7762ff26ae",
-    "checkedAt": "2026-12-11T20:42:08.230Z",
+    "checkedAt": "2026-12-12T19:24:51.583Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "SBS 파워FM",
+    "url": "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwMzI5MzYsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6Ijg1MTM5MzcyLTNkZjMtNDBmZS1iMzYwLTU0ZjVjOTI3YzgzNSIsImlhdCI6MTc5Njk4OTczNn0.2_dt0UYHZaUUeScgI2MPGqafnyMa2RdbvHc1olX7vGU",
+    "country": "KR",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 146,
+    "language": "korean",
+    "favicon": "https://i.namu.wiki/i/SJqnJMkJ4hqUVZujqUo0cjBMDaKb-xyguSQeYht_usDm2ytAUmv1Su0RI00VJlMh1wUhZPZ83qzE17UYGYiK4h0gAlJqEJhDQxJGLugZ4YEKbCvFjP07wyV3GvkSNBNv-13iQhfxAh4zohJ4XIWroA.svg",
+    "homepage": "https://www.sbs.co.kr/radio?div=gnb_pc",
+    "stationUuid": "061cc14d-748c-47de-a482-8ddf89bc597f",
+    "checkedAt": "2026-12-12T19:24:51.735Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "SBS 파워FM",
+    "url": "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNzYxNTYsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjJiZTk2NmFiLTFjMGYtNDE5Yi04N2U4LTRiNTM4NGYyNGExZSIsImlhdCI6MTc5NzAzMjk1Nn0.z--0liNFxWbKzZCaImXdaQc1Lh1UWdsY32ntJBGj1Ug",
+    "country": "KR",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 146,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://sbs.co.kr/",
+    "stationUuid": "20beea42-9b05-4441-ae21-15565a61dcc3",
+    "checkedAt": "2026-12-12T19:24:51.910Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -200,7 +302,7 @@
     "favicon": null,
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "7d011452-9249-4d30-936b-36ebec3dce50",
-    "checkedAt": "2026-12-11T20:42:12.626Z",
+    "checkedAt": "2026-12-12T19:24:54.274Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -219,7 +321,7 @@
     "favicon": "https://images2.imgbox.com/da/9b/4bV5pJxL_o.png",
     "homepage": "https://radio.kbs.co.kr/",
     "stationUuid": "bd8fb526-2493-4849-a686-88fbcaa2f144",
-    "checkedAt": "2026-12-11T20:42:12.642Z",
+    "checkedAt": "2026-12-12T19:24:54.329Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -239,7 +341,7 @@
     "favicon": null,
     "homepage": "https://radio.bsod.kr/",
     "stationUuid": "7ad9cd85-3f76-4217-9616-fa6dd81cd409",
-    "checkedAt": "2026-12-11T20:42:12.746Z",
+    "checkedAt": "2026-12-12T19:24:54.405Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -258,7 +360,7 @@
     "favicon": "http://www.kbs.co.kr//resources/images/favorite/favorite.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "e3d4515f-eb35-40e2-aeb9-dc48e9ba910c",
-    "checkedAt": "2026-12-11T20:42:13.080Z",
+    "checkedAt": "2026-12-12T19:24:54.588Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -277,7 +379,7 @@
     "favicon": null,
     "homepage": "https://www.inlive.co.kr/",
     "stationUuid": "8e068903-fbf8-4fac-aa9d-08b2b8d5eb47",
-    "checkedAt": "2026-12-11T20:42:13.213Z",
+    "checkedAt": "2026-12-12T19:24:54.804Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -296,7 +398,7 @@
     "favicon": null,
     "homepage": "https://www.inlive.co.kr/",
     "stationUuid": "06c07813-9589-42ba-8e21-e83e997fc806",
-    "checkedAt": "2026-12-11T20:42:13.282Z",
+    "checkedAt": "2026-12-12T19:24:54.957Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -315,7 +417,7 @@
     "favicon": null,
     "homepage": "https://radio.bsod.kr/",
     "stationUuid": "9d4d4eef-d7e3-4a96-bc8f-550d9b6962e4",
-    "checkedAt": "2026-12-11T20:42:16.713Z",
+    "checkedAt": "2026-12-12T19:24:59.291Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -336,10 +438,29 @@
     "favicon": null,
     "homepage": "https://andongmbc.co.kr/main/radio/radio.php",
     "stationUuid": "b2b7599e-16b9-4225-9ffa-263b0cb541a6",
-    "checkedAt": "2026-12-11T20:42:16.728Z",
+    "checkedAt": "2026-12-12T19:24:59.450Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "SBS Love FM",
+    "url": "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwMjg5NDQsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNjZkZTVmZGQtMWQ3Yy00YjMwLTgyODQtN2RjMzQ4MDhlMDA0IiwiaWF0IjoxNzk2OTg1NzQ0fQ.639t0k81Qzy-kA4iuXDmSWkC4KYZh7vGdt51MoXsXTQ",
+    "country": "KR",
+    "type": "kpop",
+    "tags": [
+      "kpop"
+    ],
+    "codec": "AAC",
+    "bitrate": 146,
+    "language": "korean",
+    "favicon": null,
+    "homepage": "https://www.sbs.co.kr/",
+    "stationUuid": "0fc7173f-5106-4c47-9156-621124fb0803",
+    "checkedAt": "2026-12-12T19:25:01.089Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
   },
   {
     "name": "CBS 음악 FM",
@@ -355,9 +476,47 @@
     "favicon": "https://images2.imgbox.com/90/eb/3P5W5nPd_o.png",
     "homepage": "https://www.cbs.co.kr/radio",
     "stationUuid": "018935b5-88de-46da-a323-f35b4178503b",
-    "checkedAt": "2026-12-11T20:42:18.111Z",
+    "checkedAt": "2026-12-12T19:25:02.416Z",
     "status": 404,
     "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "CBS 파워라디오 [Music FM]",
+    "url": "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3",
+    "country": "KR",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "korean",
+    "favicon": "https://pic.qtfm.cn/2024/0524/20240524014731.gif",
+    "homepage": "https://cbsfm.modoo.at/",
+    "stationUuid": "19f6670a-7d9f-4c71-af22-c112f7fee450",
+    "checkedAt": "2026-12-12T19:25:02.566Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "K-Meat",
+    "url": "http://kmeathosting.com:8000/kmeat",
+    "country": "KR",
+    "type": "rock",
+    "tags": [
+      "rock"
+    ],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://kmeat.net/",
+    "stationUuid": "0164bed4-d071-4b85-bc61-dd2f29783c64",
+    "checkedAt": "2026-12-12T19:25:03.542Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -374,7 +533,7 @@
     "favicon": null,
     "homepage": "http://online-radio.eu/radio/10169-floyd-server-rock-ballad-from-09-25-05",
     "stationUuid": "44dc6d1c-abe5-402a-be20-3545a0a13101",
-    "checkedAt": "2026-12-11T20:42:19.109Z",
+    "checkedAt": "2026-12-12T19:25:03.827Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -393,7 +552,7 @@
     "favicon": "https://afngo.net/static/media/afn-go-logo.819b415046feba6d7000b1e9569d468c.svg",
     "homepage": "https://afngo.net/afnpacific/Daegu",
     "stationUuid": "9f13623e-258d-4081-bb09-e166373896c2",
-    "checkedAt": "2026-12-11T20:42:19.177Z",
+    "checkedAt": "2026-12-12T19:25:03.851Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -410,7 +569,7 @@
     "favicon": null,
     "homepage": "https://radio.bsod.kr/",
     "stationUuid": "b5885ea7-009a-4e46-8b44-3da1d7860ab8",
-    "checkedAt": "2026-12-11T20:42:19.407Z",
+    "checkedAt": "2026-12-12T19:25:04.361Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -427,7 +586,7 @@
     "favicon": "http://serpent0.duckdns.org:8088/kbsfm.pls",
     "homepage": "http://serpent0.duckdns.org:8088/kbsfm.pls",
     "stationUuid": "f9f853c9-51d7-4127-9796-5c838a786107",
-    "checkedAt": "2026-12-11T20:42:19.688Z",
+    "checkedAt": "2026-12-12T19:25:04.770Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -444,7 +603,7 @@
     "favicon": null,
     "homepage": "http://serpent0.duckdns.org:8088/kbs2fm.pls",
     "stationUuid": "026c6b18-8726-4d14-a8e2-05bb9288be49",
-    "checkedAt": "2026-12-11T20:42:19.789Z",
+    "checkedAt": "2026-12-12T19:25:04.965Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -461,7 +620,7 @@
     "favicon": "https://jtv.co.kr/2021/favicon.ico",
     "homepage": "https://www.jtv.co.kr/",
     "stationUuid": "cb45bd69-ec15-4fe2-8a6f-0af262fb2aad",
-    "checkedAt": "2026-12-11T20:42:19.847Z",
+    "checkedAt": "2026-12-12T19:25:05.010Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -478,7 +637,7 @@
     "favicon": null,
     "homepage": "http://kbs.co.kr/",
     "stationUuid": "223f554a-0647-4bf0-86d2-11d46ed79dce",
-    "checkedAt": "2026-12-11T20:42:20.016Z",
+    "checkedAt": "2026-12-12T19:25:05.046Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -495,7 +654,7 @@
     "favicon": "https://res.static.kbs.co.kr/favicon.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "6d4a1b58-b7c6-11e9-acb2-52543be04c81",
-    "checkedAt": "2026-12-11T20:42:20.057Z",
+    "checkedAt": "2026-12-12T19:25:05.138Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -512,7 +671,7 @@
     "favicon": "https://res.static.kbs.co.kr/favicon.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "9b3576ec-7f67-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-12-11T20:42:20.089Z",
+    "checkedAt": "2026-12-12T19:25:05.156Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -529,7 +688,7 @@
     "favicon": null,
     "homepage": "http://kbs.co.kr/",
     "stationUuid": "11c0bd17-9a8c-41a7-a050-3cf612c205f6",
-    "checkedAt": "2026-12-11T20:42:20.135Z",
+    "checkedAt": "2026-12-12T19:25:05.245Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -546,7 +705,7 @@
     "favicon": null,
     "homepage": "http://kbs.co.kr/",
     "stationUuid": "59373d6b-79e2-41d1-a808-ea6a7cbe4ba3",
-    "checkedAt": "2026-12-11T20:42:20.256Z",
+    "checkedAt": "2026-12-12T19:25:05.272Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -563,7 +722,7 @@
     "favicon": null,
     "homepage": "https://www.kbs.co.kr/",
     "stationUuid": "817d592b-206d-44d1-b58e-3f03c09af18a",
-    "checkedAt": "2026-12-11T20:42:20.434Z",
+    "checkedAt": "2026-12-12T19:25:05.358Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -580,24 +739,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "d52bcf11-db1b-44d7-be0d-c37dad6bb568",
-    "checkedAt": "2026-12-11T20:42:20.483Z",
-    "status": 403,
-    "contentType": "text/xml",
-    "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "KBS Classic FM",
-    "url": "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYzMzIxOTB9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dsJXpmpvkA~H3bL2ueyVLDvkxEbH9xq9auICcQ8N5DJ1lK3uCDV2aB31Tb3ashB3EJh9qPNW-BTUohtSWcGqYC28uiEJUOaeErhtjKb8K1HmM6Evr-XCQrz2OcoldWAPRGY74ntBgTpKzFvQ7i0J5QzlyWF~uAdXuXOJt3OBtWJKRPIunoSh9Bmk12iXe93BnInM1cpA7Y9~e9XYvlvOxr3r75HPNJG6zlx7Yocr5RGtU6Jm8eSOkTa8vKaLRTtZJLYc0sPCW-SPcaazt~TCtznoTw1SlqqIkhxIDgLJCKMA1BlFfj1xZr4QD4PgsUXxuNbMyMWd4MUorGGNP9F1Fw__",
-    "country": "KR",
-    "type": "UNKNOWN",
-    "tags": [],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": null,
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "e0df5138-3057-4f08-b1e9-1a6b72e0f4ad",
-    "checkedAt": "2026-12-11T20:42:20.521Z",
+    "checkedAt": "2026-12-12T19:25:05.661Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -614,7 +756,7 @@
     "favicon": "https://images2.imgbox.com/da/9b/4bV5pJxL_o.png",
     "homepage": "https://radio.kbs.co.kr/",
     "stationUuid": "d35905f6-d373-4bec-8ff1-153d0e991c1c",
-    "checkedAt": "2026-12-11T20:42:20.560Z",
+    "checkedAt": "2026-12-12T19:25:05.940Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -631,7 +773,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "d197d3eb-87b2-48f9-8624-d96d17c3b023",
-    "checkedAt": "2026-12-11T20:42:20.570Z",
+    "checkedAt": "2026-12-12T19:25:06.025Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -648,7 +790,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "90a264a2-d2e9-4f80-b88b-f6e2761a9171",
-    "checkedAt": "2026-12-11T20:42:20.582Z",
+    "checkedAt": "2026-12-12T19:25:06.064Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -665,7 +807,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "63a8b961-1cd7-406f-8665-3cd005befd88",
-    "checkedAt": "2026-12-11T20:42:20.596Z",
+    "checkedAt": "2026-12-12T19:25:06.127Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -682,7 +824,7 @@
     "favicon": "https://images2.imgbox.com/da/9b/4bV5pJxL_o.png",
     "homepage": "https://radio.kbs.co.kr/",
     "stationUuid": "45ed53c7-c1f5-4aae-9f8b-88703f00939f",
-    "checkedAt": "2026-12-11T20:42:20.614Z",
+    "checkedAt": "2026-12-12T19:25:06.252Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -699,7 +841,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "f68aa3f4-d847-4dab-818a-81f46d336812",
-    "checkedAt": "2026-12-11T20:42:20.630Z",
+    "checkedAt": "2026-12-12T19:25:06.635Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -716,7 +858,7 @@
     "favicon": "https://res.static.kbs.co.kr/favicon.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "18849c31-3a21-481f-8c0d-e6ca46cb240c",
-    "checkedAt": "2026-12-11T20:42:20.632Z",
+    "checkedAt": "2026-12-12T19:25:06.873Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -733,7 +875,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "fe39221a-c1de-4c2f-a9ca-28a916f96010",
-    "checkedAt": "2026-12-11T20:42:20.640Z",
+    "checkedAt": "2026-12-12T19:25:07.016Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -750,7 +892,7 @@
     "favicon": "https://imgur.com/0sWnnQO",
     "homepage": "https://radio.kbs.co.kr/",
     "stationUuid": "ccc17129-0131-4554-b780-2d3ccd45f68c",
-    "checkedAt": "2026-12-11T20:42:20.645Z",
+    "checkedAt": "2026-12-12T19:25:07.017Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -767,7 +909,7 @@
     "favicon": "http://www.kbs.co.kr//resources/images/favorite/favorite.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "d5642b73-a600-4fdd-9a07-a63116b04e38",
-    "checkedAt": "2026-12-11T20:42:20.672Z",
+    "checkedAt": "2026-12-12T19:25:07.032Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -784,7 +926,7 @@
     "favicon": "http://www.kbs.co.kr//resources/images/favorite/favorite.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "e9560580-d693-4e1b-9bad-02000631d818",
-    "checkedAt": "2026-12-11T20:42:20.676Z",
+    "checkedAt": "2026-12-12T19:25:07.046Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -801,7 +943,7 @@
     "favicon": "http://www.kbs.co.kr//resources/images/favorite/favorite.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "d06a6392-127d-40f8-b52d-fc610bc97178",
-    "checkedAt": "2026-12-11T20:42:20.718Z",
+    "checkedAt": "2026-12-12T19:25:07.337Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -818,7 +960,7 @@
     "favicon": "https://res.static.kbs.co.kr/favicon.png",
     "homepage": "http://www.kbs.co.kr/",
     "stationUuid": "5cfee8db-7be2-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-12-11T20:42:20.728Z",
+    "checkedAt": "2026-12-12T19:25:07.415Z",
     "status": 403,
     "contentType": "text/xml",
     "lastFailure": "HTTP 403"
@@ -835,7 +977,7 @@
     "favicon": "https://i.imgur.com/NyGnXcp.png",
     "homepage": "https://www.kbs.co.kr/",
     "stationUuid": "12d601b9-0c10-4f6d-8d85-e460b993c1a4",
-    "checkedAt": "2026-12-11T20:42:20.731Z",
+    "checkedAt": "2026-12-12T19:25:07.422Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
