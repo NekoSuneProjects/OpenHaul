@@ -18,7 +18,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240417_102647045.jpg?alt=media&token=e9afe8f7-5120-4cbb-832a-a1a2654eef3b",
     "homepage": "https://radioglobohonduras.com/",
     "stationUuid": "72bce72a-7ba2-49e5-8fbc-59aa1cdcbc08",
-    "checkedAt": "2026-12-12T19:17:48.637Z",
+    "checkedAt": "2026-12-13T18:47:12.165Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -42,10 +42,52 @@
     "favicon": "https://sites.google.com/view/stereo-cafe-hnhttps://lh4.googleusercontent.com/WP_P7Ymm7P_b-ob4v62Ye4yKkMG7iokPd38zLENnbxg-C0V6eKVjVIX3XKFotisA55nEUynEHEn3QSAywCJk5_c=w16383",
     "homepage": "https://sites.google.com/view/stereo-cafe-hn",
     "stationUuid": "f9978545-4082-4c8b-b8ba-ce630dfb8642",
-    "checkedAt": "2026-12-12T19:17:50.042Z",
+    "checkedAt": "2026-12-13T18:47:13.249Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Bendicion FM",
+    "url": "https://ssl.hostingtico.com:9934/stream",
+    "country": "HN",
+    "type": "central-america",
+    "tags": [
+      "central-america",
+      "hn",
+      "honduras"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://ui-avatars.com/api/?name=Bendicion+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://ssl.hostingtico.com/",
+    "stationUuid": "c8ada067-dd9b-4480-8800-4a41b36aece4",
+    "checkedAt": "2026-12-13T18:47:13.926Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "La Buenisima 91.7 FM",
+    "url": "https://icecasthd.net/proxy/buenisima/stream",
+    "country": "HN",
+    "type": "central-america",
+    "tags": [
+      "central-america",
+      "hn",
+      "honduras"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://ui-avatars.com/api/?name=La+Buenisima+91.7+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "13a37390-51ce-4c5c-b258-34a7979a95a5",
+    "checkedAt": "2026-12-13T18:47:15.094Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Radio Mass",
@@ -63,7 +105,28 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Mass&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://radio.worldkast.com/",
     "stationUuid": "f50aa151-68e0-41f9-8606-bc6573ffab5f",
-    "checkedAt": "2026-12-12T19:17:54.086Z",
+    "checkedAt": "2026-12-13T18:47:17.255Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Tic Tac Estereo",
+    "url": "https://icecasthd.net/proxy/tictac/stream",
+    "country": "HN",
+    "type": "central-america",
+    "tags": [
+      "central-america",
+      "hn",
+      "honduras"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://ui-avatars.com/api/?name=Tic+Tac+Estereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "83b8a12b-7255-4d63-82f9-0e2f7e4301cc",
+    "checkedAt": "2026-12-13T18:47:20.250Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -88,10 +151,35 @@
     "favicon": "https://soygarifuna.com/assets/img/favicon.svg",
     "homepage": "https://soygarifuna.com/radio",
     "stationUuid": "8936e42d-8438-470f-8366-f641c4e0bc36",
-    "checkedAt": "2026-12-12T19:17:58.687Z",
+    "checkedAt": "2026-12-13T18:47:21.481Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio Radical HN",
+    "url": "https://s2.free-shoutcast.com/stream/18036",
+    "country": "HN",
+    "type": "fm",
+    "tags": [
+      "fm",
+      "hard rock",
+      "heavy metal",
+      "metal music",
+      "radio radical",
+      "rock",
+      "thrash metal"
+    ],
+    "codec": "MP3",
+    "bitrate": 80,
+    "language": "english",
+    "favicon": "https://stationselect.com/images/logos/1723762240.jpeg",
+    "homepage": "https://radioradicalhn.wixsite.com/radio",
+    "stationUuid": "75651957-9536-4416-bb99-3ac1572bf117",
+    "checkedAt": "2026-12-13T18:47:22.067Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Radio Radical",
@@ -112,7 +200,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240614_160930828.jpg?alt=media&token=042674ca-24e7-46ed-83b0-42d177518a55",
     "homepage": "https://radioradicalhn.wix.com/radio",
     "stationUuid": "b4cffb45-f973-45e2-b338-6ce19ae1fb28",
-    "checkedAt": "2026-12-12T19:17:59.082Z",
+    "checkedAt": "2026-12-13T18:47:22.093Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -129,7 +217,7 @@
     "favicon": "https://images.squarespace-cdn.com/content/v1/5fd57ba467ebfc29b0938c90/1610329153763-DUDSB19ZPOCLOD1IN4CD/REDESIGN+MOBILE+LOGO.jpg?format=1500w",
     "homepage": "https://www.bluewaveradio.live/",
     "stationUuid": "b6788b86-2836-41d7-84d9-343cb3e53ea2",
-    "checkedAt": "2026-12-12T19:17:59.242Z",
+    "checkedAt": "2026-12-13T18:47:22.222Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -146,7 +234,7 @@
     "favicon": "https://soygarifuna.com/assets/img/favicon.svg",
     "homepage": "https://soygarifuna.com/radio",
     "stationUuid": "6a2a1804-fb11-4d95-a369-26b283057609",
-    "checkedAt": "2026-12-12T19:17:59.759Z",
+    "checkedAt": "2026-12-13T18:47:22.661Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -163,7 +251,7 @@
     "favicon": "null",
     "homepage": "https://estereoluz.com/",
     "stationUuid": "82acf123-e29f-4ce7-ac0f-c0a95e3e32eb",
-    "checkedAt": "2026-12-12T19:17:59.838Z",
+    "checkedAt": "2026-12-13T18:47:22.760Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -183,7 +271,7 @@
     "favicon": null,
     "homepage": "https://crh.hn/",
     "stationUuid": "18259b0a-0d0f-444c-b76b-55dbb7254dbc",
-    "checkedAt": "2026-12-12T19:18:00.202Z",
+    "checkedAt": "2026-12-13T18:47:23.107Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -203,10 +291,29 @@
     "favicon": "https://crh.hn/wp-content/uploads/2023/08/cropped-cropped-cropped-logo-crh-180x180.png",
     "homepage": "https://crh.hn/",
     "stationUuid": "02f71899-4f63-4768-8d79-36da4556251c",
-    "checkedAt": "2026-12-12T19:18:00.675Z",
+    "checkedAt": "2026-12-13T18:47:23.147Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Cortes FM",
+    "url": "https://cortesfm-zikoxweb.radioca.st/stream/1/",
+    "country": "HN",
+    "type": "música variada",
+    "tags": [
+      "música variada"
+    ],
+    "codec": "AAC+",
+    "bitrate": 32,
+    "language": "español - latinoamerica",
+    "favicon": "null",
+    "homepage": "https://radios.hn/",
+    "stationUuid": "7551db07-2429-4461-8810-ca90a7f9e156",
+    "checkedAt": "2026-12-13T18:47:23.477Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "HRYW 95.9 Radio Panamericana - Tegucigalpa",
@@ -223,7 +330,7 @@
     "favicon": "http://www.panamericanafm.com/favicon.ico",
     "homepage": "http://www.panamericanafm.com/",
     "stationUuid": "9648fd95-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-12T19:18:01.070Z",
+    "checkedAt": "2026-12-13T18:47:23.564Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -242,7 +349,7 @@
     "favicon": "https://zeno.fm/player/radio-templaria-online",
     "homepage": "https://zeno.fm/player/radio-templaria-online",
     "stationUuid": "3ebad864-466c-4e46-a8e4-25e6a00a56cd",
-    "checkedAt": "2026-12-12T19:18:01.868Z",
+    "checkedAt": "2026-12-13T18:47:24.092Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"

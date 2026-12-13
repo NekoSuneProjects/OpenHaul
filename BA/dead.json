@@ -11,10 +11,52 @@
     "favicon": "https://www.koprivljanskiradio.com/images/13654287_1017881974927424_7392547567572622816_n.jpg",
     "homepage": "https://www.koprivljanskiradio.com/",
     "stationUuid": "8774cb71-f2ac-4e37-a02a-e15da844eff2",
-    "checkedAt": "2026-12-12T18:37:07.689Z",
+    "checkedAt": "2026-12-13T18:06:22.909Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Jajce",
+    "url": "https://s8.iqstreaming.com:8034/stream",
+    "country": "BA",
+    "type": "ba",
+    "tags": [
+      "ba",
+      "bosnia-and-herzegovina",
+      "eastern-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "bosnian,croatian,serbian",
+    "favicon": "https://ui-avatars.com/api/?name=Jajce&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "dc9b5058-6051-4176-99ba-c542d6cccdea",
+    "checkedAt": "2026-12-13T18:06:23.367Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Krajiški Radio Dubica",
+    "url": "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3",
+    "country": "BA",
+    "type": "ba",
+    "tags": [
+      "ba",
+      "bosnia-and-herzegovina",
+      "eastern-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "bosnian,croatian,serbian",
+    "favicon": "https://ui-avatars.com/api/?name=Kraji%C5%A1ki+Radio+Dubica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://stream1.srvnetplus.com/",
+    "stationUuid": "ad01d96d-134b-4b24-879c-affdaef84042",
+    "checkedAt": "2026-12-13T18:06:23.370Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Široki Brijeg",
@@ -32,10 +74,33 @@
     "favicon": "https://ui-avatars.com/api/?name=%C5%A0iroki+Brijeg&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://eu6.fastcast4u.com/",
     "stationUuid": "431024ae-1f64-4478-b43d-82da7466f371",
-    "checkedAt": "2026-12-12T18:37:08.932Z",
+    "checkedAt": "2026-12-13T18:06:24.276Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "veljo radio",
+    "url": "https://velimir62.github.io/moja-muzika/001%20u%20najboljim%20godinama.mp3",
+    "country": "BA",
+    "type": "balkan",
+    "tags": [
+      "balkan",
+      "muzika",
+      "narodna",
+      "sevdah",
+      "zabavna"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "serbian",
+    "favicon": "https://velimir62.github.io/moja-muzika/radio.png",
+    "homepage": "https://velimir62.github.io/moja-muzika/",
+    "stationUuid": "4aa1f317-934f-4d9e-9bc9-9ff1f1a21753",
+    "checkedAt": "2026-12-13T18:06:24.319Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "BIG Radio Rock",
@@ -52,7 +117,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "b5ecd6e5-f7dc-4009-9f58-e6b91be643a7",
-    "checkedAt": "2026-12-12T18:37:09.455Z",
+    "checkedAt": "2026-12-13T18:06:24.762Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -73,7 +138,7 @@
     "favicon": null,
     "homepage": "https://www.radioodzak.com/",
     "stationUuid": "ba798dfd-f293-4247-ab35-a3bed05c5ede",
-    "checkedAt": "2026-12-12T18:37:09.680Z",
+    "checkedAt": "2026-12-13T18:06:25.009Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -92,7 +157,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "719d8893-1c53-4040-b5bc-a00345a0898e",
-    "checkedAt": "2026-12-12T18:37:09.761Z",
+    "checkedAt": "2026-12-13T18:06:25.029Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -111,7 +176,7 @@
     "favicon": null,
     "homepage": "https://www.radiovitez.ba/",
     "stationUuid": "7b6756aa-1fe0-485b-a897-ffa3e25b5b86",
-    "checkedAt": "2026-12-12T18:37:09.838Z",
+    "checkedAt": "2026-12-13T18:06:25.129Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -131,7 +196,7 @@
     "favicon": null,
     "homepage": "http://www.rtvhit.com/",
     "stationUuid": "6445ddb7-c238-11e8-aaf2-52543be04c81",
-    "checkedAt": "2026-12-12T18:37:10.252Z",
+    "checkedAt": "2026-12-13T18:06:25.356Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -153,7 +218,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s9967/images/logog.png",
     "homepage": "https://radiokakanj.co.ba/",
     "stationUuid": "1b52f3a0-2920-4f17-a549-73c85713385f",
-    "checkedAt": "2026-12-12T18:37:10.274Z",
+    "checkedAt": "2026-12-13T18:06:25.392Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -172,7 +237,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "845580a9-4dad-4f09-b194-ea7175263eb9",
-    "checkedAt": "2026-12-12T18:37:10.729Z",
+    "checkedAt": "2026-12-13T18:06:25.918Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -193,7 +258,7 @@
     "favicon": "http://www.exyuradio.net/pub/catalog/149-radio-studio-d-uzivo.jpg",
     "homepage": "http://www.studiod.ba/",
     "stationUuid": "3352c127-e31e-4c77-868d-148478dc633e",
-    "checkedAt": "2026-12-12T18:37:10.782Z",
+    "checkedAt": "2026-12-13T18:06:25.954Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -213,7 +278,7 @@
     "favicon": "https://www.skalaradio.net/wp-content/uploads/2016/02/logoskala.png",
     "homepage": "https://www.skalaradio.net/",
     "stationUuid": "4aa287d0-a765-431a-87ee-e5247a0702f3",
-    "checkedAt": "2026-12-12T18:37:10.822Z",
+    "checkedAt": "2026-12-13T18:06:25.981Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -232,7 +297,7 @@
     "favicon": "https://www.phonostar.de/images/auto_created/Radio_Miljacka184x184.png",
     "homepage": "https://www.radiomiljacka.ba/",
     "stationUuid": "5cab177d-49de-492b-af93-f4467fd25690",
-    "checkedAt": "2026-12-12T18:37:10.994Z",
+    "checkedAt": "2026-12-13T18:06:26.167Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -251,7 +316,7 @@
     "favicon": "http://www.uzivoradio.com/favicon.ico",
     "homepage": "http://www.uzivoradio.com/feral-kalesija.html",
     "stationUuid": "961d9331-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-12T18:37:11.096Z",
+    "checkedAt": "2026-12-13T18:06:26.245Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -268,7 +333,7 @@
     "favicon": "https://www.radioavaz.net/photos/muzicki%20radio%20avaz.png",
     "homepage": "https://www.radioavaz.net/",
     "stationUuid": "7b1b984d-4ee2-42cb-b7ad-143d8837bea4",
-    "checkedAt": "2026-12-12T18:37:11.256Z",
+    "checkedAt": "2026-12-13T18:06:26.460Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -285,10 +350,27 @@
     "favicon": "http://kalmanradio.ba/wp-content/uploads/2018/02/web-logo.png",
     "homepage": "https://kalmanradio.ba/",
     "stationUuid": "090ac8e3-e46a-4e45-ba7f-6cc578e62137",
-    "checkedAt": "2026-12-12T18:37:11.286Z",
+    "checkedAt": "2026-12-13T18:06:26.527Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Krajiški Radio Dubica",
+    "url": "https://stream1.srvnetplus.com:18039/",
+    "country": "BA",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://www.krajiski-radio-dubica.com/",
+    "stationUuid": "2a24228f-7084-4cc5-9f88-9e7449698a98",
+    "checkedAt": "2026-12-13T18:06:26.582Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Radio 8 Sarajevo",
@@ -302,7 +384,7 @@
     "favicon": null,
     "homepage": "https://www.radio8.ba/",
     "stationUuid": "f0fbc23b-cc64-48a3-9e5b-0e130ce663c9",
-    "checkedAt": "2026-12-12T18:37:11.526Z",
+    "checkedAt": "2026-12-13T18:06:26.820Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -319,7 +401,7 @@
     "favicon": null,
     "homepage": "https://radiobobar.com/",
     "stationUuid": "e0e4752b-1bf6-45ca-8f98-25d0804b5850",
-    "checkedAt": "2026-12-12T18:37:11.659Z",
+    "checkedAt": "2026-12-13T18:06:26.948Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -336,7 +418,7 @@
     "favicon": "https://crt.ba/wp-content/uploads/2021/11/crtLogo.png",
     "homepage": "https://crt.ba/",
     "stationUuid": "08a07369-bda2-463c-94c2-36fae4e4c2ac",
-    "checkedAt": "2026-12-12T18:37:11.773Z",
+    "checkedAt": "2026-12-13T18:06:27.078Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -353,7 +435,7 @@
     "favicon": null,
     "homepage": "https://radiodonjivakuf.com.ba/",
     "stationUuid": "94e75dd3-ec35-41df-888a-068cc1bc78e5",
-    "checkedAt": "2026-12-12T18:37:11.916Z",
+    "checkedAt": "2026-12-13T18:06:27.143Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -370,7 +452,7 @@
     "favicon": null,
     "homepage": "https://www.media-kljuc.ba/",
     "stationUuid": "536e2b7c-7415-4021-a31d-183e283a2558",
-    "checkedAt": "2026-12-12T18:37:11.945Z",
+    "checkedAt": "2026-12-13T18:06:27.215Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -387,7 +469,7 @@
     "favicon": null,
     "homepage": "https://rtvlukavac.ba/",
     "stationUuid": "a199193d-22f4-47b6-a117-1197f7a6b38c",
-    "checkedAt": "2026-12-12T18:37:12.022Z",
+    "checkedAt": "2026-12-13T18:06:27.320Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -404,7 +486,7 @@
     "favicon": null,
     "homepage": "https://www.radiomiljacka.ba/",
     "stationUuid": "5e64847a-8514-4c52-9dd4-61bd3a3e320f",
-    "checkedAt": "2026-12-12T18:37:12.243Z",
+    "checkedAt": "2026-12-13T18:06:27.573Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -421,7 +503,7 @@
     "favicon": null,
     "homepage": "http://www.radionovigrad.com/",
     "stationUuid": "96299813-1489-4c76-b923-d5034aff3c81",
-    "checkedAt": "2026-12-12T18:37:12.275Z",
+    "checkedAt": "2026-12-13T18:06:27.598Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -438,7 +520,7 @@
     "favicon": "https://www.radiopreporod.com/mobile/index_htm_files/4889@2x.png",
     "homepage": "https://www.radiopreporod.com/",
     "stationUuid": "7e408d94-d99b-47d2-bbdd-c2936570de6b",
-    "checkedAt": "2026-12-12T18:37:12.289Z",
+    "checkedAt": "2026-12-13T18:06:27.600Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -455,7 +537,7 @@
     "favicon": "https://cdn.radiosrebrenik.ba/RadioSrebrenikLogo-1.png",
     "homepage": "https://www.radiosrebrenik.ba/",
     "stationUuid": "1c5b2de1-abde-4f28-bdb4-6067780901bf",
-    "checkedAt": "2026-12-12T18:37:12.362Z",
+    "checkedAt": "2026-12-13T18:06:27.697Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -472,7 +554,7 @@
     "favicon": "https://www.radiotesanj.ba/assets/site/assets/images/logo-white-mobile.png",
     "homepage": "https://www.radiotesanj.ba/",
     "stationUuid": "815be578-d795-438d-822c-09fa91c78286",
-    "checkedAt": "2026-12-12T18:37:12.393Z",
+    "checkedAt": "2026-12-13T18:06:27.709Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -489,7 +571,7 @@
     "favicon": null,
     "homepage": "https://veselibosanac.com/",
     "stationUuid": "45ae78d9-f03e-4eac-a17a-6416491edad9",
-    "checkedAt": "2026-12-12T18:37:12.424Z",
+    "checkedAt": "2026-12-13T18:06:27.727Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -508,7 +590,7 @@
     "favicon": null,
     "homepage": "http://radio8.ba/",
     "stationUuid": "b958c002-0986-4806-8fb9-a3aac4a36859",
-    "checkedAt": "2026-12-12T18:37:12.738Z",
+    "checkedAt": "2026-12-13T18:06:28.086Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -527,7 +609,7 @@
     "favicon": null,
     "homepage": "https://www.kupreskiradio.com/",
     "stationUuid": "0356e497-ffb7-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-12-12T18:37:12.861Z",
+    "checkedAt": "2026-12-13T18:06:28.240Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -546,7 +628,7 @@
     "favicon": "http://radiobirac.ba/radio-birac.ico",
     "homepage": "http://radiobirac.ba/",
     "stationUuid": "0bc9150d-c487-49c5-af59-7425284da4ff",
-    "checkedAt": "2026-12-12T18:37:13.413Z",
+    "checkedAt": "2026-12-13T18:06:28.803Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

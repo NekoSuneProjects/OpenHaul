@@ -11,7 +11,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/",
     "stationUuid": "694b32bf-8463-493b-86c5-1e7c818f1b59",
-    "checkedAt": "2026-12-12T18:27:45.651Z",
+    "checkedAt": "2026-12-13T17:56:53.564Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -32,7 +32,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Tradita&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "14f584b9-f8e5-4bd1-8899-be6cbe518b9a",
-    "checkedAt": "2026-12-12T18:27:46.591Z",
+    "checkedAt": "2026-12-13T17:56:54.317Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -53,10 +53,31 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "43bbf2f7-e62f-4f6a-b586-f2b30a35a21f",
-    "checkedAt": "2026-12-12T18:27:47.451Z",
+    "checkedAt": "2026-12-13T17:56:54.930Z",
     "status": 503,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Radio 7",
+    "url": "https://rpn.bozztv.com/radio/Med7-RadioTirana/icecast.audio",
+    "country": "AL",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "gospel",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "albanian",
+    "favicon": null,
+    "homepage": "https://radio-7.net/",
+    "stationUuid": "9f61b80d-13dd-404f-909f-a8e2e75b1d06",
+    "checkedAt": "2026-12-13T17:56:55.247Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Extravaganza Radio - Sexy Secrets Records",
@@ -74,7 +95,7 @@
     "favicon": null,
     "homepage": "https://extravaganza-radio.com/",
     "stationUuid": "9fb0abb6-a53d-43e7-ae61-34b79bb1e258",
-    "checkedAt": "2026-12-12T18:27:48.195Z",
+    "checkedAt": "2026-12-13T17:56:55.870Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -96,31 +117,10 @@
     "favicon": null,
     "homepage": "https://pulsefm.al/",
     "stationUuid": "207b21a1-b67e-4b52-9582-0db71b29fcdc",
-    "checkedAt": "2026-12-12T18:27:48.231Z",
+    "checkedAt": "2026-12-13T17:56:55.979Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Klea",
-    "url": "http://uk21freenew.listen2myradio.com:23300/;",
-    "country": "AL",
-    "type": "ethnic",
-    "tags": [
-      "ethnic",
-      "news",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": "albanian",
-    "favicon": null,
-    "homepage": "https://radioklea.radio12345.com/",
-    "stationUuid": "face265e-8a7c-44ba-9bc8-e38452c86a3c",
-    "checkedAt": "2026-12-12T18:27:48.468Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
   },
   {
     "name": "Intradio",
@@ -137,7 +137,7 @@
     "favicon": null,
     "homepage": "https://intradio.live/",
     "stationUuid": "bbe507a3-14d6-400f-9b3f-8420266bcb9e",
-    "checkedAt": "2026-12-12T18:27:49.096Z",
+    "checkedAt": "2026-12-13T17:56:57.474Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -157,7 +157,7 @@
     "favicon": null,
     "homepage": "https://www.oranews.tv/",
     "stationUuid": "c2caf164-c2bf-4eac-a719-ce6bd6cf25cb",
-    "checkedAt": "2026-12-12T18:27:49.902Z",
+    "checkedAt": "2026-12-13T17:56:58.342Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -174,7 +174,7 @@
     "favicon": null,
     "homepage": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio075/chunklist.m3u8",
     "stationUuid": "e439aa52-203a-4f83-a8e4-995d5c90f554",
-    "checkedAt": "2026-12-12T18:27:50.223Z",
+    "checkedAt": "2026-12-13T17:56:58.696Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"

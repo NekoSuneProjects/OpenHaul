@@ -11,7 +11,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/",
     "stationUuid": "02d17e43-6573-48c1-8408-b00fc7c247cc",
-    "checkedAt": "2026-12-12T18:27:54.701Z",
+    "checkedAt": "2026-12-13T17:57:03.556Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -28,7 +28,7 @@
     "favicon": "https://pcradio.app/images/stations/61b09c9d4e570.jpg",
     "homepage": "https://pcradio.app/radio/rna-canal-a",
     "stationUuid": "45eeeaad-acc1-4704-b2b7-0c454a38c3c1",
-    "checkedAt": "2026-12-12T18:27:54.705Z",
+    "checkedAt": "2026-12-13T17:57:03.558Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -49,7 +49,7 @@
     "favicon": "https://minhawebradio.com/contents/14886/cover/xm126892c1bc31f36300a057381855f3ab_14886_1750685385.png",
     "homepage": "https://radiojihenda.com/",
     "stationUuid": "682715df-58c2-4765-b888-204307736498",
-    "checkedAt": "2026-12-12T18:27:54.859Z",
+    "checkedAt": "2026-12-13T17:57:03.691Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -69,10 +69,31 @@
     "favicon": null,
     "homepage": "https://www.trsradioonline.ao/",
     "stationUuid": "f834de28-9f73-41be-976b-90720cfbab3d",
-    "checkedAt": "2026-12-12T18:27:56.689Z",
+    "checkedAt": "2026-12-13T17:57:05.287Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "RÁDIO NXT FM 98.7",
+    "url": "https://stream-179.surfernetwork.com/wnez02wihrevv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3bmV6MDJ3aWhyZXZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Inh4V1Znc0twU3ZLLVhZUHZhZEtWS3ciLCJpYXQiOjE3OTcwMDU1NDgsImV4cCI6MTc5NzAwNTYwOH0.ATXbrwb9KGyHR08LggyyjFbKTwxrPtVVmqaCUlLfuwo",
+    "country": "AO",
+    "type": "latin",
+    "tags": [
+      "latin",
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "portuguese",
+    "favicon": null,
+    "homepage": "https://radionxtfm.ao/",
+    "stationUuid": "b7418dd1-3b11-42df-8283-0c9f3ce0780d",
+    "checkedAt": "2026-12-13T17:57:05.383Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Rádio Mais",
@@ -86,7 +107,7 @@
     "favicon": null,
     "homepage": "https://www.radiomais.ao/",
     "stationUuid": "142e1b71-b56b-4a9c-b08f-55703b611390",
-    "checkedAt": "2026-12-12T18:27:56.919Z",
+    "checkedAt": "2026-12-13T17:57:05.405Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -103,7 +124,7 @@
     "favicon": null,
     "homepage": "https://radiomfmangola.com/",
     "stationUuid": "5be023eb-7209-4ab0-8d69-27e356aad314",
-    "checkedAt": "2026-12-12T18:27:56.930Z",
+    "checkedAt": "2026-12-13T17:57:05.421Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -123,30 +144,10 @@
     "favicon": "https://sites.google.com/view/radiobairrodeangola",
     "homepage": "https://sites.google.com/view/radiobairrodeangola",
     "stationUuid": "88a9d0f2-7ef5-4119-ae96-d87c2f6f9469",
-    "checkedAt": "2026-12-12T18:27:57.101Z",
+    "checkedAt": "2026-12-13T17:57:05.681Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Rádio Morena Comercial",
-    "url": "https://stream-179.surfernetwork.com/yda95lbllawtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZGE5NWxibGxhd3R2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlJJR3o1ZjI1U21pVjJEd005bGZlV3ciLCJpYXQiOjE3OTcwMDc3ODEsImV4cCI6MTc5NzAwNzg0MX0.Gxb1rYJgNXBb9ig5-RzFJWF954WPucXHqioJPUYxQAw",
-    "country": "AO",
-    "type": "news",
-    "tags": [
-      "news",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "portuguese",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "c9deca68-d5f1-476a-b8e9-d66f5911599d",
-    "checkedAt": "2026-12-12T18:27:58.432Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Radio Bairro de Angola",
@@ -162,7 +163,7 @@
     "favicon": "https://postimg.cc/5HR8nS0W",
     "homepage": "https://player.xradios.com.br/player-home-page/6794",
     "stationUuid": "8762cad0-5b45-4685-9c09-68de818a3ec1",
-    "checkedAt": "2026-12-12T18:27:59.400Z",
+    "checkedAt": "2026-12-13T17:57:08.196Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
