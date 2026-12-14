@@ -1,1 +1,63 @@
-[]
+[
+  {
+    "name": "Khukh Tenger Radio (MNB Radio 2)",
+    "url": "https://live.mnb.mn/hls/radio2.stream.m3u8",
+    "country": "MN",
+    "type": "culture",
+    "tags": [
+      "culture",
+      "public radio",
+      "talk"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "mongolian",
+    "favicon": null,
+    "homepage": "https://mnb.mn/",
+    "stationUuid": "1627a9b4-35dd-455a-97a1-9579bfd75b0c",
+    "checkedAt": "2026-12-14T20:32:26.910Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "内蒙古草原之声 Inner Mongolia Voice of Grassland",
+    "url": "https://lhttp-hw.qtfm.cn/live/20973/64k.mp3",
+    "country": "MN",
+    "type": "culture",
+    "tags": [
+      "culture"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "mongolian",
+    "favicon": "https://pic.qtfm.cn/2015/0324/20150324134256614.jpg",
+    "homepage": "https://www.nmtv.cn/",
+    "stationUuid": "83cd32c9-2461-468f-afe8-4be8e5a4ee23",
+    "checkedAt": "2026-12-14T20:32:26.911Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Mongolyn radio (MNB Radio 1)",
+    "url": "https://live.mnb.mn/hls/radio1.stream.m3u8",
+    "country": "MN",
+    "type": "news",
+    "tags": [
+      "news",
+      "public radio",
+      "talk"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "mongolian",
+    "favicon": null,
+    "homepage": "https://mnb.mn/",
+    "stationUuid": "7fe32b2d-0d7c-47db-ba51-c30e2784e99e",
+    "checkedAt": "2026-12-14T20:32:27.173Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  }
+]

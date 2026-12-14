@@ -1,39 +1,5 @@
 [
   {
-    "name": "Live FM",
-    "url": "https://stream.aiir.com/dbv0rxpwp6ytv",
-    "country": "BH",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 320,
-    "language": "bangla,english,hindi,kannada,malayalam,tamil,telugu,urdu/punjabi/seraiki",
-    "favicon": null,
-    "homepage": "https://www.livefm.bh/",
-    "stationUuid": "104dc6c9-bfe7-464b-bf4f-e485a921c109",
-    "checkedAt": "2026-12-13T18:07:26.826Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "Live FM",
-    "url": "https://stream.aiir.com/dbv0rxpwp6ytv",
-    "country": "BH",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 320,
-    "language": "bangla,english,hindi,kannada,malayalam,punjabi,tamil,telugu,urdu",
-    "favicon": null,
-    "homepage": "https://www.livefm.bh/",
-    "stationUuid": "09cf6598-9899-4ff3-bb90-25bd517b7375",
-    "checkedAt": "2026-12-13T18:07:26.826Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
     "name": "Panorama FM",
     "url": "https://shls-panoramafm-prod-dub.shahid.net/out/v1/66262e420d824475aaae794dc2d69f14/index.m3u8",
     "country": "BH",
@@ -45,10 +11,29 @@
     "favicon": "https://www.mbc.net/apple-touch-icon.png",
     "homepage": "https://www.mbc.net/channels",
     "stationUuid": "17bae22b-590b-4ce1-8bee-4a1c66277a60",
-    "checkedAt": "2026-12-13T18:07:26.827Z",
+    "checkedAt": "2026-12-14T19:42:00.685Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": ".إذاعة ماهر المعيقلي",
+    "url": "https://backup.qurango.net/radio/maher",
+    "country": "BH",
+    "type": "classical",
+    "tags": [
+      "classical"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "3a424f70-7d7f-43a1-807f-9642b1e66792",
+    "checkedAt": "2026-12-14T19:42:01.443Z",
+    "status": 500,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 500"
   },
   {
     "name": ".القارئ محمد أيوب",
@@ -64,7 +49,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "ee3fd642-408f-480b-8edb-9470a9531dc7",
-    "checkedAt": "2026-12-13T18:07:27.644Z",
+    "checkedAt": "2026-12-14T19:42:01.514Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"

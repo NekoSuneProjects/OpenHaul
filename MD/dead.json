@@ -18,7 +18,7 @@
     "favicon": "https://glowlinks.net/the-glow-network.png",
     "homepage": "https://glowlinks.net/radio",
     "stationUuid": "11c07bdc-4fc3-4ee7-af17-f8eb1db7493c",
-    "checkedAt": "2026-12-13T18:56:34.052Z",
+    "checkedAt": "2026-12-14T20:32:10.120Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -37,10 +37,31 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "9a608389-3cae-4614-8768-2561f18472f7",
-    "checkedAt": "2026-12-13T18:56:35.353Z",
+    "checkedAt": "2026-12-14T20:32:11.156Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Master Class FM",
+    "url": "https://myradio24.org/master1",
+    "country": "MD",
+    "type": "eastern-europe",
+    "tags": [
+      "eastern-europe",
+      "md",
+      "moldova"
+    ],
+    "codec": "AAC",
+    "bitrate": 63,
+    "language": "romanian,russian",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128",
+    "homepage": "https://myradio24.org/",
+    "stationUuid": "24476277-9bab-42dc-bb19-f1e715d5e2f8",
+    "checkedAt": "2026-12-14T20:32:11.741Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Любимое Радио",
@@ -58,7 +79,7 @@
     "favicon": "https://ui-avatars.com/api/?name=%D0%9B%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B5+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://ruradio.md/",
     "stationUuid": "25ec11cb-4f7a-42cc-8728-6856cf442ea2",
-    "checkedAt": "2026-12-13T18:56:36.872Z",
+    "checkedAt": "2026-12-14T20:32:12.384Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -79,7 +100,7 @@
     "favicon": "https://radiomoldova.md/apple-touch-icon.png",
     "homepage": "https://radiomoldova.md/",
     "stationUuid": "ff73092b-7efe-464b-b70c-51c771058dc1",
-    "checkedAt": "2026-12-13T18:56:37.011Z",
+    "checkedAt": "2026-12-14T20:32:12.581Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -98,7 +119,7 @@
     "favicon": null,
     "homepage": "http://drivefm.md/",
     "stationUuid": "78160e93-0a17-49ff-9903-7f97c0e501c5",
-    "checkedAt": "2026-12-13T18:56:37.358Z",
+    "checkedAt": "2026-12-14T20:32:12.829Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -115,7 +136,7 @@
     "favicon": "https://glowlinks.net/the-glow-network.png",
     "homepage": "https://glowlinks.net/radio",
     "stationUuid": "1cf33481-5bc1-4e66-a95f-9d5278542df1",
-    "checkedAt": "2026-12-13T18:56:37.612Z",
+    "checkedAt": "2026-12-14T20:32:13.209Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -132,7 +153,7 @@
     "favicon": null,
     "homepage": "http://imago.fm/",
     "stationUuid": "e9680f99-116f-43a4-aba5-f1d3bb54edc9",
-    "checkedAt": "2026-12-13T18:56:37.630Z",
+    "checkedAt": "2026-12-14T20:32:13.308Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -149,9 +170,28 @@
     "favicon": "https://www.miculsamaritean.com/favicon.png",
     "homepage": "https://www.miculsamaritean.com/",
     "stationUuid": "220e3f38-4f2b-402a-af1a-350e82aaddcb",
-    "checkedAt": "2026-12-13T18:56:37.724Z",
+    "checkedAt": "2026-12-14T20:32:13.422Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Master Class FM (MD)",
+    "url": "https://listen3.myradio24.com/master1",
+    "country": "MD",
+    "type": "pop",
+    "tags": [
+      "pop"
+    ],
+    "codec": "AAC",
+    "bitrate": 63,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "3866b002-333c-4052-92f8-e642637edfc9",
+    "checkedAt": "2026-12-14T20:32:14.121Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   }
 ]

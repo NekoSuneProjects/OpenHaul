@@ -16,7 +16,7 @@
     "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDwzeSctQkMCxIOU3RhdGlvblByb2ZpbGUYgICI2cGI5gsMogEEemVubw/image/?u=1661122932000",
     "homepage": "https://zeno.fm/radio/abdel-halim-hafez/",
     "stationUuid": "580ef7ef-3ebe-45fd-8c90-25e365c64bc3",
-    "checkedAt": "2026-12-13T18:36:18.591Z",
+    "checkedAt": "2026-12-14T20:11:19.357Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -39,7 +39,7 @@
     "favicon": null,
     "homepage": "https://radio.xecod.com/listen/basit-archive",
     "stationUuid": "f4909283-122e-4fd9-8b0a-8022be9bd719",
-    "checkedAt": "2026-12-13T18:36:18.679Z",
+    "checkedAt": "2026-12-14T20:11:19.457Z",
     "status": 404,
     "contentType": "application/json",
     "lastFailure": "HTTP 404"
@@ -58,7 +58,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "1bc7ef20-6324-48c0-9ba1-5457fe8ef23a",
-    "checkedAt": "2026-12-13T18:36:28.613Z",
+    "checkedAt": "2026-12-14T20:11:34.926Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -77,10 +77,31 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8f7c5854-1147-4c6e-9780-198d9b1105b8",
-    "checkedAt": "2026-12-13T18:36:28.756Z",
+    "checkedAt": "2026-12-14T20:11:35.139Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Tiba",
+    "url": "https://s1.voscast.com:10027/stream",
+    "country": "EG",
+    "type": "eg",
+    "tags": [
+      "eg",
+      "egypt",
+      "middle-east"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "arabic",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "e6267458-08bc-4573-8403-68ce70ffbe6c",
+    "checkedAt": "2026-12-14T20:11:35.678Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Nile FM",
@@ -96,7 +117,7 @@
     "favicon": "https://nilefm.com/static/favicon-96x96.png",
     "homepage": "https://audio.nrpstream.com/public/nile_fm",
     "stationUuid": "482f0dca-f99f-43bc-b0f3-cc529b9bce3b",
-    "checkedAt": "2026-12-13T18:36:29.383Z",
+    "checkedAt": "2026-12-14T20:11:35.712Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -117,7 +138,7 @@
     "favicon": "https://nilefm.com/static/android-icon-192x192.png",
     "homepage": "https://nilefm.com/",
     "stationUuid": "7e7a093f-680c-45c4-ac66-862e471458dd",
-    "checkedAt": "2026-12-13T18:36:29.460Z",
+    "checkedAt": "2026-12-14T20:11:35.835Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -136,7 +157,7 @@
     "favicon": null,
     "homepage": "https://qurango.net",
     "stationUuid": "3f5d8a52-dea9-4201-9575-a58adc8e9263",
-    "checkedAt": "2026-12-13T18:36:29.471Z",
+    "checkedAt": "2026-12-14T20:11:35.845Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -153,7 +174,7 @@
     "favicon": "http://copticvoiceradio.org/wp-content/uploads/2015/08/logo_2000-fm.png",
     "homepage": "http://copticvoiceradio.org/",
     "stationUuid": "63720d26-6244-4f24-9e8d-d7e2ab7850e7",
-    "checkedAt": "2026-12-13T18:36:29.636Z",
+    "checkedAt": "2026-12-14T20:11:36.068Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -170,7 +191,7 @@
     "favicon": null,
     "homepage": "https://stream.zeno.fm/djqjrjhxsrgtv",
     "stationUuid": "90bf5b0a-b323-474f-aef1-1b34dbf165e3",
-    "checkedAt": "2026-12-13T18:36:29.938Z",
+    "checkedAt": "2026-12-14T20:11:36.225Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -187,7 +208,7 @@
     "favicon": null,
     "homepage": "https://www.maspero.eg/stream/10",
     "stationUuid": "6f433a14-faf4-4b46-8d25-cf8a63f39039",
-    "checkedAt": "2026-12-13T18:36:30.780Z",
+    "checkedAt": "2026-12-14T20:11:37.094Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -204,7 +225,7 @@
     "favicon": null,
     "homepage": "https://audio.nrpstream.com/public/nile_fm",
     "stationUuid": "07d857ca-436e-4090-8541-25fa626cd83c",
-    "checkedAt": "2026-12-13T18:36:30.810Z",
+    "checkedAt": "2026-12-14T20:11:37.123Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -221,7 +242,7 @@
     "favicon": null,
     "homepage": "https://audio.nrpstream.com/public/nile_fm",
     "stationUuid": "f3b3ebde-49e3-4d80-b821-7374ad1eacf7",
-    "checkedAt": "2026-12-13T18:36:30.816Z",
+    "checkedAt": "2026-12-14T20:11:37.134Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -238,7 +259,7 @@
     "favicon": null,
     "homepage": "https://www.nogoumfm.net/",
     "stationUuid": "6ac1523c-e81c-44ad-9d71-23f8f510c588",
-    "checkedAt": "2026-12-13T18:36:30.820Z",
+    "checkedAt": "2026-12-14T20:11:37.136Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -255,7 +276,7 @@
     "favicon": "http://104.7.66.64:8095/",
     "homepage": "http://104.7.66.64:8095/",
     "stationUuid": "54665bfd-e8ed-4bdd-8353-d919f39a8dce",
-    "checkedAt": "2026-12-13T18:36:30.822Z",
+    "checkedAt": "2026-12-14T20:11:37.147Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -274,7 +295,7 @@
     "favicon": null,
     "homepage": "https://www.maspero.eg/stream/13",
     "stationUuid": "92280bcc-8bdb-45e6-9077-de02a8056524",
-    "checkedAt": "2026-12-13T18:36:31.029Z",
+    "checkedAt": "2026-12-14T20:11:37.377Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -294,7 +315,7 @@
     "favicon": null,
     "homepage": "http://live.mp3quran.net:9728/",
     "stationUuid": "f6fa7958-c75f-11e8-a54a-52543be04c81",
-    "checkedAt": "2026-12-13T18:36:31.278Z",
+    "checkedAt": "2026-12-14T20:11:37.510Z",
     "status": 502,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 502"

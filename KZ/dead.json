@@ -11,7 +11,7 @@
     "favicon": null,
     "homepage": "https://astanafm.kz/",
     "stationUuid": "e5b9eb79-1569-4cda-b86d-605750ec707a",
-    "checkedAt": "2026-12-13T18:55:15.168Z",
+    "checkedAt": "2026-12-14T20:31:15.277Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -31,10 +31,50 @@
     "favicon": null,
     "homepage": "http://spacebeat.strangled.net/",
     "stationUuid": "af31308a-5407-4f53-9986-50b01b8ce933",
-    "checkedAt": "2026-12-13T18:55:15.168Z",
+    "checkedAt": "2026-12-14T20:31:15.278Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Tengri FM",
+    "url": "http://91.201.214.229:8000/tengrifm",
+    "country": "KZ",
+    "type": "classic hits",
+    "tags": [
+      "classic hits",
+      "hits"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "kazakh,russian",
+    "favicon": null,
+    "homepage": "https://tengrifm.kz/",
+    "stationUuid": "12605daa-5785-44dc-bc3d-084bb4e0e872",
+    "checkedAt": "2026-12-14T20:31:15.375Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "ВАШЕ РАДИО",
+    "url": "https://live.zhanafm.kz:8443/vasheradio",
+    "country": "KZ",
+    "type": "dance",
+    "tags": [
+      "dance",
+      "pop dance"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,kazakh,russian",
+    "favicon": null,
+    "homepage": "https://vashe.kz/",
+    "stationUuid": "93dda347-fb16-448c-9827-6028e0df82d2",
+    "checkedAt": "2026-12-14T20:31:15.840Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Space Beat (64k AAC)",
@@ -50,7 +90,7 @@
     "favicon": "https://tihbus.droppages.com/sbr-logo.png",
     "homepage": "https://t.me/spacebeatradio",
     "stationUuid": "4a1a7199-a7ec-435d-9835-7387b4941750",
-    "checkedAt": "2026-12-13T18:55:16.025Z",
+    "checkedAt": "2026-12-14T20:31:16.045Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -70,7 +110,7 @@
     "favicon": null,
     "homepage": "https://avtoradio.kz/",
     "stationUuid": "1a03c96c-e9a8-40de-ac2e-5c523447cf3e",
-    "checkedAt": "2026-12-13T18:55:16.582Z",
+    "checkedAt": "2026-12-14T20:31:16.576Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -89,7 +129,7 @@
     "favicon": "null",
     "homepage": "https://qurango.net/radio/mahmoud_khalil_alhussary_warsh",
     "stationUuid": "2bdfd9b3-e163-4276-a476-5153d8e6bc00",
-    "checkedAt": "2026-12-13T18:55:16.633Z",
+    "checkedAt": "2026-12-14T20:31:16.918Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -110,7 +150,7 @@
     "favicon": null,
     "homepage": "https://avtoradio.kz/",
     "stationUuid": "ec84163e-cb4f-4b60-b62a-eb905c84dfdc",
-    "checkedAt": "2026-12-13T18:55:16.840Z",
+    "checkedAt": "2026-12-14T20:31:17.229Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -131,7 +171,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128",
     "homepage": "https://gakku.kz/",
     "stationUuid": "0f5b450f-2e5f-461a-bfc7-401b5c2067ce",
-    "checkedAt": "2026-12-13T18:55:17.379Z",
+    "checkedAt": "2026-12-14T20:31:17.777Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -152,7 +192,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flux-radio.com&size=128",
     "homepage": "https://lux-radio.com/",
     "stationUuid": "72c9c276-8bf5-47dd-a7e4-76900b3c5f50",
-    "checkedAt": "2026-12-13T18:55:17.595Z",
+    "checkedAt": "2026-12-14T20:31:18.102Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -173,7 +213,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128",
     "homepage": "https://myradio24.org/",
     "stationUuid": "3e5203f2-2370-42bc-bbea-04f56a07c202",
-    "checkedAt": "2026-12-13T18:55:17.635Z",
+    "checkedAt": "2026-12-14T20:31:18.220Z",
     "status": 404,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 404"
@@ -194,7 +234,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128",
     "homepage": "https://gakku.kz/",
     "stationUuid": "7f933a95-11ab-4af1-bb3d-aefce2c99750",
-    "checkedAt": "2026-12-13T18:55:17.827Z",
+    "checkedAt": "2026-12-14T20:31:18.275Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -215,31 +255,10 @@
     "favicon": "https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+%D0%9E%D1%80%D0%B4%D0%B0&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "a8869ee3-0b38-4058-8962-e17d13c10f17",
-    "checkedAt": "2026-12-13T18:55:17.863Z",
+    "checkedAt": "2026-12-14T20:31:18.577Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Русское Радио Азия",
-    "url": "https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3",
-    "country": "KZ",
-    "type": "kazakhstan",
-    "tags": [
-      "kazakhstan",
-      "kz",
-      "rest-asia"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "kazakh,russian",
-    "favicon": "https://ui-avatars.com/api/?name=%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+%D0%90%D0%B7%D0%B8%D1%8F&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "3f0e10ed-9019-4873-bff4-41bdc9887b41",
-    "checkedAt": "2026-12-13T18:55:18.142Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Той Думан",
@@ -257,7 +276,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128",
     "homepage": "https://gakku.kz/",
     "stationUuid": "e11cc315-37bf-4b05-a3ac-039f546fdb44",
-    "checkedAt": "2026-12-13T18:55:18.321Z",
+    "checkedAt": "2026-12-14T20:31:18.992Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -274,7 +293,7 @@
     "favicon": "https://loveradio.kz/img/touch-icon-ipad-pro.png",
     "homepage": "https://loveradio.kz/",
     "stationUuid": "75437893-9527-4de8-902e-c04f08af2dfc",
-    "checkedAt": "2026-12-13T18:55:18.622Z",
+    "checkedAt": "2026-12-14T20:31:19.355Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -291,7 +310,7 @@
     "favicon": null,
     "homepage": "http://178.88.167.62:8080/DALA_192",
     "stationUuid": "1fdb98e2-65dd-4cd5-85f1-99af94959fa0",
-    "checkedAt": "2026-12-13T18:55:18.754Z",
+    "checkedAt": "2026-12-14T20:31:19.509Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -311,7 +330,7 @@
     "favicon": "https://static.tildacdn.com/tild6336-3866-4639-b664-353833373961/GIF.gif",
     "homepage": "http://narodnoeradio.kz/",
     "stationUuid": "ab723787-b6b8-4a03-8114-403ee4bd82c7",
-    "checkedAt": "2026-12-13T18:55:19.433Z",
+    "checkedAt": "2026-12-14T20:31:20.477Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"

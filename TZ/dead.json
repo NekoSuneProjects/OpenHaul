@@ -1,5 +1,22 @@
 [
   {
+    "name": "Mgonda fm",
+    "url": "https://live.radioworld.fm/stream/mgonda",
+    "country": "TZ",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://live.radioworld.fm/mgonda",
+    "homepage": "https://live.radioworld.fm/mgonda",
+    "stationUuid": "c5b913ac-6a5c-4acc-833d-4fb7e0267e8e",
+    "checkedAt": "2026-12-14T20:56:41.687Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
     "name": "80sVibe",
     "url": "https://s28.myradiostream.com/29338/listen.mp3",
     "country": "TZ",
@@ -15,7 +32,7 @@
     "favicon": "https://ui-avatars.com/api/?name=80sVibe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "c4344ec9-9848-4182-becb-d52b07f1e17c",
-    "checkedAt": "2026-12-13T19:34:50.554Z",
+    "checkedAt": "2026-12-14T20:56:41.688Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -36,28 +53,7 @@
     "favicon": "https://ui-avatars.com/api/?name=ABM+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "f7cef009-3a30-4270-846d-c9906820732e",
-    "checkedAt": "2026-12-13T19:34:50.555Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Idea fm",
-    "url": "https://cast1.my-control-panel.com/proxy/ideafm/idea",
-    "country": "TZ",
-    "type": "africa",
-    "tags": [
-      "africa",
-      "tanzania",
-      "tz"
-    ],
-    "codec": "MP3",
-    "bitrate": 192,
-    "language": "english,swahili",
-    "favicon": "https://ui-avatars.com/api/?name=Idea+fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "80e519dc-39c7-4d9e-a8b1-ed80373cfaba",
-    "checkedAt": "2026-12-13T19:34:51.827Z",
+    "checkedAt": "2026-12-14T20:56:41.689Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -78,10 +74,31 @@
     "favicon": "https://ui-avatars.com/api/?name=Shammah+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "3b4f1f4e-7630-40bb-8f43-c613238b8366",
-    "checkedAt": "2026-12-13T19:34:54.818Z",
+    "checkedAt": "2026-12-14T20:56:44.066Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "WAPO Radio",
+    "url": "https://cast3.my-control-panel.com/proxy/john1236/stream",
+    "country": "TZ",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "tanzania",
+      "tz"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=WAPO+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "31f9de56-c0f6-4671-990a-f56dff899a0a",
+    "checkedAt": "2026-12-14T20:56:44.531Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "street One radio",
@@ -101,7 +118,7 @@
     "favicon": null,
     "homepage": "https://streetoneradiotz.blogspot.com/",
     "stationUuid": "71c1fb57-34bf-4501-a2db-730ff9bf3a90",
-    "checkedAt": "2026-12-13T19:34:55.635Z",
+    "checkedAt": "2026-12-14T20:56:44.889Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -123,7 +140,7 @@
     "favicon": "https://www.dropbox.com/scl/fi/x7vljyzk9rkibiwmq1364/IMG-20261018-WA8046.jpg",
     "homepage": "https://makiemaxinstaller.blogspot.com/",
     "stationUuid": "bdc5ea78-cd94-4408-884e-34fd64647dcc",
-    "checkedAt": "2026-12-13T19:34:56.025Z",
+    "checkedAt": "2026-12-14T20:56:45.373Z",
     "status": 503,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 503"
@@ -140,7 +157,7 @@
     "favicon": "https://crownmedia.co.tz/wp-content/uploads/2024/04/CROWN-FM.jpg",
     "homepage": "https://crownmedia.co.tz/crownfm/",
     "stationUuid": "c96b7e9a-6da9-4ab6-8a9c-c0d87938dd5f",
-    "checkedAt": "2026-12-13T19:34:56.243Z",
+    "checkedAt": "2026-12-14T20:56:45.804Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -157,7 +174,7 @@
     "favicon": "http://radiongamia.com/favicon.ico",
     "homepage": "http://radiongamia.com/",
     "stationUuid": "22772c9d-86fd-4825-b98d-3883c48e31ad",
-    "checkedAt": "2026-12-13T19:34:56.604Z",
+    "checkedAt": "2026-12-14T20:56:46.167Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
