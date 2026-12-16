@@ -1,5 +1,31 @@
 [
   {
+    "name": "Sangkem Radio",
+    "url": "https://live.sangkemtv.com/radio.mp3?src=radiobrowser",
+    "country": "KH",
+    "type": "cambodia",
+    "tags": [
+      "cambodia",
+      "children",
+      "christian",
+      "cooking",
+      "health",
+      "khmer",
+      "radio",
+      "sermons"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,khmer",
+    "favicon": null,
+    "homepage": "https://www.sangkemtv.com/sangkem-online-radio",
+    "stationUuid": "5eed5e22-03c3-4b79-99a0-b131edfaa2da",
+    "checkedAt": "2026-12-16T00:19:58.455Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
     "name": "Daun Penh EFM",
     "url": "http://203.189.159.204:9051/dpnefmpp",
     "country": "KH",
@@ -16,7 +42,7 @@
     "favicon": null,
     "homepage": "https://www.facebook.com/DaunPenhEFM",
     "stationUuid": "6de058e6-63d5-4c24-b19f-9e1631262f72",
-    "checkedAt": "2026-12-14T20:30:45.458Z",
+    "checkedAt": "2026-12-16T00:19:58.458Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -39,28 +65,26 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "e323fc91-48c5-4c2f-a898-9225cb700e85",
-    "checkedAt": "2026-12-14T20:30:45.462Z",
+    "checkedAt": "2026-12-16T00:19:58.459Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "Women's Radio",
-    "url": "https://a3.asurahosting.com/listen/women-radio/radio.mp3",
+    "name": "Sangkem Radio",
+    "url": "https://live.sangkemtv.com/radio.mp3",
     "country": "KH",
-    "type": "women",
-    "tags": [
-      "women"
-    ],
+    "type": "MP3",
+    "tags": [],
     "codec": "MP3",
-    "bitrate": 192,
-    "language": "khmer",
-    "favicon": "https://wmc.org.kh/wp-content/uploads/2023/03/Logo-Womens-Media-Final_OK_02-1-21-1.png",
-    "homepage": "https://wmc.org.kh/page/10/",
-    "stationUuid": "da59f51b-a371-4350-b5cd-b603914e5bdc",
-    "checkedAt": "2026-12-14T20:30:45.998Z",
-    "status": 416,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 416"
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://www.sangkemtv.com/sangkem-online-radio",
+    "stationUuid": "65b508f2-e022-4831-9dd5-b98d5a348452",
+    "checkedAt": "2026-12-16T00:19:58.928Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   }
 ]

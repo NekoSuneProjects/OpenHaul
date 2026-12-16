@@ -15,7 +15,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s3129/images/logod.jpg",
     "homepage": "https://gegar.syok.my/",
     "stationUuid": "f4e89fce-5d97-4e6a-bc72-b5738344dc91",
-    "checkedAt": "2026-12-14T20:32:59.736Z",
+    "checkedAt": "2026-12-16T00:22:13.064Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
@@ -32,7 +32,7 @@
     "favicon": "https://aifm.rtm.gov.my/storage/app/uploads/public/610/366/55c/61036655c4ab3209025602.png",
     "homepage": "https://www.aifm.net.my/",
     "stationUuid": "34089334-2941-436b-9831-e6580363df2f",
-    "checkedAt": "2026-12-14T20:33:00.054Z",
+    "checkedAt": "2026-12-16T00:22:13.531Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -49,7 +49,7 @@
     "favicon": null,
     "homepage": "https://ikimfm.my/",
     "stationUuid": "3910d02a-f926-40ad-b9c1-65f1c8ed240e",
-    "checkedAt": "2026-12-14T20:33:00.663Z",
+    "checkedAt": "2026-12-16T00:22:14.008Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -66,7 +66,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfkBlRKXTqKKyA-0V9Qcaw829xznVjBujAww&usqp=CAU",
     "homepage": "https://ilafm.blogspot.com/",
     "stationUuid": "644e7c73-d7bc-40c3-972c-0fbdbb097d14",
-    "checkedAt": "2026-12-14T20:33:00.698Z",
+    "checkedAt": "2026-12-16T00:22:14.015Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -83,7 +83,7 @@
     "favicon": "https://rtm-images.glueapi.io/420x0/radio-asset/MINNAL_FM.png",
     "homepage": "https://rtmklik.rtm.gov.my/radio/nasional/32964",
     "stationUuid": "e1d4f6e2-6c41-44ba-a065-7fe3509efe18",
-    "checkedAt": "2026-12-14T20:33:00.707Z",
+    "checkedAt": "2026-12-16T00:22:14.121Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -100,7 +100,7 @@
     "favicon": "https://rtm-images.glueapi.io/420x0/radio-asset/MINNAL_FM.png",
     "homepage": "https://rtmklik.rtm.gov.my/radio/nasional/32964",
     "stationUuid": "bb78b905-2877-4fda-9e9e-0d2391ae3a9f",
-    "checkedAt": "2026-12-14T20:33:00.761Z",
+    "checkedAt": "2026-12-16T00:22:14.125Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -117,83 +117,10 @@
     "favicon": null,
     "homepage": "https://pahangfm.rtm.gov.my/",
     "stationUuid": "bd0f071c-f657-4456-bfe8-9ff717c5a18b",
-    "checkedAt": "2026-12-14T20:33:00.777Z",
+    "checkedAt": "2026-12-16T00:22:14.137Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "REDfm",
-    "url": "https://22273.live.streamtheworld.com/RED_FMAAC.aac",
-    "country": "MY",
-    "type": "adult contemporary",
-    "tags": [
-      "adult contemporary",
-      "classic hits",
-      "classical",
-      "contemporary pop",
-      "easy listening",
-      "feel good",
-      "local news",
-      "man",
-      "mandopop",
-      "pop",
-      "pop music",
-      "relaxing",
-      "soft rock",
-      "top 40"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "chinese,english",
-    "favicon": "https://radio.rtm.gov.my/storage/stations/1777447046-gemini-generated-image-chd08qchd08qchd0.png",
-    "homepage": "https://radio.rtm.gov.my/station/red-fm",
-    "stationUuid": "578d9dae-2168-40a1-a9a2-cb18e84700b2",
-    "checkedAt": "2026-12-14T20:33:01.506Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "BFM 89.9",
-    "url": "https://22253.live.streamtheworld.com/BFM_SC",
-    "country": "MY",
-    "type": "business news",
-    "tags": [
-      "business news",
-      "news talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://bfm.my/",
-    "stationUuid": "21040bce-180b-4479-9f9b-ef71e4285d89",
-    "checkedAt": "2026-12-14T20:33:03.280Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "BFM 89.9 Malaysia",
-    "url": "https://22253.live.streamtheworld.com/BFM_SC",
-    "country": "MY",
-    "type": "business news",
-    "tags": [
-      "business news",
-      "business programs",
-      "news talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": "english",
-    "favicon": "https://www.bfm.my/favicon.ico",
-    "homepage": "https://www.bfm.my/",
-    "stationUuid": "fcd28307-2104-414f-916f-c74fd24775a6",
-    "checkedAt": "2026-12-14T20:33:03.560Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "MyFriends Station",
@@ -212,33 +139,10 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFrUvNKvz5C-uACMOrwvTwbg9MXwZwMHCh5A&usqp=CAU",
     "homepage": "https://myfriendsstation.blogspot.com/",
     "stationUuid": "b9862ca3-e9da-4a10-bbb3-e3ee16f68dc4",
-    "checkedAt": "2026-12-14T20:33:04.029Z",
+    "checkedAt": "2026-12-16T00:22:17.832Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Terengganu FM",
-    "url": "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC",
-    "country": "MY",
-    "type": "classic rock",
-    "tags": [
-      "classic rock",
-      "local government",
-      "local music",
-      "local radio",
-      "pop music"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "malay",
-    "favicon": "https://play-lh.googleusercontent.com/8Nd8meMq2CHdCKYvTf1-P-noukb-7oMFtEAdpwu7mNvrVJHVqDsweS80pwJ2gjxvlA=w240-h480-rw",
-    "homepage": "https://terengganufm.rtm.gov.my/",
-    "stationUuid": "b1e6ee48-b9d9-4809-9111-d8a2555c75f1",
-    "checkedAt": "2026-12-14T20:33:04.219Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Melody FM Malaysia",
@@ -254,7 +158,7 @@
     "favicon": "https://media2.fishtank.my/app_themes/melody/ico/apple-icon-120x120.png",
     "homepage": "https://melody.syok.my/",
     "stationUuid": "ec55577f-cff5-4b8b-aeaa-6438c2dfc446",
-    "checkedAt": "2026-12-14T20:33:04.293Z",
+    "checkedAt": "2026-12-16T00:22:18.117Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
@@ -275,29 +179,10 @@
     "favicon": null,
     "homepage": "https://hitz.syok.my/",
     "stationUuid": "5c721e6a-abe9-40db-ac03-a18d81b62d70",
-    "checkedAt": "2026-12-14T20:33:04.695Z",
+    "checkedAt": "2026-12-16T00:22:18.685Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
-  },
-  {
-    "name": "Red FM",
-    "url": "https://22253.live.streamtheworld.com/RED_FMAAC.aac",
-    "country": "MY",
-    "type": "full service",
-    "tags": [
-      "full service"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "chinese,english",
-    "favicon": "https://zuiai.tv/zb_users/upload/2026/2/2026021770053457_mini.jpg",
-    "homepage": "https://so.zuiai.tv/link/?s=https://www.rtm.gov.my/",
-    "stationUuid": "8667464d-16d0-49f3-a802-99444106f5f8",
-    "checkedAt": "2026-12-14T20:33:05.029Z",
-    "status": 503,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Radio KAT Country",
@@ -315,10 +200,31 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+KAT+Country&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://ais-sa1.streamon.fm/",
     "stationUuid": "e5d8aeab-1c08-4ad0-82c2-bfa966d0a706",
-    "checkedAt": "2026-12-14T20:33:06.437Z",
+    "checkedAt": "2026-12-16T00:22:20.214Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Syok Classic Rock",
+    "url": "https://stream.rcs.revma.com/fk3507vbv4uvv/hls.m3u8",
+    "country": "MY",
+    "type": "malaysia",
+    "tags": [
+      "malaysia",
+      "my",
+      "rest-asia"
+    ],
+    "codec": "AAC",
+    "bitrate": 22,
+    "language": "english,malay",
+    "favicon": "https://ui-avatars.com/api/?name=Syok+Classic+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://rcs.revma.com/",
+    "stationUuid": "b2c6094f-cad7-4d7c-a7c1-baf6b423f67b",
+    "checkedAt": "2026-12-16T00:22:20.538Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Vision.FM",
@@ -336,7 +242,7 @@
     "favicon": "https://cdn-radiotime-logos.tunein.com/s84847d.png",
     "homepage": "http://www.fmradiovision.com/",
     "stationUuid": "e1d537bc-cf3d-4ddd-838e-cc24de2da2c3",
-    "checkedAt": "2026-12-14T20:33:06.897Z",
+    "checkedAt": "2026-12-16T00:22:20.754Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -356,7 +262,7 @@
     "favicon": "https://bigcowfm.com/wp-content/uploads/2024/01/bigcowFM_2024logo.png",
     "homepage": "https://bigcowfm.com/",
     "stationUuid": "57e03703-db20-40b4-9107-35258026ae67",
-    "checkedAt": "2026-12-14T20:33:08.547Z",
+    "checkedAt": "2026-12-16T00:22:22.495Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -375,7 +281,7 @@
     "favicon": "https://www.bfm.my/favicon.ico",
     "homepage": "https://www.bfm.my/",
     "stationUuid": "d1f0a9bd-2a20-4861-be74-7ff0ce3abd18",
-    "checkedAt": "2026-12-14T20:33:08.573Z",
+    "checkedAt": "2026-12-16T00:22:22.511Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -392,7 +298,7 @@
     "favicon": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fastromedia.com.my%2Four_brands%2Fdigital-advertising%2Fera%2F&psig=AOvVaw0_msqzV89WfcT2jzgWU5lK&ust=1736822940550000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOCls-XX8YoDFQAAAAAdAAAAABAE",
     "homepage": "https://era.syok.my/",
     "stationUuid": "a4e79d4f-8c40-46a4-bd5b-37c5266ae8e8",
-    "checkedAt": "2026-12-14T20:33:08.721Z",
+    "checkedAt": "2026-12-16T00:22:22.674Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
@@ -409,7 +315,7 @@
     "favicon": null,
     "homepage": "https://audio1.syok.my/amp-era-kch",
     "stationUuid": "311696c4-a5d6-43c1-bed1-127008042cd1",
-    "checkedAt": "2026-12-14T20:33:08.737Z",
+    "checkedAt": "2026-12-16T00:22:22.697Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
@@ -426,7 +332,7 @@
     "favicon": "https://online-radio.my/uploads/img/mix.jpg",
     "homepage": "https://online-radio.my/34-mix.html",
     "stationUuid": "a3feae57-23e1-4231-aa2d-8fab47ecc9bf",
-    "checkedAt": "2026-12-14T20:33:08.765Z",
+    "checkedAt": "2026-12-16T00:22:22.758Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
@@ -443,7 +349,7 @@
     "favicon": "https://media2.fishtank.my/stations/my/square_md.jpg",
     "homepage": "https://audio1.syok.my/myfm",
     "stationUuid": "2f53bfe1-af12-409d-960a-f9522ed8de80",
-    "checkedAt": "2026-12-14T20:33:08.787Z",
+    "checkedAt": "2026-12-16T00:22:22.768Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
@@ -460,7 +366,7 @@
     "favicon": "https://cdn.webrad.io/images/logos/radioonline-my/myfm.png",
     "homepage": "https://my.syok.my/",
     "stationUuid": "a519d4f1-1e1d-40d6-97d2-5fbe4540d01b",
-    "checkedAt": "2026-12-14T20:33:08.798Z",
+    "checkedAt": "2026-12-16T00:22:22.785Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"
@@ -477,7 +383,7 @@
     "favicon": null,
     "homepage": "https://mifntechnology.github.io/siaranMy/radio/SuriaFm/playlist.m3u8",
     "stationUuid": "c8cd4a8d-9785-4ce9-a3f5-148dbd44c8b0",
-    "checkedAt": "2026-12-14T20:33:08.835Z",
+    "checkedAt": "2026-12-16T00:22:22.827Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -494,7 +400,7 @@
     "favicon": null,
     "homepage": "https://dengar.suria.my/",
     "stationUuid": "e5007572-634d-4a87-9c99-9fa9169e6fab",
-    "checkedAt": "2026-12-14T20:33:08.843Z",
+    "checkedAt": "2026-12-16T00:22:22.831Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -511,7 +417,7 @@
     "favicon": null,
     "homepage": "https://gegar.syok.my/",
     "stationUuid": "c1c9b960-43c9-4b25-9ccd-6eb1e3f9ed59",
-    "checkedAt": "2026-12-14T20:33:08.849Z",
+    "checkedAt": "2026-12-16T00:22:22.862Z",
     "status": 400,
     "contentType": null,
     "lastFailure": "HTTP 400"

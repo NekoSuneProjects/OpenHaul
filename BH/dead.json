@@ -11,14 +11,14 @@
     "favicon": "https://www.mbc.net/apple-touch-icon.png",
     "homepage": "https://www.mbc.net/channels",
     "stationUuid": "17bae22b-590b-4ce1-8bee-4a1c66277a60",
-    "checkedAt": "2026-12-14T19:42:00.685Z",
+    "checkedAt": "2026-12-15T23:32:15.534Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": ".إذاعة ماهر المعيقلي",
-    "url": "https://backup.qurango.net/radio/maher",
+    "name": ".Quran",
+    "url": "https://backup.qurango.net/radio/ahmad_khader_altarabulsi",
     "country": "BH",
     "type": "classical",
     "tags": [
@@ -29,8 +29,8 @@
     "language": null,
     "favicon": null,
     "homepage": null,
-    "stationUuid": "3a424f70-7d7f-43a1-807f-9642b1e66792",
-    "checkedAt": "2026-12-14T19:42:01.443Z",
+    "stationUuid": "45b6430d-53ae-41ed-857c-1bfe020f494c",
+    "checkedAt": "2026-12-15T23:32:16.238Z",
     "status": 500,
     "contentType": "text/html",
     "lastFailure": "HTTP 500"
@@ -49,9 +49,28 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "ee3fd642-408f-480b-8edb-9470a9531dc7",
-    "checkedAt": "2026-12-14T19:42:01.514Z",
+    "checkedAt": "2026-12-15T23:32:16.272Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": ".القرآن",
+    "url": "https://backup.qurango.net/radio/ahmad_khader_altarabulsi",
+    "country": "BH",
+    "type": "classical",
+    "tags": [
+      "classical"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "3c8f72ed-5e58-4b9e-bf78-28a2bf4ae4b3",
+    "checkedAt": "2026-12-15T23:32:16.325Z",
+    "status": 500,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 500"
   }
 ]

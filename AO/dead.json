@@ -11,7 +11,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/",
     "stationUuid": "02d17e43-6573-48c1-8408-b00fc7c247cc",
-    "checkedAt": "2026-12-14T19:32:10.943Z",
+    "checkedAt": "2026-12-15T23:22:23.425Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -28,7 +28,7 @@
     "favicon": "https://pcradio.app/images/stations/61b09c9d4e570.jpg",
     "homepage": "https://pcradio.app/radio/rna-canal-a",
     "stationUuid": "45eeeaad-acc1-4704-b2b7-0c454a38c3c1",
-    "checkedAt": "2026-12-14T19:32:10.948Z",
+    "checkedAt": "2026-12-15T23:22:23.426Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -49,7 +49,7 @@
     "favicon": "https://minhawebradio.com/contents/14886/cover/xm126892c1bc31f36300a057381855f3ab_14886_1750685385.png",
     "homepage": "https://radiojihenda.com/",
     "stationUuid": "682715df-58c2-4765-b888-204307736498",
-    "checkedAt": "2026-12-14T19:32:11.196Z",
+    "checkedAt": "2026-12-15T23:22:23.577Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -69,7 +69,7 @@
     "favicon": null,
     "homepage": "https://www.trsradioonline.ao/",
     "stationUuid": "f834de28-9f73-41be-976b-90720cfbab3d",
-    "checkedAt": "2026-12-14T19:32:12.811Z",
+    "checkedAt": "2026-12-15T23:22:25.438Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -86,7 +86,7 @@
     "favicon": null,
     "homepage": "https://www.radiomais.ao/",
     "stationUuid": "142e1b71-b56b-4a9c-b08f-55703b611390",
-    "checkedAt": "2026-12-14T19:32:12.925Z",
+    "checkedAt": "2026-12-15T23:22:25.538Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -103,7 +103,7 @@
     "favicon": null,
     "homepage": "https://radiomfmangola.com/",
     "stationUuid": "5be023eb-7209-4ab0-8d69-27e356aad314",
-    "checkedAt": "2026-12-14T19:32:13.016Z",
+    "checkedAt": "2026-12-15T23:22:25.542Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -123,7 +123,7 @@
     "favicon": "https://sites.google.com/view/radiobairrodeangola",
     "homepage": "https://sites.google.com/view/radiobairrodeangola",
     "stationUuid": "88a9d0f2-7ef5-4119-ae96-d87c2f6f9469",
-    "checkedAt": "2026-12-14T19:32:13.146Z",
+    "checkedAt": "2026-12-15T23:22:25.802Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -143,7 +143,47 @@
     "favicon": null,
     "homepage": "https://platinafm.com/",
     "stationUuid": "d024beb9-4443-4a1a-8939-e0868f3f6100",
-    "checkedAt": "2026-12-14T19:32:13.290Z",
+    "checkedAt": "2026-12-15T23:22:25.954Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Rádio D'Agosto 92.0",
+    "url": "https://live.paineldj.com.br/proxy/radio1ago?mp=/stream",
+    "country": "AO",
+    "type": "news",
+    "tags": [
+      "news",
+      "sports"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "portuguese",
+    "favicon": null,
+    "homepage": "https://www.radiodagosto.ao/",
+    "stationUuid": "670dedd3-78a4-445d-9cbb-d81602e6f9ef",
+    "checkedAt": "2026-12-15T23:22:26.340Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Rádio Morena Comercial",
+    "url": "https://stream-179.surfernetwork.com/yda95lbllawtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5ZGE5NWxibGxhd3R2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikk1TV9qQWlzVDhTVVJpS2UtUlAxMHciLCJpYXQiOjE3OTczNTU2MDAsImV4cCI6MTc5NzM1NTY2MH0.MscXz3nPjx7qiVc0_HEKaLdAXCbWt_LU4Bhvrwr77AM",
+    "country": "AO",
+    "type": "news",
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "portuguese",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "c9deca68-d5f1-476a-b8e9-d66f5911599d",
+    "checkedAt": "2026-12-15T23:22:27.051Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -162,7 +202,7 @@
     "favicon": "https://postimg.cc/5HR8nS0W",
     "homepage": "https://player.xradios.com.br/player-home-page/6794",
     "stationUuid": "8762cad0-5b45-4685-9c09-68de818a3ec1",
-    "checkedAt": "2026-12-14T19:32:15.756Z",
+    "checkedAt": "2026-12-15T23:22:28.152Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
