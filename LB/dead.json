@@ -1,48 +1,5 @@
 [
   {
-    "name": "راديو عالبال",
-    "url": "https://albal-lbnet2.radioca.st/stream.mp3",
-    "country": "LB",
-    "type": "2000's",
-    "tags": [
-      "2000's",
-      "80's",
-      "90's",
-      "oldies"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": "https://www.albalradio.com/favicon.ico",
-    "homepage": "https://www.albalradio.com/",
-    "stationUuid": "5e489ee4-30fe-4933-a0b8-3d739a866d30",
-    "checkedAt": "2026-12-16T15:34:53.601Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "راديو عالبال",
-    "url": "https://albal-lbnet2.radioca.st/stream",
-    "country": "LB",
-    "type": "2000s",
-    "tags": [
-      "2000s",
-      "80's",
-      "90's"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": "https://www.albalradio.com/favicon.ico",
-    "homepage": "https://www.albalradio.com/",
-    "stationUuid": "cafebc2c-32b8-4499-bfbf-d26feb9a8751",
-    "checkedAt": "2026-12-16T15:34:53.602Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
     "name": "Matrix FM 103.5 Lebanon",
     "url": "https://play.matrixfmlebanon.com:8003/;stream.mp3",
     "country": "LB",
@@ -58,10 +15,10 @@
     "favicon": "https://matrixfmlebanon.com/assets/img/icns/apple-touch-icon-180x180.png",
     "homepage": "https://matrixfmlebanon.com/",
     "stationUuid": "862001c7-1ff4-4573-b936-40f634d8be45",
-    "checkedAt": "2026-12-16T15:34:54.738Z",
+    "checkedAt": "2026-12-17T11:03:14.994Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Radio Zahle",
@@ -79,7 +36,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s342485/images/logog.png",
     "homepage": "http://radiozahle.com/",
     "stationUuid": "4a196468-d8e3-4d28-8079-1e59d7981c31",
-    "checkedAt": "2026-12-16T15:34:55.239Z",
+    "checkedAt": "2026-12-17T11:03:15.384Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -105,7 +62,7 @@
     "favicon": null,
     "homepage": "https://clickfm.net/",
     "stationUuid": "2c076f29-e122-4f09-a853-f99b294a3569",
-    "checkedAt": "2026-12-16T15:34:55.535Z",
+    "checkedAt": "2026-12-17T11:03:15.547Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -124,27 +81,27 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "cee5d76c-dc30-4446-b4b4-db1512bbad2f",
-    "checkedAt": "2026-12-16T15:34:55.986Z",
+    "checkedAt": "2026-12-17T11:03:15.711Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Al Bal Radio",
-    "url": "https://albal-lbnet2.radioca.st/stream",
+    "name": "Maestro FM 90.9",
+    "url": "https://cast5.my-control-panel.com/proxy/tripoli1/stream",
     "country": "LB",
     "type": "MP3",
     "tags": [],
     "codec": "MP3",
     "bitrate": 128,
-    "language": null,
-    "favicon": "https://i.ibb.co/HT3zGP3/cover.png",
-    "homepage": "https://lbiradio.com/albal/",
-    "stationUuid": "f761ebd5-eff4-4b0d-8195-c739911842d9",
-    "checkedAt": "2026-12-16T15:34:59.405Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
+    "language": "arabic",
+    "favicon": "https://www.google.com/s2/favicons?domain=maestrofm.live&sz=256",
+    "homepage": "https://maestrofm.live/",
+    "stationUuid": "d8061b6c-ec99-43c4-9b22-38fb3713fe61",
+    "checkedAt": "2026-12-17T11:03:19.100Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Voice of Van",
@@ -158,7 +115,7 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "797a3f43-9ff0-4173-8071-6f3f21e664ed",
-    "checkedAt": "2026-12-16T15:35:00.052Z",
+    "checkedAt": "2026-12-17T11:03:19.286Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -175,7 +132,7 @@
     "favicon": null,
     "homepage": "https://sawtelwifak.com/",
     "stationUuid": "5a6f9ddf-6ad5-4eec-bc91-dcce53927f40",
-    "checkedAt": "2026-12-16T15:35:00.405Z",
+    "checkedAt": "2026-12-17T11:03:19.589Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -194,7 +151,7 @@
     "favicon": "https://aghaniaghani.com/images/logo.png",
     "homepage": "https://aghaniaghani.com/",
     "stationUuid": "3f2c9689-bfb2-479c-9ecf-b0e80a360d6f",
-    "checkedAt": "2026-12-16T15:35:00.945Z",
+    "checkedAt": "2026-12-17T11:03:20.006Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
