@@ -13,7 +13,7 @@
     "favicon": "https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8",
     "homepage": "https://www.livescore.cz/",
     "stationUuid": "f1980be9-ea0a-49ed-8aed-7e0a311ad745",
-    "checkedAt": "2026-12-17T11:31:20.127Z",
+    "checkedAt": "2026-12-18T11:17:17.459Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -32,7 +32,7 @@
     "favicon": "https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8",
     "homepage": "https://www.livescore.cz/",
     "stationUuid": "a7acf285-a164-4a72-91fe-59ed84773f40",
-    "checkedAt": "2026-12-17T11:31:20.174Z",
+    "checkedAt": "2026-12-18T11:17:17.670Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -51,7 +51,7 @@
     "favicon": "https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8",
     "homepage": "https://www.livescore.cz/",
     "stationUuid": "8b373dda-328f-445e-a80c-a0b769783de1",
-    "checkedAt": "2026-12-17T11:31:20.496Z",
+    "checkedAt": "2026-12-18T11:17:18.027Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -70,7 +70,7 @@
     "favicon": "null",
     "homepage": "https://www.brightonandhovealbion.com/",
     "stationUuid": "37672ca5-f6a6-44b4-bf27-422770455b56",
-    "checkedAt": "2026-12-17T11:31:20.718Z",
+    "checkedAt": "2026-12-18T11:17:18.279Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -89,7 +89,7 @@
     "favicon": "null",
     "homepage": "https://www.livescore.cz/",
     "stationUuid": "5de5ad98-84e8-48bf-814a-cc0d0833b8bf",
-    "checkedAt": "2026-12-17T11:31:20.854Z",
+    "checkedAt": "2026-12-18T11:17:18.541Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -108,7 +108,7 @@
     "favicon": "https://img.sedoparking.com/templates/logos/sedo_logo.png",
     "homepage": "https://radioonefm90.com/",
     "stationUuid": "e4229939-e215-48cf-a75a-313391409214",
-    "checkedAt": "2026-12-17T11:31:21.420Z",
+    "checkedAt": "2026-12-18T11:17:18.960Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -127,7 +127,7 @@
     "favicon": "https://img.sedoparking.com/templates/logos/sedo_logo.png",
     "homepage": "https://radioonefm90.com/",
     "stationUuid": "ae872ff4-5277-4017-b69a-fcd748fd78b4",
-    "checkedAt": "2026-12-17T11:31:21.428Z",
+    "checkedAt": "2026-12-18T11:17:18.962Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -146,7 +146,7 @@
     "favicon": "https://img.sedoparking.com/templates/logos/sedo_logo.png",
     "homepage": "https://radioonefm90.com/",
     "stationUuid": "f9181a0f-1dea-4985-89c5-3fe71e351d86",
-    "checkedAt": "2026-12-17T11:31:21.440Z",
+    "checkedAt": "2026-12-18T11:17:18.965Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -165,10 +165,52 @@
     "favicon": "https://img.sedoparking.com/templates/logos/sedo_logo.png",
     "homepage": "https://radioonefm90.com/",
     "stationUuid": "3a5dfa0a-9840-4ffe-a468-aa0f0760acbd",
-    "checkedAt": "2026-12-17T11:31:21.511Z",
+    "checkedAt": "2026-12-18T11:17:18.968Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "CBS Radio Buganda",
+    "url": "https://s5.voscast.com:9905/EMMANDUSO",
+    "country": "UG",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "ug",
+      "uganda"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=CBS+Radio+Buganda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "7dc58b85-2a98-4858-acb5-b3436ffe2f12",
+    "checkedAt": "2026-12-18T11:17:19.720Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "MPD Radio",
+    "url": "https://play.radioking.io/preach-and-deliver-radio",
+    "country": "UG",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "ug",
+      "uganda"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,swahili",
+    "favicon": "https://ui-avatars.com/api/?name=MPD+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://play.radioking.io/",
+    "stationUuid": "29ffbba4-0327-4deb-ad3e-b0b940ad518e",
+    "checkedAt": "2026-12-18T11:17:20.821Z",
+    "status": 404,
+    "contentType": null,
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radiocity",
@@ -186,7 +228,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radiocity&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "7a9d12f6-8b1b-4c83-9d92-85e927d2d0d8",
-    "checkedAt": "2026-12-17T11:31:23.925Z",
+    "checkedAt": "2026-12-18T11:17:21.337Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -207,31 +249,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Spicefm+Hoima&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://dc4.serverse.com/",
     "stationUuid": "61238ff5-4d99-4f49-8919-0da4667d3830",
-    "checkedAt": "2026-12-17T11:31:24.206Z",
+    "checkedAt": "2026-12-18T11:17:21.546Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Unity FM Lira Uganda",
-    "url": "https://stream.zeno.fm/1g8bb8ueuuhvv",
-    "country": "UG",
-    "type": "africa",
-    "tags": [
-      "africa",
-      "ug",
-      "uganda"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "english,swahili",
-    "favicon": "https://ui-avatars.com/api/?name=Unity+FM+Lira+Uganda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "0c9370bf-7de5-411b-9463-1e82c9565b37",
-    "checkedAt": "2026-12-17T11:31:24.706Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "RX Radio",
@@ -249,7 +270,7 @@
     "favicon": "https://static.wixstatic.com/media/d258bf_9ee2ce20728d4cf48214cf55c12914de~mv2.png/v1/crop/x_0,y_168,w_600,h_278/fill/w_140,h_67,al_c,q_85,usm_0.66_1.00_0.01/reckless%20logo%20black%20clear.webp",
     "homepage": "https://www.rxradio.ug/",
     "stationUuid": "b488abb8-5597-4831-9681-2614e1f2904c",
-    "checkedAt": "2026-12-17T11:31:25.175Z",
+    "checkedAt": "2026-12-18T11:17:22.361Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -268,7 +289,7 @@
     "favicon": null,
     "homepage": "https://node-25.zeno.fm/cqak4ap7by8uv",
     "stationUuid": "71191ad2-929d-4e96-bfd6-1e9b9794303c",
-    "checkedAt": "2026-12-17T11:31:25.404Z",
+    "checkedAt": "2026-12-18T11:17:22.443Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -287,7 +308,7 @@
     "favicon": null,
     "homepage": "http://www.klassportsradio.com/",
     "stationUuid": "62d86c82-b667-4f2a-8a8e-319e715d5281",
-    "checkedAt": "2026-12-17T11:31:25.731Z",
+    "checkedAt": "2026-12-18T11:17:22.827Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -306,7 +327,7 @@
     "favicon": "http://www.mutundwechristianfellowship.org/favicon.ico",
     "homepage": "http://www.mutundwechristianfellowship.org/",
     "stationUuid": "5e9d405a-891b-4727-93a0-2a3e20849b1d",
-    "checkedAt": "2026-12-17T11:31:25.803Z",
+    "checkedAt": "2026-12-18T11:17:22.889Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -325,7 +346,7 @@
     "favicon": null,
     "homepage": "http://www.mutundwechristianfellowship.org/",
     "stationUuid": "7f753b43-eb65-4638-bcea-8dbaaf620b0d",
-    "checkedAt": "2026-12-17T11:31:25.818Z",
+    "checkedAt": "2026-12-18T11:17:22.967Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -344,7 +365,7 @@
     "favicon": "null",
     "homepage": "http://www.mutundwechristianfellowship.org/",
     "stationUuid": "a33d7ec8-32fa-4015-a70d-90fce7839681",
-    "checkedAt": "2026-12-17T11:31:25.837Z",
+    "checkedAt": "2026-12-18T11:17:23.009Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -363,7 +384,7 @@
     "favicon": "https://faithradiouganda.org/favicon.ico",
     "homepage": "https://faithradiouganda.org/",
     "stationUuid": "bd44eb37-ddb2-446d-9b10-02b4c10c0c6e",
-    "checkedAt": "2026-12-17T11:31:27.285Z",
+    "checkedAt": "2026-12-18T11:17:24.702Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -385,7 +406,7 @@
     "favicon": "https://i.ibb.co/dsftncpL/u-1736320192000.avif",
     "homepage": "https://fot-churches.org/",
     "stationUuid": "28b2eb6a-6424-4ae5-a935-3427e375cad6",
-    "checkedAt": "2026-12-17T11:31:27.450Z",
+    "checkedAt": "2026-12-18T11:17:24.718Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -411,7 +432,7 @@
     "favicon": null,
     "homepage": "https://mcfradio.co.ug/",
     "stationUuid": "6a807fd5-b07d-47bd-9a59-2725c1ab2c80",
-    "checkedAt": "2026-12-17T11:31:27.987Z",
+    "checkedAt": "2026-12-18T11:17:25.345Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -430,7 +451,7 @@
     "favicon": null,
     "homepage": "https://rafaradio.com/rafabibleradio/english/",
     "stationUuid": "cd84a262-96f1-410d-8c01-b59d7a2ce84f",
-    "checkedAt": "2026-12-17T11:31:28.604Z",
+    "checkedAt": "2026-12-18T11:17:25.967Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -451,7 +472,7 @@
     "favicon": null,
     "homepage": "https://yofochmradio.com/",
     "stationUuid": "87fcbbf8-af6f-4796-a3d5-54c5dd6a8033",
-    "checkedAt": "2026-12-17T11:31:29.350Z",
+    "checkedAt": "2026-12-18T11:17:26.775Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -472,7 +493,7 @@
     "favicon": "https://i.ibb.co/W00Wn0V/114238-v5.jpg",
     "homepage": "http://cloudmusicuganda.simdif.com/",
     "stationUuid": "2305301a-89fc-4ac4-a944-e16219e6287a",
-    "checkedAt": "2026-12-17T11:31:29.397Z",
+    "checkedAt": "2026-12-18T11:17:26.868Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -491,7 +512,7 @@
     "favicon": null,
     "homepage": "http://timesradio.wireless.radio/stream",
     "stationUuid": "d2cdf24c-0667-4874-adf4-ef9aacf1c73b",
-    "checkedAt": "2026-12-17T11:31:32.340Z",
+    "checkedAt": "2026-12-18T11:17:29.984Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -510,7 +531,7 @@
     "favicon": null,
     "homepage": "https://www.thetimes.co.uk/radio",
     "stationUuid": "cdb7f9f4-44cf-431b-943f-a96bed13d01f",
-    "checkedAt": "2026-12-17T11:31:32.360Z",
+    "checkedAt": "2026-12-18T11:17:30.041Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -529,7 +550,7 @@
     "favicon": "https://www.thetimes.co.uk/store/favicon-32x32.png",
     "homepage": "https://www.thetimes.co.uk/radio",
     "stationUuid": "ca8fd760-80b3-4aac-a973-69805658e8cc",
-    "checkedAt": "2026-12-17T11:31:32.364Z",
+    "checkedAt": "2026-12-18T11:17:30.118Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -548,7 +569,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_221514024.jpg?alt=media&token=65f3977b-9997-46da-9727-344666e7c1a7",
     "homepage": "http://timesradio.wireless.radio/stream",
     "stationUuid": "72e4274f-0db2-41a4-9df2-85bacc9d264e",
-    "checkedAt": "2026-12-17T11:31:32.401Z",
+    "checkedAt": "2026-12-18T11:17:30.141Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -567,7 +588,7 @@
     "favicon": "https://www.thetimes.co.uk/store/favicon-32x32.png",
     "homepage": "https://www.thetimes.co.uk/radio",
     "stationUuid": "a1f326d2-c2f1-466f-87fc-b3b431ecdbd9",
-    "checkedAt": "2026-12-17T11:31:32.413Z",
+    "checkedAt": "2026-12-18T11:17:30.159Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -586,7 +607,7 @@
     "favicon": "http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
     "homepage": "http://www.smoothradio.com/",
     "stationUuid": "c6074712-447a-464c-86f5-4ad08b4f5525",
-    "checkedAt": "2026-12-17T11:31:32.488Z",
+    "checkedAt": "2026-12-18T11:17:30.185Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -605,7 +626,7 @@
     "favicon": "http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
     "homepage": "http://www.smoothradio.com/",
     "stationUuid": "ce85013a-37a0-4e64-89bb-1d515e33befa",
-    "checkedAt": "2026-12-17T11:31:32.512Z",
+    "checkedAt": "2026-12-18T11:17:30.214Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -624,7 +645,7 @@
     "favicon": null,
     "homepage": "http://mutundwechristianfellowship.com/",
     "stationUuid": "537565d8-5c99-4a23-a583-3e5b93ac9d2f",
-    "checkedAt": "2026-12-17T11:31:32.649Z",
+    "checkedAt": "2026-12-18T11:17:30.355Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -643,7 +664,7 @@
     "favicon": null,
     "homepage": "https://www.radiocity.ug/",
     "stationUuid": "81b1c74b-5ee3-4504-85d0-d50bf5d9a2c1",
-    "checkedAt": "2026-12-17T11:31:33.027Z",
+    "checkedAt": "2026-12-18T11:17:30.661Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -660,7 +681,7 @@
     "favicon": null,
     "homepage": "https://www.radiocity.ug/",
     "stationUuid": "453ff7ab-96d9-42a8-a4d0-cc59a4ab3498",
-    "checkedAt": "2026-12-17T11:31:34.955Z",
+    "checkedAt": "2026-12-18T11:17:32.915Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -677,7 +698,7 @@
     "favicon": "https://extra.ejazzug.com/favicon.ico",
     "homepage": "https://extra.ejazzug.com/",
     "stationUuid": "ef16e5e0-3709-489f-97fc-619058943360",
-    "checkedAt": "2026-12-17T11:31:35.812Z",
+    "checkedAt": "2026-12-18T11:17:33.513Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -694,7 +715,7 @@
     "favicon": null,
     "homepage": "https://www.opengatefmmbale.com/",
     "stationUuid": "7985c041-95a9-4e81-9f49-12ec8004582c",
-    "checkedAt": "2026-12-17T11:31:36.362Z",
+    "checkedAt": "2026-12-18T11:17:34.068Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -711,7 +732,7 @@
     "favicon": "https://www.rukigafm.com/_next/image?url=%2Fimages%2Frukiga-fm-logo.png&w=96&q=75",
     "homepage": "https://www.rukigafm.com/",
     "stationUuid": "664cfe0f-f88d-4ef8-be7f-cf6a9049ef2c",
-    "checkedAt": "2026-12-17T11:31:36.870Z",
+    "checkedAt": "2026-12-18T11:17:34.573Z",
     "status": 500,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 500"
@@ -728,7 +749,7 @@
     "favicon": null,
     "homepage": "https://tne-music.ai.studio/",
     "stationUuid": "8f623986-3aa6-4d53-b786-e453d7c052ba",
-    "checkedAt": "2026-12-17T11:31:37.171Z",
+    "checkedAt": "2026-12-18T11:17:34.829Z",
     "status": 503,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 503"
@@ -745,7 +766,7 @@
     "favicon": null,
     "homepage": "https://www.twiceradio.com/",
     "stationUuid": "b9621147-cad8-4975-a23d-ce4515b5154a",
-    "checkedAt": "2026-12-17T11:31:37.244Z",
+    "checkedAt": "2026-12-18T11:17:34.899Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -762,7 +783,7 @@
     "favicon": null,
     "homepage": "https://yofochmradio.com/",
     "stationUuid": "7fcbbd5e-daca-4377-8389-cf1580c93441",
-    "checkedAt": "2026-12-17T11:31:37.344Z",
+    "checkedAt": "2026-12-18T11:17:34.973Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -781,7 +802,7 @@
     "favicon": "http://nationwideradiojm.com/favicon.ico",
     "homepage": "http://nationwideradiojm.com/",
     "stationUuid": "4b3956ae-5f0e-422d-89c7-28f95a94c42f",
-    "checkedAt": "2026-12-17T11:31:37.584Z",
+    "checkedAt": "2026-12-18T11:17:35.257Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -800,10 +821,29 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_215744727.jpg?alt=media&token=66e3d879-4dc2-47a6-bc41-22d72148f53e",
     "homepage": "http://radioone.loftuganda.tech/stream",
     "stationUuid": "d1041465-eb31-4044-8e07-cef9b67624c3",
-    "checkedAt": "2026-12-17T11:31:38.094Z",
+    "checkedAt": "2026-12-18T11:17:35.770Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "BUSOGA ROYAL RADIO",
+    "url": "https://cast5.my-control-panel.com/proxy/busogaroyalradio/stream",
+    "country": "UG",
+    "type": "music",
+    "tags": [
+      "music"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "luganda",
+    "favicon": "null",
+    "homepage": "https://cast5.my-control-panel.com/proxy/busogaroyalradio/stream",
+    "stationUuid": "12ce60c4-ccec-4d79-abe3-d96cb74cad04",
+    "checkedAt": "2026-12-18T11:17:36.125Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "KLAS RADIO JAMAICA",
@@ -820,7 +860,7 @@
     "favicon": null,
     "homepage": "http://www.klassportsradio.com/",
     "stationUuid": "3f5ac97e-070c-44d0-8f11-37bb2a888290",
-    "checkedAt": "2026-12-17T11:31:41.353Z",
+    "checkedAt": "2026-12-18T11:17:38.913Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -839,7 +879,7 @@
     "favicon": "null",
     "homepage": "https://www.livescore.cz/",
     "stationUuid": "795c4de2-9670-4c34-9477-2e95e20dc829",
-    "checkedAt": "2026-12-17T11:31:42.265Z",
+    "checkedAt": "2026-12-18T11:17:39.861Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -858,7 +898,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_230537359.jpg?alt=media&token=a20a6caf-c771-42d9-95cc-d39924e74543",
     "homepage": "http://streams.radio.co/s79fbbb432/listen",
     "stationUuid": "09eb5a6b-b3e2-4b35-b1a8-77f3b2c5e714",
-    "checkedAt": "2026-12-17T11:31:42.604Z",
+    "checkedAt": "2026-12-18T11:17:40.140Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -877,7 +917,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_203354166.jpg?alt=media&token=df7d1f89-c659-425b-b7ba-8a29f44ec2b2",
     "homepage": "https://nwm.streamguys1.com/ktis-am",
     "stationUuid": "da1f3935-ce1d-4dc8-ab58-b98761ea6d40",
-    "checkedAt": "2026-12-17T11:31:43.067Z",
+    "checkedAt": "2026-12-18T11:17:40.624Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -896,7 +936,7 @@
     "favicon": null,
     "homepage": "http://www.mutundwechristianfellowship.org/",
     "stationUuid": "0114c1b2-2a78-400e-9777-5a7215ec928e",
-    "checkedAt": "2026-12-17T11:31:43.142Z",
+    "checkedAt": "2026-12-18T11:17:40.832Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -915,7 +955,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_033712583.jpg?alt=media&token=368db28e-be51-448a-9f84-7415d1d299de",
     "homepage": "https://gains.reviveradio.net/proxy/rafabibleradioeng?mp=/stream",
     "stationUuid": "f0bf1339-2fb7-4280-9995-8e84d3e1e649",
-    "checkedAt": "2026-12-17T11:31:43.183Z",
+    "checkedAt": "2026-12-18T11:17:40.863Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -934,7 +974,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_033550333.jpg?alt=media&token=f8ef31d3-6efc-4050-8205-034b2afa0f19",
     "homepage": "https://gains.reviveradio.net/proxy/rafabibleradioeng?mp=/stream",
     "stationUuid": "589a1ab8-3bff-4eb6-a2e3-8bf86419f2e3",
-    "checkedAt": "2026-12-17T11:31:43.292Z",
+    "checkedAt": "2026-12-18T11:17:40.921Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -953,7 +993,7 @@
     "favicon": "null",
     "homepage": "https://kis951fm.com/streaming",
     "stationUuid": "510df20e-af52-4253-97bd-c59de6aa4e97",
-    "checkedAt": "2026-12-17T11:31:44.559Z",
+    "checkedAt": "2026-12-18T11:17:41.998Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -972,7 +1012,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_210523758.jpg?alt=media&token=c66b490a-e6f5-4ac1-b002-5687c9f51a3d",
     "homepage": "http://ice.audionow.com/6283KLASSportsRadioopus.ogg",
     "stationUuid": "f6915798-4272-4700-a04c-a05f12f026a9",
-    "checkedAt": "2026-12-17T11:31:45.680Z",
+    "checkedAt": "2026-12-18T11:17:43.033Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -991,7 +1031,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_210606163.jpg?alt=media&token=641cfd7c-254b-4e14-a33c-e960699b1087",
     "homepage": "http://ice.audionow.com/6283KLASSportsRadioopus.ogg",
     "stationUuid": "d0ae2f77-4734-41aa-a609-0a9441a5ca50",
-    "checkedAt": "2026-12-17T11:31:45.682Z",
+    "checkedAt": "2026-12-18T11:17:43.039Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1010,7 +1050,7 @@
     "favicon": null,
     "homepage": "http://talksport.com/",
     "stationUuid": "a16b5968-23ce-4c51-9b36-60b2fd09b104",
-    "checkedAt": "2026-12-17T11:31:46.110Z",
+    "checkedAt": "2026-12-18T11:17:43.552Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1029,7 +1069,7 @@
     "favicon": "null",
     "homepage": "http://radio.talksport.com/stream2?ref=rf",
     "stationUuid": "b27fa300-c18c-4896-99f8-2ee620d0b03d",
-    "checkedAt": "2026-12-17T11:31:46.159Z",
+    "checkedAt": "2026-12-18T11:17:43.859Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1048,7 +1088,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240129_122049392.jpg?alt=media&token=0331e335-1731-4555-b734-31099025eafa",
     "homepage": "http://radio.talksport.com/stream2?ref=rf",
     "stationUuid": "b5c31249-e61e-4fec-9876-f8f270c8e85e",
-    "checkedAt": "2026-12-17T11:31:46.201Z",
+    "checkedAt": "2026-12-18T11:17:43.884Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1067,7 +1107,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240917_230338850.jpg?alt=media&token=56a4cbe6-f635-4050-878c-4bc62211fd39",
     "homepage": "http://radio.talksport.com/stream2?ref=rf",
     "stationUuid": "3840b689-b649-4775-9aff-556fd8f296dc",
-    "checkedAt": "2026-12-17T11:31:46.484Z",
+    "checkedAt": "2026-12-18T11:17:44.100Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1086,7 +1126,7 @@
     "favicon": null,
     "homepage": "https://radio.talksport.com/",
     "stationUuid": "a8acdd46-8420-4e0f-b611-da60c5b12d98",
-    "checkedAt": "2026-12-17T11:31:46.509Z",
+    "checkedAt": "2026-12-18T11:17:44.124Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1105,7 +1145,7 @@
     "favicon": null,
     "homepage": "http://talksport.com/",
     "stationUuid": "72ed146b-bd2d-4720-9e54-5f916e53eeb1",
-    "checkedAt": "2026-12-17T11:31:46.533Z",
+    "checkedAt": "2026-12-18T11:17:44.149Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1124,7 +1164,7 @@
     "favicon": "null",
     "homepage": "https://www.livescore.cz/",
     "stationUuid": "65038dc3-4b77-4ab3-964a-f2a907a00252",
-    "checkedAt": "2026-12-17T11:31:46.558Z",
+    "checkedAt": "2026-12-18T11:17:44.154Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1143,7 +1183,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240205_191645563.jpg?alt=media&token=772fa8b1-6f6d-4904-8b0a-784d6b514aba",
     "homepage": "http://ice.audionow.com/6283KLASSportsRadioopus.ogg",
     "stationUuid": "3c23a154-09a3-42a8-b9af-6ad13fae51ee",
-    "checkedAt": "2026-12-17T11:31:46.721Z",
+    "checkedAt": "2026-12-18T11:17:44.334Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1162,9 +1202,28 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_192534894.jpg?alt=media&token=6678981c-45bb-436a-a89c-076e7db90fa2",
     "homepage": "https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8",
     "stationUuid": "7a06a6e8-edfd-446a-8e07-1631571e36c7",
-    "checkedAt": "2026-12-17T11:31:47.123Z",
+    "checkedAt": "2026-12-18T11:17:44.708Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "RADIOCITY.UG",
+    "url": "https://cast1.asurahosting.com/proxy/richar16/stream",
+    "country": "UG",
+    "type": "world music",
+    "tags": [
+      "world music"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://radiocity.ug/",
+    "stationUuid": "6e6a2c2c-ea78-4e22-8311-cb9d086577fc",
+    "checkedAt": "2026-12-18T11:17:44.946Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   }
 ]

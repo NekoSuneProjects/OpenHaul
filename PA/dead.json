@@ -11,7 +11,7 @@
     "favicon": "https://lamegapanama.com/wp-content/uploads/2024/08/logo-png369-x-150-px.png",
     "homepage": "https://lamegapanama.com/",
     "stationUuid": "d6fe71f3-899b-4b72-8e88-fee0d3a2e76f",
-    "checkedAt": "2026-12-17T11:14:22.273Z",
+    "checkedAt": "2026-12-18T11:01:34.320Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -32,7 +32,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Hosanna+Capital&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://radios.host-pa.com/",
     "stationUuid": "4595f49e-05be-4098-aeca-14c8974b1738",
-    "checkedAt": "2026-12-17T11:14:24.582Z",
+    "checkedAt": "2026-12-18T11:01:36.566Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -53,7 +53,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Hosanna+Carismatica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://radios.host-pa.com/",
     "stationUuid": "e52b6f62-778f-4fee-a56d-a082923ada69",
-    "checkedAt": "2026-12-17T11:14:24.669Z",
+    "checkedAt": "2026-12-18T11:01:36.569Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -74,10 +74,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Vistazo+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://pcbrothers.net/",
     "stationUuid": "ad03a2b2-91a7-4827-aa9b-fb7088bff0d2",
-    "checkedAt": "2026-12-17T11:14:26.843Z",
+    "checkedAt": "2026-12-18T11:01:38.543Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "CHT FM 107.7",
@@ -96,7 +96,7 @@
     "favicon": "https://www.cht1077.com/images/bg.jpg",
     "homepage": "https://www.cht1077.com/",
     "stationUuid": "65ece5f4-e9f5-4c0d-a8e2-f59b9c9d5a8b",
-    "checkedAt": "2026-12-17T11:14:27.230Z",
+    "checkedAt": "2026-12-18T11:01:38.992Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -119,9 +119,28 @@
     "favicon": "https://statics-v3.streema.com/static/img/radios/profile_background_default_380.abf7abe7e86a.jpg",
     "homepage": "https://x.com/flow927fm",
     "stationUuid": "7b5f6f3a-74fc-4f01-b165-b48c83f3e797",
-    "checkedAt": "2026-12-17T11:14:27.594Z",
+    "checkedAt": "2026-12-18T11:01:39.255Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Vox Panamá Radio 103.5 FM",
+    "url": "https://cast1.my-control-panel.com/proxy/voxlarad/stream",
+    "country": "PA",
+    "type": "latin",
+    "tags": [
+      "latin"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://vox1035laradio.com/",
+    "stationUuid": "59f478c8-7d2c-4ea4-baac-080c5d09a425",
+    "checkedAt": "2026-12-18T11:01:39.368Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   }
 ]

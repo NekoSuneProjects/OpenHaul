@@ -16,10 +16,53 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "32cf0f3d-65db-4fa9-8fbb-4cb2efe4fbb9",
-    "checkedAt": "2026-12-17T10:21:10.863Z",
+    "checkedAt": "2026-12-18T10:08:22.830Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Divine Mercy Radio and TV Service",
+    "url": "http://102.132.19.90:8080/DMRTVS/index.m3u8",
+    "country": "CM",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "news",
+      "talk"
+    ],
+    "codec": "AAC",
+    "bitrate": 1320,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://bueadiocese.org/dmrtv/",
+    "stationUuid": "02a1fe7a-e34f-41e9-9708-bbeb194c2394",
+    "checkedAt": "2026-12-18T10:08:23.708Z",
+    "status": 404,
+    "contentType": "application/vnd.apple.mpegurl",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Vie Nouvelle",
+    "url": "https://lafrequencedevie.ice.infomaniak.ch/lafrequencedevie-64.mp3",
+    "country": "CM",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "gospel",
+      "religious",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://radiovienouvelle.com/",
+    "stationUuid": "b4e1a053-e139-4e21-b11e-ccc3b31fd87a",
+    "checkedAt": "2026-12-18T10:08:24.189Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Equinoxe Radio",
@@ -35,7 +78,7 @@
     "favicon": null,
     "homepage": "http://www.radioequinoxe.com/",
     "stationUuid": "332f6491-d62d-48a4-b44a-fa8020896949",
-    "checkedAt": "2026-12-17T10:21:12.681Z",
+    "checkedAt": "2026-12-18T10:08:24.538Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -56,7 +99,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "04ca502e-2841-4568-a378-3df4fcbada2b",
-    "checkedAt": "2026-12-17T10:21:13.033Z",
+    "checkedAt": "2026-12-18T10:08:24.608Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -76,7 +119,7 @@
     "favicon": "https://radioenlignefrance.com/storage/radios/6885/8855/conversions/DkvJakmCUOOuVMaiESwrtRtXbTOkl6-metaQ1JUVi1SYWRpby5qcGc=--lg.webp",
     "homepage": "https://www.crtv.cm/",
     "stationUuid": "964b07c5-d89d-4b37-b5f1-dfddbac876c5",
-    "checkedAt": "2026-12-17T10:21:13.180Z",
+    "checkedAt": "2026-12-18T10:08:24.832Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -97,7 +140,7 @@
     "favicon": null,
     "homepage": "https://dir.rcast.net/players/244422",
     "stationUuid": "50e84985-0372-4270-a16b-053aac9ecbbf",
-    "checkedAt": "2026-12-17T10:21:13.312Z",
+    "checkedAt": "2026-12-18T10:08:24.991Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -117,9 +160,29 @@
     "favicon": null,
     "homepage": "https://skyfmcameroon.com/",
     "stationUuid": "0c8b8cd4-0b04-442b-8fe5-dda559a31903",
-    "checkedAt": "2026-12-17T10:21:13.843Z",
+    "checkedAt": "2026-12-18T10:08:25.396Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "Suellaba FM 105",
+    "url": "https://10gb1.acangroup.org:8000/suellaba-fm",
+    "country": "CM",
+    "type": "news",
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://crtv.cm/radio/suellaba-fm",
+    "stationUuid": "20cd420b-3af1-451a-9d79-5c0c3ae13f67",
+    "checkedAt": "2026-12-18T10:08:25.416Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   }
 ]

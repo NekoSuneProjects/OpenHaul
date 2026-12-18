@@ -14,7 +14,7 @@
     "favicon": null,
     "homepage": "https://alpha-et-omega.org/topic/index.html",
     "stationUuid": "4d88a1b1-d31c-42bb-b743-ac276d321fa3",
-    "checkedAt": "2026-12-17T10:20:08.197Z",
+    "checkedAt": "2026-12-18T10:07:30.612Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -35,7 +35,7 @@
     "favicon": null,
     "homepage": "http://www.radiochandelier.ci/",
     "stationUuid": "7e19bf7b-c09c-48f7-81b3-f52a1ee9c27a",
-    "checkedAt": "2026-12-17T10:20:08.439Z",
+    "checkedAt": "2026-12-18T10:07:30.910Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -56,7 +56,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "5f281e6c-ee26-4fdd-a9ad-72a61c89975e",
-    "checkedAt": "2026-12-17T10:20:08.860Z",
+    "checkedAt": "2026-12-18T10:07:31.422Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -76,7 +76,7 @@
     "favicon": null,
     "homepage": "https://radiodialoguecitoyens.com/",
     "stationUuid": "23dd7f24-eff1-4b19-b717-b086bd74a27c",
-    "checkedAt": "2026-12-17T10:20:09.235Z",
+    "checkedAt": "2026-12-18T10:07:31.710Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -97,7 +97,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "7745199d-c12b-465f-8de8-5d93fb7b32e8",
-    "checkedAt": "2026-12-17T10:20:09.410Z",
+    "checkedAt": "2026-12-18T10:07:31.889Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -117,9 +117,48 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4618aed1-340e-42e1-8932-8317dcedc777",
-    "checkedAt": "2026-12-17T10:20:10.188Z",
+    "checkedAt": "2026-12-18T10:07:32.677Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "RVM Radio",
+    "url": "https://radio.rvmsikensi.com/radio/8000/radio.mp3",
+    "country": "CI",
+    "type": "news",
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://www.rvmsikensi.com/",
+    "stationUuid": "9414763d-14d4-4f06-be20-49a41efe6220",
+    "checkedAt": "2026-12-18T10:07:33.058Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio Nuit Blanche",
+    "url": "https://free.rcast.net/73850",
+    "country": "CI",
+    "type": "talk",
+    "tags": [
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "french",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "123ab45f-8634-4b3b-b0f1-4ee98a7fb918",
+    "checkedAt": "2026-12-18T10:07:33.354Z",
+    "status": 500,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 500"
   }
 ]

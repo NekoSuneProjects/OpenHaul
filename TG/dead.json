@@ -1,26 +1,5 @@
 [
   {
-    "name": "Radio Lomé",
-    "url": "https://stream.zeno.fm/umeg0b00hyduv",
-    "country": "TG",
-    "type": "africa",
-    "tags": [
-      "africa",
-      "tg",
-      "togo"
-    ],
-    "codec": "MP3",
-    "bitrate": 96,
-    "language": "french",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Lom%C3%A9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "6944bdb9-d220-4ea3-9a73-d4ff5231e61e",
-    "checkedAt": "2026-12-17T11:28:13.149Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
     "name": "Shalom Info",
     "url": "http://stream.zeno.fm/a0kvrgmcqm0uv",
     "country": "TG",
@@ -34,9 +13,26 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "fe20f134-9ed0-4ff1-ad69-2660eea3a055",
-    "checkedAt": "2026-12-17T11:28:13.509Z",
+    "checkedAt": "2026-12-18T11:15:03.736Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "taxi fm",
+    "url": "http://streaming.radionomy.com/JamendoLounge?lang=fr%2cfr-FR%3bq%3d0.8%2cen-US%3bq%3d0.5%2cen%3bq%3d0.3",
+    "country": "TG",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "http://streaming.radionomy.com/JamendoLounge?lang=fr%2cfr-FR%3bq%3d0.8%2cen-US%3bq%3d0.5%2cen%3bq%3d0.3",
+    "stationUuid": "d7418493-f72c-4667-ae4a-0def39cfcd01",
+    "checkedAt": "2026-12-18T11:15:03.880Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   }
 ]
