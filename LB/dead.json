@@ -15,7 +15,7 @@
     "favicon": "https://matrixfmlebanon.com/assets/img/icns/apple-touch-icon-180x180.png",
     "homepage": "https://matrixfmlebanon.com/",
     "stationUuid": "862001c7-1ff4-4573-b936-40f634d8be45",
-    "checkedAt": "2026-12-18T10:50:15.647Z",
+    "checkedAt": "2026-12-19T10:23:27.260Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -36,7 +36,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s342485/images/logog.png",
     "homepage": "http://radiozahle.com/",
     "stationUuid": "4a196468-d8e3-4d28-8079-1e59d7981c31",
-    "checkedAt": "2026-12-18T10:50:15.936Z",
+    "checkedAt": "2026-12-19T10:23:27.643Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -62,7 +62,7 @@
     "favicon": null,
     "homepage": "https://clickfm.net/",
     "stationUuid": "2c076f29-e122-4f09-a853-f99b294a3569",
-    "checkedAt": "2026-12-18T10:50:16.070Z",
+    "checkedAt": "2026-12-19T10:23:27.797Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -81,10 +81,132 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "cee5d76c-dc30-4446-b4b4-db1512bbad2f",
-    "checkedAt": "2026-12-18T10:50:16.235Z",
+    "checkedAt": "2026-12-19T10:23:27.962Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Light FM 90.5 & 90.7 Beirut",
+    "url": "http://20043.live.streamtheworld.com/LIGHTFMAAC_SC",
+    "country": "LB",
+    "type": "beirut",
+    "tags": [
+      "beirut",
+      "pop",
+      "world music"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "english,french",
+    "favicon": null,
+    "homepage": "http://www.lightfmlebanon.com/",
+    "stationUuid": "96475698-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-19T10:23:28.214Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Beirut Nights",
+    "url": "https://byblosnights.com:8443/relay",
+    "country": "LB",
+    "type": "eurodance",
+    "tags": [
+      "eurodance"
+    ],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://beirutnights.com/",
+    "stationUuid": "9637cdcf-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-19T10:23:29.444Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Beirut Nights Radio (AAC)",
+    "url": "http://byblosnights.com:6190/",
+    "country": "LB",
+    "type": "eurodance",
+    "tags": [
+      "eurodance",
+      "european",
+      "mediterranean",
+      "trance"
+    ],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "english",
+    "favicon": null,
+    "homepage": "http://beirutnights.com/",
+    "stationUuid": "ff211247-c741-11e9-8502-52543be04c81",
+    "checkedAt": "2026-12-19T10:23:29.479Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Byblos Radio (AAC)",
+    "url": "http://byblosnights.com:8360/",
+    "country": "LB",
+    "type": "eurodance",
+    "tags": [
+      "eurodance",
+      "european",
+      "mediterranean",
+      "trance"
+    ],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "english",
+    "favicon": null,
+    "homepage": "http://byblosradio.com/",
+    "stationUuid": "51660ccb-c743-11e9-8502-52543be04c81",
+    "checkedAt": "2026-12-19T10:23:29.538Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Light FM",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LIGHTFMAAC_SC",
+    "country": "LB",
+    "type": "lb",
+    "tags": [
+      "lb",
+      "lebanon",
+      "middle-east"
+    ],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": "arabic,english,french",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "a80155a9-b07e-4989-9c56-274f6db16011",
+    "checkedAt": "2026-12-19T10:23:30.164Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "BeirutNights.com",
+    "url": "http://byblosnights.com:6190/;",
+    "country": "LB",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://beirutnights.com/",
+    "stationUuid": "f67ab7d6-abfb-4e7b-9168-52c454b6ef27",
+    "checkedAt": "2026-12-19T10:23:30.925Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Radio Voice of Van",
@@ -98,7 +220,7 @@
     "favicon": "https://www.voiceofvan.net/backend/uploads/setting/1723180428.png",
     "homepage": "https://www.voiceofvan.net/",
     "stationUuid": "797a3f43-9ff0-4173-8071-6f3f21e664ed",
-    "checkedAt": "2026-12-18T10:50:19.936Z",
+    "checkedAt": "2026-12-19T10:23:31.396Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -115,7 +237,7 @@
     "favicon": null,
     "homepage": "https://sawtelwifak.com/",
     "stationUuid": "5a6f9ddf-6ad5-4eec-bc91-dcce53927f40",
-    "checkedAt": "2026-12-18T10:50:20.242Z",
+    "checkedAt": "2026-12-19T10:23:31.706Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -134,9 +256,28 @@
     "favicon": "https://aghaniaghani.com/images/logo.png",
     "homepage": "https://aghaniaghani.com/",
     "stationUuid": "3f2c9689-bfb2-479c-9ecf-b0e80a360d6f",
-    "checkedAt": "2026-12-18T10:50:20.652Z",
+    "checkedAt": "2026-12-19T10:23:32.057Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Byblos Radio",
+    "url": "http://byblosnights.com:8000/byblosaac",
+    "country": "LB",
+    "type": "world music",
+    "tags": [
+      "world music"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://byblosradio.com/",
+    "stationUuid": "9637bb37-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-19T10:23:32.978Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   }
 ]

@@ -1,5 +1,64 @@
 [
   {
+    "name": "NetRadio",
+    "url": "https://a5.asurahosting.com:7270/radio.mp3",
+    "country": "PY",
+    "type": "80s",
+    "tags": [
+      "80s",
+      "alternative",
+      "classic rock",
+      "pop",
+      "rock",
+      "rock en español",
+      "top 40"
+    ],
+    "codec": "AAC+",
+    "bitrate": 192,
+    "language": "español - latinoamerica",
+    "favicon": null,
+    "homepage": "https://netradio.netsound.net/",
+    "stationUuid": "af5ac87e-ed17-4e65-8bca-80074a9c7e62",
+    "checkedAt": "2026-12-19T10:39:49.716Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Digital 88.5 Fm Paraguay",
+    "url": "http://streaming.camaronhosting.com:8036/",
+    "country": "PY",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 192,
+    "language": null,
+    "favicon": "https://m.facebook.com/story.php?story_fbid=385074119999677&id=100054912755185",
+    "homepage": "http://streaming.camaronhosting.com:8036/",
+    "stationUuid": "68104ae4-257b-4281-9258-88d4580ac037",
+    "checkedAt": "2026-12-19T10:39:50.034Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Digital 88.5 Fm Paraguay",
+    "url": "http://streaming.camaronhosting.com:8036/",
+    "country": "PY",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 192,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://streaming.camaronhosting.com:8036/",
+    "stationUuid": "5f369cb8-1ff8-4dd3-9178-976936358ca7",
+    "checkedAt": "2026-12-19T10:39:50.264Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
     "name": "Radio ABC FM 98.5 (Asunción)",
     "url": "https://media.streambrothers.com:8350/stream",
     "country": "PY",
@@ -16,7 +75,7 @@
     "favicon": "null",
     "homepage": "http://www.abc.com.pyl/",
     "stationUuid": "28343ff5-b885-4a71-8b55-b4545686b500",
-    "checkedAt": "2026-12-18T11:07:31.065Z",
+    "checkedAt": "2026-12-19T10:39:51.345Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -39,7 +98,7 @@
     "favicon": "https://cdn.radio-addict.com/media/stream/c5f0d194-9d44-4cad-88dd-7fbc03f3adaf_C672774B3DFE1289BB03B8E2B6521D7C_112149.v1.png",
     "homepage": "https://enlaon.com/",
     "stationUuid": "e9e034e8-279b-4b5b-a085-44af25e0e4d3",
-    "checkedAt": "2026-12-18T11:07:31.159Z",
+    "checkedAt": "2026-12-19T10:39:51.378Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -62,7 +121,7 @@
     "favicon": "null",
     "homepage": "http://www.abc.com.py/",
     "stationUuid": "ea9b9934-8eb7-434c-ac13-2d249b80f11e",
-    "checkedAt": "2026-12-18T11:07:31.214Z",
+    "checkedAt": "2026-12-19T10:39:51.419Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -84,7 +143,7 @@
     "favicon": "null",
     "homepage": "http://www.topmilenium915.com.py/",
     "stationUuid": "14e56432-1b64-4bc4-b9aa-a7c5d4bfe00b",
-    "checkedAt": "2026-12-18T11:07:32.937Z",
+    "checkedAt": "2026-12-19T10:39:52.367Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -106,7 +165,7 @@
     "favicon": "https://cdn.radio-addict.com/media/stream/e7b326ae-8aa4-11e8-aa66-52543be04c81_0821D0555BDCEBE992F94394C50A7C3D_cropped-cropped-logorockas-180x180-1-192x192.png",
     "homepage": "https://www.rockandpop.com.py/",
     "stationUuid": "a0539fc4-0500-45ab-827e-f9a0737eef2a",
-    "checkedAt": "2026-12-18T11:07:33.066Z",
+    "checkedAt": "2026-12-19T10:39:52.430Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -129,7 +188,7 @@
     "favicon": "https://paraguayonline.net/wp-content/uploads/2019/03/cuevas.png",
     "homepage": "https://paraguayonline.net/cuevasfm/",
     "stationUuid": "88f74a2d-b52e-4fcf-9469-5fc5e2e6a2e5",
-    "checkedAt": "2026-12-18T11:07:33.435Z",
+    "checkedAt": "2026-12-19T10:39:52.536Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -150,28 +209,29 @@
     "favicon": "https://cdn.radio-addict.com/media/stream/66be4c30-a311-4209-a401-92d859bb34c1_CE1DF8F8FE1A5F277800D21471AB48FE_744149379be7f5ec7ca86988d65946c6.png",
     "homepage": "http://www.nanduti.com.py/",
     "stationUuid": "0d7b54c2-5da8-404e-88af-5d3829787ca4",
-    "checkedAt": "2026-12-18T11:07:34.314Z",
+    "checkedAt": "2026-12-19T10:39:53.324Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Radio Farra 101.3 FM",
-    "url": "http://rfs1.farra.com.py:8000/stream",
+    "name": "Radio Chacho Boreal",
+    "url": "https://tigocloud.desdeparaguay.net/mov1330/mov1330.stream/chunklist_w1397196983.m3u8",
     "country": "PY",
-    "type": "latin",
+    "type": "latin pop",
     "tags": [
-      "latin",
-      "pop",
-      "top 40"
+      "latin pop",
+      "news",
+      "spanish",
+      "talk"
     ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "español internacional",
-    "favicon": "https://cdn.radio-addict.com/media/stream/fe090818-24ea-445d-94f1-c9a33cca47a0_F1A28D612980E9E43BAF621EE2F1F08B_LOGO-DE-FARRA_2-1.png",
-    "homepage": "https://farra.com.py/",
-    "stationUuid": "3ac2daef-c61c-4337-951a-1aab2cc021d4",
-    "checkedAt": "2026-12-18T11:07:34.412Z",
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "asunción,espaňol",
+    "favicon": "https://cdn.radoxo.com/images/paraguay/radio-chaco-boreal.avif?v=1791194402",
+    "homepage": "https://chacoboreal.com.py/",
+    "stationUuid": "aa0ff27e-7e81-42f6-9dc6-7c72089255ae",
+    "checkedAt": "2026-12-19T10:39:53.458Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -193,28 +253,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240930_211923664.jpg?alt=media&token=754b957d-19bb-49d6-8748-4da589fb8939",
     "homepage": "https://estacion40.com.py/",
     "stationUuid": "d966205b-ce84-41a5-b2a6-4e23bb29de30",
-    "checkedAt": "2026-12-18T11:07:34.647Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Farra 101.3 FM",
-    "url": "https://rfs1.farra.com.py:9433/stream",
-    "country": "PY",
-    "type": "latino",
-    "tags": [
-      "latino",
-      "pop",
-      "top 40"
-    ],
-    "codec": null,
-    "bitrate": 0,
-    "language": "asunción,spanish",
-    "favicon": "https://cdn.radoxo.com/images/paraguay/farra.avif?v=1791194402",
-    "homepage": "https://farra.com.py/",
-    "stationUuid": "7372eb4f-62f3-4308-adc1-0b0592fa7794",
-    "checkedAt": "2026-12-18T11:07:34.727Z",
+    "checkedAt": "2026-12-19T10:39:53.779Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -235,7 +274,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240930_212416672.jpg?alt=media&token=fb9395f8-389a-4d42-ac12-0e7da655b528",
     "homepage": "https://palma.com.py/",
     "stationUuid": "41496f04-4e66-4892-8c99-e5871217589f",
-    "checkedAt": "2026-12-18T11:07:34.737Z",
+    "checkedAt": "2026-12-19T10:39:53.894Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -252,7 +291,7 @@
     "favicon": "https://www.getmeradio.com/stations/electrolevel-radiomix-8626/logos/512x512.png?t=1792973792074",
     "homepage": "https://getme.radio/electrolevel-radiomix",
     "stationUuid": "c3abe2b9-6b32-4272-8a70-c4889bf94b87",
-    "checkedAt": "2026-12-18T11:07:35.034Z",
+    "checkedAt": "2026-12-19T10:39:54.080Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -271,7 +310,7 @@
     "favicon": "null",
     "homepage": "http://www.hoy.com.py/",
     "stationUuid": "c2966f33-3728-47d7-b9da-8022b6aeb40b",
-    "checkedAt": "2026-12-18T11:07:35.468Z",
+    "checkedAt": "2026-12-19T10:39:54.528Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -290,7 +329,7 @@
     "favicon": "https://hoypyspace.sfo2.cdn.digitaloceanspaces.com/imagenes/favicon-150x150.png",
     "homepage": "http://www.hoy.com.py/",
     "stationUuid": "b3880ebb-c6e7-4db7-9b19-9245444f6232",
-    "checkedAt": "2026-12-18T11:07:35.526Z",
+    "checkedAt": "2026-12-19T10:39:54.607Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -312,7 +351,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240809_152448137.jpg?alt=media&token=c2f91e77-f1e2-4779-aefc-625153c140a5",
     "homepage": "https://m.desdeparaguay.com/aranduka",
     "stationUuid": "f818d16d-053b-4f9f-918d-758c90778a6e",
-    "checkedAt": "2026-12-18T11:07:35.661Z",
+    "checkedAt": "2026-12-19T10:39:54.647Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -335,7 +374,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250110_213941532.jpg?alt=media&token=e07edbc2-8494-41bf-82ab-6f114efdf664",
     "homepage": "http://www.rqp.com.py/",
     "stationUuid": "db29a363-60b4-4273-99b6-9fee973a7c1e",
-    "checkedAt": "2026-12-18T11:07:35.775Z",
+    "checkedAt": "2026-12-19T10:39:54.878Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -355,7 +394,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240930_212316657.jpg?alt=media&token=19071bd7-a09d-492a-8c04-5faf673b3c09",
     "homepage": "https://urbana.com.py/",
     "stationUuid": "afb01f21-7cf0-4183-8851-9e20d442f373",
-    "checkedAt": "2026-12-18T11:07:35.814Z",
+    "checkedAt": "2026-12-19T10:39:54.880Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -374,7 +413,7 @@
     "favicon": null,
     "homepage": "https://www.abc.com.py/",
     "stationUuid": "9b318d0a-7e91-499e-a445-7e1e2c3a4d49",
-    "checkedAt": "2026-12-18T11:07:35.873Z",
+    "checkedAt": "2026-12-19T10:39:54.921Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -395,52 +434,10 @@
     "favicon": "https://cdn-radiotime-logos.tunein.com/s17748q.png",
     "homepage": "https://www.abc.com.py/730am/",
     "stationUuid": "bcc2363f-d35e-42cc-9437-68881134d908",
-    "checkedAt": "2026-12-18T11:07:35.926Z",
+    "checkedAt": "2026-12-19T10:39:54.993Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Farra",
-    "url": "https://rfs1.farra.com.py:9433/stream",
-    "country": "PY",
-    "type": "paraguay",
-    "tags": [
-      "paraguay",
-      "py",
-      "south-america"
-    ],
-    "codec": null,
-    "bitrate": 0,
-    "language": "guarani,spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Farra&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://rfs1.farra.com.py/",
-    "stationUuid": "981a2639-b4d2-47f8-b2ae-1fa95dfac625",
-    "checkedAt": "2026-12-18T11:07:37.741Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Oasis FM",
-    "url": "https://stream.hostipar.com/proxy/oasis/stream",
-    "country": "PY",
-    "type": "paraguay",
-    "tags": [
-      "paraguay",
-      "py",
-      "south-america"
-    ],
-    "codec": "AAC+",
-    "bitrate": 96,
-    "language": "guarani,spanish",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhostipar.com&size=128",
-    "homepage": "https://hostipar.com/",
-    "stationUuid": "fbba32c8-d057-46dc-92c7-a320367b7a8a",
-    "checkedAt": "2026-12-18T11:07:38.825Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
   },
   {
     "name": "Partido Colorado",
@@ -458,14 +455,35 @@
     "favicon": "https://ui-avatars.com/api/?name=Partido+Colorado&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://rds3.desdeparaguay.net/",
     "stationUuid": "27884e4b-eb73-404e-9f4d-8ac88ba14a11",
-    "checkedAt": "2026-12-18T11:07:39.154Z",
+    "checkedAt": "2026-12-19T10:39:57.358Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "Radio Montecarlo",
-    "url": "https://cast1.asurahosting.com/proxy/montecarlonew/stream",
+    "name": "Radio Friesland",
+    "url": "https://max.miradio.in/proxy/stf0/chillout.mp3",
+    "country": "PY",
+    "type": "paraguay",
+    "tags": [
+      "paraguay",
+      "py",
+      "south-america"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "guarani,spanish",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Friesland&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://max.miradio.in/",
+    "stationUuid": "562fb03b-e1e9-4800-acdd-1331968f8921",
+    "checkedAt": "2026-12-19T10:39:57.763Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio StudioFm 92.1",
+    "url": "https://rds3.desdeparaguay.net/movstudio/movstudio.stream/playlist.m3u8",
     "country": "PY",
     "type": "paraguay",
     "tags": [
@@ -474,15 +492,15 @@
       "south-america"
     ],
     "codec": "AAC",
-    "bitrate": 48,
+    "bitrate": 28,
     "language": "guarani,spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Montecarlo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "3f2aa6cd-8392-494f-8923-a636b1cde9b7",
-    "checkedAt": "2026-12-18T11:07:40.563Z",
-    "status": null,
+    "favicon": "https://ui-avatars.com/api/?name=Radio+StudioFm+92.1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://rds3.desdeparaguay.net/",
+    "stationUuid": "b002cfa6-c6aa-4ea6-b22f-8b0861b2c459",
+    "checkedAt": "2026-12-19T10:39:59.183Z",
+    "status": 404,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Today's Hits Top 40 Music",
@@ -500,7 +518,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Today%27s+Hits+Top+40+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "3533cd75-084f-4e46-97b9-5ee527c9c7b8",
-    "checkedAt": "2026-12-18T11:07:42.814Z",
+    "checkedAt": "2026-12-19T10:39:59.997Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -522,7 +540,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241215_234329937.jpg?alt=media&token=f015eeac-3c79-4ae9-b799-b676845814d9",
     "homepage": "http://www.rqp.com.py/",
     "stationUuid": "74f0fa54-8f7f-482e-9a75-9ea2335ec9f2",
-    "checkedAt": "2026-12-18T11:07:43.302Z",
+    "checkedAt": "2026-12-19T10:40:00.432Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -544,7 +562,7 @@
     "favicon": "null",
     "homepage": "http://rsonline.com.py/",
     "stationUuid": "f504eaa3-bfea-459c-80e0-4039b9a69db6",
-    "checkedAt": "2026-12-18T11:07:43.381Z",
+    "checkedAt": "2026-12-19T10:40:00.543Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

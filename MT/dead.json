@@ -19,10 +19,31 @@
     "favicon": null,
     "homepage": "https://grunginradio.com/",
     "stationUuid": "d8c4b2f4-2f21-4592-88ec-362f56473d74",
-    "checkedAt": "2026-12-18T10:51:54.226Z",
+    "checkedAt": "2026-12-19T10:25:25.714Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "YouGo Radio",
+    "url": "https://listen.radioking.com/radio/425008/stream/478492",
+    "country": "MT",
+    "type": "malta",
+    "tags": [
+      "malta",
+      "mt",
+      "rest-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english,maltese",
+    "favicon": "https://ui-avatars.com/api/?name=YouGo+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "6d147423-1d05-41f5-9f12-93b0bdf844e6",
+    "checkedAt": "2026-12-19T10:25:26.365Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Malta's Lite Radio",
@@ -36,7 +57,7 @@
     "favicon": null,
     "homepage": "https://lite.mt/",
     "stationUuid": "57923e24-136f-4863-9f2e-ba7ed9999b96",
-    "checkedAt": "2026-12-18T10:51:55.506Z",
+    "checkedAt": "2026-12-19T10:25:26.926Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
