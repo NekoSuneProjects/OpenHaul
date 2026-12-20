@@ -11,7 +11,28 @@
     "favicon": "https://xglite.blogspot.com",
     "homepage": "https://xglite.listen2myradio.com/",
     "stationUuid": "68ddcca4-fa29-49e0-97a1-182edd18f44a",
-    "checkedAt": "2026-12-19T10:24:52.292Z",
+    "checkedAt": "2026-12-20T10:34:44.461Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Antenna Web Rabat",
+    "url": "https://tinyurl.com/AntennaWebRabat",
+    "country": "MA",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "ma",
+      "morocco"
+    ],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "arabic,berber,french",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+    "homepage": "https://tinyurl.com/",
+    "stationUuid": "7a25da6b-0996-4025-90ec-b88565165d79",
+    "checkedAt": "2026-12-20T10:34:44.657Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -30,7 +51,7 @@
     "favicon": "https://drive.google.com/file/d/1UCRLXymEBsuwoJVLF1VSsptvA_spPUeN/view?usp=drivesdk",
     "homepage": "https://xglite.listen2myradio.com/",
     "stationUuid": "00d94344-7f60-4f5d-9aee-dd917276c98d",
-    "checkedAt": "2026-12-19T10:24:53.656Z",
+    "checkedAt": "2026-12-20T10:34:45.954Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -51,10 +72,32 @@
     "favicon": null,
     "homepage": "https://xglite.listen2myradio.com/",
     "stationUuid": "4797d484-176c-4c96-949b-243fb0b0dccd",
-    "checkedAt": "2026-12-19T10:24:53.742Z",
+    "checkedAt": "2026-12-20T10:34:46.155Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "راديو التنين",
+    "url": "https://icecast-node1.streamrepeater.com:8009/ws-d2twr7hu/radio-station",
+    "country": "MA",
+    "type": "arabic",
+    "tags": [
+      "arabic",
+      "maroc",
+      "radio",
+      "تنين"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "arabic",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "1082f50a-6ca7-4819-b356-1f4cea68b70e",
+    "checkedAt": "2026-12-20T10:34:46.333Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Kabana Rooftop Marrakech",
@@ -74,7 +117,7 @@
     "favicon": "https://stream.vibe-stream.com/vibestream-logo.png",
     "homepage": "https://www.vibe-stream.com/venue?id=kabana-rooftop-marrakech",
     "stationUuid": "79ed8ddf-5e4d-4f4b-92e9-51dfbf899241",
-    "checkedAt": "2026-12-19T10:24:54.066Z",
+    "checkedAt": "2026-12-20T10:34:46.576Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -93,7 +136,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/fr/c/ca/Medi_1_TV_logo.png",
     "homepage": "http://www.medi1.com/",
     "stationUuid": "baae5280-6e91-421b-bc15-7ace366768e0",
-    "checkedAt": "2026-12-19T10:24:54.468Z",
+    "checkedAt": "2026-12-20T10:34:47.592Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -112,7 +155,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "566d6bd3-b87a-4ead-bdb0-732e6eb9d62a",
-    "checkedAt": "2026-12-19T10:24:54.534Z",
+    "checkedAt": "2026-12-20T10:34:47.610Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -131,7 +174,7 @@
     "favicon": "https://www.medi1.com/favicon.ico",
     "homepage": "https://www.medi1.com/fr/webradio/Classique",
     "stationUuid": "4c6f8571-6e70-42d5-a4a6-669003ad1cee",
-    "checkedAt": "2026-12-19T10:24:54.937Z",
+    "checkedAt": "2026-12-20T10:34:48.063Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -150,7 +193,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "e300baf5-e1e2-4ba8-b4ff-6d029d5a0a99",
-    "checkedAt": "2026-12-19T10:24:54.953Z",
+    "checkedAt": "2026-12-20T10:34:48.070Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -169,7 +212,7 @@
     "favicon": null,
     "homepage": "https://stream.zeno.fm/ezxx195gq2zuv",
     "stationUuid": "653dea16-ffe4-4db9-8744-427bb37d83ee",
-    "checkedAt": "2026-12-19T10:24:55.459Z",
+    "checkedAt": "2026-12-20T10:34:48.632Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -188,7 +231,7 @@
     "favicon": null,
     "homepage": "http://www.medi1.com/webradio/8#",
     "stationUuid": "93c1a1a6-5571-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-19T10:24:56.083Z",
+    "checkedAt": "2026-12-20T10:34:49.392Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -212,7 +255,7 @@
     "favicon": null,
     "homepage": "https://aswatalweb.com/",
     "stationUuid": "1c1de83b-2d27-4ae2-920c-98a56df016b6",
-    "checkedAt": "2026-12-19T10:24:56.268Z",
+    "checkedAt": "2026-12-20T10:34:49.544Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -229,7 +272,7 @@
     "favicon": null,
     "homepage": "https://www.medi1.com/webradio/2#",
     "stationUuid": "96ccc468-1a6f-11e8-a334-52543be04c81",
-    "checkedAt": "2026-12-19T10:24:56.941Z",
+    "checkedAt": "2026-12-20T10:34:50.415Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -246,7 +289,7 @@
     "favicon": null,
     "homepage": "http://www.medi1.com/webradio/3#",
     "stationUuid": "7c1bdaa1-56a8-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-19T10:24:57.021Z",
+    "checkedAt": "2026-12-20T10:34:50.516Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -263,7 +306,7 @@
     "favicon": "https://snrtlive.ma/sites/default/files/2024-02/logo-snrtnews2_2.png",
     "homepage": "https://snrtlive.ma/ar/alidaa-alwatania",
     "stationUuid": "4d8de7d2-1fc1-4f70-974c-12100d0fd68c",
-    "checkedAt": "2026-12-19T10:24:57.964Z",
+    "checkedAt": "2026-12-20T10:34:51.628Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"

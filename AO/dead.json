@@ -11,7 +11,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/",
     "stationUuid": "02d17e43-6573-48c1-8408-b00fc7c247cc",
-    "checkedAt": "2026-12-19T09:22:29.135Z",
+    "checkedAt": "2026-12-20T09:30:50.409Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -28,10 +28,31 @@
     "favicon": "https://pcradio.app/images/stations/61b09c9d4e570.jpg",
     "homepage": "https://pcradio.app/radio/rna-canal-a",
     "stationUuid": "45eeeaad-acc1-4704-b2b7-0c454a38c3c1",
-    "checkedAt": "2026-12-19T09:22:29.137Z",
+    "checkedAt": "2026-12-20T09:30:50.410Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Antenna Web Luanda",
+    "url": "https://tinyurl.com/AntennawebAngola",
+    "country": "AO",
+    "type": "africa",
+    "tags": [
+      "africa",
+      "angola",
+      "ao"
+    ],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "portuguese",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+    "homepage": "https://tinyurl.com/",
+    "stationUuid": "5884240a-83fe-47b8-8281-82e5588caff7",
+    "checkedAt": "2026-12-20T09:30:50.412Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radio Jihenda",
@@ -49,7 +70,7 @@
     "favicon": "https://minhawebradio.com/contents/14886/cover/xm126892c1bc31f36300a057381855f3ab_14886_1750685385.png",
     "homepage": "https://radiojihenda.com/",
     "stationUuid": "682715df-58c2-4765-b888-204307736498",
-    "checkedAt": "2026-12-19T09:22:29.369Z",
+    "checkedAt": "2026-12-20T09:30:50.540Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -69,31 +90,10 @@
     "favicon": null,
     "homepage": "https://www.trsradioonline.ao/",
     "stationUuid": "f834de28-9f73-41be-976b-90720cfbab3d",
-    "checkedAt": "2026-12-19T09:22:31.034Z",
+    "checkedAt": "2026-12-20T09:30:52.180Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "RÁDIO NXT FM 98.7",
-    "url": "https://stream.zeno.fm/wnez02wihrevv",
-    "country": "AO",
-    "type": "latin",
-    "tags": [
-      "latin",
-      "news",
-      "talk"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "portuguese",
-    "favicon": null,
-    "homepage": "https://radionxtfm.ao/",
-    "stationUuid": "b7418dd1-3b11-42df-8283-0c9f3ce0780d",
-    "checkedAt": "2026-12-19T09:22:31.052Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Rádio Mais",
@@ -107,7 +107,7 @@
     "favicon": null,
     "homepage": "https://www.radiomais.ao/",
     "stationUuid": "142e1b71-b56b-4a9c-b08f-55703b611390",
-    "checkedAt": "2026-12-19T09:22:31.171Z",
+    "checkedAt": "2026-12-20T09:30:52.282Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -124,7 +124,7 @@
     "favicon": null,
     "homepage": "https://radiomfmangola.com/",
     "stationUuid": "5be023eb-7209-4ab0-8d69-27e356aad314",
-    "checkedAt": "2026-12-19T09:22:31.211Z",
+    "checkedAt": "2026-12-20T09:30:52.333Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -144,47 +144,7 @@
     "favicon": "https://sites.google.com/view/radiobairrodeangola",
     "homepage": "https://sites.google.com/view/radiobairrodeangola",
     "stationUuid": "88a9d0f2-7ef5-4119-ae96-d87c2f6f9469",
-    "checkedAt": "2026-12-19T09:22:31.336Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Platina FM",
-    "url": "https://stream.zeno.fm/bckqpsxrqv8uv",
-    "country": "AO",
-    "type": "news",
-    "tags": [
-      "news",
-      "talk"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "portuguese",
-    "favicon": null,
-    "homepage": "https://platinafm.com/",
-    "stationUuid": "d024beb9-4443-4a1a-8939-e0868f3f6100",
-    "checkedAt": "2026-12-19T09:22:31.515Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
-  },
-  {
-    "name": "Rádio Cuanza Norte",
-    "url": "https://paineldj.com.br:20145/stream",
-    "country": "AO",
-    "type": "news",
-    "tags": [
-      "news",
-      "talk"
-    ],
-    "codec": "AAC+",
-    "bitrate": 48,
-    "language": "portuguese",
-    "favicon": null,
-    "homepage": "https://rna.ao/rna.ao/radiochanels/radio-cuanza-norte/",
-    "stationUuid": "8e397ce2-4607-4f67-b576-7cc7e5ccfeb5",
-    "checkedAt": "2026-12-19T09:22:31.832Z",
+    "checkedAt": "2026-12-20T09:30:52.548Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -204,7 +164,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "c9deca68-d5f1-476a-b8e9-d66f5911599d",
-    "checkedAt": "2026-12-19T09:22:32.550Z",
+    "checkedAt": "2026-12-20T09:30:53.707Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -223,7 +183,7 @@
     "favicon": "https://postimg.cc/5HR8nS0W",
     "homepage": "https://player.xradios.com.br/player-home-page/6794",
     "stationUuid": "8762cad0-5b45-4685-9c09-68de818a3ec1",
-    "checkedAt": "2026-12-19T09:22:33.587Z",
+    "checkedAt": "2026-12-20T09:30:54.827Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
