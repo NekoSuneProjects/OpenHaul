@@ -11,7 +11,7 @@
     "favicon": null,
     "homepage": "http://cizgiotesi.biz.tr/",
     "stationUuid": "daae80c5-1bb9-4b2d-a866-fad589452b40",
-    "checkedAt": "2026-12-20T10:22:49.958Z",
+    "checkedAt": "2026-12-21T11:36:59.234Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -33,7 +33,7 @@
     "favicon": null,
     "homepage": "http://cizgiotesi.biz.tr/",
     "stationUuid": "837ffec9-86a4-4f1c-b142-6fc4354fac61",
-    "checkedAt": "2026-12-20T10:22:49.960Z",
+    "checkedAt": "2026-12-21T11:36:59.239Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -54,7 +54,7 @@
     "favicon": null,
     "homepage": "http://cizgiotesi.biz.tr/",
     "stationUuid": "f0dd7486-42ff-4547-84c2-bf05b54ce1ef",
-    "checkedAt": "2026-12-20T10:22:49.961Z",
+    "checkedAt": "2026-12-21T11:36:59.239Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -77,7 +77,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/redwine-radio/",
     "stationUuid": "dc334d04-d25c-4f86-94c5-051c296eb33a",
-    "checkedAt": "2026-12-20T10:22:50.039Z",
+    "checkedAt": "2026-12-21T11:36:59.330Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -97,10 +97,10 @@
     "favicon": null,
     "homepage": "https://dardimandi.com.ge/",
     "stationUuid": "40ed722f-e71e-44b3-b5f4-e1230f1ee4d8",
-    "checkedAt": "2026-12-20T10:22:50.517Z",
-    "status": null,
+    "checkedAt": "2026-12-21T11:36:59.705Z",
+    "status": 404,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Soothing jazz",
@@ -119,10 +119,27 @@
     "favicon": null,
     "homepage": "http://cizgiotesi.biz.tr/",
     "stationUuid": "71221a1d-a0ff-4c18-8f7d-97d735795005",
-    "checkedAt": "2026-12-20T10:22:51.242Z",
+    "checkedAt": "2026-12-21T11:37:00.713Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "JUKEBOX 94.3",
+    "url": "https://stream.radiojukebox.ge/stream.ogg",
+    "country": "GE",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": "https://www.radiojukebox.ge/logo.png",
+    "homepage": "https://www.radiojukebox.ge/",
+    "stationUuid": "5fe82aca-cd34-4ab7-aee7-83fd56e5e4bb",
+    "checkedAt": "2026-12-21T11:37:00.725Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Marneuli FM",
@@ -136,7 +153,7 @@
     "favicon": "https://marneulifm.ge//images/temp/2017/06/14/91d0264419f7bc69b396106ffac4345e.png",
     "homepage": "https://marneulifm.ge/",
     "stationUuid": "41d55b9f-33cf-4a75-a4fd-335528b74348",
-    "checkedAt": "2026-12-20T10:22:51.298Z",
+    "checkedAt": "2026-12-21T11:37:00.775Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -153,10 +170,10 @@
     "favicon": "https://nue01-edge01.itdc.ge/fm-batumi-93.7/tracks-a1/mono.m3u8",
     "homepage": "https://nue01-edge01.itdc.ge/fm-batumi-93.7/tracks-a1/mono.m3u8",
     "stationUuid": "e6487289-ed9a-47ef-991d-1fa22d15f7ef",
-    "checkedAt": "2026-12-20T10:22:52.421Z",
-    "status": null,
+    "checkedAt": "2026-12-21T11:37:02.271Z",
+    "status": 404,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "რადიო ობიექტივი (Radio Obieqtivi)",
@@ -170,9 +187,9 @@
     "favicon": "https://obieqtivi.info/imgs/logo.png",
     "homepage": "https://obieqtivi.info/",
     "stationUuid": "a9302edc-854d-4e6a-bee1-d6799665bc56",
-    "checkedAt": "2026-12-20T10:22:52.529Z",
-    "status": null,
+    "checkedAt": "2026-12-21T11:37:02.461Z",
+    "status": 404,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 404"
   }
 ]

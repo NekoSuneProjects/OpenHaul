@@ -11,7 +11,7 @@
     "favicon": null,
     "homepage": "https://vovmedia.vn/vov-mekong",
     "stationUuid": "4130fd3a-0914-4a4d-bdbf-ba3224f3052a",
-    "checkedAt": "2026-12-20T11:25:57.384Z",
+    "checkedAt": "2026-12-21T13:05:37.544Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -31,7 +31,7 @@
     "favicon": "http://gbm.123tv.cn/file/2023/08-1691567015.jpg",
     "homepage": "https://vovworld.vn/en-US.vov",
     "stationUuid": "af9433ca-33ce-46e5-ac7c-733740901bee",
-    "checkedAt": "2026-12-20T11:25:57.479Z",
+    "checkedAt": "2026-12-21T13:05:38.710Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -50,7 +50,7 @@
     "favicon": "https://static.vovworld.vn/mobile/app_themes/images/logo_2020_mobile-min.png",
     "homepage": "https://vovworld.vn/en-US.vov",
     "stationUuid": "ef28b731-d233-4e5b-a60e-3328efc3fd82",
-    "checkedAt": "2026-12-20T11:25:57.576Z",
+    "checkedAt": "2026-12-21T13:05:38.809Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -71,7 +71,7 @@
     "favicon": "https://vov3.vov.vn/sites/default/files/vov3.png",
     "homepage": "https://vov3.vov.vn/",
     "stationUuid": "a94504ef-49f4-433e-b1f0-a83748941abd",
-    "checkedAt": "2026-12-20T11:25:58.361Z",
+    "checkedAt": "2026-12-21T13:05:39.710Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -90,7 +90,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "3cc192da-dbc2-4c90-94cf-8acecf7a908f",
-    "checkedAt": "2026-12-20T11:25:58.555Z",
+    "checkedAt": "2026-12-21T13:05:39.722Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -109,7 +109,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4bb149bc-0bed-4b8d-8956-2487c6caea9f",
-    "checkedAt": "2026-12-20T11:25:58.669Z",
+    "checkedAt": "2026-12-21T13:05:39.759Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -128,7 +128,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "9b916475-2a74-42fd-aa45-86b88d8b5de5",
-    "checkedAt": "2026-12-20T11:25:58.674Z",
+    "checkedAt": "2026-12-21T13:05:39.805Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -147,10 +147,29 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "de8a3b63-0d47-4cbf-9a0e-b620001292e0",
-    "checkedAt": "2026-12-20T11:25:59.311Z",
+    "checkedAt": "2026-12-21T13:05:40.210Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "TNT Atlanta Radio",
+    "url": "https://cast4.servcast.net/proxy/longpham2/stream",
+    "country": "VN",
+    "type": "news",
+    "tags": [
+      "news"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "baf328f2-f31d-41a2-8321-aeb0d786c4a4",
+    "checkedAt": "2026-12-21T13:05:40.951Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "VOV2",
@@ -168,7 +187,7 @@
     "favicon": null,
     "homepage": "https://vov2.vov.vn/",
     "stationUuid": "43c2cc4e-34e9-4f7f-acfa-85d4a3bf1889",
-    "checkedAt": "2026-12-20T11:26:00.473Z",
+    "checkedAt": "2026-12-21T13:05:41.521Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -185,7 +204,7 @@
     "favicon": null,
     "homepage": "https://vov.vn/",
     "stationUuid": "36d5ebe0-8829-42a9-9210-4dcfaf7b0527",
-    "checkedAt": "2026-12-20T11:26:00.547Z",
+    "checkedAt": "2026-12-21T13:05:41.560Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -202,7 +221,7 @@
     "favicon": null,
     "homepage": "https://voh.com.vn/radio-kenh-am-610-am610khz.html",
     "stationUuid": "518278ac-4ad3-4917-9ee8-243df197ec08",
-    "checkedAt": "2026-12-20T11:26:01.861Z",
+    "checkedAt": "2026-12-21T13:05:42.724Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -219,7 +238,7 @@
     "favicon": null,
     "homepage": "https://voh.com.vn/radio-kenh-fm-877-fm877mhz.html",
     "stationUuid": "0bbc02b1-4aff-43f3-9a01-af48ce8ad4bd",
-    "checkedAt": "2026-12-20T11:26:01.881Z",
+    "checkedAt": "2026-12-21T13:05:43.020Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -236,7 +255,7 @@
     "favicon": "https://voh.com.vn/favicon.ico",
     "homepage": "https://voh.com.vn/radio-kenh-fm-956-fm956mhz.html",
     "stationUuid": "a8a5e275-8d1c-4cb4-ac18-460660393359",
-    "checkedAt": "2026-12-20T11:26:01.960Z",
+    "checkedAt": "2026-12-21T13:05:43.164Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -253,7 +272,7 @@
     "favicon": "https://i.ibb.co/CBr490C/voh99.png",
     "homepage": "https://voh.com.vn/radio-kenh-fm-999-fm999mhz.html",
     "stationUuid": "a8200747-f284-4c30-8df0-1a9f4649df2d",
-    "checkedAt": "2026-12-20T11:26:02.182Z",
+    "checkedAt": "2026-12-21T13:05:43.625Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"

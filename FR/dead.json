@@ -22,7 +22,7 @@
     "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FU0Ebma7XrFqwzqVvV1WPFcltP8NojTRVYAcsjbGybPE%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzFmZjQ4MmE4LTdiYTUtNDE4Yi05NDUyLWU5N2I0NjZhOWM0OS9pbWFnZS8_dXBkYXRlZD0xNzI1OTYzNDU5MDAwP3U9NTc1MzczMA.webp&w=2048&q=100",
     "homepage": "https://zeno.fm/radio/mathis-fm",
     "stationUuid": "5bb0a3f3-1a88-42d1-adb2-3ce02812118b",
-    "checkedAt": "2026-12-20T10:18:56.911Z",
+    "checkedAt": "2026-12-21T11:33:01.166Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -44,7 +44,7 @@
     "favicon": "https://assets.laut.fm/98c165c3cf1ebe429ada106a3ba14932?t=_640x640",
     "homepage": "https://laut.fm/mathisfm57",
     "stationUuid": "424f5f4d-9aaa-41eb-b24a-8bb31a3221da",
-    "checkedAt": "2026-12-20T10:18:57.054Z",
+    "checkedAt": "2026-12-21T11:33:01.821Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -64,7 +64,7 @@
     "favicon": "https://assets.laut.fm/98c165c3cf1ebe429ada106a3ba14932?t=_640x640",
     "homepage": "https://region-ru4.tunio.ai/hls/radio-fca21c53a94049799d67b279ad2573e0/playlist.m3u8",
     "stationUuid": "17b5bfba-beb1-4295-9087-687fc4b62a06",
-    "checkedAt": "2026-12-20T10:18:57.064Z",
+    "checkedAt": "2026-12-21T11:33:01.831Z",
     "status": 502,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 502"
@@ -85,7 +85,7 @@
     "favicon": null,
     "homepage": "https://fr.radioking.com/radio/rjfm-club-80",
     "stationUuid": "7e5c14a7-779c-4af1-800d-f745ca9953f7",
-    "checkedAt": "2026-12-20T10:18:57.316Z",
+    "checkedAt": "2026-12-21T11:33:02.141Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -109,7 +109,7 @@
     "favicon": "https://digital-plus.fr/stream/Logo-DP-512.png",
     "homepage": "https://digital-plus.fr/",
     "stationUuid": "ea9c49ef-9e14-4c68-8d2c-24aed0a295cd",
-    "checkedAt": "2026-12-20T10:18:57.368Z",
+    "checkedAt": "2026-12-21T11:33:02.230Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -133,9 +133,33 @@
     "favicon": "https://digital-plus.fr/stream/Logo-DP-512.png",
     "homepage": "https://digital-plus.fr/",
     "stationUuid": "673b7d17-a289-4ef3-87d2-958debbdef94",
-    "checkedAt": "2026-12-20T10:18:57.371Z",
+    "checkedAt": "2026-12-21T11:33:02.271Z",
     "status": 404,
     "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AfriOnde Classic",
+    "url": "https://live.afrionde.fr/afrionde10",
+    "country": "FR",
+    "type": "2000s",
+    "tags": [
+      "2000s",
+      "90s",
+      "classic hip-hop",
+      "classics",
+      "old school",
+      "rnb"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/classic.jpg",
+    "homepage": "https://afrionde.fr/radios/classic",
+    "stationUuid": "cb3ac084-3965-4f84-961f-10f73380cc0f",
+    "checkedAt": "2026-12-21T11:33:02.702Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -158,7 +182,7 @@
     "favicon": "https://static.wixstatic.com/media/cb91aa_27587cf5044046a4a3e57f5e4a016b11~mv2.jpg/v1/fill/w_167,h_170,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/BXofficial.jpg",
     "homepage": "http://www.boomboxradio.fr/",
     "stationUuid": "532b4eb8-ffca-4c83-b632-48c5333654ac",
-    "checkedAt": "2026-12-20T10:18:57.689Z",
+    "checkedAt": "2026-12-21T11:33:02.705Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -182,7 +206,7 @@
     "favicon": "https://happynessamiens.fr/wp-content/uploads/2024/04/favicon.jpg",
     "homepage": "https://happynessamiens.fr/",
     "stationUuid": "1cd97940-240e-4aed-840c-5bb4b82f5c94",
-    "checkedAt": "2026-12-20T10:18:57.869Z",
+    "checkedAt": "2026-12-21T11:33:02.887Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -205,7 +229,7 @@
     "favicon": "https://radiosmp.fr/assets/img/logo_header.png",
     "homepage": "https://radiosmp.fr/",
     "stationUuid": "687dbb6e-0c57-4a79-a0fb-ba431cda1c33",
-    "checkedAt": "2026-12-20T10:18:57.937Z",
+    "checkedAt": "2026-12-21T11:33:02.930Z",
     "status": 503,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 503"
@@ -228,7 +252,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s360345/images/logog.png?t=1",
     "homepage": "https://isara-radio.com/",
     "stationUuid": "744f2174-09cd-4a12-b525-aed3dc3f3814",
-    "checkedAt": "2026-12-20T10:18:58.313Z",
+    "checkedAt": "2026-12-21T11:33:03.213Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -250,9 +274,87 @@
     "favicon": "https://www.radiofrance.fr/pikapi/images/cbfde3c3-8213-45a6-ac89-b6a3b521025c/200x200",
     "homepage": "https://www.radiofrance.fr/podcasts/enfants",
     "stationUuid": "0c1614d3-db11-447c-9da8-42107929fae6",
-    "checkedAt": "2026-12-20T10:18:58.504Z",
+    "checkedAt": "2026-12-21T11:33:03.488Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Chante France 60's",
+    "url": "http://stream.chantefrance.com/cf-60",
+    "country": "FR",
+    "type": "60s",
+    "tags": [
+      "60s"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon",
+    "homepage": "http://www.chantefrance.com/",
+    "stationUuid": "96149583-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-21T11:33:03.512Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Chante France 70's",
+    "url": "http://stream.chantefrance.com/cf-70",
+    "country": "FR",
+    "type": "70s",
+    "tags": [
+      "70s"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": null,
+    "homepage": "http://www.chantefrance.com/",
+    "stationUuid": "9614867a-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-21T11:33:03.958Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "MBS Good (AAC 96)",
+    "url": "http://mbs.ice.infomaniak.ch/mbs-96.aac",
+    "country": "FR",
+    "type": "80's",
+    "tags": [
+      "80's",
+      "80s",
+      "eighties"
+    ],
+    "codec": "AAC+",
+    "bitrate": 96,
+    "language": "french",
+    "favicon": "https://www.radiombs.fr/favicon.ico",
+    "homepage": "https://www.radiombs.fr/",
+    "stationUuid": "fe58bc55-287f-44a6-82f4-641e7916bdb2",
+    "checkedAt": "2026-12-21T11:33:04.649Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Chante France 80's",
+    "url": "http://stream1.chantefrance.com/cf-80",
+    "country": "FR",
+    "type": "80s",
+    "tags": [
+      "80s"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon",
+    "homepage": "http://www.chantefrance.com/",
+    "stationUuid": "96147fcb-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-21T11:33:05.427Z",
+    "status": 404,
+    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -267,7 +369,7 @@
     "favicon": "https://www.fhits.fr/inc/img/FHITS_LOGO.png",
     "homepage": "https://www.fhits.fr/",
     "stationUuid": "5717291d-0909-4fb3-8ab3-0403fec9d89f",
-    "checkedAt": "2026-12-20T10:19:04.850Z",
+    "checkedAt": "2026-12-21T11:33:09.782Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -284,7 +386,7 @@
     "favicon": "https://www.fhits.fr/wp-content/uploads/2021/05/f_hits_classics.png",
     "homepage": "https://www.fhits.fr/",
     "stationUuid": "b19ca729-d9d5-4661-8463-618908c42074",
-    "checkedAt": "2026-12-20T10:19:04.860Z",
+    "checkedAt": "2026-12-21T11:33:09.792Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -301,7 +403,7 @@
     "favicon": null,
     "homepage": "https://www.fhits.fr/",
     "stationUuid": "daa23b6d-fdc4-4547-8276-ec81f0cd09a4",
-    "checkedAt": "2026-12-20T10:19:04.947Z",
+    "checkedAt": "2026-12-21T11:33:09.837Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -318,7 +420,7 @@
     "favicon": "https://www.fhits.fr/inc/img/webradios/fhits-xtended.png",
     "homepage": "https://www.fhits.fr/",
     "stationUuid": "281eb1cd-d3c5-4c67-8bc3-d62a82c00b8e",
-    "checkedAt": "2026-12-20T10:19:04.953Z",
+    "checkedAt": "2026-12-21T11:33:09.843Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -335,7 +437,7 @@
     "favicon": "https://heliaradios.fr/wp-content/uploads/2022/10/helia-radios-2024-clr.png",
     "homepage": "https://heliaradios.fr/players/helia",
     "stationUuid": "4bfcf7db-89c2-4195-aaad-482e3ac89a77",
-    "checkedAt": "2026-12-20T10:19:07.060Z",
+    "checkedAt": "2026-12-21T11:33:12.129Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -352,7 +454,7 @@
     "favicon": "http://www.radioevasion.net/favicon.ico",
     "homepage": "http://www.radioevasion.net/",
     "stationUuid": "961381b5-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:08.705Z",
+    "checkedAt": "2026-12-21T11:33:13.556Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -369,7 +471,7 @@
     "favicon": null,
     "homepage": "https://radiooptimumfm.e-monsite.com/",
     "stationUuid": "05d0ca76-c28e-4d0d-a408-0b4794f73eb8",
-    "checkedAt": "2026-12-20T10:19:08.737Z",
+    "checkedAt": "2026-12-21T11:33:13.586Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -386,7 +488,7 @@
     "favicon": "https://www.radiopacoul.top/favicon.ico",
     "homepage": "https://www.radiopacoul.top/",
     "stationUuid": "e0f7d372-75b8-419e-98d4-5778ac9ddcad",
-    "checkedAt": "2026-12-20T10:19:08.840Z",
+    "checkedAt": "2026-12-21T11:33:13.724Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -403,10 +505,27 @@
     "favicon": null,
     "homepage": "https://www.champagnefm.com/",
     "stationUuid": "70f597a4-d7da-4c69-8f12-88b7a8a8a611",
-    "checkedAt": "2026-12-20T10:19:09.602Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:33:14.440Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Douce France",
+    "url": "https://stream.chantefrance.com/Chante_France.aac",
+    "country": "FR",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 96,
+    "language": null,
+    "favicon": "https://doucefrance.radio/favicon.ico",
+    "homepage": "https://doucefrance.radio/",
+    "stationUuid": "bdeb9265-efe5-47c6-bded-33233e8fe044",
+    "checkedAt": "2026-12-21T11:33:14.530Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "La Tribu",
@@ -420,9 +539,26 @@
     "favicon": "https://www.lafrap.fr/wp-content/uploads/2009/12/LaTribu-logo.jpg",
     "homepage": "http://www.latriburadio.com/",
     "stationUuid": "e428b7a4-6163-437f-9396-ec22af37aea9",
-    "checkedAt": "2026-12-20T10:19:11.087Z",
+    "checkedAt": "2026-12-21T11:33:16.039Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio MBS",
+    "url": "https://mbs.ice.infomaniak.ch/mbs-64.aac",
+    "country": "FR",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://www.radiombs.fr/",
+    "stationUuid": "1b425b95-ace3-4c48-b9e6-df9a4d6c0735",
+    "checkedAt": "2026-12-21T11:33:17.111Z",
+    "status": 404,
+    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -437,10 +573,36 @@
     "favicon": null,
     "homepage": "http://www.riff-radio.org/",
     "stationUuid": "d36cbe33-e519-40f9-bb02-c66d115224e4",
-    "checkedAt": "2026-12-20T10:19:13.168Z",
+    "checkedAt": "2026-12-21T11:33:17.887Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "AfriOnde Abidjan",
+    "url": "https://live.afrionde.fr/afrionde4",
+    "country": "FR",
+    "type": "abidjan",
+    "tags": [
+      "abidjan",
+      "afrique",
+      "afro",
+      "cote d'ivoire",
+      "coupe-decale",
+      "coupé-décalé",
+      "ivory coast",
+      "rap ivoirien"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/abidjan.jpg",
+    "homepage": "https://afrionde.fr/radios/abidjan",
+    "stationUuid": "ef3d2ae7-2ff1-40b8-8c6e-315fa5dc7579",
+    "checkedAt": "2026-12-21T11:33:18.146Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Sofa",
@@ -462,7 +624,7 @@
     "favicon": null,
     "homepage": "https://www.radio-sofa.com/",
     "stationUuid": "4a72fae3-8384-473c-8d1b-f17cdc60f387",
-    "checkedAt": "2026-12-20T10:19:13.832Z",
+    "checkedAt": "2026-12-21T11:33:18.584Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -483,7 +645,7 @@
     "favicon": null,
     "homepage": "https://radio-fidelite.fr/",
     "stationUuid": "12be539b-3458-415f-bb1d-2e1f47399189",
-    "checkedAt": "2026-12-20T10:19:14.069Z",
+    "checkedAt": "2026-12-21T11:33:18.769Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -503,9 +665,160 @@
     "favicon": "http://www.rfi.fr/apple-touch-icon.png",
     "homepage": "http://www.rfi.fr/",
     "stationUuid": "960c2914-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:14.726Z",
+    "checkedAt": "2026-12-21T11:33:19.450Z",
     "status": 404,
     "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AfriOnde Afrobeat",
+    "url": "https://live.afrionde.fr/afrionde8",
+    "country": "FR",
+    "type": "afrique",
+    "tags": [
+      "afrique",
+      "afro",
+      "afrobeats",
+      "afropop",
+      "amapiano",
+      "ghana",
+      "nigeria"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/afrobeat.jpg",
+    "homepage": "https://afrionde.fr/radios/afrobeat",
+    "stationUuid": "5922440f-dbf5-45e5-a02b-2995b7d9bcff",
+    "checkedAt": "2026-12-21T11:33:20.525Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AfriOnde Conakry",
+    "url": "https://live.afrionde.fr/afrionde5",
+    "country": "FR",
+    "type": "afrique",
+    "tags": [
+      "afrique",
+      "afro",
+      "conakry",
+      "guinea",
+      "guinee",
+      "mamaya",
+      "mandingue",
+      "rap guineen"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/conakry.jpg",
+    "homepage": "https://afrionde.fr/radios/conakry",
+    "stationUuid": "6df74433-16aa-4a11-8a00-92ae0cff4991",
+    "checkedAt": "2026-12-21T11:33:20.544Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AfriOnde Dakar",
+    "url": "https://live.afrionde.fr/afrionde6",
+    "country": "FR",
+    "type": "afrique",
+    "tags": [
+      "afrique",
+      "afro",
+      "dakar",
+      "mbalax",
+      "rap galsen",
+      "senegal"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/dakar.jpg",
+    "homepage": "https://afrionde.fr/radios/dakar",
+    "stationUuid": "d22f1dd8-3c5e-4bd6-b9dc-18e3209a40da",
+    "checkedAt": "2026-12-21T11:33:20.572Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AfriOnde",
+    "url": "https://live.afrionde.fr/afrionde1",
+    "country": "FR",
+    "type": "afrique & pop",
+    "tags": [
+      "afrique & pop",
+      "afrobeats",
+      "france",
+      "hip-hop",
+      "rap",
+      "rnb",
+      "urban"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/afrionde.jpg",
+    "homepage": "https://afrionde.fr/radios/afrionde",
+    "stationUuid": "7ebd52f7-d6b2-4143-9b6a-121d3d8f5013",
+    "checkedAt": "2026-12-21T11:33:20.614Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AfriOnde Maghreb",
+    "url": "https://live.afrionde.fr/afrionde9",
+    "country": "FR",
+    "type": "afrique du nord",
+    "tags": [
+      "afrique du nord",
+      "algerie",
+      "arabic",
+      "maghreb",
+      "maroc",
+      "rai",
+      "rap",
+      "tunisie"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/maghreb.jpg",
+    "homepage": "https://afrionde.fr/radios/maghreb",
+    "stationUuid": "dbcb4d1a-2c49-4deb-a8c1-31e91ab902f0",
+    "checkedAt": "2026-12-21T11:33:20.631Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Hit AfriOnde",
+    "url": "https://live.afrionde.fr/afrionde7",
+    "country": "FR",
+    "type": "afro",
+    "tags": [
+      "afro",
+      "hits",
+      "pop",
+      "rap",
+      "rnb",
+      "top",
+      "urban"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/hit.jpg",
+    "homepage": "https://afrionde.fr/radios/hit",
+    "stationUuid": "3e29036d-0c60-4a13-b493-e5767233834d",
+    "checkedAt": "2026-12-21T11:33:20.660Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -529,7 +842,7 @@
     "favicon": "https://robotariis.com/static/icon.png",
     "homepage": "https://robotariis.com/",
     "stationUuid": "0b8640cc-f0f2-4867-b55d-f06a7d8776d6",
-    "checkedAt": "2026-12-20T10:19:17.176Z",
+    "checkedAt": "2026-12-21T11:33:21.356Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -552,10 +865,10 @@
     "favicon": null,
     "homepage": "https://dansleclub.fr/",
     "stationUuid": "4ac58c71-1d11-4c16-b711-87ebcf0a09a3",
-    "checkedAt": "2026-12-20T10:19:19.383Z",
+    "checkedAt": "2026-12-21T11:33:24.085Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radionysos",
@@ -576,7 +889,7 @@
     "favicon": null,
     "homepage": "https://www.radionysos.com/",
     "stationUuid": "4740cdb0-8435-468c-9872-b50ace5eca20",
-    "checkedAt": "2026-12-20T10:19:20.023Z",
+    "checkedAt": "2026-12-21T11:33:24.782Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -595,7 +908,7 @@
     "favicon": null,
     "homepage": "https://saravadio.fr/",
     "stationUuid": "a39e28d2-2f0e-4731-a49a-96becad754f7",
-    "checkedAt": "2026-12-20T10:19:20.375Z",
+    "checkedAt": "2026-12-21T11:33:25.337Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -618,7 +931,7 @@
     "favicon": null,
     "homepage": "https://www.abc-lounge.com/radio/lounge-jazz-folk/#home",
     "stationUuid": "4a018de7-b452-4412-b86f-86254c5d53be",
-    "checkedAt": "2026-12-20T10:19:20.794Z",
+    "checkedAt": "2026-12-21T11:33:25.810Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -638,7 +951,7 @@
     "favicon": null,
     "homepage": "https://5cf9322c44411.site123.me/",
     "stationUuid": "af689155-9c19-4f73-bffa-c515eeef8bc5",
-    "checkedAt": "2026-12-20T10:19:21.443Z",
+    "checkedAt": "2026-12-21T11:33:26.328Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -661,7 +974,7 @@
     "favicon": "https://radiooxygene.com/wp-content/uploads/2020/06/cropped-icon_2-180x180.png",
     "homepage": "https://radiooxygene.com/isere/",
     "stationUuid": "46cf1e33-0544-4277-bd63-a95d1fa32887",
-    "checkedAt": "2026-12-20T10:19:22.691Z",
+    "checkedAt": "2026-12-21T11:33:27.607Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -682,7 +995,7 @@
     "favicon": "https://www.radioflouka.com/favicon.ico",
     "homepage": "https://www.radioflouka.com/",
     "stationUuid": "14582ba2-827c-4dba-b4db-19d0320741af",
-    "checkedAt": "2026-12-20T10:19:22.693Z",
+    "checkedAt": "2026-12-21T11:33:27.622Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -703,7 +1016,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/129/enjoystation.a387952d.png",
     "homepage": "https://www.enjoystation.fr/",
     "stationUuid": "8d70bed2-f3c7-46ab-8196-e6ebcbe8875d",
-    "checkedAt": "2026-12-20T10:19:23.049Z",
+    "checkedAt": "2026-12-21T11:33:28.518Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -722,7 +1035,7 @@
     "favicon": null,
     "homepage": "https://www.radiosaintfe.com/",
     "stationUuid": "a9d003b9-34e9-11e9-8f31-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:23.072Z",
+    "checkedAt": "2026-12-21T11:33:28.578Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -741,7 +1054,7 @@
     "favicon": "https://wincorhq.hd.free.fr/favicon.png",
     "homepage": "https://wincorhq.hd.free.fr/",
     "stationUuid": "2a9e4671-177b-455e-913b-29377e40c911",
-    "checkedAt": "2026-12-20T10:19:23.644Z",
+    "checkedAt": "2026-12-21T11:33:29.086Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -764,7 +1077,7 @@
     "favicon": null,
     "homepage": "https://radiopredication.blogspot.com/",
     "stationUuid": "04aa70a9-d97a-4483-b736-ae18bdeab182",
-    "checkedAt": "2026-12-20T10:19:24.692Z",
+    "checkedAt": "2026-12-21T11:33:30.728Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -785,7 +1098,7 @@
     "favicon": null,
     "homepage": "http://www.frequenceamitievesoul.fr/",
     "stationUuid": "3bba7e20-138b-4562-8639-afa1c7c1e726",
-    "checkedAt": "2026-12-20T10:19:25.183Z",
+    "checkedAt": "2026-12-21T11:33:31.340Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -806,29 +1119,10 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/webradios/mur-des-radios/nostalgie-blues",
     "stationUuid": "36f1571a-da0f-47a2-934c-49fa0eb27798",
-    "checkedAt": "2026-12-20T10:19:25.856Z",
+    "checkedAt": "2026-12-21T11:33:31.953Z",
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "RABI015-FM",
-    "url": "http://rabi015-fm.fr:8000/rabi015-fm",
-    "country": "FR",
-    "type": "boucled",
-    "tags": [
-      "boucled"
-    ],
-    "codec": "AAC+",
-    "bitrate": 320,
-    "language": "french",
-    "favicon": "http://rabi015-fm.fr/favicon.ico",
-    "homepage": "http://rabi015-fm.fr/",
-    "stationUuid": "c30b1ba1-857e-4923-8b65-f49932ee5c7a",
-    "checkedAt": "2026-12-20T10:19:26.644Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radio Brassens",
@@ -845,7 +1139,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/707/radio-brassens.2c36b909.jpg",
     "homepage": "https://www.radiobrassens.com/",
     "stationUuid": "aea1b15f-6f31-4d29-af92-3c31730f57c2",
-    "checkedAt": "2026-12-20T10:19:26.698Z",
+    "checkedAt": "2026-12-21T11:33:32.746Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -864,7 +1158,7 @@
     "favicon": "https://radio-toucaen.fr/wp-content/themes/radiotoucaen/img/logo-player-toucaen.png",
     "homepage": "https://radio-toucaen.fr/",
     "stationUuid": "e498daad-0139-46a4-8e44-56851c030997",
-    "checkedAt": "2026-12-20T10:19:27.267Z",
+    "checkedAt": "2026-12-21T11:33:33.505Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -884,7 +1178,7 @@
     "favicon": null,
     "homepage": "https://radiodijoncampus.com/",
     "stationUuid": "6020dc79-8c9e-4dc4-8363-7b744b1e6508",
-    "checkedAt": "2026-12-20T10:19:27.781Z",
+    "checkedAt": "2026-12-21T11:33:33.825Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -905,7 +1199,7 @@
     "favicon": "https://www.laradiosympa.com/favicon.ico",
     "homepage": "https://www.laradiosympa.com/",
     "stationUuid": "5ce4eba4-aed2-42a1-8e84-542fdd96d836",
-    "checkedAt": "2026-12-20T10:19:29.414Z",
+    "checkedAt": "2026-12-21T11:33:35.068Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -927,10 +1221,69 @@
     "favicon": "https://www.radio44.fr/favicon.ico",
     "homepage": "https://www.radio44.fr/",
     "stationUuid": "d0000c1f-45f7-4b15-96e4-d6f957c19e0c",
-    "checkedAt": "2026-12-20T10:19:29.460Z",
+    "checkedAt": "2026-12-21T11:33:35.140Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Chante France 70's",
+    "url": "https://chantefrance70s.ice.infomaniak.ch/chantefrance70s-128.mp3",
+    "country": "FR",
+    "type": "chansons françaises",
+    "tags": [
+      "chansons françaises",
+      "french chansons"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://m209.syncusercontent.com/mfs-60:c37f584aa5c7deb8c9c57eeb95104ba0=============================/p/Chante_France_70s.png?allowdd=0&datakey=nPZKWcukh3jvtGxH1MwrXHYJ3SBhifDYRyUBJ1fD+Yttofsl+mR7i+L1Cf9SNqIRQsa92m974+b6ltDsSj063imF9rT5QDVvXQuINdV63Npsr2X1Rn0r+wW4lTuZ/3CWmbCNOwyKcy3TcmPD+SbmnEzreg/C2ixTt4rACINutdGq4ke4n/Umd/z/oDgbI/mfDFqYCEpImYWXRUAAmXYiBPFQV1FQ8uzQTHmDUbnUAe28czGpswLbFGV6oqQ3vavsPvS6QZEPXrqgm6PgtxLuZG/BH31qST4ESPaXEETFE2p89kYS+V3fj7SQ7iYcY1s2XGwsKpDXSzaHkr/L1zzRNg&engine=ln-3.1.38&errurl=C1ZxI/xCDYvTxV4BPvWu7W0iiS/zZJpJoyjiNwOu3R4h/FFap7neKIORizWM82OsnayL9mmVtakaby4s30SPSpjLV5ceJmlX4CTUwjmyeMPXpJoZIDthJTEQKYSk+v7+6TYEznqOVi6xJFkGnc88JGWLi9DTf1D7A03U03IirrQXHPd9YJjiTeDewr+HoUpqAXMxoqqHgDmghJv3o9HTe6OYHqrwbUU3UXD8164mdSw/kdz189eAa6oie9kndmO65zz9+NTmXlY5r4ofnTGmQY/SF3L+rbIqGsPDnu7G1ZU4XojrH9j2QIoylqvHdF7C5wuckgedUMqcC5hETNGSMQ==&header1=Q29udGVudC1UeXBlOiBpbWFnZS9wbmc&header2=Q29udGVudC1EaXNwb3NpdGlvbjogaW5saW5lOyBmaWxlbmFtZT0iQ2hhbnRlX0ZyYW5jZV83MHMucG5nIjtmaWxlbmFtZSo9VVRGLTgnJ0NoYW50ZV9GcmFuY2VfNzBzLnBuZzs&ipaddress=1414030563&linkcachekey=72262aa90&linkoid=1991610004&mode=101&sharelink_id=17962746020004&timestamp=1708276526046&uagent=3b50c75381f12107280e9099b5b7674cf455a2e5&signature=12b2a47aa6dc67a944284a87b56a794977b5fb89&cachekey=60:c37f584aa5c7deb8c9c57eeb95104ba0=============================",
+    "homepage": "http://www.chantefrance.com/",
+    "stationUuid": "4d717d77-35bf-4d25-8cd0-32e3288ee0d0",
+    "checkedAt": "2026-12-21T11:33:35.367Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Chante France 80's",
+    "url": "https://chantefrance80s.ice.infomaniak.ch/chantefrance80s-128.mp3",
+    "country": "FR",
+    "type": "chansons françaises",
+    "tags": [
+      "chansons françaises",
+      "french chansons"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://m209.syncusercontent.com/mfs-60:62a5d44bbf259b3cd1bfc46b554dc870=============================/p/Chante_France_80s.PNG?allowdd=0&datakey=IiyCboqbabGVcgKaDzHK02vXW3Wky759JGLowzH0RO5kZXgBRhFkorPIHuNpTR9+35SR35ZpNbQ+kwtHURxsIulDqyud/UkpFEYEPU2UGLy4FjPkgwUl2C1PIScCRX0ZnWXDKcH6sbuJiRtmdarH0A3qt31L+jTBhgOETWvJ8i7zNIOy7FUFOnyiKGULsFiYVZ5Ta4FsdARFqu+JXxkZ1fSE4/W/E4ePYH58jkI7KHopwc5VG2wlbGy2zRmW+xW99ck7BeLtgglYJ1IGwflB1yYRLr3ZhnxqGAgiBRnZVFO6SB/N1HF3DduX2eg8RKl1oBkSoCFgzf3YnS9Tp83S3Q&engine=ln-3.1.38&errurl=hClSQ4MkSQjg1qv64K1t4MZGzA8/95NcIiROqX2SC/ATAZg9EuQgUaHPydUV/+gizUbVpzxtzONz1ZmDAbcLjzb6JI+kLZRjdmKO+ZDa2/ZLq3DGtvsXxJihIBsyGdnVlLT0/Yzm3hfa1ftoaMNbjzV2Jud3IZw5CxZ69QsIutUsC0Gv93kawZLvsFQ2QJFDUjzYHYCZC3Pm0hcy1N6EWSDH2snTlxy8erDa13+FluIyc4h6GS9V3Di2XS28g2K8BVRaqHzzhtwNnc7H2Q6s7L5YkN8KgPyq/PWt74IrfkeUXBUd4IHpqOhoz2kKVbnynrMRu+T2mg02oep3HFcT1g==&header1=Q29udGVudC1UeXBlOiBpbWFnZS9wbmc&header2=Q29udGVudC1EaXNwb3NpdGlvbjogaW5saW5lOyBmaWxlbmFtZT0iQ2hhbnRlX0ZyYW5jZV84MHMuUE5HIjtmaWxlbmFtZSo9VVRGLTgnJ0NoYW50ZV9GcmFuY2VfODBzLlBORzs&ipaddress=1414030563&linkcachekey=d0286fb30&linkoid=1991610004&mode=101&sharelink_id=17962735040004&timestamp=1708276131659&uagent=3b50c75381f12107280e9099b5b7674cf455a2e5&signature=05c24b5e57cc52ad8f43654652244e0a257732ff&cachekey=60:62a5d44bbf259b3cd1bfc46b554dc870=============================",
+    "homepage": "http://www.chantefrance.com/",
+    "stationUuid": "e093a1fe-1466-4c11-8cba-12db6de65b74",
+    "checkedAt": "2026-12-21T11:33:35.377Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Chante France Nouveautés",
+    "url": "http://stream.chantefrance.com/cf-nouveautes.aac",
+    "country": "FR",
+    "type": "chansons françaises",
+    "tags": [
+      "chansons françaises"
+    ],
+    "codec": "AAC+",
+    "bitrate": 96,
+    "language": "french",
+    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/chante-france/images/favicon.x-icon",
+    "homepage": "https://www.chantefrance.com/",
+    "stationUuid": "ce3b536e-2e20-11ea-aa0c-52543be04c81",
+    "checkedAt": "2026-12-21T11:33:35.379Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Fontaine",
@@ -946,7 +1299,7 @@
     "favicon": null,
     "homepage": "https://www.radiofontainefr.com/",
     "stationUuid": "f4cb03ac-b051-4888-a0ed-ee970acb99cf",
-    "checkedAt": "2026-12-20T10:19:30.688Z",
+    "checkedAt": "2026-12-21T11:33:36.164Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -966,7 +1319,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "d548bcbe-dc72-439d-a4fc-6dfd30313340",
-    "checkedAt": "2026-12-20T10:19:32.026Z",
+    "checkedAt": "2026-12-21T11:33:37.061Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -986,7 +1339,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "6835827c-64d2-4d72-882f-e986da02921b",
-    "checkedAt": "2026-12-20T10:19:32.041Z",
+    "checkedAt": "2026-12-21T11:33:37.158Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1006,7 +1359,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "65b62552-7ca6-43bb-a789-2d16127cb5ba",
-    "checkedAt": "2026-12-20T10:19:32.731Z",
+    "checkedAt": "2026-12-21T11:33:37.590Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1026,7 +1379,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "7d0977ff-79ed-4245-b9ec-95ab680b30e8",
-    "checkedAt": "2026-12-20T10:19:32.734Z",
+    "checkedAt": "2026-12-21T11:33:37.603Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1046,7 +1399,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "077d27bc-9cf0-43a9-8369-25135ed5b333",
-    "checkedAt": "2026-12-20T10:19:34.717Z",
+    "checkedAt": "2026-12-21T11:33:40.010Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1066,7 +1419,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "a5b15781-b86a-4f29-907b-bf664e47b0b6",
-    "checkedAt": "2026-12-20T10:19:34.731Z",
+    "checkedAt": "2026-12-21T11:33:40.022Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1086,7 +1439,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "90199cc3-3c2a-4e8d-adb2-520f1a13c985",
-    "checkedAt": "2026-12-20T10:19:35.044Z",
+    "checkedAt": "2026-12-21T11:33:40.106Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1106,7 +1459,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "f20ed28b-9bf4-4142-9c35-77da2f1eb574",
-    "checkedAt": "2026-12-20T10:19:35.056Z",
+    "checkedAt": "2026-12-21T11:33:40.122Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1126,7 +1479,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "05121962-9a7a-460b-b3ae-9c95e7200826",
-    "checkedAt": "2026-12-20T10:19:36.195Z",
+    "checkedAt": "2026-12-21T11:33:41.477Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1146,7 +1499,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "376a62d5-b118-458f-8428-b24a634596ab",
-    "checkedAt": "2026-12-20T10:19:36.208Z",
+    "checkedAt": "2026-12-21T11:33:41.512Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1166,7 +1519,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "b7f761c6-ce0a-40e7-9642-e54fcb079285",
-    "checkedAt": "2026-12-20T10:19:36.221Z",
+    "checkedAt": "2026-12-21T11:33:41.528Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1186,7 +1539,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "36b853ef-1778-4936-874e-1f0e8be57ccd",
-    "checkedAt": "2026-12-20T10:19:36.241Z",
+    "checkedAt": "2026-12-21T11:33:41.553Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1206,7 +1559,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "a20a1746-7fe1-4f77-a0bf-f388ef1c5aee",
-    "checkedAt": "2026-12-20T10:19:36.243Z",
+    "checkedAt": "2026-12-21T11:33:41.561Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1226,7 +1579,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "bc7b6a61-4ebd-40ce-9d70-32d1ad28c944",
-    "checkedAt": "2026-12-20T10:19:36.255Z",
+    "checkedAt": "2026-12-21T11:33:41.565Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1246,7 +1599,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "40ab44cf-2677-40e9-ab86-d39864531666",
-    "checkedAt": "2026-12-20T10:19:36.256Z",
+    "checkedAt": "2026-12-21T11:33:41.575Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1266,7 +1619,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "87a49c0b-002f-4fbe-b0b6-5dc711716c85",
-    "checkedAt": "2026-12-20T10:19:36.276Z",
+    "checkedAt": "2026-12-21T11:33:41.577Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1286,7 +1639,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "6a854106-87ec-4673-8445-4800dd6541e9",
-    "checkedAt": "2026-12-20T10:19:36.280Z",
+    "checkedAt": "2026-12-21T11:33:41.581Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1306,7 +1659,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "de931801-2637-4b66-897a-a99c6c437640",
-    "checkedAt": "2026-12-20T10:19:36.298Z",
+    "checkedAt": "2026-12-21T11:33:41.590Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1326,7 +1679,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "c941e3e4-b1c2-4065-a73f-8d125acd1d8d",
-    "checkedAt": "2026-12-20T10:19:36.306Z",
+    "checkedAt": "2026-12-21T11:33:41.591Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1346,7 +1699,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "e2f781fc-a5f8-4a9e-895b-fe7b4e29eb9e",
-    "checkedAt": "2026-12-20T10:19:36.310Z",
+    "checkedAt": "2026-12-21T11:33:41.592Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1366,7 +1719,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "042b8702-cd88-41dc-b22e-8a19f88f3b02",
-    "checkedAt": "2026-12-20T10:19:36.320Z",
+    "checkedAt": "2026-12-21T11:33:41.595Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1386,7 +1739,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "7eee6972-1f3b-446d-8654-1fea00837329",
-    "checkedAt": "2026-12-20T10:19:36.324Z",
+    "checkedAt": "2026-12-21T11:33:41.602Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1406,7 +1759,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "6ca0bba1-5017-4b15-bce5-0252e89075d2",
-    "checkedAt": "2026-12-20T10:19:36.327Z",
+    "checkedAt": "2026-12-21T11:33:41.604Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1426,7 +1779,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "5322bbbb-5b1d-4fd3-9ecc-07a8f2518d33",
-    "checkedAt": "2026-12-20T10:19:36.333Z",
+    "checkedAt": "2026-12-21T11:33:41.604Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1446,7 +1799,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "153d28c7-587e-4a01-aed8-607e0f8e98cc",
-    "checkedAt": "2026-12-20T10:19:36.337Z",
+    "checkedAt": "2026-12-21T11:33:41.609Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1466,7 +1819,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "0c0836c7-127a-4730-90c8-4dfbbe2fc898",
-    "checkedAt": "2026-12-20T10:19:36.341Z",
+    "checkedAt": "2026-12-21T11:33:41.614Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1486,7 +1839,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "e436ca03-b4cf-40ad-861c-60f157038272",
-    "checkedAt": "2026-12-20T10:19:36.346Z",
+    "checkedAt": "2026-12-21T11:33:41.616Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1506,7 +1859,7 @@
     "favicon": null,
     "homepage": "https://www.cheriefm.fr/",
     "stationUuid": "96ffe11e-9566-458f-b0b4-9d5118f3c877",
-    "checkedAt": "2026-12-20T10:19:36.349Z",
+    "checkedAt": "2026-12-21T11:33:41.616Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1525,7 +1878,7 @@
     "favicon": null,
     "homepage": "https://www.radiofrance.fr/montoutpetitfranceinter",
     "stationUuid": "db1ca1b8-d812-4043-8fb0-670d2a10fc11",
-    "checkedAt": "2026-12-20T10:19:43.518Z",
+    "checkedAt": "2026-12-21T11:33:48.761Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1547,7 +1900,7 @@
     "favicon": "https://actupodradio.fr/assets/img/icon-192.png",
     "homepage": "https://actupodradio.fr/",
     "stationUuid": "4439d658-8709-410d-9a74-39a305640c16",
-    "checkedAt": "2026-12-20T10:19:43.539Z",
+    "checkedAt": "2026-12-21T11:33:48.773Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1566,7 +1919,7 @@
     "favicon": null,
     "homepage": "http://www.radio.elyon.fr/",
     "stationUuid": "2f055a9c-f069-4966-aed4-b7b486ab19e5",
-    "checkedAt": "2026-12-20T10:19:45.652Z",
+    "checkedAt": "2026-12-21T11:33:50.950Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1587,7 +1940,7 @@
     "favicon": "https://frequenceapostolique.net/favicon.png",
     "homepage": "https://frequenceapostolique.net/",
     "stationUuid": "f9375021-5cd1-44a3-92cc-55070b38c1eb",
-    "checkedAt": "2026-12-20T10:19:45.688Z",
+    "checkedAt": "2026-12-21T11:33:50.968Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1606,7 +1959,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9612ada1-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.414Z",
+    "checkedAt": "2026-12-21T11:33:51.935Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1625,7 +1978,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "96137239-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.443Z",
+    "checkedAt": "2026-12-21T11:33:51.944Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1644,7 +1997,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "96141121-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.447Z",
+    "checkedAt": "2026-12-21T11:33:52.014Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1663,7 +2016,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "961392d9-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.465Z",
+    "checkedAt": "2026-12-21T11:33:52.019Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1682,7 +2035,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9613a435-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.482Z",
+    "checkedAt": "2026-12-21T11:33:52.039Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1701,7 +2054,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "96139718-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.491Z",
+    "checkedAt": "2026-12-21T11:33:52.055Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1720,7 +2073,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "961397f7-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.493Z",
+    "checkedAt": "2026-12-21T11:33:52.056Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1739,7 +2092,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9630f33b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.510Z",
+    "checkedAt": "2026-12-21T11:33:52.131Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1758,7 +2111,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "96191423-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.514Z",
+    "checkedAt": "2026-12-21T11:33:52.134Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1777,7 +2130,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "96142792-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.523Z",
+    "checkedAt": "2026-12-21T11:33:52.147Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1796,7 +2149,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "96139dd4-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.532Z",
+    "checkedAt": "2026-12-21T11:33:52.150Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1815,7 +2168,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "962fb50b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.534Z",
+    "checkedAt": "2026-12-21T11:33:52.151Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1834,7 +2187,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9614284d-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.547Z",
+    "checkedAt": "2026-12-21T11:33:52.170Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1853,7 +2206,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9613a023-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.566Z",
+    "checkedAt": "2026-12-21T11:33:52.239Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1872,7 +2225,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9613a366-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.579Z",
+    "checkedAt": "2026-12-21T11:33:52.252Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1891,7 +2244,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9612962f-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.608Z",
+    "checkedAt": "2026-12-21T11:33:52.257Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1910,7 +2263,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9613a867-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.612Z",
+    "checkedAt": "2026-12-21T11:33:52.268Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1929,7 +2282,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9613ac6f-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.613Z",
+    "checkedAt": "2026-12-21T11:33:52.269Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1948,7 +2301,7 @@
     "favicon": null,
     "homepage": "https://rcf.fr/",
     "stationUuid": "9612ab55-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:46.616Z",
+    "checkedAt": "2026-12-21T11:33:52.270Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1970,7 +2323,7 @@
     "favicon": null,
     "homepage": "https://brendradio.com/",
     "stationUuid": "9ef61381-6407-40c4-b316-bb8a1405e55c",
-    "checkedAt": "2026-12-20T10:19:47.606Z",
+    "checkedAt": "2026-12-21T11:33:53.098Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1991,7 +2344,7 @@
     "favicon": null,
     "homepage": "https://radiocalade.fr/",
     "stationUuid": "b375f371-5b39-45f8-b5d2-de29cdd60b8f",
-    "checkedAt": "2026-12-20T10:19:47.739Z",
+    "checkedAt": "2026-12-21T11:33:53.258Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2010,7 +2363,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "88b450d6-3e61-4008-a69b-d82a52323e3a",
-    "checkedAt": "2026-12-20T10:19:48.681Z",
+    "checkedAt": "2026-12-21T11:33:53.882Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -2032,7 +2385,7 @@
     "favicon": null,
     "homepage": "https://allpianoradio.jimdofree.com/",
     "stationUuid": "51428e80-a033-46ba-9bf8-9d2a6a9bef07",
-    "checkedAt": "2026-12-20T10:19:48.925Z",
+    "checkedAt": "2026-12-21T11:33:54.096Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2051,7 +2404,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg-Z5Za_88MTaqP5CKCqvFlqvFs_4D0x89qsH-4Y7tDw&s=10",
     "homepage": "https://www.mezzo.tv/en%E2%81%A0",
     "stationUuid": "4fb060a6-042e-4f33-96e3-ff1d76973c67",
-    "checkedAt": "2026-12-20T10:19:50.124Z",
+    "checkedAt": "2026-12-21T11:33:55.230Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -2083,7 +2436,7 @@
     "favicon": "https://www.hits1radio.com/wp-content/uploads/2020/06/Hits-1-logo-3D-v2-770x770.png",
     "homepage": "http://www.hits1radio.com/",
     "stationUuid": "14ccb61c-3ee7-49b2-a7f6-5a191313c3f7",
-    "checkedAt": "2026-12-20T10:19:52.371Z",
+    "checkedAt": "2026-12-21T11:33:58.912Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2106,7 +2459,7 @@
     "favicon": null,
     "homepage": "https://radiomonaco.fr/",
     "stationUuid": "0d189e3e-ad03-47ee-ab30-4976effb8ec4",
-    "checkedAt": "2026-12-20T10:19:52.738Z",
+    "checkedAt": "2026-12-21T11:33:59.095Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2132,7 +2485,7 @@
     "favicon": null,
     "homepage": "https://ogayar-radio.pages.dev/",
     "stationUuid": "7fe4e2a9-22d8-4efb-aa7f-25a61539e062",
-    "checkedAt": "2026-12-20T10:19:55.090Z",
+    "checkedAt": "2026-12-21T11:34:01.225Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2154,7 +2507,7 @@
     "favicon": null,
     "homepage": "https://www.radio-newsfm.fr/",
     "stationUuid": "a202e2c9-d230-4745-b6a6-bcb547c0290f",
-    "checkedAt": "2026-12-20T10:19:56.317Z",
+    "checkedAt": "2026-12-21T11:34:02.143Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2176,7 +2529,7 @@
     "favicon": null,
     "homepage": "https://airconnectradio.com/",
     "stationUuid": "8f086fcc-c6f1-4c5c-896a-4f0de00c33f0",
-    "checkedAt": "2026-12-20T10:19:56.872Z",
+    "checkedAt": "2026-12-21T11:34:02.776Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2198,7 +2551,7 @@
     "favicon": null,
     "homepage": "http://radio.dragoste.free.fr/",
     "stationUuid": "85dc69ab-e431-4e33-8cd1-b93a66b0d81b",
-    "checkedAt": "2026-12-20T10:19:57.124Z",
+    "checkedAt": "2026-12-21T11:34:02.975Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2218,7 +2571,7 @@
     "favicon": null,
     "homepage": "http://www.funradio.fr/",
     "stationUuid": "38cb1dcb-5753-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-20T10:19:57.850Z",
+    "checkedAt": "2026-12-21T11:34:03.458Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2237,7 +2590,7 @@
     "favicon": "https://cdn.m40radio.fr/wp-content/uploads/favicon-100x100.webp",
     "homepage": "https://m40radio.fr/",
     "stationUuid": "fbb68d66-9c3f-4ad1-b8af-0555b5d4917d",
-    "checkedAt": "2026-12-20T10:19:58.977Z",
+    "checkedAt": "2026-12-21T11:34:04.923Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2258,7 +2611,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "b5fcfd78-c26c-4f3e-ad56-83b883501e46",
-    "checkedAt": "2026-12-20T10:19:59.666Z",
+    "checkedAt": "2026-12-21T11:34:05.561Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2279,7 +2632,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "a478fd26-db91-461e-9a3a-e2fc09215ed1",
-    "checkedAt": "2026-12-20T10:19:59.669Z",
+    "checkedAt": "2026-12-21T11:34:05.601Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2300,7 +2653,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "77c91df3-cd61-4560-988b-df3a14730558",
-    "checkedAt": "2026-12-20T10:20:01.084Z",
+    "checkedAt": "2026-12-21T11:34:07.108Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2321,7 +2674,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "d15b6272-3bf9-46bb-9527-0994693e7dd2",
-    "checkedAt": "2026-12-20T10:20:01.115Z",
+    "checkedAt": "2026-12-21T11:34:07.123Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2343,7 +2696,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "cb2b3927-70f6-4fbf-9296-f289d0c51795",
-    "checkedAt": "2026-12-20T10:20:01.520Z",
+    "checkedAt": "2026-12-21T11:34:07.349Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2365,7 +2718,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "304c2096-e1b2-4c9b-8e0c-c23fc5d4110f",
-    "checkedAt": "2026-12-20T10:20:01.523Z",
+    "checkedAt": "2026-12-21T11:34:07.404Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2387,7 +2740,7 @@
     "favicon": "https://www.voltigeradio.net/uploads/6925ac837cef6b0dabaaa932a884b08d.png",
     "homepage": "https://www.voltigeradio.net/",
     "stationUuid": "33e4a2f7-da18-4616-81fc-bb347f335bbd",
-    "checkedAt": "2026-12-20T10:20:02.766Z",
+    "checkedAt": "2026-12-21T11:34:08.589Z",
     "status": 404,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2408,7 +2761,7 @@
     "favicon": "https://dlrp.fr/wp-content/uploads/2023/08/dlrp-jaune.png",
     "homepage": "https://dlrp.fr/",
     "stationUuid": "324aabba-8887-4d10-b9ad-bcad9b99b0c3",
-    "checkedAt": "2026-12-20T10:20:05.141Z",
+    "checkedAt": "2026-12-21T11:34:10.637Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2431,7 +2784,7 @@
     "favicon": null,
     "homepage": "https://radio.larsn.fr/",
     "stationUuid": "c0af99dc-3a8d-4ea5-b57f-71d636129cdb",
-    "checkedAt": "2026-12-20T10:20:05.528Z",
+    "checkedAt": "2026-12-21T11:34:11.053Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2451,7 +2804,7 @@
     "favicon": "https://uk.radio.net/175/kingdub.jpeg?version=efb14d0217d2986214352f475396ed0d41420bdc",
     "homepage": "https://kingdubfamily.com/",
     "stationUuid": "80c011dc-b984-4036-8801-df3e074eb9da",
-    "checkedAt": "2026-12-20T10:20:05.960Z",
+    "checkedAt": "2026-12-21T11:34:11.563Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -2471,32 +2824,10 @@
     "favicon": null,
     "homepage": "http://www.radiocanut.org/",
     "stationUuid": "960ef9c7-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:20:06.885Z",
+    "checkedAt": "2026-12-21T11:34:12.450Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Radio Fil de l'eau",
-    "url": "https://hosting.studioradiomedia.fr:2495/stream",
-    "country": "FR",
-    "type": "eclectic",
-    "tags": [
-      "eclectic",
-      "gers",
-      "information",
-      "occitan"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french",
-    "favicon": "http://radiofildeleau.fr/wp-content/uploads/logo-rfe-2016.png",
-    "homepage": "https://radiofildeleau.fr/",
-    "stationUuid": "9a66d2ad-531f-49f5-bf4f-cfd4d37ec867",
-    "checkedAt": "2026-12-20T10:20:06.899Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio La Belle Aventure",
@@ -2512,7 +2843,7 @@
     "favicon": "https://www.radiolabelleaventure.com/favicon.ico",
     "homepage": "https://www.radiolabelleaventure.com/",
     "stationUuid": "f2636c73-85c5-409d-816e-f60ecc5a29ba",
-    "checkedAt": "2026-12-20T10:20:06.989Z",
+    "checkedAt": "2026-12-21T11:34:12.547Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2534,7 +2865,7 @@
     "favicon": null,
     "homepage": "https://www.funradio.fr/",
     "stationUuid": "5cf87279-82b0-4bd6-8fed-ae7eece91627",
-    "checkedAt": "2026-12-20T10:20:07.493Z",
+    "checkedAt": "2026-12-21T11:34:12.944Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2554,7 +2885,7 @@
     "favicon": null,
     "homepage": "https://www.m2radio.fr/",
     "stationUuid": "7b3c8555-fbbc-4ed6-9e32-8ce4d846ce42",
-    "checkedAt": "2026-12-20T10:20:07.494Z",
+    "checkedAt": "2026-12-21T11:34:12.948Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2577,7 +2908,7 @@
     "favicon": "https://image.radioking.io/radios/923691/coverdefault/3e002f92-14e3-44d4-9e2a-3431df263151.jpeg",
     "homepage": "https://playradiodrag.fr/",
     "stationUuid": "c065e595-5fbc-4890-a903-bdfb6c49d64a",
-    "checkedAt": "2026-12-20T10:20:08.549Z",
+    "checkedAt": "2026-12-21T11:34:13.847Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2599,7 +2930,7 @@
     "favicon": null,
     "homepage": "https://listen.radioking.com/radio/284398/stream/559828",
     "stationUuid": "72b5464b-6a07-4a6f-a63f-bb66602d95ed",
-    "checkedAt": "2026-12-20T10:20:08.618Z",
+    "checkedAt": "2026-12-21T11:34:13.895Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2618,7 +2949,7 @@
     "favicon": "http://sofaradios.fr/favicon.ico",
     "homepage": "http://sofaradios.fr/",
     "stationUuid": "37ade31b-5495-4aec-b665-57b58710f909",
-    "checkedAt": "2026-12-20T10:20:08.944Z",
+    "checkedAt": "2026-12-21T11:34:14.362Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2640,7 +2971,7 @@
     "favicon": null,
     "homepage": "http://www.radiocroco.com/",
     "stationUuid": "963828d7-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:20:09.109Z",
+    "checkedAt": "2026-12-21T11:34:14.399Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2661,7 +2992,7 @@
     "favicon": null,
     "homepage": "https://www.discovertrance.com/",
     "stationUuid": "8789877b-7d20-4717-a61f-ebd252296d99",
-    "checkedAt": "2026-12-20T10:20:09.271Z",
+    "checkedAt": "2026-12-21T11:34:14.607Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2684,7 +3015,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/radio/mathis-fm",
     "stationUuid": "add23359-f43a-4ddf-85bf-5d22dd917fcf",
-    "checkedAt": "2026-12-20T10:20:09.634Z",
+    "checkedAt": "2026-12-21T11:34:14.902Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2708,7 +3039,7 @@
     "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FU0Ebma7XrFqwzqVvV1WPFcltP8NojTRVYAcsjbGybPE%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzFmZjQ4MmE4LTdiYTUtNDE4Yi05NDUyLWU5N2I0NjZhOWM0OS9pbWFnZS8_dXBkYXRlZD0xNzI1OTYzNDU5MDAwP3U9NTc1MzczMA.webp&w=2048&q=100",
     "homepage": "https://zeno.fm/radio/mathis-fm",
     "stationUuid": "e51a1518-d845-410e-8fe1-6c1581828792",
-    "checkedAt": "2026-12-20T10:20:09.699Z",
+    "checkedAt": "2026-12-21T11:34:14.977Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2727,7 +3058,7 @@
     "favicon": null,
     "homepage": "http://radioequinoxe.com/",
     "stationUuid": "961af18a-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:20:09.780Z",
+    "checkedAt": "2026-12-21T11:34:15.028Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2746,7 +3077,7 @@
     "favicon": null,
     "homepage": "http://radioequinoxe.com/",
     "stationUuid": "722a62ef-1407-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:20:09.820Z",
+    "checkedAt": "2026-12-21T11:34:15.036Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2765,7 +3096,7 @@
     "favicon": null,
     "homepage": "https://ultra-max.fun/",
     "stationUuid": "f74cc72f-a168-49e0-bbfe-627bae61b22a",
-    "checkedAt": "2026-12-20T10:20:09.857Z",
+    "checkedAt": "2026-12-21T11:34:15.129Z",
     "status": 503,
     "contentType": "text/html",
     "lastFailure": "HTTP 503"
@@ -2784,7 +3115,7 @@
     "favicon": null,
     "homepage": "https://www.rigfm.fr/",
     "stationUuid": "bd904b64-e14e-45f2-b31f-148e7905867a",
-    "checkedAt": "2026-12-20T10:20:10.089Z",
+    "checkedAt": "2026-12-21T11:34:15.461Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2809,7 +3140,7 @@
     "favicon": "https://static.wixstatic.com/media/cb91aa_13c0f4b85886498eba47445d6ec4268b~mv2.jpg/v1/fill/w_167,h_170,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/boombox%20carre%202025%20fond%20blanc.jpg",
     "homepage": "http://www.boomboxradio.fr/",
     "stationUuid": "5a572bd8-8341-4a56-b52d-3cfe87b9d2c9",
-    "checkedAt": "2026-12-20T10:20:10.196Z",
+    "checkedAt": "2026-12-21T11:34:15.633Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2831,7 +3162,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s96408/images/bannerx.jpg",
     "homepage": "https://cinemix.us/",
     "stationUuid": "37102a7a-b65b-4bf9-a313-3c0c6614ed20",
-    "checkedAt": "2026-12-20T10:20:11.077Z",
+    "checkedAt": "2026-12-21T11:34:16.377Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2850,7 +3181,7 @@
     "favicon": "https://wincorhq.hd.free.fr/favicon.png",
     "homepage": "https://wincorhq.freeboxos.fr/",
     "stationUuid": "57dd87a3-0ab4-4be0-ab68-a9927cb8f97e",
-    "checkedAt": "2026-12-20T10:20:11.336Z",
+    "checkedAt": "2026-12-21T11:34:16.456Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2871,7 +3202,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Gaydial+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "26d1261c-e178-4e69-9588-3317b0345777",
-    "checkedAt": "2026-12-20T10:20:15.911Z",
+    "checkedAt": "2026-12-21T11:34:20.174Z",
     "status": 502,
     "contentType": null,
     "lastFailure": "HTTP 502"
@@ -2892,7 +3223,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Nord+Bretagne&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "03ed6d20-9db7-4437-9338-08e40136f095",
-    "checkedAt": "2026-12-20T10:20:21.474Z",
+    "checkedAt": "2026-12-21T11:34:25.789Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2913,7 +3244,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Oxyg%C3%A8ne+Mercantour&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://vps.cbad.fr/",
     "stationUuid": "77e81e62-14e4-490b-8975-dbd1b5e7ee9b",
-    "checkedAt": "2026-12-20T10:20:21.714Z",
+    "checkedAt": "2026-12-21T11:34:26.007Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -2934,10 +3265,54 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fecmanager5.pro-fhi.net&size=128",
     "homepage": "https://ecmanager5.pro-fhi.net/",
     "stationUuid": "a9be4ed9-0b84-4161-b7ba-b591344e2254",
-    "checkedAt": "2026-12-20T10:20:21.879Z",
+    "checkedAt": "2026-12-21T11:34:26.272Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Sun Mix Radio",
+    "url": "https://radiola.me/listen/sun_mix_radio/radio.mp3",
+    "country": "FR",
+    "type": "fr",
+    "tags": [
+      "fr",
+      "france",
+      "western-europe"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://ui-avatars.com/api/?name=Sun+Mix+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://radiola.me/",
+    "stationUuid": "7381192e-6e12-4c72-a53e-2e0a4b18fc50",
+    "checkedAt": "2026-12-21T11:34:28.672Z",
+    "status": 403,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "AfriOnde Cefran",
+    "url": "https://live.afrionde.fr/afrionde2",
+    "country": "FR",
+    "type": "france",
+    "tags": [
+      "france",
+      "french rap",
+      "hip-hop",
+      "rnb",
+      "urban"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/cefran.jpg",
+    "homepage": "https://afrionde.fr/radios/cefran",
+    "stationUuid": "27cdec4f-def2-40e6-bc9a-9bce30cb05fc",
+    "checkedAt": "2026-12-21T11:34:30.073Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Sonority Radio",
@@ -2963,7 +3338,7 @@
     "favicon": "https://sonority-radio.fr/sonority-logo.png",
     "homepage": "https://sonority-radio.fr/",
     "stationUuid": "c5bd141c-9594-4d63-bc90-060761f0691e",
-    "checkedAt": "2026-12-20T10:20:25.847Z",
+    "checkedAt": "2026-12-21T11:34:30.330Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2992,7 +3367,7 @@
     "favicon": "https://sonority-radio.fr/sonority-logo.png",
     "homepage": "https://sonority-radio.fr/",
     "stationUuid": "cd3a6f38-d54c-46f6-8d4e-2c9441f2098a",
-    "checkedAt": "2026-12-20T10:20:25.861Z",
+    "checkedAt": "2026-12-21T11:34:30.411Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3021,7 +3396,7 @@
     "favicon": "https://sonority-radio.fr/sonority-logo.png",
     "homepage": "https://sonority-radio.fr/",
     "stationUuid": "d99943fd-06da-43ce-bb2f-377b54fd1342",
-    "checkedAt": "2026-12-20T10:20:25.900Z",
+    "checkedAt": "2026-12-21T11:34:30.415Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3050,7 +3425,7 @@
     "favicon": "https://sonority-radio.fr/sonority-logo.png",
     "homepage": "https://sonority-radio.fr/",
     "stationUuid": "8b52977d-6e08-45e9-a6a5-87a5ee8e3b4c",
-    "checkedAt": "2026-12-20T10:20:25.946Z",
+    "checkedAt": "2026-12-21T11:34:30.429Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3079,7 +3454,7 @@
     "favicon": "https://sonority-radio.fr/sonority-logo.png",
     "homepage": "https://sonority-radio.fr/",
     "stationUuid": "58a6d8ca-3619-459f-8d53-4a71c1b2f207",
-    "checkedAt": "2026-12-20T10:20:26.095Z",
+    "checkedAt": "2026-12-21T11:34:30.473Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3108,7 +3483,7 @@
     "favicon": "https://sonority-radio.fr/sonority-logo.png",
     "homepage": "https://sonority-radio.fr/",
     "stationUuid": "09f17958-fdae-41b4-a952-e1f83abbbc07",
-    "checkedAt": "2026-12-20T10:20:26.199Z",
+    "checkedAt": "2026-12-21T11:34:30.648Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3130,7 +3505,7 @@
     "favicon": null,
     "homepage": "http://www.rfi.fr/fr/",
     "stationUuid": "c2698fb7-f7ec-401d-904f-ef4284501bd9",
-    "checkedAt": "2026-12-20T10:20:27.794Z",
+    "checkedAt": "2026-12-21T11:34:31.564Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3151,7 +3526,7 @@
     "favicon": null,
     "homepage": "https://www.maxifrance.radio/",
     "stationUuid": "bbee27e9-d2e6-4d57-8f9c-ed10ca80ea34",
-    "checkedAt": "2026-12-20T10:20:28.447Z",
+    "checkedAt": "2026-12-21T11:34:31.815Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3176,7 +3551,7 @@
     "favicon": "https://sonority-radio.fr/sonority-logo.png",
     "homepage": "https://sonority-radio.fr/",
     "stationUuid": "98a475fe-e91c-49fb-a35c-2a16bf103fb4",
-    "checkedAt": "2026-12-20T10:20:31.127Z",
+    "checkedAt": "2026-12-21T11:34:34.967Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3197,7 +3572,7 @@
     "favicon": "https://www.radiobresse.com/wp-content/uploads/2026/04/cropped-LOGO-web.png",
     "homepage": "https://www.radiobresse.com/",
     "stationUuid": "a6fbad90-03f6-44fd-ae25-31a3cc37f9ad",
-    "checkedAt": "2026-12-20T10:20:33.311Z",
+    "checkedAt": "2026-12-21T11:34:36.730Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3216,7 +3591,7 @@
     "favicon": "https://www.youtube.com/s/desktop/c01ea7e3/img/logos/favicon_144x144.png",
     "homepage": "https://rb.gy/jbj7y1",
     "stationUuid": "ed213817-9b20-4528-b31c-e87a12ef9d91",
-    "checkedAt": "2026-12-20T10:20:33.946Z",
+    "checkedAt": "2026-12-21T11:34:38.394Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3236,7 +3611,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/69.9_Funk_Radio.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "6f4679c8-fec7-4072-8c6b-0aaca92b2eff",
-    "checkedAt": "2026-12-20T10:20:34.217Z",
+    "checkedAt": "2026-12-21T11:34:38.548Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3255,7 +3630,7 @@
     "favicon": "http://www.acertainradio.fr/upload/60c85b3e09f517.55250163.ico",
     "homepage": "http://www.acertainradio.fr/",
     "stationUuid": "eb8513b3-bda5-4e95-9955-17b42a1974ee",
-    "checkedAt": "2026-12-20T10:20:35.424Z",
+    "checkedAt": "2026-12-21T11:34:39.762Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3278,10 +3653,29 @@
     "favicon": null,
     "homepage": "https://www.gayradio.fr/",
     "stationUuid": "29e640bc-451f-48a8-bc9f-19be6dde0c85",
-    "checkedAt": "2026-12-20T10:20:35.471Z",
+    "checkedAt": "2026-12-21T11:34:39.779Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "LaRadioUtile",
+    "url": "https://cast1.asurahosting.com/proxy/sylvain/stream",
+    "country": "FR",
+    "type": "generaliste",
+    "tags": [
+      "generaliste"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://la-radio-utile.site/gallery/favicons/favicon.png",
+    "homepage": "https://la-radio-utile.site/",
+    "stationUuid": "588c11e9-9ab2-4ae1-8825-035aba119fa0",
+    "checkedAt": "2026-12-21T11:34:39.954Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Espwaradyo97",
@@ -3297,7 +3691,7 @@
     "favicon": null,
     "homepage": "https://espwaradyo97.online/home",
     "stationUuid": "269a1ce3-e283-49df-ab53-42f5af8db215",
-    "checkedAt": "2026-12-20T10:20:36.558Z",
+    "checkedAt": "2026-12-21T11:34:40.924Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3316,7 +3710,7 @@
     "favicon": "https://lagrossetambouille.com/logo.webp",
     "homepage": "https://lagrossetambouille.com/",
     "stationUuid": "9b634fb4-1119-473c-a882-a22a4e322b9c",
-    "checkedAt": "2026-12-20T10:20:37.379Z",
+    "checkedAt": "2026-12-21T11:34:41.949Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3338,7 +3732,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/87.7_Magenta_Station.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "5b8a7ecb-3755-4f3a-b4d0-e68a0fdeb065",
-    "checkedAt": "2026-12-20T10:20:37.410Z",
+    "checkedAt": "2026-12-21T11:34:41.956Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -3357,191 +3751,50 @@
     "favicon": "https://la-note-picking-radio-05.webself.net/favicon.ico",
     "homepage": "https://la-note-picking-radio-05.webself.net/",
     "stationUuid": "9041efa9-844e-4119-afd2-2d586b2c9a04",
-    "checkedAt": "2026-12-20T10:20:37.416Z",
+    "checkedAt": "2026-12-21T11:34:42.045Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
+    "name": "Public Health Radio Italiano",
+    "url": "https://publichealthradioit.ice.infomaniak.ch/publichealthradioit-128.mp3",
     "country": "FR",
-    "type": "hip-hop",
+    "type": "health",
     "tags": [
-      "hip-hop",
-      "multilingual",
-      "rap",
-      "urban",
-      "webradio"
+      "health"
     ],
     "codec": "MP3",
-    "bitrate": 0,
-    "language": "english,french,portuguese,spanish",
-    "favicon": "https://astromaria.fr/Adprod/favicon-192.png",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "c1f6d1f7-15f4-4373-ae9a-594782df6352",
-    "checkedAt": "2026-12-20T10:20:39.934Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "bitrate": 128,
+    "language": "italian",
+    "favicon": null,
+    "homepage": "https://www.publicsante.com/",
+    "stationUuid": "335b15dc-ea3a-4edb-8b64-e9f1083b3bb6",
+    "checkedAt": "2026-12-21T11:34:43.673Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
+    "name": "AfriOnde USA",
+    "url": "https://live.afrionde.fr/afrionde3",
     "country": "FR",
     "type": "hip-hop",
     "tags": [
       "hip-hop",
-      "multilingual",
       "rap",
+      "rnb",
       "urban",
-      "webradio"
+      "us hip-hop",
+      "usa"
     ],
     "codec": "MP3",
-    "bitrate": 0,
-    "language": "english,french,portuguese,spanish",
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "1b17acc3-5a92-4967-87f7-82025a858af1",
-    "checkedAt": "2026-12-20T10:20:40.029Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
-    "country": "FR",
-    "type": "hip-hop",
-    "tags": [
-      "hip-hop",
-      "multilingual",
-      "rap",
-      "urban",
-      "webradio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "english,french,portuguese,spanish",
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "b6c39c4c-4a98-4a90-8653-b94418112333",
-    "checkedAt": "2026-12-20T10:20:40.074Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
-    "country": "FR",
-    "type": "hip-hop",
-    "tags": [
-      "hip-hop",
-      "multilingual",
-      "rap",
-      "urban",
-      "webradio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "english,french,portuguese,spanish",
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "98a8ce0d-2ff7-42d7-9f88-5bcef7046063",
-    "checkedAt": "2026-12-20T10:20:40.081Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
-    "country": "FR",
-    "type": "hip-hop",
-    "tags": [
-      "hip-hop",
-      "multilingual",
-      "rap",
-      "urban",
-      "webradio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "english,french,portuguese,spanish",
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "3476e46f-69b1-424c-9f06-99ed40cb5933",
-    "checkedAt": "2026-12-20T10:20:40.106Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
-    "country": "FR",
-    "type": "hip-hop",
-    "tags": [
-      "hip-hop",
-      "multilingual",
-      "rap",
-      "urban",
-      "webradio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "english,french,portuguese,spanish",
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "3d7a18df-9882-4cff-9e73-bd5c72263e90",
-    "checkedAt": "2026-12-20T10:20:40.152Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
-    "country": "FR",
-    "type": "hip-hop",
-    "tags": [
-      "hip-hop",
-      "multilingual",
-      "rap",
-      "urban",
-      "webradio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "english,french,portuguese,spanish",
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "bb2c7a6c-20b6-4f6a-8934-0155888cd88a",
-    "checkedAt": "2026-12-20T10:20:40.184Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
-    "country": "FR",
-    "type": "hip-hop",
-    "tags": [
-      "hip-hop",
-      "multilingual",
-      "rap",
-      "urban",
-      "webradio"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": null,
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "3ba2123c-afce-4744-b0b3-2a717159dbae",
-    "checkedAt": "2026-12-20T10:20:40.194Z",
+    "bitrate": 192,
+    "language": "french",
+    "favicon": "https://afrionde.fr/logos/usa.jpg",
+    "homepage": "https://afrionde.fr/radios/usa",
+    "stationUuid": "76a919d9-b73b-47a1-ad4f-6a819504ed6f",
+    "checkedAt": "2026-12-21T11:34:45.462Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3561,7 +3814,7 @@
     "favicon": null,
     "homepage": "http://www.chitsradio.com/",
     "stationUuid": "58c9a7ce-2c8d-47af-9c3c-397c4732faa9",
-    "checkedAt": "2026-12-20T10:20:41.446Z",
+    "checkedAt": "2026-12-21T11:34:46.655Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3582,29 +3835,7 @@
     "favicon": "https://www.m2radio.fr/static/img/m2/300/m2_hit_t.png",
     "homepage": "https://www.m2radio.fr/",
     "stationUuid": "1a53fe1a-815b-418c-9de0-961b9304276b",
-    "checkedAt": "2026-12-20T10:20:42.652Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Mix Radio",
-    "url": "https://ecmanager5.pro-fhi.net:1060/stream",
-    "country": "FR",
-    "type": "hits",
-    "tags": [
-      "hits",
-      "pop",
-      "top 40",
-      "top hits"
-    ],
-    "codec": "MP3",
-    "bitrate": 320,
-    "language": null,
-    "favicon": "https://mixradio.fr/wp-content/uploads/2026/01/logo-mixradio-2026-770x770.jpg",
-    "homepage": "https://mixradio.fr/",
-    "stationUuid": "05f5451b-51a3-43b0-89e1-ded4f498c469",
-    "checkedAt": "2026-12-20T10:20:42.783Z",
+    "checkedAt": "2026-12-21T11:34:47.982Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3625,7 +3856,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "29b64d88-d812-4d47-aaee-733cbc107904",
-    "checkedAt": "2026-12-20T10:20:43.069Z",
+    "checkedAt": "2026-12-21T11:34:48.173Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3646,7 +3877,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "005b1419-87d4-41fd-bf1f-8a74550ff7f2",
-    "checkedAt": "2026-12-20T10:20:43.119Z",
+    "checkedAt": "2026-12-21T11:34:48.223Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3668,7 +3899,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "8ed05e26-3a16-4e19-adfa-e2b785078a38",
-    "checkedAt": "2026-12-20T10:20:44.113Z",
+    "checkedAt": "2026-12-21T11:34:49.199Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3690,7 +3921,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "4923a03d-c27f-4452-ba12-2361a6ff8b05",
-    "checkedAt": "2026-12-20T10:20:44.125Z",
+    "checkedAt": "2026-12-21T11:34:49.213Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3711,7 +3942,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "a56b8649-e7a0-458c-8169-a34d5f566f99",
-    "checkedAt": "2026-12-20T10:20:44.255Z",
+    "checkedAt": "2026-12-21T11:34:49.547Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3732,7 +3963,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "cdbb7b73-b0e0-406e-8947-ae476f1e642f",
-    "checkedAt": "2026-12-20T10:20:44.256Z",
+    "checkedAt": "2026-12-21T11:34:49.563Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3753,7 +3984,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "00f457f8-66d9-4523-9ef9-2c8bdadd1b99",
-    "checkedAt": "2026-12-20T10:20:46.479Z",
+    "checkedAt": "2026-12-21T11:34:51.546Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3774,7 +4005,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "f5cf4392-2042-444f-b884-5aa8a5eaeb61",
-    "checkedAt": "2026-12-20T10:20:46.492Z",
+    "checkedAt": "2026-12-21T11:34:51.548Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3795,7 +4026,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "74c57501-1c06-44ca-a752-0113861828cd",
-    "checkedAt": "2026-12-20T10:20:46.505Z",
+    "checkedAt": "2026-12-21T11:34:51.560Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3816,7 +4047,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "c56d2cc6-6635-4b1d-9525-72f165d78bd7",
-    "checkedAt": "2026-12-20T10:20:46.518Z",
+    "checkedAt": "2026-12-21T11:34:51.643Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3837,7 +4068,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "a2b9eb7a-02df-414f-be35-dc1a63d65d2b",
-    "checkedAt": "2026-12-20T10:20:46.763Z",
+    "checkedAt": "2026-12-21T11:34:52.119Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3858,7 +4089,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "3c744943-3a5e-47f4-af2b-fda7b788fd4b",
-    "checkedAt": "2026-12-20T10:20:46.776Z",
+    "checkedAt": "2026-12-21T11:34:52.129Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3879,7 +4110,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "e77d7d26-e869-46c6-8f89-71be272cc361",
-    "checkedAt": "2026-12-20T10:20:47.059Z",
+    "checkedAt": "2026-12-21T11:34:52.423Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3900,7 +4131,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "9ced9a16-6053-43f7-b7cf-e890f9f383ae",
-    "checkedAt": "2026-12-20T10:20:47.073Z",
+    "checkedAt": "2026-12-21T11:34:52.424Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3921,7 +4152,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "af37757b-247f-494e-b654-5af8885f1e6c",
-    "checkedAt": "2026-12-20T10:20:47.332Z",
+    "checkedAt": "2026-12-21T11:34:52.616Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3942,7 +4173,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "53977bad-2a72-4d06-9120-abd38d92638a",
-    "checkedAt": "2026-12-20T10:20:47.345Z",
+    "checkedAt": "2026-12-21T11:34:52.630Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3963,7 +4194,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "c7575ba2-986d-4e35-afa8-71ede8c8fb31",
-    "checkedAt": "2026-12-20T10:20:47.667Z",
+    "checkedAt": "2026-12-21T11:34:52.843Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -3984,7 +4215,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "e3fd72af-3ba0-4f56-8da0-1ca4cc843d91",
-    "checkedAt": "2026-12-20T10:20:47.680Z",
+    "checkedAt": "2026-12-21T11:34:52.846Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4005,7 +4236,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "bbe8076d-e28c-482e-9c6c-2f117b554928",
-    "checkedAt": "2026-12-20T10:20:47.692Z",
+    "checkedAt": "2026-12-21T11:34:52.864Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4026,7 +4257,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "3a8413b5-b918-4043-a594-c53112fc5f6a",
-    "checkedAt": "2026-12-20T10:20:47.706Z",
+    "checkedAt": "2026-12-21T11:34:52.919Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4047,7 +4278,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "062c70e4-7e41-44a0-922c-bb00c993bb7a",
-    "checkedAt": "2026-12-20T10:20:47.719Z",
+    "checkedAt": "2026-12-21T11:34:52.937Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4068,7 +4299,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "882c2b6b-d49f-4bfa-adde-4b3112670753",
-    "checkedAt": "2026-12-20T10:20:47.731Z",
+    "checkedAt": "2026-12-21T11:34:52.939Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4091,7 +4322,7 @@
     "favicon": "https://montargis-passion.fr/wp-content/uploads/2019/03/Logo-PlixSend-Ne%CC%81on-300x300.png",
     "homepage": "https://plixsend.com/",
     "stationUuid": "b6b00e77-ffd0-4edd-a6d1-452cbec16702",
-    "checkedAt": "2026-12-20T10:20:47.954Z",
+    "checkedAt": "2026-12-21T11:34:53.384Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4113,7 +4344,7 @@
     "favicon": "https://static.wixstatic.com/media/eea892_1334dfd05976420cba30d24bcba8af47~mv2.png/v1/fill/w_462,h_460,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Vierge.png",
     "homepage": "https://www.puissance-max-la-radio.fr/#apropos",
     "stationUuid": "9158f922-28e4-467f-8697-2b333f8e26ee",
-    "checkedAt": "2026-12-20T10:20:48.178Z",
+    "checkedAt": "2026-12-21T11:34:53.567Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4134,7 +4365,7 @@
     "favicon": "https://www.radioalto.info/favicon.ico",
     "homepage": "https://www.radioalto.info/",
     "stationUuid": "ad2c9f0c-4ee3-4f89-b223-3868eb1246a1",
-    "checkedAt": "2026-12-20T10:20:48.322Z",
+    "checkedAt": "2026-12-21T11:34:53.593Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4154,7 +4385,7 @@
     "favicon": null,
     "homepage": "http://www.radiobalagne.com/",
     "stationUuid": "6d9f2906-c582-415e-8de4-3f185c8e7dde",
-    "checkedAt": "2026-12-20T10:20:48.374Z",
+    "checkedAt": "2026-12-21T11:34:53.615Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4175,7 +4406,7 @@
     "favicon": "https://image.radioking.io/radios/802966/coverdefault/b020bdff-953d-4587-af9c-9658f536386e.png",
     "homepage": "https://www.radiomegahertz.com/",
     "stationUuid": "40b4ea21-9d88-4f23-bd4a-8efcb093e07d",
-    "checkedAt": "2026-12-20T10:20:48.428Z",
+    "checkedAt": "2026-12-21T11:34:53.712Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -4195,7 +4426,7 @@
     "favicon": null,
     "homepage": "https://www.rtl.fr/radios",
     "stationUuid": "2a23f5bc-3f96-43ab-b112-be12a05fbf96",
-    "checkedAt": "2026-12-20T10:20:50.259Z",
+    "checkedAt": "2026-12-21T11:34:55.537Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4216,7 +4447,7 @@
     "favicon": null,
     "homepage": "https://www.rireetchansons.fr/",
     "stationUuid": "4c6cbc19-c5d6-46b1-8acc-ff640d2fb6f9",
-    "checkedAt": "2026-12-20T10:20:50.323Z",
+    "checkedAt": "2026-12-21T11:34:55.617Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4238,7 +4469,7 @@
     "favicon": null,
     "homepage": "https://www.kit.fm/",
     "stationUuid": "e20c354a-d9f4-4b72-8aff-8e6906727124",
-    "checkedAt": "2026-12-20T10:20:51.485Z",
+    "checkedAt": "2026-12-21T11:34:56.809Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4257,7 +4488,7 @@
     "favicon": null,
     "homepage": "http://principeactif.net/",
     "stationUuid": "bb86ebbe-4491-43b7-9c9f-2418356fed9a",
-    "checkedAt": "2026-12-20T10:20:54.320Z",
+    "checkedAt": "2026-12-21T11:34:58.964Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4276,7 +4507,7 @@
     "favicon": "https://www.radiobrassens.com/wp-content/uploads/2020/12/cropped-favicon-32x32.png",
     "homepage": "https://www.radiobrassens.com/",
     "stationUuid": "1591393e-dfce-471e-ae37-7a9d2f461ebc",
-    "checkedAt": "2026-12-20T10:20:56.845Z",
+    "checkedAt": "2026-12-21T11:35:01.840Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4297,7 +4528,7 @@
     "favicon": "http://sofaradios.fr/favicon.ico",
     "homepage": "http://sofaradios.fr/",
     "stationUuid": "419ec933-ffc3-4096-a2bc-0b2c4c7cadeb",
-    "checkedAt": "2026-12-20T10:20:56.864Z",
+    "checkedAt": "2026-12-21T11:35:01.961Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4316,7 +4547,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/en/f/f5/Lofi_Girl_logo_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
     "homepage": "https://www.lofigirl.com/",
     "stationUuid": "3ebfe3b5-f3ed-4959-94e4-19a10747bcab",
-    "checkedAt": "2026-12-20T10:20:59.391Z",
+    "checkedAt": "2026-12-21T11:35:04.843Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4337,7 +4568,7 @@
     "favicon": "https://www.couleursfm.com/wp-content/uploads/2020/01/logosite.png",
     "homepage": "https://www.couleursfm.com/",
     "stationUuid": "c9313be5-cbed-4bca-b940-87284be993fb",
-    "checkedAt": "2026-12-20T10:20:59.439Z",
+    "checkedAt": "2026-12-21T11:35:05.238Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4360,10 +4591,29 @@
     "favicon": "https://www.radiorks.com/img/upload/logo2020transparent.png",
     "homepage": "https://www.radiorks.com/",
     "stationUuid": "8a9173f3-2c7b-4ec2-98bd-109add5d8bce",
-    "checkedAt": "2026-12-20T10:20:59.575Z",
+    "checkedAt": "2026-12-21T11:35:05.429Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "ABC Lounge Radio",
+    "url": "https://cast1.asurahosting.com/proxy/julien/stream",
+    "country": "FR",
+    "type": "lounge",
+    "tags": [
+      "lounge"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://www.abc-lounge.com/radio/wp-content/uploads/2019/11/cropped-Logo-DEF-600px-2019-180x180.png",
+    "homepage": "https://www.abc-lounge.com/",
+    "stationUuid": "f781756e-7278-4d53-b644-923fbc03d759",
+    "checkedAt": "2026-12-21T11:35:06.653Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "ABF Love",
@@ -4380,7 +4630,7 @@
     "favicon": null,
     "homepage": "http://abf.net-radio.fr/",
     "stationUuid": "82443fa8-8291-4b89-b5af-959ff676dbad",
-    "checkedAt": "2026-12-20T10:21:01.718Z",
+    "checkedAt": "2026-12-21T11:35:08.846Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4402,7 +4652,7 @@
     "favicon": "http://www.radiopartage.net/images/Logo-RP-300x300.jpg",
     "homepage": "https://www.radiopartage.net/",
     "stationUuid": "510247b5-5cb4-4377-b4d8-caf588da8e80",
-    "checkedAt": "2026-12-20T10:21:01.965Z",
+    "checkedAt": "2026-12-21T11:35:10.212Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4421,7 +4671,7 @@
     "favicon": null,
     "homepage": "http://radio.e-r.fm/",
     "stationUuid": "0fc18be5-5cab-4931-9927-3c0868aec6be",
-    "checkedAt": "2026-12-20T10:21:02.535Z",
+    "checkedAt": "2026-12-21T11:35:10.816Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4440,7 +4690,7 @@
     "favicon": "https://u.jimcdn.com/cms/o/seb3abca6e093e1aa/img/favicon.ico?t=1288300263",
     "homepage": "https://www.islam-informations.net/medias/web-radio/",
     "stationUuid": "e6049c9c-086d-426e-b296-4df58253854a",
-    "checkedAt": "2026-12-20T10:21:02.736Z",
+    "checkedAt": "2026-12-21T11:35:11.013Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4459,7 +4709,7 @@
     "favicon": "https://image.jimcdn.com/app/cms/image/transf/dimension=960x10000:format=png/path/seb3abca6e093e1aa/image/i2ddcddf347eeb35d/version/1455936861/image.png",
     "homepage": "https://www.islam-informations.net/",
     "stationUuid": "aaac4aba-10d4-403c-b1b6-187bcb46809a",
-    "checkedAt": "2026-12-20T10:21:02.874Z",
+    "checkedAt": "2026-12-21T11:35:11.031Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4476,7 +4726,7 @@
     "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgc3tUvjP7AVS0LRQbqIVESMlT3_nHdOWLRN1KjF78k4FOHy6OavrGUAzPgqU3VjCsscsejqNIbCeZfUW9FIPrwqGMMUJS2ttBm8zcr0tSpzvFZHT7xXSvybD6gA58ed8ejsDBWkKJkfFbu_bBAN76qukujOFI3TcUPmcCZpFAN1SSdnNbskIVfkS3i/s320/Capture%20d%E2%80%99%C3%A9cran_2024-11-21_10-59-47.png",
     "homepage": "https://www.karibshebdo.info/radios-web/gwoka-radio",
     "stationUuid": "0f8c10fa-40c8-4297-9f73-13718ad19a78",
-    "checkedAt": "2026-12-20T10:21:03.363Z",
+    "checkedAt": "2026-12-21T11:35:12.333Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4493,26 +4743,9 @@
     "favicon": "https://8beats.co/favicon.png",
     "homepage": "https://8beats.co/",
     "stationUuid": "dbc3fc04-a00d-45f8-aea9-d9ee1c376743",
-    "checkedAt": "2026-12-20T10:21:04.188Z",
+    "checkedAt": "2026-12-21T11:35:13.256Z",
     "status": 404,
     "contentType": null,
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "A.D Prod Radio",
-    "url": "https://astromaria.fr/webradio_stream/live",
-    "country": "FR",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": null,
-    "favicon": "https://astromaria.fr/Adprod",
-    "homepage": "https://astromaria.fr/Adprod",
-    "stationUuid": "99659ca4-2f52-49e4-bf99-58c0dd356086",
-    "checkedAt": "2026-12-20T10:21:04.202Z",
-    "status": 404,
-    "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -4527,7 +4760,7 @@
     "favicon": null,
     "homepage": "http://www.abcdanceradio.com/",
     "stationUuid": "47a442ef-1f57-4f56-a21a-3689a290a716",
-    "checkedAt": "2026-12-20T10:21:04.248Z",
+    "checkedAt": "2026-12-21T11:35:13.413Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4544,7 +4777,7 @@
     "favicon": "https://www.abc-lounge.com/radio/wp-content/uploads/2019/11/logo-ABC-Lounge100.png",
     "homepage": "https://www.abc-lounge.com/",
     "stationUuid": "9261257f-c8a0-4dba-8cb5-a0746f3323dc",
-    "checkedAt": "2026-12-20T10:21:04.301Z",
+    "checkedAt": "2026-12-21T11:35:13.556Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -4561,7 +4794,7 @@
     "favicon": null,
     "homepage": "https://abc-lounge.com/radio",
     "stationUuid": "70f16fcd-ef05-410e-816c-10dd0319e83b",
-    "checkedAt": "2026-12-20T10:21:04.464Z",
+    "checkedAt": "2026-12-21T11:35:13.580Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -4578,7 +4811,7 @@
     "favicon": "https://www.addictradio.net/favicon.jpg",
     "homepage": "https://www.addictradio.net/",
     "stationUuid": "bc19f9a4-c4ec-4952-b6ba-19ddc778c0f9",
-    "checkedAt": "2026-12-20T10:21:04.890Z",
+    "checkedAt": "2026-12-21T11:35:14.192Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4595,7 +4828,7 @@
     "favicon": null,
     "homepage": "https://www.miblradio.com.au/r/ai-wave-radio",
     "stationUuid": "fbe4d009-b421-4bbc-8bf2-ab410fc47542",
-    "checkedAt": "2026-12-20T10:21:05.617Z",
+    "checkedAt": "2026-12-21T11:35:14.761Z",
     "status": 401,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 401"
@@ -4612,7 +4845,7 @@
     "favicon": "https://aubymix.fr/wp-content/uploads/2025/03/logo_aubymix_avec_texte_transparent.png",
     "homepage": "https://aubymix.fr/",
     "stationUuid": "d028d6e4-5821-46c7-9529-f56bcea02252",
-    "checkedAt": "2026-12-20T10:21:07.423Z",
+    "checkedAt": "2026-12-21T11:35:16.366Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4629,7 +4862,7 @@
     "favicon": "https://echosciences.nouvelle-aquitaine.science/uploads/event/image/attachment/1005510271/xl_Rkyyh5NMCN.png",
     "homepage": "http://www.beaubfm.org/",
     "stationUuid": "f55335f0-2600-4f47-bedb-9118235124df",
-    "checkedAt": "2026-12-20T10:21:07.828Z",
+    "checkedAt": "2026-12-21T11:35:16.789Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4646,7 +4879,7 @@
     "favicon": "https://beaubfm.org/wordpress/wp-content/uploads/2024/11/logo-violet.png",
     "homepage": "http://www.beaubfm.org/",
     "stationUuid": "a59668b0-01f6-4e9e-9bfd-e621f63d09e0",
-    "checkedAt": "2026-12-20T10:21:07.880Z",
+    "checkedAt": "2026-12-21T11:35:16.849Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4663,7 +4896,7 @@
     "favicon": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQonNTaqBr0TuepPSpAcN0C3jUyDeDDDzLUO8mzr9we0T1AiRay",
     "homepage": "https://www.california101radio.com/",
     "stationUuid": "f1bc2172-5f0b-443d-8054-741473f31adf",
-    "checkedAt": "2026-12-20T10:21:09.545Z",
+    "checkedAt": "2026-12-21T11:35:18.674Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -4680,7 +4913,7 @@
     "favicon": "http://www.canalfm.fr/favicon.ico",
     "homepage": "http://www.canalfm.fr/",
     "stationUuid": "960f2720-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:09.871Z",
+    "checkedAt": "2026-12-21T11:35:18.967Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4697,44 +4930,10 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "6cf7faa6-2f06-44c2-b3e1-85e929b5d847",
-    "checkedAt": "2026-12-20T10:21:11.087Z",
+    "checkedAt": "2026-12-21T11:35:20.200Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "Clin d'Oeil FM",
-    "url": "https://clindoeilfm1061.ice.infomaniak.ch/clindoeilfm1061-128.mp3",
-    "country": "FR",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french",
-    "favicon": "https://almacineradio.fr/wp-content/uploads/2025/01/cropped-almaico-192x192.png",
-    "homepage": "https://almacineradio.fr/la-radio",
-    "stationUuid": "6ef9d57a-29bd-4dae-82b2-6d0271d15535",
-    "checkedAt": "2026-12-20T10:21:11.228Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Comète FM",
-    "url": "http://str0.creacast.com/cometefm",
-    "country": "FR",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "french",
-    "favicon": "https://static.wixstatic.com/media/b230a4_229c38b64c094a0bbd984e0d4cb2085d.png/v1/fill/w_431,h_90,al_c,usm_0.66_1.00_0.01/b230a4_229c38b64c094a0bbd984e0d4cb2085d.png",
-    "homepage": "http://www.cometefm.com/",
-    "stationUuid": "9614a33b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:11.454Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Couleurs FM",
@@ -4748,7 +4947,7 @@
     "favicon": "https://www.couleursfm.com/wp-content/uploads/2021/06/LOGO-NI-e1641210166609.png",
     "homepage": "https://www.couleursfm.com/",
     "stationUuid": "1f2a255e-5681-44a5-b6f2-1282568c56a0",
-    "checkedAt": "2026-12-20T10:21:11.616Z",
+    "checkedAt": "2026-12-21T11:35:20.725Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -4765,7 +4964,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/106.9_30_PRINCIPALES.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "e6f73107-7443-483d-85a8-954fa46d1119",
-    "checkedAt": "2026-12-20T10:21:11.687Z",
+    "checkedAt": "2026-12-21T11:35:20.765Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4782,7 +4981,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/98.7_Body_Heat_Radio.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "4c08f1cd-b8ad-495f-8557-46abe381ff91",
-    "checkedAt": "2026-12-20T10:21:11.719Z",
+    "checkedAt": "2026-12-21T11:35:20.816Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4799,7 +4998,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/107.5_Dark_Star.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "3f248145-329f-4521-bc9d-c8f7be21f817",
-    "checkedAt": "2026-12-20T10:21:11.721Z",
+    "checkedAt": "2026-12-21T11:35:20.846Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4816,7 +5015,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/89.7_Growl_FM.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "5d7fede5-1e9c-4905-9586-07aec5083cfa",
-    "checkedAt": "2026-12-20T10:21:11.743Z",
+    "checkedAt": "2026-12-21T11:35:20.863Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4833,7 +5032,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/99.9_Impulse.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "316b5c05-345a-4815-a9e2-2ca112a2ec47",
-    "checkedAt": "2026-12-20T10:21:12.018Z",
+    "checkedAt": "2026-12-21T11:35:20.955Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4850,7 +5049,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/107.3_Morro_Rock_Radio.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "7e9a6c34-2167-4048-ae8e-9db225abc589",
-    "checkedAt": "2026-12-20T10:21:12.035Z",
+    "checkedAt": "2026-12-21T11:35:21.052Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4867,7 +5066,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/88.9_Pacific_Dreams.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "fd0ddaf7-59f2-48f5-aba3-ba1e68945379",
-    "checkedAt": "2026-12-20T10:21:17.872Z",
+    "checkedAt": "2026-12-21T11:35:26.968Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4884,7 +5083,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/103.5_Radio_PEBKAC.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "045ff7d7-bae6-495e-a5d8-101044d2b673",
-    "checkedAt": "2026-12-20T10:21:19.088Z",
+    "checkedAt": "2026-12-21T11:35:28.201Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4901,7 +5100,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/89.3_Radio_Vexelstrom.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "599207b6-fb7d-4971-9d60-0e40675ec9da",
-    "checkedAt": "2026-12-20T10:21:19.701Z",
+    "checkedAt": "2026-12-21T11:35:28.767Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4918,7 +5117,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/96.1_Ritual_FM.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "9b0443f4-82d9-484a-af5a-f579985fca22",
-    "checkedAt": "2026-12-20T10:21:19.725Z",
+    "checkedAt": "2026-12-21T11:35:28.821Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4935,7 +5134,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/91.9_Royal_Blue_Radio.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "050afe74-7a98-4e75-b2d2-d53c71a465a1",
-    "checkedAt": "2026-12-20T10:21:19.726Z",
+    "checkedAt": "2026-12-21T11:35:28.857Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4952,7 +5151,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/95.2_Samizdat_Radio.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "7b3ece0e-d547-4646-afca-8a8fe2d819a8",
-    "checkedAt": "2026-12-20T10:21:19.742Z",
+    "checkedAt": "2026-12-21T11:35:28.863Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4969,7 +5168,7 @@
     "favicon": "https://www.nexusxiv.fr/media/radio/logos/101.9_The_Dirge.webp",
     "homepage": "https://www.nexusxiv.fr/#radio",
     "stationUuid": "015520c6-6a23-4156-90da-85eb722aea2a",
-    "checkedAt": "2026-12-20T10:21:20.018Z",
+    "checkedAt": "2026-12-21T11:35:28.956Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -4986,7 +5185,7 @@
     "favicon": null,
     "homepage": "http://www.teiubescrecords.com/",
     "stationUuid": "d1d1a8b3-4714-4f4a-bcb4-333ad508d34d",
-    "checkedAt": "2026-12-20T10:21:24.564Z",
+    "checkedAt": "2026-12-21T11:35:33.508Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5003,7 +5202,7 @@
     "favicon": null,
     "homepage": "http://www.teiubescrecords.com/",
     "stationUuid": "0cf90068-7e95-4c1d-a78e-7cd190f2a76a",
-    "checkedAt": "2026-12-20T10:21:24.599Z",
+    "checkedAt": "2026-12-21T11:35:33.556Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5020,10 +5219,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "25855f44-3618-4a12-976c-c8fd2c401b02",
-    "checkedAt": "2026-12-20T10:21:25.744Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:34.756Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5037,10 +5236,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "a6418836-bf5b-425b-8a60-30a945ebd574",
-    "checkedAt": "2026-12-20T10:21:25.872Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:34.832Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5054,10 +5253,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "cb51d18c-b3c4-4c5b-8627-2288b249d8e2",
-    "checkedAt": "2026-12-20T10:21:25.912Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:34.893Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5071,10 +5270,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "44ba5a09-bf1c-4c29-9efe-ce1035480e1a",
-    "checkedAt": "2026-12-20T10:21:26.035Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:34.920Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5088,10 +5287,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "003d5bbc-8bc5-4ee2-8a36-57879df8708e",
-    "checkedAt": "2026-12-20T10:21:26.080Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:34.967Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5105,10 +5304,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "e78908aa-e5e9-426c-9ca1-ef7c4bc73fda",
-    "checkedAt": "2026-12-20T10:21:26.194Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:34.972Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5122,10 +5321,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "2985c206-e504-4a8f-aa6e-2dcb17596ce8",
-    "checkedAt": "2026-12-20T10:21:26.210Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:35.011Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5139,10 +5338,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "f3b90da0-99e8-4fdc-b531-7e4bcd4536e1",
-    "checkedAt": "2026-12-20T10:21:26.362Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:35.043Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5156,10 +5355,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "f385c656-5135-45d4-9ea8-b73289cf5f20",
-    "checkedAt": "2026-12-20T10:21:26.363Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:35.062Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5173,10 +5372,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "59068abd-dfe7-4707-bd73-2445203c7aff",
-    "checkedAt": "2026-12-20T10:21:26.519Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:35.112Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5190,10 +5389,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "96075bbc-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:26.536Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:35.134Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Direct FM",
@@ -5207,10 +5406,10 @@
     "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/directfm/images/favicon.x-icon",
     "homepage": "http://www.directfm.fr/",
     "stationUuid": "1e31a16f-0427-44d3-9a1b-3feaa04b660b",
-    "checkedAt": "2026-12-20T10:21:26.794Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:35.154Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Discover trance",
@@ -5224,7 +5423,7 @@
     "favicon": null,
     "homepage": "https://www.discovertrance.com/",
     "stationUuid": "0ae99c31-2466-4816-b980-28785e7c98fe",
-    "checkedAt": "2026-12-20T10:21:26.823Z",
+    "checkedAt": "2026-12-21T11:35:35.185Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5241,7 +5440,7 @@
     "favicon": "https://www.france-politique.fr/logos/er.gif",
     "homepage": "http://radio.e-r.fm/",
     "stationUuid": "783ce489-129a-4009-9b06-15e31d829e27",
-    "checkedAt": "2026-12-20T10:21:28.025Z",
+    "checkedAt": "2026-12-21T11:35:36.820Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5258,7 +5457,7 @@
     "favicon": null,
     "homepage": "https://radio.erfm.fr/",
     "stationUuid": "26695bca-d9c5-4314-93f1-cabbf5df5bc1",
-    "checkedAt": "2026-12-20T10:21:28.064Z",
+    "checkedAt": "2026-12-21T11:35:36.858Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5275,7 +5474,7 @@
     "favicon": null,
     "homepage": "http://lethalstreamz.com:8148/F.R.Y.S._Radio",
     "stationUuid": "494147f0-c078-4120-a8d2-1488107fa37e",
-    "checkedAt": "2026-12-20T10:21:29.014Z",
+    "checkedAt": "2026-12-21T11:35:37.761Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5292,7 +5491,7 @@
     "favicon": null,
     "homepage": "http://www.forum.fr/",
     "stationUuid": "80f9ef66-82c0-4efa-a313-87bb17a6cf33",
-    "checkedAt": "2026-12-20T10:21:29.935Z",
+    "checkedAt": "2026-12-21T11:35:38.739Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5309,7 +5508,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/forum/images/favicon.ico",
     "homepage": "http://www.forum.fr/",
     "stationUuid": "37108eeb-0a73-4d09-893a-513ef2d09fad",
-    "checkedAt": "2026-12-20T10:21:29.997Z",
+    "checkedAt": "2026-12-21T11:35:38.770Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5326,7 +5525,7 @@
     "favicon": null,
     "homepage": "http://www.forum.fr/",
     "stationUuid": "84a9d194-e6bc-4f90-826f-75ad7ccda264",
-    "checkedAt": "2026-12-20T10:21:30.113Z",
+    "checkedAt": "2026-12-21T11:35:38.854Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5343,7 +5542,7 @@
     "favicon": null,
     "homepage": "http://frequenceamitievesoul.fr/fr/",
     "stationUuid": "56355fbf-93ed-40b2-a8cc-37911483df43",
-    "checkedAt": "2026-12-20T10:21:33.363Z",
+    "checkedAt": "2026-12-21T11:35:42.374Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5360,9 +5559,26 @@
     "favicon": "https://www.frequenceamitievesoul.fr/uploads/podcasts/covers/20260416_093753_aa2495f573c8.jpg",
     "homepage": "https://www.frequenceamitievesoul.fr/",
     "stationUuid": "307fa301-2ee4-4adc-9f1e-2cb81b38c4e6",
-    "checkedAt": "2026-12-20T10:21:33.372Z",
+    "checkedAt": "2026-12-21T11:35:42.405Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Frequence Paris Plurielle FPP",
+    "url": "http://direct.rfpp.net/fpp.mp3",
+    "country": "FR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "http://direct.rfpp.net/fpp.mp3",
+    "stationUuid": "26fe6f67-4558-433c-9edf-b1d2ec980cfc",
+    "checkedAt": "2026-12-21T11:35:42.550Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -5377,10 +5593,44 @@
     "favicon": "https://static.wixstatic.com/media/a6829f_52646f2543c040f684f47d94f96c9545~mv2.jpg/v1/fill/w_179,h_179,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/FotoJet.jpg",
     "homepage": "http://www.gayradio.fr/",
     "stationUuid": "12a1e3a5-33ff-444f-86d6-babcb5a51d8f",
-    "checkedAt": "2026-12-20T10:21:34.369Z",
+    "checkedAt": "2026-12-21T11:35:43.070Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Info RC",
+    "url": "https://live.aurafm.org/InfoRC",
+    "country": "FR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://www.inforc.fr/",
+    "stationUuid": "a441c835-d244-4d74-9a6c-b0d4a171641d",
+    "checkedAt": "2026-12-21T11:35:45.417Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Info RC",
+    "url": "https://live.aurafm.org/InfoRC",
+    "country": "FR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "french",
+    "favicon": "https://www.inforc.fr/images/Logos/LOGO_INFO_RC_FOND_BLANC.jpg",
+    "homepage": "https://www.inforc.fr/",
+    "stationUuid": "3b39f05a-27b2-474a-9574-9af8215dce93",
+    "checkedAt": "2026-12-21T11:35:45.434Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Isabelle FM",
@@ -5394,7 +5644,7 @@
     "favicon": "http://www.isabellefm.com/touch-icon-iphone4.png",
     "homepage": "http://www.isabellefm.com/",
     "stationUuid": "9613ce94-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:36.918Z",
+    "checkedAt": "2026-12-21T11:35:45.528Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5411,7 +5661,7 @@
     "favicon": null,
     "homepage": "https://lapopulai.re/",
     "stationUuid": "03c3f50f-4915-4346-94a6-0c493a50875b",
-    "checkedAt": "2026-12-20T10:21:38.791Z",
+    "checkedAt": "2026-12-21T11:35:47.496Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5428,7 +5678,7 @@
     "favicon": null,
     "homepage": "https://louis-fm.ovh/",
     "stationUuid": "fccf456b-872f-4359-a51c-4cef0dea88c2",
-    "checkedAt": "2026-12-20T10:21:41.384Z",
+    "checkedAt": "2026-12-21T11:35:49.874Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5445,7 +5695,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s292380/images/logoq.png?t=636348560926700000",
     "homepage": "http://www.malher.free.fr/",
     "stationUuid": "a038d8f3-cb96-4cb0-b180-a42777c1d061",
-    "checkedAt": "2026-12-20T10:21:42.773Z",
+    "checkedAt": "2026-12-21T11:35:51.650Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -5462,7 +5712,7 @@
     "favicon": null,
     "homepage": "https://fr.play.radioking.com/radio/fun-radio-guadeloupe",
     "stationUuid": "0def2073-77fc-458f-a996-148a11a55b3c",
-    "checkedAt": "2026-12-20T10:21:42.837Z",
+    "checkedAt": "2026-12-21T11:35:51.744Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5479,7 +5729,7 @@
     "favicon": "http://www.mistralfm.com/upload/favicon.ico",
     "homepage": "http://www.mistralfm.com/",
     "stationUuid": "961487e8-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:42.889Z",
+    "checkedAt": "2026-12-21T11:35:51.768Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5496,7 +5746,7 @@
     "favicon": "http://www.monafm.fr/upload/56780b7eab7e73.51115541.ico",
     "homepage": "http://www.monafm.fr/",
     "stationUuid": "963f899d-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:42.981Z",
+    "checkedAt": "2026-12-21T11:35:52.018Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -5513,7 +5763,7 @@
     "favicon": "https://www.normandytek.com/logo-normandytek.webp",
     "homepage": "https://www.normandytek.com/",
     "stationUuid": "02e97b3f-2618-452f-bf68-36d9ed92ba56",
-    "checkedAt": "2026-12-20T10:21:43.231Z",
+    "checkedAt": "2026-12-21T11:35:52.255Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5530,7 +5780,7 @@
     "favicon": null,
     "homepage": "https://opensky.radio/",
     "stationUuid": "5d1ab3d9-9f30-4538-bb26-abdf10e0413a",
-    "checkedAt": "2026-12-20T10:21:44.571Z",
+    "checkedAt": "2026-12-21T11:35:53.619Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5547,7 +5797,7 @@
     "favicon": "https://otoradio.com/wp-content/uploads/2024/10/cropped-Gemini_Generated_Image_yao88vyao88vyao8-370x370.png",
     "homepage": "https://otoradio.com/",
     "stationUuid": "eb585949-4a16-4df8-ba6c-b85dc496d5e7",
-    "checkedAt": "2026-12-20T10:21:44.632Z",
+    "checkedAt": "2026-12-21T11:35:53.673Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5564,7 +5814,7 @@
     "favicon": null,
     "homepage": "https://panoramix-radio-station.com/",
     "stationUuid": "1b47d763-fe9b-490e-8a11-41407377caac",
-    "checkedAt": "2026-12-20T10:21:45.099Z",
+    "checkedAt": "2026-12-21T11:35:54.115Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -5581,7 +5831,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/4/76854.v16.png",
     "homepage": "https://onlineradiobox.com/fr/powermaxx/?lang=en&p=5",
     "stationUuid": "7d97725c-0537-4903-a398-d779714594e3",
-    "checkedAt": "2026-12-20T10:21:45.841Z",
+    "checkedAt": "2026-12-21T11:35:54.961Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5598,7 +5848,7 @@
     "favicon": null,
     "homepage": "http://principeactif.net/",
     "stationUuid": "7b77ca80-3648-4736-8b8f-a8ad1de984b4",
-    "checkedAt": "2026-12-20T10:21:45.898Z",
+    "checkedAt": "2026-12-21T11:35:54.972Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5615,27 +5865,10 @@
     "favicon": "https://www.image-heberg.fr/files/17675323612993863926.png",
     "homepage": "https://puissance-max-la-radio.fr/",
     "stationUuid": "3066bfc4-bc83-4c2d-83d9-741a1e7da8a1",
-    "checkedAt": "2026-12-20T10:21:46.006Z",
+    "checkedAt": "2026-12-21T11:35:55.156Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Anar",
-    "url": "https://manager.radioanar.fm/listen/radio_anar/radio.mp3",
-    "country": "FR",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://radioanar.fm/",
-    "stationUuid": "e25305b8-0c7c-409d-926d-8a1a4d6fca8f",
-    "checkedAt": "2026-12-20T10:21:46.600Z",
-    "status": 502,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 502"
   },
   {
     "name": "Radio Aria",
@@ -5649,7 +5882,7 @@
     "favicon": "https://www.wix.com/favicon.ico",
     "homepage": "http://www.radioarialongwy54.com/",
     "stationUuid": "961abc69-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:46.613Z",
+    "checkedAt": "2026-12-21T11:35:55.744Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5666,7 +5899,7 @@
     "favicon": null,
     "homepage": "https://www.radioarialongwy54.com/invites-du-jour-podcast",
     "stationUuid": "ea9fd2db-852d-420e-8b68-34d84964d1ac",
-    "checkedAt": "2026-12-20T10:21:46.633Z",
+    "checkedAt": "2026-12-21T11:35:55.747Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5683,7 +5916,7 @@
     "favicon": null,
     "homepage": "http://www.capsao.com/",
     "stationUuid": "96173c41-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:47.753Z",
+    "checkedAt": "2026-12-21T11:35:56.693Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5700,7 +5933,7 @@
     "favicon": "http://www.capsao.com/upload/5af96804d5e794.08272185.ico",
     "homepage": "http://www.capsao.com/",
     "stationUuid": "96173dde-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:47.780Z",
+    "checkedAt": "2026-12-21T11:35:56.700Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5717,7 +5950,7 @@
     "favicon": "http://www.capsao.com/upload/5af96804d5e794.08272185.ico",
     "homepage": "http://www.capsao.com/",
     "stationUuid": "96173d1e-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:47.782Z",
+    "checkedAt": "2026-12-21T11:35:56.705Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5734,7 +5967,7 @@
     "favicon": "https://radiodunes.com/wp-content/uploads/2021/05/cropped-logo-dunes.jpg",
     "homepage": "https://radiodunes.com/",
     "stationUuid": "6112bd78-7af3-4372-924a-9a1aceee4ff1",
-    "checkedAt": "2026-12-20T10:21:48.514Z",
+    "checkedAt": "2026-12-21T11:35:57.418Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -5751,10 +5984,10 @@
     "favicon": null,
     "homepage": "http://www.radioemotion.fr/",
     "stationUuid": "9608d025-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:48.636Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:57.487Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio France Internationale",
@@ -5768,7 +6001,7 @@
     "favicon": null,
     "homepage": "https://www.rfi.fr/fr/direct-monde",
     "stationUuid": "f4626330-e902-4557-8def-f5c5a874f3da",
-    "checkedAt": "2026-12-20T10:21:49.132Z",
+    "checkedAt": "2026-12-21T11:35:57.808Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -5785,7 +6018,7 @@
     "favicon": null,
     "homepage": "http://www.radiograffiti.fr/",
     "stationUuid": "961aaa40-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:49.313Z",
+    "checkedAt": "2026-12-21T11:35:58.025Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5802,10 +6035,27 @@
     "favicon": null,
     "homepage": "https://radioitaliennegrenoble.fr/",
     "stationUuid": "bcb612df-ce26-11e9-8502-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:49.663Z",
+    "checkedAt": "2026-12-21T11:35:58.263Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio MDM",
+    "url": "https://stream.radio-mdm.fr:8443/stream.mp3",
+    "country": "FR",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://www.radio-mdm.fr/",
+    "stationUuid": "24ad556e-94c9-4dde-af5d-c10f89e8fb9b",
+    "checkedAt": "2026-12-21T11:35:58.685Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Radio Menergy",
@@ -5819,10 +6069,10 @@
     "favicon": "http://www.radiomenergy.fr/favicon2.ico",
     "homepage": "http://www.radiomenergy.fr/",
     "stationUuid": "960f11f4-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:50.133Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
+    "checkedAt": "2026-12-21T11:35:58.769Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Occitania",
@@ -5836,7 +6086,7 @@
     "favicon": "https://i0.wp.com/radio-occitania.com/wp-content/uploads/2020/10/logo-ROC-2lignes.jpg?w=373&ssl=1",
     "homepage": "https://radio-occitania.com/",
     "stationUuid": "a51f4499-5c75-4317-9273-a462c54541cf",
-    "checkedAt": "2026-12-20T10:21:51.143Z",
+    "checkedAt": "2026-12-21T11:35:59.597Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -5853,7 +6103,7 @@
     "favicon": null,
     "homepage": "http://www.radio-ondaine.fr/",
     "stationUuid": "96175352-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:51.294Z",
+    "checkedAt": "2026-12-21T11:35:59.798Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -5870,7 +6120,7 @@
     "favicon": null,
     "homepage": "http://www.radiopac.fr/",
     "stationUuid": "961675ac-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:51.387Z",
+    "checkedAt": "2026-12-21T11:36:00.008Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5887,7 +6137,7 @@
     "favicon": "http://www.radiopartage.net/images/Logo-RP-300x300.jpg",
     "homepage": "https://www.radiopartage.net/",
     "stationUuid": "449e5550-8880-4246-a71e-b2cf5ca572fd",
-    "checkedAt": "2026-12-20T10:21:51.464Z",
+    "checkedAt": "2026-12-21T11:36:00.042Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5904,7 +6154,7 @@
     "favicon": "http://www.radiopassion.fr/favicon.ico",
     "homepage": "http://www.radiopassion.fr/",
     "stationUuid": "96165485-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:51.545Z",
+    "checkedAt": "2026-12-21T11:36:00.085Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5921,7 +6171,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/fr/8/82/Logo_Radio_pluriel.png",
     "homepage": "https://www.radiopluriel.fr/",
     "stationUuid": "afdad398-e4ba-4695-a1fb-b5d9c8cd58f9",
-    "checkedAt": "2026-12-20T10:21:51.650Z",
+    "checkedAt": "2026-12-21T11:36:00.153Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5938,7 +6188,7 @@
     "favicon": null,
     "homepage": "http://radio-star.site-radio.com/",
     "stationUuid": "960a00b0-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:52.460Z",
+    "checkedAt": "2026-12-21T11:36:01.026Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -5955,7 +6205,7 @@
     "favicon": null,
     "homepage": "https://radio11.pro-fhi.net:19095/stream",
     "stationUuid": "00dd325c-275d-4272-b577-dd7a2cc026b9",
-    "checkedAt": "2026-12-20T10:21:52.760Z",
+    "checkedAt": "2026-12-21T11:36:01.417Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5972,7 +6222,7 @@
     "favicon": "https://plaquetournante.micro-ondes.org/assets/img/442782_1791242434.png",
     "homepage": "https://plaquetournante.micro-ondes.org/@radiovnr",
     "stationUuid": "468eb513-0007-4eda-8e12-43dcf39928f1",
-    "checkedAt": "2026-12-20T10:21:53.209Z",
+    "checkedAt": "2026-12-21T11:36:01.946Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -5989,7 +6239,7 @@
     "favicon": "http://www.radyonne.fr/favicon.ico",
     "homepage": "http://www.radyonne.fr/",
     "stationUuid": "364b4dff-1159-4555-81f2-5902b9fc48f3",
-    "checkedAt": "2026-12-20T10:21:54.070Z",
+    "checkedAt": "2026-12-21T11:36:02.677Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6006,7 +6256,7 @@
     "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/rca/images/favicon.ico",
     "homepage": "https://www.rcalaradio.com/",
     "stationUuid": "380f95bf-1b26-45e4-9287-177fe50e2d25",
-    "checkedAt": "2026-12-20T10:21:54.235Z",
+    "checkedAt": "2026-12-21T11:36:02.860Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6023,10 +6273,10 @@
     "favicon": null,
     "homepage": "http://live02.rfi.fr/rfimonde-64.mp3",
     "stationUuid": "50538206-0411-452d-90d7-e322b5913a12",
-    "checkedAt": "2026-12-20T10:21:54.419Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-21T11:36:03.121Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "RTFM Lounge",
@@ -6040,7 +6290,7 @@
     "favicon": null,
     "homepage": "https://rtfm-radio.com/",
     "stationUuid": "93c1ae4a-9e7d-4692-a32c-836d5eb36c54",
-    "checkedAt": "2026-12-20T10:21:56.163Z",
+    "checkedAt": "2026-12-21T11:36:04.815Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6057,7 +6307,7 @@
     "favicon": null,
     "homepage": "http://www.rtl.fr/",
     "stationUuid": "9606c2cd-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:57.733Z",
+    "checkedAt": "2026-12-21T11:36:06.493Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6074,7 +6324,7 @@
     "favicon": "https://www.radio.de/images/broadcasts/88/5b/5168/c300.png",
     "homepage": "https://www.rtl.fr/",
     "stationUuid": "888439a4-6fca-465c-916c-2e8d9108bd13",
-    "checkedAt": "2026-12-20T10:21:57.982Z",
+    "checkedAt": "2026-12-21T11:36:06.671Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6091,7 +6341,7 @@
     "favicon": "https://www.radio.de/images/broadcasts/88/5b/5168/c300.png",
     "homepage": "https://www.rtl.fr/",
     "stationUuid": "f892bdaa-5443-4549-8973-8c16cf128c4a",
-    "checkedAt": "2026-12-20T10:21:58.018Z",
+    "checkedAt": "2026-12-21T11:36:06.698Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6108,7 +6358,7 @@
     "favicon": null,
     "homepage": "https://www.rtl2.fr/",
     "stationUuid": "249de1e3-d9d8-4fde-976f-8087a6aa336d",
-    "checkedAt": "2026-12-20T10:21:58.055Z",
+    "checkedAt": "2026-12-21T11:36:06.812Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6125,7 +6375,7 @@
     "favicon": "https://fr.wikipedia.org/wiki/RTL2#/media/Fichier:RTL2.png",
     "homepage": "https://www.rtl2.fr/",
     "stationUuid": "ca8e225d-6062-4466-b96e-efbe38d244ab",
-    "checkedAt": "2026-12-20T10:21:58.236Z",
+    "checkedAt": "2026-12-21T11:36:06.861Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6142,7 +6392,7 @@
     "favicon": "http://www.rtsfm.com/favicon.ico",
     "homepage": "http://www.rtsfm.com/",
     "stationUuid": "960b44b4-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:21:58.560Z",
+    "checkedAt": "2026-12-21T11:36:07.290Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6159,7 +6409,7 @@
     "favicon": null,
     "homepage": "http://www.satellitefmparis.esy.es/",
     "stationUuid": "875c0a95-5848-41db-908f-8502e84af596",
-    "checkedAt": "2026-12-20T10:21:58.906Z",
+    "checkedAt": "2026-12-21T11:36:07.594Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -6176,7 +6426,7 @@
     "favicon": "https://www.sirelazik.com/templates/sirelazik21/favicon.ico",
     "homepage": "https://www.sirelazik.com/",
     "stationUuid": "84e697b2-7751-4617-97d4-4ec4642d137a",
-    "checkedAt": "2026-12-20T10:21:59.114Z",
+    "checkedAt": "2026-12-21T11:36:07.771Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -6193,7 +6443,7 @@
     "favicon": null,
     "homepage": "https://www.slow-village.fr/en",
     "stationUuid": "e8d58e00-cd6c-4359-b084-3b8c471158aa",
-    "checkedAt": "2026-12-20T10:21:59.440Z",
+    "checkedAt": "2026-12-21T11:36:07.856Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6210,7 +6460,7 @@
     "favicon": "https://studio10.vestaradio.com/uploads/temp/logos/logo_1726_893_1781592344_7ec778.png",
     "homepage": "https://sonority-radio.fr/#",
     "stationUuid": "50ba18ce-d9e7-48f4-9eb6-fdfb063a509b",
-    "checkedAt": "2026-12-20T10:21:59.735Z",
+    "checkedAt": "2026-12-21T11:36:08.104Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6227,7 +6477,7 @@
     "favicon": null,
     "homepage": "http://soulbox.legtux.org/",
     "stationUuid": "0cb0dd8e-9f46-472f-8b0d-6af15c945833",
-    "checkedAt": "2026-12-20T10:21:59.837Z",
+    "checkedAt": "2026-12-21T11:36:08.145Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -6244,7 +6494,7 @@
     "favicon": "https://topitalia.fr/favicon.ico",
     "homepage": "https://topitalia.fr/",
     "stationUuid": "0ee364aa-bc35-4cc8-98a7-5d9e87327223",
-    "checkedAt": "2026-12-20T10:22:00.964Z",
+    "checkedAt": "2026-12-21T11:36:09.217Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6261,7 +6511,7 @@
     "favicon": "https://fr.wikipedia.org/wiki/Fichier:Top_Italia_2.jpg",
     "homepage": "https://topitalia.fr/",
     "stationUuid": "114e380a-196c-4527-8788-11255cd7b502",
-    "checkedAt": "2026-12-20T10:22:01.003Z",
+    "checkedAt": "2026-12-21T11:36:09.257Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6278,7 +6528,7 @@
     "favicon": null,
     "homepage": "https://topitalia.fr/",
     "stationUuid": "529c11ea-4d44-4c08-a25b-f6810b93f807",
-    "checkedAt": "2026-12-20T10:22:01.032Z",
+    "checkedAt": "2026-12-21T11:36:09.285Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6295,7 +6545,7 @@
     "favicon": "http://www.tsf98.com/images/logo.png",
     "homepage": "http://www.tsf98.com/",
     "stationUuid": "d5aa4a7b-b7d6-4d9a-bc79-963213bde8b9",
-    "checkedAt": "2026-12-20T10:22:01.886Z",
+    "checkedAt": "2026-12-21T11:36:10.068Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6312,7 +6562,7 @@
     "favicon": "https://eu.jotform.com/agent/0195603d7f5f73c2ada8373c1d74bf0ae340/avatar-icon",
     "homepage": "https://www.vauclusefm.fr/",
     "stationUuid": "44f379e9-36a6-40cc-ae9d-ae712c1300e1",
-    "checkedAt": "2026-12-20T10:22:02.487Z",
+    "checkedAt": "2026-12-21T11:36:10.723Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -6329,7 +6579,7 @@
     "favicon": "https://wincorhq.freeboxos.fr/favicon.png",
     "homepage": "https://wincorhq.freeboxos.fr/",
     "stationUuid": "334afc3d-bccd-45cc-9ff3-6f3291e08397",
-    "checkedAt": "2026-12-20T10:22:04.163Z",
+    "checkedAt": "2026-12-21T11:36:12.745Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6346,7 +6596,7 @@
     "favicon": "null",
     "homepage": "https://ital.com/",
     "stationUuid": "8ec13608-23b5-4981-af3f-8683ad6e4062",
-    "checkedAt": "2026-12-20T10:22:04.643Z",
+    "checkedAt": "2026-12-21T11:36:13.213Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6366,7 +6616,7 @@
     "favicon": "https://static.wixstatic.com/media/2e21da_7767c0c6fc6f4fbab79484dca854a19f~mv2.png/v1/crop/x_32,y_96,w_1339,h_1020/fill/w_128,h_98,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LOGO%20PR%202024.png",
     "homepage": "https://www.pinataradio.com/",
     "stationUuid": "551db7ad-b42e-44a1-9356-83f7973e6dd2",
-    "checkedAt": "2026-12-20T10:22:06.501Z",
+    "checkedAt": "2026-12-21T11:36:14.595Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -6385,7 +6635,7 @@
     "favicon": "https://www.tikka.live/tikkalogowhite.ico",
     "homepage": "https://www.tikka.live/",
     "stationUuid": "5d1c313d-1810-4b6c-befc-839b61b77608",
-    "checkedAt": "2026-12-20T10:22:07.068Z",
+    "checkedAt": "2026-12-21T11:36:14.812Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6405,7 +6655,7 @@
     "favicon": "http://www.rfi.fr/apple-touch-icon.png",
     "homepage": "http://www.rfi.fr/",
     "stationUuid": "960c68f8-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:07.816Z",
+    "checkedAt": "2026-12-21T11:36:15.796Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -6425,7 +6675,7 @@
     "favicon": "https://www.radio.de/images/broadcasts/88/5b/5168/c300.png",
     "homepage": "https://www.rtl.fr/",
     "stationUuid": "d69e38f7-f565-4217-b9a8-0075c5e32340",
-    "checkedAt": "2026-12-20T10:22:08.154Z",
+    "checkedAt": "2026-12-21T11:36:16.046Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -6445,7 +6695,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "2890d422-af5a-4cb2-925d-5ec17e2e2c94",
-    "checkedAt": "2026-12-20T10:22:09.836Z",
+    "checkedAt": "2026-12-21T11:36:17.655Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6465,7 +6715,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "a67fa86d-84c0-437b-bdbc-e7dbc4bffabd",
-    "checkedAt": "2026-12-20T10:22:09.841Z",
+    "checkedAt": "2026-12-21T11:36:17.667Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6486,7 +6736,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "f44b936f-0ad5-4461-9fc4-e651049635be",
-    "checkedAt": "2026-12-20T10:22:11.644Z",
+    "checkedAt": "2026-12-21T11:36:19.646Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6507,7 +6757,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "e73723a2-823e-42fd-8d6e-44372901e315",
-    "checkedAt": "2026-12-20T10:22:11.646Z",
+    "checkedAt": "2026-12-21T11:36:19.659Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6527,7 +6777,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "2d0cf642-be0a-4427-aa8d-53ed04a29281",
-    "checkedAt": "2026-12-20T10:22:13.295Z",
+    "checkedAt": "2026-12-21T11:36:21.432Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6547,7 +6797,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "d7a20288-ce64-421a-9a7a-da45a16d60c7",
-    "checkedAt": "2026-12-20T10:22:13.303Z",
+    "checkedAt": "2026-12-21T11:36:21.442Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6567,7 +6817,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "e6882bc0-ffba-41d8-a843-3a4081bcf968",
-    "checkedAt": "2026-12-20T10:22:13.307Z",
+    "checkedAt": "2026-12-21T11:36:21.448Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6587,7 +6837,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "ee75fc62-f7f6-4ab3-aeec-9828f77d62be",
-    "checkedAt": "2026-12-20T10:22:13.315Z",
+    "checkedAt": "2026-12-21T11:36:21.461Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6607,7 +6857,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "ed4c2a07-3b35-48da-bb5d-c89342569841",
-    "checkedAt": "2026-12-20T10:22:13.320Z",
+    "checkedAt": "2026-12-21T11:36:21.462Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6627,7 +6877,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "6a27c3b2-b751-470b-90dd-f93c9d2561f8",
-    "checkedAt": "2026-12-20T10:22:13.335Z",
+    "checkedAt": "2026-12-21T11:36:21.475Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6647,7 +6897,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "8d2e90a7-18d4-4b99-8976-0c94423724a0",
-    "checkedAt": "2026-12-20T10:22:13.347Z",
+    "checkedAt": "2026-12-21T11:36:21.476Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6667,7 +6917,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "c763ff89-bb51-4668-aec9-f2d05b251545",
-    "checkedAt": "2026-12-20T10:22:13.348Z",
+    "checkedAt": "2026-12-21T11:36:21.537Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6687,7 +6937,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "5b345f38-732a-42fa-ad9f-4b55e3e62e91",
-    "checkedAt": "2026-12-20T10:22:13.360Z",
+    "checkedAt": "2026-12-21T11:36:21.538Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6707,7 +6957,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "00f1d352-1991-47ec-b688-1cbf7f9f80f3",
-    "checkedAt": "2026-12-20T10:22:13.364Z",
+    "checkedAt": "2026-12-21T11:36:21.550Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6727,7 +6977,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "bad6311d-2b53-46d2-a77f-9e94325320c0",
-    "checkedAt": "2026-12-20T10:22:16.320Z",
+    "checkedAt": "2026-12-21T11:36:24.512Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6747,7 +6997,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "4a1cbc59-3372-464d-9484-536ba726a345",
-    "checkedAt": "2026-12-20T10:22:16.572Z",
+    "checkedAt": "2026-12-21T11:36:24.843Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6767,7 +7017,7 @@
     "favicon": null,
     "homepage": "https://www.nostalgie.fr/",
     "stationUuid": "cae69f6a-d327-4ac8-9496-d46f27063b37",
-    "checkedAt": "2026-12-20T10:22:16.573Z",
+    "checkedAt": "2026-12-21T11:36:24.858Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6787,7 +7037,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "21c31226-5acb-4f0a-b82b-7705301e38a7",
-    "checkedAt": "2026-12-20T10:22:18.314Z",
+    "checkedAt": "2026-12-21T11:36:26.848Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6807,7 +7057,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "732dbfa9-d88e-4515-bffb-930ab571aa0e",
-    "checkedAt": "2026-12-20T10:22:18.329Z",
+    "checkedAt": "2026-12-21T11:36:26.856Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6827,7 +7077,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "60f4cdb3-23a2-401b-a359-9b27c9b23894",
-    "checkedAt": "2026-12-20T10:22:18.342Z",
+    "checkedAt": "2026-12-21T11:36:26.858Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6847,7 +7097,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "05520ea9-3b4a-4416-a12c-7f5127c1f7bc",
-    "checkedAt": "2026-12-20T10:22:18.356Z",
+    "checkedAt": "2026-12-21T11:36:26.859Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6868,7 +7118,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "606c038a-767a-4296-8a42-15a0ad5b62d3",
-    "checkedAt": "2026-12-20T10:22:18.370Z",
+    "checkedAt": "2026-12-21T11:36:26.862Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6889,7 +7139,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "1bd30988-17ed-4ee0-b37c-7afdcc52f05f",
-    "checkedAt": "2026-12-20T10:22:18.384Z",
+    "checkedAt": "2026-12-21T11:36:26.867Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6909,7 +7159,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "d629a475-ddcd-434d-988d-f16da9d86641",
-    "checkedAt": "2026-12-20T10:22:22.064Z",
+    "checkedAt": "2026-12-21T11:36:30.457Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6929,7 +7179,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "8293b4b2-c1cd-4223-97ab-45836f84175e",
-    "checkedAt": "2026-12-20T10:22:22.069Z",
+    "checkedAt": "2026-12-21T11:36:30.461Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6949,7 +7199,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "f2b9de46-7205-4c5a-b555-651af81d9f0e",
-    "checkedAt": "2026-12-20T10:22:22.083Z",
+    "checkedAt": "2026-12-21T11:36:30.613Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6969,7 +7219,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "e27972d0-4ea6-43e0-af12-07feef29ea1f",
-    "checkedAt": "2026-12-20T10:22:22.110Z",
+    "checkedAt": "2026-12-21T11:36:30.614Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -6989,7 +7239,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "aeca200b-0c9c-4a9d-ac1f-5a77bcdbbafa",
-    "checkedAt": "2026-12-20T10:22:23.158Z",
+    "checkedAt": "2026-12-21T11:36:31.553Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7009,7 +7259,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "afd4ad0c-d956-4488-abe4-8e259ad15ab0",
-    "checkedAt": "2026-12-20T10:22:23.174Z",
+    "checkedAt": "2026-12-21T11:36:31.568Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7029,7 +7279,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "733a5d04-358b-4f22-a4fb-8a226cd89f34",
-    "checkedAt": "2026-12-20T10:22:25.736Z",
+    "checkedAt": "2026-12-21T11:36:33.919Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7049,7 +7299,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "6a5ee2d9-930c-495e-b468-b98e4328584e",
-    "checkedAt": "2026-12-20T10:22:25.748Z",
+    "checkedAt": "2026-12-21T11:36:33.925Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7069,7 +7319,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "6573dbb9-7f27-412e-8f93-260e0fe3a97a",
-    "checkedAt": "2026-12-20T10:22:27.289Z",
+    "checkedAt": "2026-12-21T11:36:35.482Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7089,7 +7339,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "5616f757-d2c1-4b80-b3ae-84f604322806",
-    "checkedAt": "2026-12-20T10:22:27.290Z",
+    "checkedAt": "2026-12-21T11:36:35.499Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7110,7 +7360,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "9d953632-9775-44f8-bb1b-5190a8d25f32",
-    "checkedAt": "2026-12-20T10:22:27.301Z",
+    "checkedAt": "2026-12-21T11:36:35.519Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7131,50 +7381,10 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "55685d7e-0d17-4a45-87f7-0b2130f600d8",
-    "checkedAt": "2026-12-20T10:22:27.303Z",
+    "checkedAt": "2026-12-21T11:36:35.536Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "NRJ Porto-Vecchio",
-    "url": "https://streaming.nrjaudio.fm/oumrkn8fnozc",
-    "country": "FR",
-    "type": "nrj",
-    "tags": [
-      "nrj",
-      "radio locale"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "french",
-    "favicon": null,
-    "homepage": "https://www.nrj.fr/",
-    "stationUuid": "1535fdd9-ba28-4e93-880e-63f215e393ba",
-    "checkedAt": "2026-12-20T10:22:27.317Z",
-    "status": 502,
-    "contentType": null,
-    "lastFailure": "HTTP 502"
-  },
-  {
-    "name": "NRJ Porto-Vecchio",
-    "url": "https://streaming.nrjaudio.fm/oumrkn8fnozc",
-    "country": "FR",
-    "type": "nrj",
-    "tags": [
-      "nrj",
-      "radio locale"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "french",
-    "favicon": null,
-    "homepage": "https://www.nrj.fr/",
-    "stationUuid": "296d1bfe-25ad-4423-98f6-61e25d83753e",
-    "checkedAt": "2026-12-20T10:22:27.422Z",
-    "status": 502,
-    "contentType": null,
-    "lastFailure": "HTTP 502"
   },
   {
     "name": "NRJ Road Trip",
@@ -7191,7 +7401,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "58b460a2-6363-4cb8-8233-c54baca55e56",
-    "checkedAt": "2026-12-20T10:22:29.718Z",
+    "checkedAt": "2026-12-21T11:36:37.912Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7211,7 +7421,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "9f1e1b4c-6046-4d9c-bea9-bb3f6d953b8c",
-    "checkedAt": "2026-12-20T10:22:29.732Z",
+    "checkedAt": "2026-12-21T11:36:37.925Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7231,7 +7441,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "a5d981c3-b1ca-4728-b0b9-3a662e8233d1",
-    "checkedAt": "2026-12-20T10:22:30.914Z",
+    "checkedAt": "2026-12-21T11:36:39.199Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7251,7 +7461,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "691d4668-cfe8-404a-8b99-498dc801ac41",
-    "checkedAt": "2026-12-20T10:22:30.925Z",
+    "checkedAt": "2026-12-21T11:36:39.203Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7271,7 +7481,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "bfd71127-e90f-44de-901a-d1d6c2c515bc",
-    "checkedAt": "2026-12-20T10:22:30.937Z",
+    "checkedAt": "2026-12-21T11:36:39.251Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7291,7 +7501,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "8537c34e-9ae9-4c63-a7f2-01e6a0da6ee8",
-    "checkedAt": "2026-12-20T10:22:30.952Z",
+    "checkedAt": "2026-12-21T11:36:39.263Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7311,7 +7521,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "2eafd511-b189-4ce7-bb76-4dc299bd4ecf",
-    "checkedAt": "2026-12-20T10:22:30.969Z",
+    "checkedAt": "2026-12-21T11:36:39.266Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7331,7 +7541,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/",
     "stationUuid": "0be3c4b8-23f9-4684-afa5-c35d6c8731b8",
-    "checkedAt": "2026-12-20T10:22:30.981Z",
+    "checkedAt": "2026-12-21T11:36:39.277Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7350,7 +7560,7 @@
     "favicon": null,
     "homepage": "http://www.bide-et-musique.com/",
     "stationUuid": "9605a4dd-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:33.500Z",
+    "checkedAt": "2026-12-21T11:36:41.612Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7369,7 +7579,7 @@
     "favicon": "https://direct-radio.fr/files/bide-et-musique.png",
     "homepage": "https://www.bide-et-musique.com/",
     "stationUuid": "b0805659-8147-4a7d-b3ac-28f939fb8501",
-    "checkedAt": "2026-12-20T10:22:33.503Z",
+    "checkedAt": "2026-12-21T11:36:41.619Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7386,7 +7596,7 @@
     "favicon": null,
     "homepage": "https://www.alternativeradio.fr/",
     "stationUuid": "ebcdc64d-6666-4e5f-84e0-1302c6f6d5ce",
-    "checkedAt": "2026-12-20T10:22:33.931Z",
+    "checkedAt": "2026-12-21T11:36:42.129Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -7403,7 +7613,7 @@
     "favicon": null,
     "homepage": "https://www.radiofrance.fr/francemusique",
     "stationUuid": "7b931696-e172-4d63-9343-53a713144d69",
-    "checkedAt": "2026-12-20T10:22:34.026Z",
+    "checkedAt": "2026-12-21T11:36:42.195Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7420,7 +7630,7 @@
     "favicon": null,
     "homepage": "https://www.radiofrance.fr/francemusique",
     "stationUuid": "d306558e-ff24-4549-9635-5d9e349c8473",
-    "checkedAt": "2026-12-20T10:22:34.220Z",
+    "checkedAt": "2026-12-21T11:36:42.369Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7437,7 +7647,7 @@
     "favicon": null,
     "homepage": "https://www.nrj.fr/emissions",
     "stationUuid": "be4407be-8fcf-4f8b-9002-a3fc819c877d",
-    "checkedAt": "2026-12-20T10:22:34.253Z",
+    "checkedAt": "2026-12-21T11:36:42.449Z",
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 403"
@@ -7454,7 +7664,7 @@
     "favicon": null,
     "homepage": "https://webradiotvparanormal.wixsite.com/directtvradio/fr-fr/radio-direct",
     "stationUuid": "01632bd9-89f4-4008-9027-71e523a4616f",
-    "checkedAt": "2026-12-20T10:22:34.348Z",
+    "checkedAt": "2026-12-21T11:36:42.544Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7471,7 +7681,7 @@
     "favicon": null,
     "homepage": "http://www.rtl.fr/",
     "stationUuid": "da718f69-88ac-40a0-ac2e-e5278f25e5b6",
-    "checkedAt": "2026-12-20T10:22:34.486Z",
+    "checkedAt": "2026-12-21T11:36:42.778Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -7490,7 +7700,7 @@
     "favicon": "http://www.cheriefmantilles.fr/favicon.ico",
     "homepage": "http://www.cheriefmantilles.fr/",
     "stationUuid": "961b4dd2-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:34.824Z",
+    "checkedAt": "2026-12-21T11:36:43.167Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7509,7 +7719,7 @@
     "favicon": "https://www.facebook.com/favicon.ico",
     "homepage": "https://www.facebook.com/MaxxiMartinique",
     "stationUuid": "961b509b-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:35.022Z",
+    "checkedAt": "2026-12-21T11:36:43.571Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7528,7 +7738,7 @@
     "favicon": null,
     "homepage": "https://radiodjiido.nc/",
     "stationUuid": "964aa63e-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:35.209Z",
+    "checkedAt": "2026-12-21T11:36:43.846Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7547,7 +7757,30 @@
     "favicon": null,
     "homepage": "https://radiodjiido.nc/",
     "stationUuid": "9607b8fa-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:35.211Z",
+    "checkedAt": "2026-12-21T11:36:43.955Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "FPP Fréquence Paris Plurielle rfpp",
+    "url": "https://direct.rfpp.net/fpp.mp3",
+    "country": "FR",
+    "type": "political talk",
+    "tags": [
+      "political talk",
+      "politique",
+      "radio associative",
+      "radio libre",
+      "voix des sans voix"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french,haitian creole,kurdish,lingala,malgache",
+    "favicon": "https://rfpp.net/favicon.ico",
+    "homepage": "https://rfpp.net/",
+    "stationUuid": "0842377e-9c21-4567-a326-6303a48b0ea1",
+    "checkedAt": "2026-12-21T11:36:44.741Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7567,7 +7800,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/fr/5/51/RTL2.png",
     "homepage": "https://www.rtl2.fr/",
     "stationUuid": "034d52a3-30dc-4017-8495-004cd65383b1",
-    "checkedAt": "2026-12-20T10:22:37.498Z",
+    "checkedAt": "2026-12-21T11:36:46.652Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -7587,7 +7820,7 @@
     "favicon": null,
     "homepage": "http://www.rtl2.fr/",
     "stationUuid": "a5a6b881-2900-11e8-91bf-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:37.509Z",
+    "checkedAt": "2026-12-21T11:36:46.675Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -7606,7 +7839,7 @@
     "favicon": "http://sofaradios.fr/favicon.ico",
     "homepage": "http://sofaradios.fr/",
     "stationUuid": "084662ae-c579-48b1-aed5-e7090ccb2ce4",
-    "checkedAt": "2026-12-20T10:22:37.531Z",
+    "checkedAt": "2026-12-21T11:36:46.763Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7625,7 +7858,7 @@
     "favicon": "https://assets.laut.fm/98c165c3cf1ebe429ada106a3ba14932?t=_640x640",
     "homepage": "https://laut.fm/mathisfm57",
     "stationUuid": "13ff2bf0-91d9-4d09-b567-aa15ed26f364",
-    "checkedAt": "2026-12-20T10:22:39.155Z",
+    "checkedAt": "2026-12-21T11:36:48.352Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -7644,7 +7877,7 @@
     "favicon": null,
     "homepage": "https://rigfm.fr/",
     "stationUuid": "30d70992-fdec-4590-9fb1-945bd7e59f81",
-    "checkedAt": "2026-12-20T10:22:39.542Z",
+    "checkedAt": "2026-12-21T11:36:48.843Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7663,7 +7896,7 @@
     "favicon": null,
     "homepage": "https://rigfm.fr/",
     "stationUuid": "e4e5a1d3-1cef-40c1-85c9-a11436558ff4",
-    "checkedAt": "2026-12-20T10:22:39.604Z",
+    "checkedAt": "2026-12-21T11:36:48.921Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7682,7 +7915,7 @@
     "favicon": null,
     "homepage": "https://radiocouleurs.fr/",
     "stationUuid": "e3de4de2-c167-4108-ac52-e2cea4454629",
-    "checkedAt": "2026-12-20T10:22:39.848Z",
+    "checkedAt": "2026-12-21T11:36:49.128Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7702,7 +7935,7 @@
     "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbGwVFQ1z6-mTGvWTcVpEbkmqHa5W7feFVPOdQKfwqskYbOer8QjBQWElt7p3Q6jrg9AcNtuW0CJ7MlQjJB7t6zhU9FgvpRXQm8NjkWALWZxyKkHN7mwlmTDIFX4YYAcVZKYnU-kXQKq8LtpJ_3YINXYjG9WKe8GhVz-z_DBAKYnpMdsCtlKBq72KA/s1600/Capture%20d%E2%80%99%C3%A9cran%20du%202025-05-09%2008-53-35.png",
     "homepage": "https://multimedias.karibshebdo.info/radios-web/twist-trap",
     "stationUuid": "31522332-889c-4a7e-95f8-023b8d825ade",
-    "checkedAt": "2026-12-20T10:22:40.022Z",
+    "checkedAt": "2026-12-21T11:36:49.413Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -7721,7 +7954,7 @@
     "favicon": null,
     "homepage": "https://radiosmp.fr/",
     "stationUuid": "7fd2d591-42db-4a97-ba8a-c317c9d6b0ab",
-    "checkedAt": "2026-12-20T10:22:40.374Z",
+    "checkedAt": "2026-12-21T11:36:49.685Z",
     "status": 503,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 503"
@@ -7741,7 +7974,7 @@
     "favicon": null,
     "homepage": "http://www.radioflemme.com/",
     "stationUuid": "96487b12-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:42.243Z",
+    "checkedAt": "2026-12-21T11:36:51.371Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7760,7 +7993,7 @@
     "favicon": "http://www.radioflemme.com/__ovh/common/img/favicon.ico",
     "homepage": "http://www.radioflemme.com/",
     "stationUuid": "c8eb981f-f90e-11e9-bbf2-52543be04c81",
-    "checkedAt": "2026-12-20T10:22:42.271Z",
+    "checkedAt": "2026-12-21T11:36:51.431Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7780,7 +8013,7 @@
     "favicon": null,
     "homepage": "https://www.rireetchansons.fr/",
     "stationUuid": "1e95a37a-ec37-48ae-981e-e615b2fe85dd",
-    "checkedAt": "2026-12-20T10:22:42.687Z",
+    "checkedAt": "2026-12-21T11:36:51.744Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7800,7 +8033,7 @@
     "favicon": null,
     "homepage": "https://www.rireetchansons.fr/",
     "stationUuid": "f06e0046-f6f3-42e9-b477-bb08b52a93c8",
-    "checkedAt": "2026-12-20T10:22:42.701Z",
+    "checkedAt": "2026-12-21T11:36:51.794Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7820,7 +8053,7 @@
     "favicon": null,
     "homepage": "https://www.rireetchansons.fr/",
     "stationUuid": "593ee26d-f531-4558-a6d8-be06338986f1",
-    "checkedAt": "2026-12-20T10:22:42.751Z",
+    "checkedAt": "2026-12-21T11:36:52.050Z",
     "status": 404,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -7839,7 +8072,7 @@
     "favicon": "https://www.m2radio.fr/static/img/m2/300/m2_rock_t.png",
     "homepage": "https://www.m2radio.fr/",
     "stationUuid": "7a13828f-cb57-45e2-9e4a-a81bf2f67cac",
-    "checkedAt": "2026-12-20T10:22:43.682Z",
+    "checkedAt": "2026-12-21T11:36:52.802Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7858,7 +8091,7 @@
     "favicon": "https://listen.radioking.com/radio/14983/stream/27532",
     "homepage": "https://listen.radioking.com/radio/14983/stream/27532",
     "stationUuid": "ac8f773d-5784-4e3a-bf28-0946024393dc",
-    "checkedAt": "2026-12-20T10:22:44.748Z",
+    "checkedAt": "2026-12-21T11:36:53.873Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -7877,7 +8110,7 @@
     "favicon": "https://radio-lib.com/favicon.ico",
     "homepage": "https://radio-lib.com/",
     "stationUuid": "ae319eb6-10b2-4f72-801e-226411de96d3",
-    "checkedAt": "2026-12-20T10:22:46.289Z",
+    "checkedAt": "2026-12-21T11:36:55.317Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -7896,7 +8129,7 @@
     "favicon": "https://zws.im/󠁵󠁢󠁱󠁡󠁱󠁩󠁴",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "d74136e8-23e4-4397-90a4-6355005b3d73",
-    "checkedAt": "2026-12-20T10:22:46.409Z",
+    "checkedAt": "2026-12-21T11:36:55.485Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -7915,7 +8148,7 @@
     "favicon": "https://www.youtube.com/s/desktop/3637873e/img/logos/favicon_144x144.png",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "c76aeacf-74a7-44bc-80b0-2043a8fe90f4",
-    "checkedAt": "2026-12-20T10:22:46.913Z",
+    "checkedAt": "2026-12-21T11:36:55.857Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -7934,10 +8167,48 @@
     "favicon": "http://stream.radiostationcalaisdetroit.fr:8000/stream",
     "homepage": "http://stream.radiostationcalaisdetroit.fr:8000/stream",
     "stationUuid": "ad38ae10-1936-40e1-84bc-4401a1244fa1",
-    "checkedAt": "2026-12-20T10:22:47.742Z",
+    "checkedAt": "2026-12-21T11:36:56.725Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "AfriOnde cefran",
+    "url": "https://live.afrionde.fr/afrionde2",
+    "country": "FR",
+    "type": "various",
+    "tags": [
+      "various"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "french",
+    "favicon": "https://afrionde.fr/icon-512.png",
+    "homepage": "https://afrionde.fr/",
+    "stationUuid": "7719768a-e584-4a77-9846-36c42155cc9b",
+    "checkedAt": "2026-12-21T11:36:56.776Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "AfriOnde Conakry",
+    "url": "https://live.afrionde.fr/afrionde5",
+    "country": "FR",
+    "type": "various",
+    "tags": [
+      "various"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "french",
+    "favicon": "https://afrionde.fr/icon-512.png",
+    "homepage": "https://afrionde.fr/",
+    "stationUuid": "b2d1af7f-cd8a-433e-bfba-4c6167a557dd",
+    "checkedAt": "2026-12-21T11:36:56.786Z",
+    "status": 404,
+    "contentType": "text/xml; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Troutrou",
@@ -7953,7 +8224,7 @@
     "favicon": "https://radiotroutrou.com/apple-touch-icon.png?",
     "homepage": "https://radiotroutrou.com/",
     "stationUuid": "dfe8f10c-4223-477c-92af-0da5ec1cf059",
-    "checkedAt": "2026-12-20T10:22:48.179Z",
+    "checkedAt": "2026-12-21T11:36:56.911Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -7972,7 +8243,7 @@
     "favicon": "https://zws.im/󠁿󠁰󠁧󠁹‌󠁩󠁵",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "ee4b898a-af96-4363-b2e1-a157d5c547f4",
-    "checkedAt": "2026-12-20T10:22:48.996Z",
+    "checkedAt": "2026-12-21T11:36:57.715Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -7991,7 +8262,7 @@
     "favicon": "https://zws.im/󠁿󠁰󠁧󠁹‌󠁩󠁵",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "ef68b99c-3abb-4b42-8f1c-85ebf61fd8e0",
-    "checkedAt": "2026-12-20T10:22:49.043Z",
+    "checkedAt": "2026-12-21T11:36:58.022Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
