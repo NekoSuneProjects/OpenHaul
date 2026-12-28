@@ -1,5 +1,22 @@
 [
   {
+    "name": "Kuwait General Radio",
+    "url": "https://kwtkrdota.cdn.mangomolo.com/k1rdo/k1rdo.stream_aac/chunklist.m3u8",
+    "country": "KW",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 0,
+    "language": null,
+    "favicon": "https://cdn-profiles.tunein.com/s37332/images/logoq.jpg?t=638887315800000000",
+    "homepage": "https://tunein.com/radio/Kuwait-General-Radio-s37332/",
+    "stationUuid": "38bb16a5-7996-442d-a03f-3cccf0aa8bb7",
+    "checkedAt": "2026-12-28T12:55:51.663Z",
+    "lastActiveAt": "2026-12-28T12:55:51.663Z",
+    "status": 206,
+    "contentType": "application/vnd.apple.mpegurl"
+  },
+  {
     "name": "Quran Radio راديو القرآن - Abdulrahman Alsudais - عبدالرحمن السديس",
     "url": "https://radio.mp3islam.com/listen/sudais/radio.mp3",
     "country": "KW",
@@ -7,8 +24,6 @@
     "tags": [
       "abdulrahman",
       "alsudais",
-      "egypt",
-      "kuwait",
       "quran",
       "quran radio",
       "saudi",
@@ -22,10 +37,72 @@
     "favicon": "https://mp3islam.com/favicon.ico",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "77c8094d-6822-4221-be7b-1d54ab477d78",
-    "checkedAt": "2026-12-21T11:47:50.924Z",
-    "lastActiveAt": "2026-12-21T11:47:50.924Z",
+    "checkedAt": "2026-12-28T12:55:51.664Z",
+    "lastActiveAt": "2026-12-28T12:55:51.664Z",
     "status": 200,
     "contentType": "audio/aacp"
+  },
+  {
+    "name": "Awwab Quran Radio Kuwait - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الكويت",
+    "url": "https://awwabradio.com/kuwait",
+    "country": "KW",
+    "type": "adhan",
+    "tags": [
+      "adhan",
+      "awwab",
+      "holy quran",
+      "islam",
+      "islamic",
+      "quran",
+      "religious",
+      "أواب",
+      "القرآن الكريم",
+      "اواب"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "arabic",
+    "favicon": "https://awwabradio.com/icon-512.png",
+    "homepage": "https://awwabradio.com/city/kuwait/",
+    "stationUuid": "8c9dc604-a7a2-420b-a7a6-be129d74dd95",
+    "checkedAt": "2026-12-28T12:55:51.666Z",
+    "lastActiveAt": "2026-12-28T12:55:51.666Z",
+    "status": 200,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "name": "أوّاب زمان الكويت - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Kuwait",
+    "url": "https://awwabradio.com/kuwait-z",
+    "country": "KW",
+    "type": "adhan",
+    "tags": [
+      "adhan",
+      "awwab",
+      "classic",
+      "holy quran",
+      "islam",
+      "islamic",
+      "quran",
+      "religious",
+      "أواب",
+      "ابتهالات",
+      "الحصري",
+      "القرآن الكريم",
+      "المنشاوي",
+      "اواب",
+      "تلاوات نادرة",
+      "عبد الباسط عبد الصمد"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "arabic",
+    "favicon": "https://awwabradio.com/icon-zaman.png",
+    "homepage": "https://awwabradio.com/?ch=classic",
+    "stationUuid": "dbce7119-5707-4da8-930c-136ea0c5b367",
+    "checkedAt": "2026-12-28T12:55:51.667Z",
+    "lastActiveAt": "2026-12-28T12:55:51.667Z",
+    "status": 200,
+    "contentType": "audio/mpeg"
   },
   {
     "name": "Translation of the Quran in Albanian",
@@ -37,7 +114,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -45,8 +122,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a3%d9%84%d8%a8%d8%a7%d9%86%d9%8a%d8%a9/",
     "stationUuid": "865d485a-5981-4c22-a7c6-c74b2ee54b8f",
-    "checkedAt": "2026-12-21T11:47:50.925Z",
-    "lastActiveAt": "2026-12-21T11:47:50.925Z",
+    "checkedAt": "2026-12-28T12:55:51.668Z",
+    "lastActiveAt": "2026-12-28T12:55:51.668Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -57,8 +134,6 @@
     "type": "ali alhuthaifi",
     "tags": [
       "ali alhuthaifi",
-      "egypt",
-      "kuwait",
       "quran",
       "quran radio",
       "saudi",
@@ -73,8 +148,8 @@
     "favicon": "https://radio.mp3islam.com/api/station/6/art/21ce1559853064845ac13af0-1678264357.jpg",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "dd1a2ef3-0136-4ed7-8215-3a7b3564d044",
-    "checkedAt": "2026-12-21T11:47:50.926Z",
-    "lastActiveAt": "2026-12-21T11:47:50.926Z",
+    "checkedAt": "2026-12-28T12:55:51.669Z",
+    "lastActiveAt": "2026-12-28T12:55:51.669Z",
     "status": 200,
     "contentType": "audio/aacp"
   },
@@ -88,7 +163,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -96,8 +171,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%a7%d9%84%d8%a3%d9%85%d9%87%d8%b1%d9%8a%d8%a9/",
     "stationUuid": "adc155bb-ad0c-4e7e-a741-1ea0bcd62dc4",
-    "checkedAt": "2026-12-21T11:47:50.927Z",
-    "lastActiveAt": "2026-12-21T11:47:50.927Z",
+    "checkedAt": "2026-12-28T12:55:51.670Z",
+    "lastActiveAt": "2026-12-28T12:55:51.670Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -112,7 +187,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -121,8 +196,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%a7%d9%84%d8%a3%d8%b1%d8%a8%d8%b9%d9%88%d9%86-%d8%a7%d9%84%d9%86%d9%88%d9%88%d9%8a%d8%a9/",
     "stationUuid": "44989117-d472-44c5-afac-e8fdf578b432",
-    "checkedAt": "2026-12-21T11:47:50.928Z",
-    "lastActiveAt": "2026-12-21T11:47:50.928Z",
+    "checkedAt": "2026-12-28T12:55:51.672Z",
+    "lastActiveAt": "2026-12-28T12:55:51.672Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -137,7 +212,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -146,8 +221,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/al-adab-al-mufrad-audio/",
     "stationUuid": "aae5e83c-a051-4595-9321-50996f3b6b45",
-    "checkedAt": "2026-12-21T11:47:50.929Z",
-    "lastActiveAt": "2026-12-21T11:47:50.929Z",
+    "checkedAt": "2026-12-28T12:55:51.732Z",
+    "lastActiveAt": "2026-12-28T12:55:51.732Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -161,7 +236,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -169,8 +244,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d8%b9%d9%85%d9%8a%d8%af-%d9%81%d9%8a-%d8%b9%d9%84%d9%85-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af/",
     "stationUuid": "51d6ce03-2598-4c2e-a80e-66de43e0e0fe",
-    "checkedAt": "2026-12-21T11:47:50.931Z",
-    "lastActiveAt": "2026-12-21T11:47:50.931Z",
+    "checkedAt": "2026-12-28T12:55:51.977Z",
+    "lastActiveAt": "2026-12-28T12:55:51.977Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -184,7 +259,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -192,8 +267,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85-%d9%84%d9%84%d9%85%d9%86%d8%b4%d8%a7%d9%88%d9%8a/",
     "stationUuid": "7e6bbfbd-36ba-4f7e-8845-e3f31c5c4da4",
-    "checkedAt": "2026-12-21T11:47:50.932Z",
-    "lastActiveAt": "2026-12-21T11:47:50.932Z",
+    "checkedAt": "2026-12-28T12:55:51.987Z",
+    "lastActiveAt": "2026-12-28T12:55:51.987Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -207,7 +282,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -215,8 +290,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%b6%d9%88%d8%b9%d9%8a-%d9%84%d8%a2%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%ad%d9%8a%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d9%82/",
     "stationUuid": "eb23dc7c-ebca-4ceb-b7f0-a8f2ed149f82",
-    "checkedAt": "2026-12-21T11:47:51.239Z",
-    "lastActiveAt": "2026-12-21T11:47:51.239Z",
+    "checkedAt": "2026-12-28T12:55:52.017Z",
+    "lastActiveAt": "2026-12-28T12:55:52.017Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -230,7 +305,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -238,8 +313,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b1%d8%ad%d9%8a%d9%82-%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d9%88%d9%85/",
     "stationUuid": "7266feab-84b7-446b-9286-8fbed00de6f4",
-    "checkedAt": "2026-12-21T11:47:51.243Z",
-    "lastActiveAt": "2026-12-21T11:47:51.243Z",
+    "checkedAt": "2026-12-28T12:55:52.036Z",
+    "lastActiveAt": "2026-12-28T12:55:52.036Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -253,7 +328,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -261,8 +336,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%81%d8%aa%d8%a7%d9%88%d9%89-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%a7%d8%a8%d9%86-%d8%b9%d8%ab%d9%8a%d9%85%d9%8a%d9%86/",
     "stationUuid": "75fd2e14-af5d-4ed9-a9a8-3f2c70ff87ca",
-    "checkedAt": "2026-12-21T11:47:51.446Z",
-    "lastActiveAt": "2026-12-21T11:47:51.446Z",
+    "checkedAt": "2026-12-28T12:55:52.235Z",
+    "lastActiveAt": "2026-12-28T12:55:52.235Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -276,7 +351,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -284,8 +359,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%81%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%81%d9%86%d8%a7%d9%86-%d9%81%d9%8a-%d8%b9%d8%ac%d8%a7%d8%a6%d8%a8-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86/",
     "stationUuid": "a83841d9-1511-436c-b765-a7fe82003bca",
-    "checkedAt": "2026-12-21T11:47:51.450Z",
-    "lastActiveAt": "2026-12-21T11:47:51.450Z",
+    "checkedAt": "2026-12-28T12:55:52.282Z",
+    "lastActiveAt": "2026-12-28T12:55:52.282Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -299,7 +374,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -307,8 +382,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%ba%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d9%8a%d8%af-%d9%81%d9%8a-%d8%b9%d9%84%d9%85-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af/",
     "stationUuid": "19c5487d-f46f-4286-b5c9-1b2aa77c25f1",
-    "checkedAt": "2026-12-21T11:47:51.551Z",
-    "lastActiveAt": "2026-12-21T11:47:51.551Z",
+    "checkedAt": "2026-12-28T12:55:52.289Z",
+    "lastActiveAt": "2026-12-28T12:55:52.289Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -323,7 +398,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -332,8 +407,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%ac%d8%a7%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d9%85%d8%b0%d9%8a-%d9%85%d9%86-1-%d8%a5%d9%84%d9%89-31/",
     "stationUuid": "d586544b-3964-4a3f-90c9-cf336e804f7e",
-    "checkedAt": "2026-12-21T11:47:51.556Z",
-    "lastActiveAt": "2026-12-21T11:47:51.556Z",
+    "checkedAt": "2026-12-28T12:55:52.304Z",
+    "lastActiveAt": "2026-12-28T12:55:52.304Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -348,7 +423,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -357,8 +432,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%ac%d8%a7%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d9%85%d8%b0%d9%8a-%d9%85%d9%86-32-%d8%a5%d9%84%d9%89-63/",
     "stationUuid": "0607ec61-be38-43be-8eb5-8ba41a917963",
-    "checkedAt": "2026-12-21T11:47:51.562Z",
-    "lastActiveAt": "2026-12-21T11:47:51.562Z",
+    "checkedAt": "2026-12-28T12:55:52.709Z",
+    "lastActiveAt": "2026-12-28T12:55:52.709Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -372,7 +447,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -380,8 +455,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%84%d8%a4%d9%84%d8%a4-%d8%a7%d9%84%d9%85%d9%83%d9%86%d9%88%d9%86-%d9%81%d9%8a-%d8%b3%d9%8a/",
     "stationUuid": "4df6e87c-1326-400f-9355-6be71547f02b",
-    "checkedAt": "2026-12-21T11:47:51.612Z",
-    "lastActiveAt": "2026-12-21T11:47:51.612Z",
+    "checkedAt": "2026-12-28T12:55:52.720Z",
+    "lastActiveAt": "2026-12-28T12:55:52.720Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -395,7 +470,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -403,8 +478,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%85%d8%a8%d8%a7%d8%ad%d8%ab-%d9%81%d9%8a-%d8%b9%d9%84%d9%88%d9%85-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86/",
     "stationUuid": "a2cbccb1-1a45-4461-8aa2-abdeea31aa51",
-    "checkedAt": "2026-12-21T11:47:52.479Z",
-    "lastActiveAt": "2026-12-21T11:47:52.479Z",
+    "checkedAt": "2026-12-28T12:55:53.507Z",
+    "lastActiveAt": "2026-12-28T12:55:53.507Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -418,7 +493,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -426,8 +501,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%a7%d9%87%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d9%8a%d9%82%d9%84%d9%8a/",
     "stationUuid": "432877eb-7faa-42e3-a731-c5c82270d7f4",
-    "checkedAt": "2026-12-21T11:47:52.487Z",
-    "lastActiveAt": "2026-12-21T11:47:52.487Z",
+    "checkedAt": "2026-12-28T12:55:53.521Z",
+    "lastActiveAt": "2026-12-28T12:55:53.521Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -441,7 +516,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -449,8 +524,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%85%d8%ad%d9%85%d9%88%d8%af-%d8%ae%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%ad%d8%b5%d8%b1%d9%8a/",
     "stationUuid": "cd37f590-64d5-43c0-8e9e-0b9b3734e35f",
-    "checkedAt": "2026-12-21T11:47:52.496Z",
-    "lastActiveAt": "2026-12-21T11:47:52.496Z",
+    "checkedAt": "2026-12-28T12:55:53.529Z",
+    "lastActiveAt": "2026-12-28T12:55:53.529Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -464,7 +539,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -472,8 +547,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d8%ae%d8%aa%d8%b5%d8%b1-%d8%b3%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%b1%d8%b3%d9%88%d9%84/",
     "stationUuid": "e7a348f2-cee7-4e37-adc0-6d91b57a5554",
-    "checkedAt": "2026-12-21T11:47:52.500Z",
-    "lastActiveAt": "2026-12-21T11:47:52.500Z",
+    "checkedAt": "2026-12-28T12:55:53.545Z",
+    "lastActiveAt": "2026-12-28T12:55:53.545Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -488,7 +563,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -497,8 +572,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%a8%d9%8a-%d8%b3%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d8%ae%d8%af%d8%b1%d9%8a-%d8%a5%d9%84%d9%89-%d9%85/",
     "stationUuid": "beef45d2-3b07-4a2f-b679-5f3c912c793a",
-    "checkedAt": "2026-12-21T11:47:54.423Z",
-    "lastActiveAt": "2026-12-21T11:47:54.423Z",
+    "checkedAt": "2026-12-28T12:55:53.551Z",
+    "lastActiveAt": "2026-12-28T12:55:53.551Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -513,7 +588,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -522,8 +597,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%b9%d8%a7%d8%a6%d8%b4%d8%a9-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%a1/",
     "stationUuid": "c9a4b0f3-7bc9-402d-bb13-d6294c00e013",
-    "checkedAt": "2026-12-21T11:47:54.440Z",
-    "lastActiveAt": "2026-12-21T11:47:54.440Z",
+    "checkedAt": "2026-12-28T12:55:54.348Z",
+    "lastActiveAt": "2026-12-28T12:55:54.348Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -538,7 +613,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -547,8 +622,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d9%86%d8%b3-%d8%a8%d9%86-%d9%85%d8%a7%d9%84%d9%83-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d9%86%d8%af-%d8%ac/",
     "stationUuid": "3df229d7-856d-4327-8df0-b83d68d4a420",
-    "checkedAt": "2026-12-21T11:47:54.453Z",
-    "lastActiveAt": "2026-12-21T11:47:54.453Z",
+    "checkedAt": "2026-12-28T12:55:55.665Z",
+    "lastActiveAt": "2026-12-28T12:55:55.665Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -563,7 +638,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -572,8 +647,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d8%a3%d9%86%d8%b5%d8%a7%d8%b1/",
     "stationUuid": "86218380-7f54-455e-bc65-464c68dd7d8e",
-    "checkedAt": "2026-12-21T11:47:54.455Z",
-    "lastActiveAt": "2026-12-21T11:47:54.455Z",
+    "checkedAt": "2026-12-28T12:55:55.669Z",
+    "lastActiveAt": "2026-12-28T12:55:55.669Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -588,7 +663,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -597,8 +672,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d8%a8%d8%b5%d8%b1%d9%8a%d9%8a%d9%86-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d8%a3/",
     "stationUuid": "2eb474dd-9aef-4b57-915b-e0559dc309cb",
-    "checkedAt": "2026-12-21T11:47:54.704Z",
-    "lastActiveAt": "2026-12-21T11:47:54.704Z",
+    "checkedAt": "2026-12-28T12:55:55.967Z",
+    "lastActiveAt": "2026-12-28T12:55:55.967Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -613,7 +688,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -622,8 +697,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d9%85%d9%83%d9%8a%d9%8a%d9%86-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d8%b4%d8%a7/",
     "stationUuid": "d008faac-137b-448f-82b0-7d458012f7aa",
-    "checkedAt": "2026-12-21T11:47:54.719Z",
-    "lastActiveAt": "2026-12-21T11:47:54.719Z",
+    "checkedAt": "2026-12-28T12:55:55.981Z",
+    "lastActiveAt": "2026-12-28T12:55:55.981Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -638,7 +713,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -647,8 +722,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%a8%d9%88-%d9%87%d8%b1%d9%8a%d8%b1%d8%a9/",
     "stationUuid": "7a84103d-726a-45f5-8591-c12c11e58270",
-    "checkedAt": "2026-12-21T11:47:54.723Z",
-    "lastActiveAt": "2026-12-21T11:47:54.723Z",
+    "checkedAt": "2026-12-28T12:55:55.996Z",
+    "lastActiveAt": "2026-12-28T12:55:55.996Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -663,7 +738,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -672,8 +747,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%a8%d9%88-%d9%87%d8%b1%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1/",
     "stationUuid": "a6a6f1da-181d-4f0d-9ac1-127e631f62a2",
-    "checkedAt": "2026-12-21T11:47:54.730Z",
-    "lastActiveAt": "2026-12-21T11:47:54.730Z",
+    "checkedAt": "2026-12-28T12:55:56.005Z",
+    "lastActiveAt": "2026-12-28T12:55:56.005Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -688,7 +763,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -697,8 +772,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d8%b4%d8%a7%d9%85%d9%8a%d9%8a%d9%86-%d8%a5%d9%84%d9%89-%d9%85%d8%b3%d9%86%d8%af-%d8%a7%d9%84%d9%83/",
     "stationUuid": "af423759-5871-4b28-a923-c8da5bf7a14a",
-    "checkedAt": "2026-12-21T11:47:54.938Z",
-    "lastActiveAt": "2026-12-21T11:47:54.938Z",
+    "checkedAt": "2026-12-28T12:55:56.015Z",
+    "lastActiveAt": "2026-12-28T12:55:56.015Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -713,7 +788,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -722,8 +797,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%a8%d9%8a-%d8%a8%d9%83%d8%b1-%d8%a7%d9%84%d8%b5%d8%af%d9%8a%d9%82-%d8%a5%d9%84%d9%89-%d8%ad%d8%af%d9%8a/",
     "stationUuid": "e7a7e977-b9d0-4a9a-8da0-7518a3b26a78",
-    "checkedAt": "2026-12-21T11:47:54.943Z",
-    "lastActiveAt": "2026-12-21T11:47:54.943Z",
+    "checkedAt": "2026-12-28T12:55:56.203Z",
+    "lastActiveAt": "2026-12-28T12:55:56.203Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -738,7 +813,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -747,8 +822,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%84%d9%87-%d8%a8%d9%86-%d8%a7%d9%84%d8%b9%d8%a8%d8%a7%d8%b3-%d8%a5%d9%84%d9%89/",
     "stationUuid": "85b8f706-d6fd-4511-b450-f0cf54f3afc1",
-    "checkedAt": "2026-12-21T11:47:54.946Z",
-    "lastActiveAt": "2026-12-21T11:47:54.946Z",
+    "checkedAt": "2026-12-28T12:55:56.278Z",
+    "lastActiveAt": "2026-12-28T12:55:56.278Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -763,7 +838,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -772,8 +847,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d9%85%d8%b3%d9%86%d8%af-%d8%a3%d8%ad%d9%85%d8%af-%d9%85%d9%86-%d9%85%d8%b3%d9%86%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%84%d9%87-%d8%a8%d9%86-%d8%b9%d9%85%d8%b1-%d8%a5%d9%84%d9%89-%d9%85%d8%b3/",
     "stationUuid": "0d3322ab-1d47-4dd2-90ae-c0226f0be0e7",
-    "checkedAt": "2026-12-21T11:47:54.950Z",
-    "lastActiveAt": "2026-12-21T11:47:54.950Z",
+    "checkedAt": "2026-12-28T12:55:56.281Z",
+    "lastActiveAt": "2026-12-28T12:55:56.281Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -788,7 +863,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -797,8 +872,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%84%d9%85%d9%88%d8%b7%d8%a3-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d9%85%d8%a7%d9%84%d9%83/",
     "stationUuid": "ffcbe088-06aa-4cdc-bad6-09f99e4e7c0f",
-    "checkedAt": "2026-12-21T11:47:55.185Z",
-    "lastActiveAt": "2026-12-21T11:47:55.185Z",
+    "checkedAt": "2026-12-28T12:55:56.539Z",
+    "lastActiveAt": "2026-12-28T12:55:56.539Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -812,7 +887,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -820,8 +895,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b1%d8%ad%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d8%af%d9%8a%d8%b3/",
     "stationUuid": "7ec06630-8ded-4cfa-ac5a-d0c348459c0c",
-    "checkedAt": "2026-12-21T11:47:55.202Z",
-    "lastActiveAt": "2026-12-21T11:47:55.202Z",
+    "checkedAt": "2026-12-28T12:55:56.543Z",
+    "lastActiveAt": "2026-12-28T12:55:56.543Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -835,7 +910,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -843,8 +918,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b1%d8%ad%d9%85%d9%86-%d8%a7%d9%84%d8%b9%d9%88%d8%b3%d9%8a/",
     "stationUuid": "29a7d0a4-c245-4359-8cb9-e1f778272b18",
-    "checkedAt": "2026-12-21T11:47:55.217Z",
-    "lastActiveAt": "2026-12-21T11:47:55.217Z",
+    "checkedAt": "2026-12-28T12:55:56.549Z",
+    "lastActiveAt": "2026-12-28T12:55:56.549Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -858,7 +933,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -866,8 +941,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%ac%d8%b2%d8%a7%d8%b9-%d8%a7%d9%84%d8%b5%d9%88%d9%8a%d9%84%d8%ad/",
     "stationUuid": "5702d5d1-def7-4a30-86a8-f8338d636d75",
-    "checkedAt": "2026-12-21T11:47:55.230Z",
-    "lastActiveAt": "2026-12-21T11:47:55.230Z",
+    "checkedAt": "2026-12-28T12:55:56.562Z",
+    "lastActiveAt": "2026-12-28T12:55:56.562Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -881,7 +956,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -889,8 +964,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d8%af%d9%8a%d9%82-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d8%a7%d9%88%d9%8a-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81/",
     "stationUuid": "a6d49fac-cc85-4c86-b55b-344a891d6e17",
-    "checkedAt": "2026-12-21T11:47:55.420Z",
-    "lastActiveAt": "2026-12-21T11:47:55.420Z",
+    "checkedAt": "2026-12-28T12:55:56.567Z",
+    "lastActiveAt": "2026-12-28T12:55:56.567Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -904,7 +979,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -912,8 +987,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%a8%d8%a7%d8%b3%d8%b7-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b5%d9%85%d8%af/",
     "stationUuid": "9ba586c3-98a4-4b8d-b582-d97443a0c6f6",
-    "checkedAt": "2026-12-21T11:47:55.435Z",
-    "lastActiveAt": "2026-12-21T11:47:55.435Z",
+    "checkedAt": "2026-12-28T12:55:56.684Z",
+    "lastActiveAt": "2026-12-28T12:55:56.684Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -927,7 +1002,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -935,8 +1010,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%85%d8%ad%d8%b3%d9%86-%d8%a7%d9%84%d9%82%d8%a7%d8%b3%d9%85/",
     "stationUuid": "b96c6ea9-9b60-45bc-95fc-b8a2ac88f93b",
-    "checkedAt": "2026-12-21T11:47:55.438Z",
-    "lastActiveAt": "2026-12-21T11:47:55.438Z",
+    "checkedAt": "2026-12-28T12:55:56.824Z",
+    "lastActiveAt": "2026-12-28T12:55:56.824Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -951,7 +1026,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -960,8 +1035,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%a3%d8%ad%d9%85%d8%af/",
     "stationUuid": "a2827266-1806-4669-bfa3-3d2bb9fc7e0b",
-    "checkedAt": "2026-12-21T11:47:55.449Z",
-    "lastActiveAt": "2026-12-21T11:47:55.449Z",
+    "checkedAt": "2026-12-28T12:55:56.827Z",
+    "lastActiveAt": "2026-12-28T12:55:56.827Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -975,7 +1050,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -983,8 +1058,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%b2%d9%87%d8%b1%d8%a7%d9%86%d9%8a/",
     "stationUuid": "a192c370-a163-43f7-a367-87fee536fc10",
-    "checkedAt": "2026-12-21T11:47:56.308Z",
-    "lastActiveAt": "2026-12-21T11:47:56.308Z",
+    "checkedAt": "2026-12-28T12:55:57.029Z",
+    "lastActiveAt": "2026-12-28T12:55:57.029Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -998,7 +1073,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1006,8 +1081,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%a8%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d8%ab%d8%a8%d9%8a%d8%aa%d9%8a-%d8%ad%d9%81%d8%b5/",
     "stationUuid": "dc02da95-f5b0-46ee-a8ed-0e751dcc938d",
-    "checkedAt": "2026-12-21T11:47:56.320Z",
-    "lastActiveAt": "2026-12-21T11:47:56.320Z",
+    "checkedAt": "2026-12-28T12:55:57.033Z",
+    "lastActiveAt": "2026-12-28T12:55:57.033Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1021,7 +1096,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1029,8 +1104,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%84%d9%87-%d8%b9%d9%84%d9%8a-%d8%ac%d8%a7%d8%a8%d8%b1/",
     "stationUuid": "96191366-20b2-4d71-9e7e-d71a7f53e723",
-    "checkedAt": "2026-12-21T11:47:56.333Z",
-    "lastActiveAt": "2026-12-21T11:47:56.333Z",
+    "checkedAt": "2026-12-28T12:55:57.042Z",
+    "lastActiveAt": "2026-12-28T12:55:57.042Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1044,7 +1119,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1052,8 +1127,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%84%d9%87-%d8%b9%d9%88%d8%a7%d8%af-%d8%a7%d9%84%d8%ac%d9%87%d9%86%d9%8a/",
     "stationUuid": "0e5ebe47-7427-4a38-b935-34967c4f355e",
-    "checkedAt": "2026-12-21T11:47:56.336Z",
-    "lastActiveAt": "2026-12-21T11:47:56.336Z",
+    "checkedAt": "2026-12-28T12:55:57.100Z",
+    "lastActiveAt": "2026-12-28T12:55:57.100Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1067,7 +1142,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1075,8 +1150,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%84%d9%87-%d8%a8%d8%b5%d9%81%d8%b1/",
     "stationUuid": "6eb87ab6-b4e7-4272-8e8c-5c496f7d8605",
-    "checkedAt": "2026-12-21T11:47:56.348Z",
-    "lastActiveAt": "2026-12-21T11:47:56.348Z",
+    "checkedAt": "2026-12-28T12:55:57.106Z",
+    "lastActiveAt": "2026-12-28T12:55:57.106Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1090,7 +1165,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1098,8 +1173,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d9%84%d9%87-%d8%ae%d9%8a%d8%a7%d8%b7/",
     "stationUuid": "4f4c8bbf-d6ac-40d0-a3f6-925dee4ed5c7",
-    "checkedAt": "2026-12-21T11:47:56.364Z",
-    "lastActiveAt": "2026-12-21T11:47:56.364Z",
+    "checkedAt": "2026-12-28T12:55:57.559Z",
+    "lastActiveAt": "2026-12-28T12:55:57.559Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1113,7 +1188,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1121,8 +1196,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a3%d8%a8%d9%88-%d8%a8%d9%83%d8%b1-%d8%a7%d9%84%d8%b4%d8%a7%d8%b7%d8%b1%d9%8a/",
     "stationUuid": "e4cfb2f3-c05a-498f-96ac-5fa066346e35",
-    "checkedAt": "2026-12-21T11:47:56.369Z",
-    "lastActiveAt": "2026-12-21T11:47:56.369Z",
+    "checkedAt": "2026-12-28T12:55:57.567Z",
+    "lastActiveAt": "2026-12-28T12:55:57.567Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1137,7 +1212,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -1146,8 +1221,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d9%84%d8%a7%d9%88%d8%a9-%d9%85%d9%85%d9%8a%d8%b2%d8%a9-%d8%a8%d8%b5%d9%88%d8%aa-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%a3%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b9%d8%ac%d9%85%d9%8a/",
     "stationUuid": "10d8ba62-0c82-4bac-8ff8-c5a4f2c8c878",
-    "checkedAt": "2026-12-21T11:47:56.443Z",
-    "lastActiveAt": "2026-12-21T11:47:56.443Z",
+    "checkedAt": "2026-12-28T12:55:57.576Z",
+    "lastActiveAt": "2026-12-28T12:55:57.576Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1161,7 +1236,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1169,8 +1244,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d9%84%d9%8a-%d8%a7%d9%84%d8%ad%d8%b0%d9%8a%d9%81%d9%8a/",
     "stationUuid": "019a3d75-c3c1-46b4-9e2a-2e5fbb585f9b",
-    "checkedAt": "2026-12-21T11:47:59.429Z",
-    "lastActiveAt": "2026-12-21T11:47:59.429Z",
+    "checkedAt": "2026-12-28T12:55:59.309Z",
+    "lastActiveAt": "2026-12-28T12:55:59.309Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1184,7 +1259,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1192,8 +1267,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d9%85%d8%a7%d8%af-%d8%b2%d9%87%d9%8a%d8%b1-%ef%ba%a3%ef%ba%8e%ef%bb%93%ef%bb%88/",
     "stationUuid": "e3e5fae5-d30d-42ad-981d-bda64a530333",
-    "checkedAt": "2026-12-21T11:47:59.438Z",
-    "lastActiveAt": "2026-12-21T11:47:59.438Z",
+    "checkedAt": "2026-12-28T12:55:59.318Z",
+    "lastActiveAt": "2026-12-28T12:55:59.318Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1207,7 +1282,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1215,8 +1290,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%81%d9%87%d8%af-%d8%a7%d9%84%d9%83%d9%86%d8%af%d8%b1%d9%8a/",
     "stationUuid": "1446d8d0-eea1-4c7d-9042-c14296cb3431",
-    "checkedAt": "2026-12-21T11:47:59.442Z",
-    "lastActiveAt": "2026-12-21T11:47:59.442Z",
+    "checkedAt": "2026-12-28T12:55:59.336Z",
+    "lastActiveAt": "2026-12-28T12:55:59.336Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1230,7 +1305,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1238,8 +1313,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%81%d8%a7%d8%b1%d8%b3-%d8%b9%d8%a8%d8%a7%d8%af/",
     "stationUuid": "d1d62125-9694-432b-800c-d47f68b79fc9",
-    "checkedAt": "2026-12-21T11:47:59.453Z",
-    "lastActiveAt": "2026-12-21T11:47:59.453Z",
+    "checkedAt": "2026-12-28T12:55:59.378Z",
+    "lastActiveAt": "2026-12-28T12:55:59.378Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1253,7 +1328,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1261,8 +1336,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%87%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%b1%d9%81%d8%a7%d8%b9%d9%8a/",
     "stationUuid": "d87cb45a-0428-4911-8f09-09eeab0664b7",
-    "checkedAt": "2026-12-21T11:47:59.465Z",
-    "lastActiveAt": "2026-12-21T11:47:59.465Z",
+    "checkedAt": "2026-12-28T12:55:59.402Z",
+    "lastActiveAt": "2026-12-28T12:55:59.402Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1276,7 +1351,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1284,8 +1359,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%a7%d9%84%d8%a3%d8%ae%d8%b6%d8%b1/",
     "stationUuid": "45b8bd05-a4f4-4a4d-8ea2-b79dc8b468f0",
-    "checkedAt": "2026-12-21T11:47:59.513Z",
-    "lastActiveAt": "2026-12-21T11:47:59.513Z",
+    "checkedAt": "2026-12-28T12:55:59.404Z",
+    "lastActiveAt": "2026-12-28T12:55:59.404Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1299,7 +1374,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1307,8 +1382,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%a5%d8%af%d8%b1%d9%8a%d8%b3-%d8%a3%d8%a8%d9%83%d8%b1/",
     "stationUuid": "2f93f40f-2653-42ca-b46b-2a76cda94ae1",
-    "checkedAt": "2026-12-21T11:47:59.518Z",
-    "lastActiveAt": "2026-12-21T11:47:59.518Z",
+    "checkedAt": "2026-12-28T12:55:59.407Z",
+    "lastActiveAt": "2026-12-28T12:55:59.407Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1322,7 +1397,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1330,8 +1405,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%ae%d8%a7%d9%84%d8%af-%d8%a7%d9%84%d8%ac%d9%84%d9%8a%d9%84/",
     "stationUuid": "0e1923e8-f5c6-4038-b87a-a96c3c6fe84f",
-    "checkedAt": "2026-12-21T11:47:59.532Z",
-    "lastActiveAt": "2026-12-21T11:47:59.532Z",
+    "checkedAt": "2026-12-28T12:55:59.414Z",
+    "lastActiveAt": "2026-12-28T12:55:59.414Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1345,7 +1420,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1353,8 +1428,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%ae%d8%a7%d9%84%d8%af-%d8%a7%d9%84%d9%82%d8%ad%d8%b7%d8%a7%d9%86%d9%8a/",
     "stationUuid": "a118df2c-2fcf-4534-8b4a-32907fa4e4c9",
-    "checkedAt": "2026-12-21T11:48:00.235Z",
-    "lastActiveAt": "2026-12-21T11:48:00.235Z",
+    "checkedAt": "2026-12-28T12:56:01.084Z",
+    "lastActiveAt": "2026-12-28T12:56:01.084Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1368,7 +1443,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1376,8 +1451,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%ae%d9%84%d9%8a%d9%81%d8%a9-%d8%a7%d9%84%d8%b7%d9%86%d9%8a%d8%ac%d9%8a/",
     "stationUuid": "e1d3fe4b-11fa-4609-9379-47b44918bcca",
-    "checkedAt": "2026-12-21T11:48:00.240Z",
-    "lastActiveAt": "2026-12-21T11:48:00.240Z",
+    "checkedAt": "2026-12-28T12:56:01.109Z",
+    "lastActiveAt": "2026-12-28T12:56:01.109Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1391,7 +1466,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1399,8 +1474,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%ad%d9%85%d9%88%d8%af-%d8%b9%d9%84%d9%8a-%d8%a7%d9%84%d8%a8%d9%86%d8%a7/",
     "stationUuid": "7184ad14-e76f-4828-aac2-9b9acf3079d4",
-    "checkedAt": "2026-12-21T11:48:00.250Z",
-    "lastActiveAt": "2026-12-21T11:48:00.250Z",
+    "checkedAt": "2026-12-28T12:56:01.111Z",
+    "lastActiveAt": "2026-12-28T12:56:01.111Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1414,7 +1489,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1422,8 +1497,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d8%b9%d9%81%d8%a7%d8%b3%d9%8a/",
     "stationUuid": "6540faa8-1336-4393-b557-be9148869282",
-    "checkedAt": "2026-12-21T11:48:00.255Z",
-    "lastActiveAt": "2026-12-21T11:48:00.255Z",
+    "checkedAt": "2026-12-28T12:56:01.119Z",
+    "lastActiveAt": "2026-12-28T12:56:01.119Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1437,7 +1512,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1445,8 +1520,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b7%d8%a8%d9%84%d8%a7%d9%88%d9%8a/",
     "stationUuid": "578f896c-cad6-4252-9226-58c7fd7ef01f",
-    "checkedAt": "2026-12-21T11:48:00.260Z",
-    "lastActiveAt": "2026-12-21T11:48:00.260Z",
+    "checkedAt": "2026-12-28T12:56:01.129Z",
+    "lastActiveAt": "2026-12-28T12:56:01.129Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1460,7 +1535,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1468,8 +1543,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d9%84%d8%ad%d9%8a%d8%af%d8%a7%d9%86/",
     "stationUuid": "1303fa26-f1bd-4c27-8fd1-e8975895e462",
-    "checkedAt": "2026-12-21T11:48:00.268Z",
-    "lastActiveAt": "2026-12-21T11:48:00.268Z",
+    "checkedAt": "2026-12-28T12:56:01.137Z",
+    "lastActiveAt": "2026-12-28T12:56:01.137Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1483,7 +1558,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1491,8 +1566,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%85%d8%ad%d9%85%d8%af-%d8%a3%d9%8a%d9%88%d8%a8/",
     "stationUuid": "5fb11f2a-8027-46ae-a2c9-5bfe5e0734a2",
-    "checkedAt": "2026-12-21T11:48:00.313Z",
-    "lastActiveAt": "2026-12-21T11:48:00.313Z",
+    "checkedAt": "2026-12-28T12:56:01.151Z",
+    "lastActiveAt": "2026-12-28T12:56:01.151Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1506,7 +1581,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1514,8 +1589,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d8%a8%d8%b1%d9%8a%d9%84/",
     "stationUuid": "8efa4e37-cdf2-47d8-b397-43dcef27ea2b",
-    "checkedAt": "2026-12-21T11:48:00.325Z",
-    "lastActiveAt": "2026-12-21T11:48:00.325Z",
+    "checkedAt": "2026-12-28T12:56:01.161Z",
+    "lastActiveAt": "2026-12-28T12:56:01.161Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1529,7 +1604,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1537,8 +1612,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d8%af%d9%8a%d9%82-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d8%a7%d9%88%d9%8a/",
     "stationUuid": "5c11eae5-1ab7-4bc4-9024-7003183dab13",
-    "checkedAt": "2026-12-21T11:48:00.732Z",
-    "lastActiveAt": "2026-12-21T11:48:00.732Z",
+    "checkedAt": "2026-12-28T12:56:01.589Z",
+    "lastActiveAt": "2026-12-28T12:56:01.589Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1552,7 +1627,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1560,8 +1635,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%b5%d8%b7%d9%81%d9%89-%d8%a5%d8%b3%d9%85%d8%a7%d8%b9%d9%8a%d9%84/",
     "stationUuid": "aab8cf39-c021-4248-98fb-7c55152457f3",
-    "checkedAt": "2026-12-21T11:48:00.742Z",
-    "lastActiveAt": "2026-12-21T11:48:00.742Z",
+    "checkedAt": "2026-12-28T12:56:01.599Z",
+    "lastActiveAt": "2026-12-28T12:56:01.599Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1575,7 +1650,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1583,8 +1658,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%86%d8%a7%d8%b5%d8%b1-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d9%85%d9%8a/",
     "stationUuid": "cfd4b53e-e4b2-47af-9678-3d830dcec85d",
-    "checkedAt": "2026-12-21T11:48:00.763Z",
-    "lastActiveAt": "2026-12-21T11:48:00.763Z",
+    "checkedAt": "2026-12-28T12:56:01.603Z",
+    "lastActiveAt": "2026-12-28T12:56:01.603Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1598,7 +1673,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1606,8 +1681,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d8%b3%d8%aa%d9%85%d8%b9-%d8%a5%d9%84%d9%89-%d8%aa%d9%84%d8%a7%d9%88%d8%a9-%d9%85%d9%85%d9%8a%d8%b2%d8%a9-%d9%84%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%b1%d8%aa%d9%84-%d8%a8%d8%b5/",
     "stationUuid": "cac87fa5-4654-40c2-871b-7d2c266a4e1a",
-    "checkedAt": "2026-12-21T11:48:00.767Z",
-    "lastActiveAt": "2026-12-21T11:48:00.767Z",
+    "checkedAt": "2026-12-28T12:56:01.609Z",
+    "lastActiveAt": "2026-12-28T12:56:01.609Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1621,7 +1696,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1629,8 +1704,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b3%d8%b9%d8%af-%d8%a7%d9%84%d8%ba%d8%a7%d9%85%d8%af%d9%8a/",
     "stationUuid": "d3fbfdc1-597b-4d72-85a2-f5514ed229ff",
-    "checkedAt": "2026-12-21T11:48:00.769Z",
-    "lastActiveAt": "2026-12-21T11:48:00.769Z",
+    "checkedAt": "2026-12-28T12:56:01.651Z",
+    "lastActiveAt": "2026-12-28T12:56:01.651Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1644,7 +1719,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1652,8 +1727,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b3%d8%b9%d9%88%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%85/",
     "stationUuid": "828f1d85-4304-4634-af26-2877a42c1e9e",
-    "checkedAt": "2026-12-21T11:48:00.821Z",
-    "lastActiveAt": "2026-12-21T11:48:00.821Z",
+    "checkedAt": "2026-12-28T12:56:01.654Z",
+    "lastActiveAt": "2026-12-28T12:56:01.654Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1667,7 +1742,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1675,8 +1750,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b4%d8%a7%d9%8a%d8%b9-%d8%a7%d9%84%d8%aa%d9%85%d9%8a%d9%85%d9%8a/",
     "stationUuid": "bbd7ce96-53f7-42de-a2c4-fe4329922aeb",
-    "checkedAt": "2026-12-21T11:48:00.826Z",
-    "lastActiveAt": "2026-12-21T11:48:00.826Z",
+    "checkedAt": "2026-12-28T12:56:01.656Z",
+    "lastActiveAt": "2026-12-28T12:56:01.656Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1690,7 +1765,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1698,8 +1773,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%aa%d9%88%d9%81%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%a7%d9%8a%d8%ba/",
     "stationUuid": "3ed16327-63ab-466a-9e3c-da03cde0159e",
-    "checkedAt": "2026-12-21T11:48:00.840Z",
-    "lastActiveAt": "2026-12-21T11:48:00.840Z",
+    "checkedAt": "2026-12-28T12:56:01.658Z",
+    "lastActiveAt": "2026-12-28T12:56:01.658Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1713,7 +1788,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1721,8 +1796,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%88%d8%af%d9%8a%d8%b9-%d8%a7%d9%84%d9%8a%d9%85%d9%86%d9%8a/",
     "stationUuid": "2cad3c1f-d425-45fc-bf91-e30acf81775f",
-    "checkedAt": "2026-12-21T11:48:01.316Z",
-    "lastActiveAt": "2026-12-21T11:48:01.316Z",
+    "checkedAt": "2026-12-28T12:56:02.069Z",
+    "lastActiveAt": "2026-12-28T12:56:02.069Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1736,7 +1811,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1744,8 +1819,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%8a%d8%a7%d8%b3%d8%b1-%d8%a7%d9%84%d8%af%d9%88%d8%b3%d8%b1%d9%8a/",
     "stationUuid": "b4ae5625-2755-4220-99c7-b3ba0cc0b2d3",
-    "checkedAt": "2026-12-21T11:48:01.358Z",
-    "lastActiveAt": "2026-12-21T11:48:01.358Z",
+    "checkedAt": "2026-12-28T12:56:02.079Z",
+    "lastActiveAt": "2026-12-28T12:56:02.079Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1759,7 +1834,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1767,8 +1842,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b2%d9%83%d9%8a-%d8%af%d8%a7%d8%ba%d8%b3%d8%aa%d8%a7%d9%86%d9%8a-%d8%ad%d9%81%d8%b5/",
     "stationUuid": "32de1fff-9ca9-4216-8d37-e3147c954333",
-    "checkedAt": "2026-12-21T11:48:01.373Z",
-    "lastActiveAt": "2026-12-21T11:48:01.373Z",
+    "checkedAt": "2026-12-28T12:56:02.084Z",
+    "lastActiveAt": "2026-12-28T12:56:02.084Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1782,7 +1857,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1790,8 +1865,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%8a%d9%88%d8%b3%d9%81-%d8%a8%d9%86-%d9%86%d9%88%d8%ad-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%b2%d9%8a/",
     "stationUuid": "c8f67397-4584-486d-8db3-9188ed238872",
-    "checkedAt": "2026-12-21T11:48:01.413Z",
-    "lastActiveAt": "2026-12-21T11:48:01.413Z",
+    "checkedAt": "2026-12-28T12:56:02.156Z",
+    "lastActiveAt": "2026-12-28T12:56:02.156Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1805,7 +1880,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1813,8 +1888,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d9%8a%d8%a1-%d9%85%d8%ac%d8%af%d9%8a-%d8%a7%d9%84%d8%a8%d9%84%d8%aa%d8%a7%d8%ac%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d8%a8/",
     "stationUuid": "92e2a1ff-c88d-46cf-8801-4c459c7ffa79",
-    "checkedAt": "2026-12-21T11:48:01.415Z",
-    "lastActiveAt": "2026-12-21T11:48:01.415Z",
+    "checkedAt": "2026-12-28T12:56:02.160Z",
+    "lastActiveAt": "2026-12-28T12:56:02.160Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1828,7 +1903,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1836,8 +1911,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d9%86%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%b1%d9%88%d8%ad/",
     "stationUuid": "bb19e7e9-4740-40ef-8941-b9fc8f1ed360",
-    "checkedAt": "2026-12-21T11:48:01.418Z",
-    "lastActiveAt": "2026-12-21T11:48:01.418Z",
+    "checkedAt": "2026-12-28T12:56:02.164Z",
+    "lastActiveAt": "2026-12-28T12:56:02.164Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1851,7 +1926,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1859,8 +1934,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d9%8a%d8%a1-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d8%b1%d8%b4%d9%8a%d8%af-%d8%b5%d9%88%d9%81%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%b4%d8%b9%d8%a8%d8%a9/",
     "stationUuid": "8a3aff15-f050-498c-ad3d-600e82fced74",
-    "checkedAt": "2026-12-21T11:48:01.444Z",
-    "lastActiveAt": "2026-12-21T11:48:01.444Z",
+    "checkedAt": "2026-12-28T12:56:02.176Z",
+    "lastActiveAt": "2026-12-28T12:56:02.176Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1874,7 +1949,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1882,8 +1957,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b1%d8%b4%d9%8a%d8%af-%d8%b5%d9%88%d9%81%d9%8a-%d8%a3%d8%a8%d9%8a-%d8%a7%d9%84%d8%ad%d8%a7%d8%b1%d8%ab/",
     "stationUuid": "57796c54-d949-4485-8c57-12a5c49044d9",
-    "checkedAt": "2026-12-21T11:48:01.823Z",
-    "lastActiveAt": "2026-12-21T11:48:01.823Z",
+    "checkedAt": "2026-12-28T12:56:02.210Z",
+    "lastActiveAt": "2026-12-28T12:56:02.210Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1897,7 +1972,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1905,8 +1980,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d9%84%d8%a7%d9%88%d8%a9-%d9%84%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b1%d8%b4%d9%8a%d8%af-%d8%b5%d9%88%d9%81%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84/",
     "stationUuid": "3e82bb25-e975-43a8-abd2-fd0625ae1969",
-    "checkedAt": "2026-12-21T11:48:02.317Z",
-    "lastActiveAt": "2026-12-21T11:48:02.317Z",
+    "checkedAt": "2026-12-28T12:56:03.011Z",
+    "lastActiveAt": "2026-12-28T12:56:03.011Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1920,7 +1995,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1928,8 +2003,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d8%ad-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b2%d8%a8%d9%8a%d8%b1-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a/",
     "stationUuid": "2b6b3f97-8e7e-4216-ab12-194f7be13bd5",
-    "checkedAt": "2026-12-21T11:48:02.321Z",
-    "lastActiveAt": "2026-12-21T11:48:02.321Z",
+    "checkedAt": "2026-12-28T12:56:03.013Z",
+    "lastActiveAt": "2026-12-28T12:56:03.013Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1943,7 +2018,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1951,8 +2026,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d9%86%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%af/",
     "stationUuid": "50aa20b3-3eec-44c1-bf8d-d8b3f447fa2d",
-    "checkedAt": "2026-12-21T11:48:02.333Z",
-    "lastActiveAt": "2026-12-21T11:48:02.333Z",
+    "checkedAt": "2026-12-28T12:56:03.026Z",
+    "lastActiveAt": "2026-12-28T12:56:03.026Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1966,7 +2041,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1974,8 +2049,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b1%d8%b4%d9%8a%d8%af-%d8%b5%d9%88%d9%81%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84/",
     "stationUuid": "f6b54f86-e417-467d-af35-9221382ada77",
-    "checkedAt": "2026-12-21T11:48:02.349Z",
-    "lastActiveAt": "2026-12-21T11:48:02.349Z",
+    "checkedAt": "2026-12-28T12:56:03.041Z",
+    "lastActiveAt": "2026-12-28T12:56:03.041Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -1989,7 +2064,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -1997,8 +2072,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d9%86%d9%8a/",
     "stationUuid": "9a4740ae-6ff2-43be-9681-3bde60eeac17",
-    "checkedAt": "2026-12-21T11:48:02.370Z",
-    "lastActiveAt": "2026-12-21T11:48:02.370Z",
+    "checkedAt": "2026-12-28T12:56:03.056Z",
+    "lastActiveAt": "2026-12-28T12:56:03.056Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2012,7 +2087,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2020,8 +2095,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d9%84%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b1%d8%b4%d9%8a%d8%af-%d8%b5%d9%88%d9%81%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%ae%d9%84/",
     "stationUuid": "b7387a1e-f7b9-4812-a470-e9ff36b0a4c2",
-    "checkedAt": "2026-12-21T11:48:02.373Z",
-    "lastActiveAt": "2026-12-21T11:48:02.373Z",
+    "checkedAt": "2026-12-28T12:56:03.067Z",
+    "lastActiveAt": "2026-12-28T12:56:03.067Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2036,7 +2111,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2045,8 +2120,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%a3%d8%ad%d9%85%d8%af-%d8%ae%d8%b6%d8%b1-%d8%a7%d9%84%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a/",
     "stationUuid": "5d900f6f-c7f3-4510-b655-7fd9beeaeaa4",
-    "checkedAt": "2026-12-21T11:48:02.413Z",
-    "lastActiveAt": "2026-12-21T11:48:02.413Z",
+    "checkedAt": "2026-12-28T12:56:03.073Z",
+    "lastActiveAt": "2026-12-28T12:56:03.073Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2060,7 +2135,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2068,8 +2143,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d9%84%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%a7%d9%84%d8%af%d9%88%d9%83%d8%a7%d9%84%d9%8a-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%82%d8%a7%d9%84/",
     "stationUuid": "3ddbf765-a152-49a5-924d-42e044e554f4",
-    "checkedAt": "2026-12-21T11:48:02.429Z",
-    "lastActiveAt": "2026-12-21T11:48:02.429Z",
+    "checkedAt": "2026-12-28T12:56:03.080Z",
+    "lastActiveAt": "2026-12-28T12:56:03.080Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2083,7 +2158,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2091,8 +2166,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%b9%d9%84%d9%8a-%d8%a7%d9%84%d8%ad%d8%b0%d9%8a%d9%81%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%82%d8%a7%d9%84%d9%88%d9%86/",
     "stationUuid": "499d998f-e268-4202-9430-4f0e4bce3a9c",
-    "checkedAt": "2026-12-21T11:48:02.862Z",
-    "lastActiveAt": "2026-12-21T11:48:02.862Z",
+    "checkedAt": "2026-12-28T12:56:03.512Z",
+    "lastActiveAt": "2026-12-28T12:56:03.512Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2106,7 +2181,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2114,8 +2189,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%ad%d9%85%d9%88%d8%af-%d8%ae%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%ad%d8%b5%d8%b1%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%82/",
     "stationUuid": "69911fb2-ace8-414e-83fa-04458ecc66f8",
-    "checkedAt": "2026-12-21T11:48:02.917Z",
-    "lastActiveAt": "2026-12-21T11:48:02.917Z",
+    "checkedAt": "2026-12-28T12:56:03.522Z",
+    "lastActiveAt": "2026-12-28T12:56:03.522Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2129,7 +2204,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2137,8 +2212,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%85%d9%81%d8%aa%d8%a7%d8%ad-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b3%d9%84%d8%b7%d9%86%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a/",
     "stationUuid": "ae2b4031-3f6c-442a-b65f-152860ea8f6e",
-    "checkedAt": "2026-12-21T11:48:02.938Z",
-    "lastActiveAt": "2026-12-21T11:48:02.938Z",
+    "checkedAt": "2026-12-28T12:56:03.525Z",
+    "lastActiveAt": "2026-12-28T12:56:03.525Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2152,7 +2227,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2160,8 +2235,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%8a%d8%a7%d8%b3%d8%b1-%d8%a7%d9%84%d9%85%d8%b2%d8%b1%d9%88%d8%b9%d9%8a-%d8%b1%d9%88%d9%8a%d8%b3/",
     "stationUuid": "6bd06990-ea48-46b5-ac60-efb33f964b99",
-    "checkedAt": "2026-12-21T11:48:02.948Z",
-    "lastActiveAt": "2026-12-21T11:48:02.948Z",
+    "checkedAt": "2026-12-28T12:56:03.541Z",
+    "lastActiveAt": "2026-12-28T12:56:03.541Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2175,7 +2250,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2183,8 +2258,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%a8%d8%a7%d8%b3%d8%b7-%d8%b9%d8%a8%d8%af-%d8%a7%d9%84%d8%b5%d9%85%d8%af-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a/",
     "stationUuid": "af1da416-139c-411e-a41a-cca88f03aa58",
-    "checkedAt": "2026-12-21T11:48:02.951Z",
-    "lastActiveAt": "2026-12-21T11:48:02.951Z",
+    "checkedAt": "2026-12-28T12:56:03.546Z",
+    "lastActiveAt": "2026-12-28T12:56:03.546Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2198,7 +2273,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2206,8 +2281,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%a7%d9%84%d8%af%d9%88%d8%b3%d8%b1%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%88/",
     "stationUuid": "488286b4-729d-4ba6-8b39-34221750dfd5",
-    "checkedAt": "2026-12-21T11:48:02.959Z",
-    "lastActiveAt": "2026-12-21T11:48:02.959Z",
+    "checkedAt": "2026-12-28T12:56:03.551Z",
+    "lastActiveAt": "2026-12-28T12:56:03.551Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2221,7 +2296,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2229,8 +2304,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b7%d9%8a%d8%a8-%d8%ad%d9%85%d8%af%d8%a7%d9%86-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%88/",
     "stationUuid": "9d784c36-ad85-4b82-bbea-c9a843b6c7e4",
-    "checkedAt": "2026-12-21T11:48:02.969Z",
-    "lastActiveAt": "2026-12-21T11:48:02.969Z",
+    "checkedAt": "2026-12-28T12:56:03.565Z",
+    "lastActiveAt": "2026-12-28T12:56:03.565Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2244,7 +2319,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2252,8 +2327,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%85%d8%b5%d8%b7%d9%81%d9%89-%d8%ba%d8%b1%d8%a8%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%88%d8%b1%d8%b4/",
     "stationUuid": "377098c5-dadc-4019-952c-b68a1b9f8d75",
-    "checkedAt": "2026-12-21T11:48:03.018Z",
-    "lastActiveAt": "2026-12-21T11:48:03.018Z",
+    "checkedAt": "2026-12-28T12:56:03.596Z",
+    "lastActiveAt": "2026-12-28T12:56:03.596Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2267,7 +2342,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2275,8 +2350,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d8%b9%d9%85%d8%b1-%d8%a7%d9%84%d9%82%d8%b2%d8%a7%d8%a8%d8%b1%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%88%d8%b1%d8%b4/",
     "stationUuid": "5f0efbbb-5e95-4c59-8f10-ab3440016710",
-    "checkedAt": "2026-12-21T11:48:03.449Z",
-    "lastActiveAt": "2026-12-21T11:48:03.449Z",
+    "checkedAt": "2026-12-28T12:56:04.011Z",
+    "lastActiveAt": "2026-12-28T12:56:04.011Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2290,7 +2365,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2298,8 +2373,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d9%84%d9%84%d9%82%d8%a7%d8%b1%d8%a6-%d9%8a%d8%a7%d8%b3%d9%8a%d9%86-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a/",
     "stationUuid": "fa2f3d26-88b6-411b-b515-dd7b500ec174",
-    "checkedAt": "2026-12-21T11:48:03.453Z",
-    "lastActiveAt": "2026-12-21T11:48:03.453Z",
+    "checkedAt": "2026-12-28T12:56:04.016Z",
+    "lastActiveAt": "2026-12-28T12:56:04.016Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2313,7 +2388,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2321,8 +2396,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d9%8a%d9%88%d9%86-%d8%a7%d9%84%d9%83%d9%88%d8%b4%d9%8a-%d9%88%d8%b1%d8%b4/",
     "stationUuid": "97ce42cb-1560-41d3-85b4-a9affabc3ab4",
-    "checkedAt": "2026-12-21T11:48:03.461Z",
-    "lastActiveAt": "2026-12-21T11:48:03.461Z",
+    "checkedAt": "2026-12-28T12:56:04.024Z",
+    "lastActiveAt": "2026-12-28T12:56:04.024Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2336,7 +2411,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2344,8 +2419,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85%d8%ad%d9%85%d9%88%d8%af-%d8%ae%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%ad%d8%b5%d8%b1%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7/",
     "stationUuid": "a38fbfc9-3ccd-41c9-a680-84745fb1b508",
-    "checkedAt": "2026-12-21T11:48:03.518Z",
-    "lastActiveAt": "2026-12-21T11:48:03.518Z",
+    "checkedAt": "2026-12-28T12:56:04.031Z",
+    "lastActiveAt": "2026-12-28T12:56:04.031Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2360,7 +2435,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2369,8 +2444,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%b5%d8%a7%d9%84%d8%ad%d9%8a%d9%86/",
     "stationUuid": "26c1620c-e6e9-4210-b620-e20c4106c0e6",
-    "checkedAt": "2026-12-21T11:48:03.536Z",
-    "lastActiveAt": "2026-12-21T11:48:03.536Z",
+    "checkedAt": "2026-12-28T12:56:04.040Z",
+    "lastActiveAt": "2026-12-28T12:56:04.040Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2384,7 +2459,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2392,8 +2467,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d8%b1%d9%82%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9%d9%8a%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85/",
     "stationUuid": "f6525431-74d1-4357-a5ec-af5bc4ce4e10",
-    "checkedAt": "2026-12-21T11:48:03.543Z",
-    "lastActiveAt": "2026-12-21T11:48:03.543Z",
+    "checkedAt": "2026-12-28T12:56:04.061Z",
+    "lastActiveAt": "2026-12-28T12:56:04.061Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2408,7 +2483,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2417,8 +2492,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a/",
     "stationUuid": "8ca659e7-d615-4fd1-a5a3-d2da87eb561c",
-    "checkedAt": "2026-12-21T11:48:03.547Z",
-    "lastActiveAt": "2026-12-21T11:48:03.547Z",
+    "checkedAt": "2026-12-28T12:56:04.062Z",
+    "lastActiveAt": "2026-12-28T12:56:04.062Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2433,7 +2508,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2442,8 +2517,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d9%85%d9%86-31-%d8%a5%d9%84%d9%89-58/",
     "stationUuid": "c53d845c-efa2-4c90-80d6-94c1a872a6de",
-    "checkedAt": "2026-12-21T11:48:03.565Z",
-    "lastActiveAt": "2026-12-21T11:48:03.565Z",
+    "checkedAt": "2026-12-28T12:56:04.506Z",
+    "lastActiveAt": "2026-12-28T12:56:04.506Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2458,7 +2533,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2467,8 +2542,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d9%85%d9%86-58-%d8%a5%d9%84%d9%89-62/",
     "stationUuid": "ece752af-115d-4a8d-beb5-f0241b541ac8",
-    "checkedAt": "2026-12-21T11:48:04.336Z",
-    "lastActiveAt": "2026-12-21T11:48:04.336Z",
+    "checkedAt": "2026-12-28T12:56:04.514Z",
+    "lastActiveAt": "2026-12-28T12:56:04.514Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2483,7 +2558,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2492,8 +2567,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d9%85%d9%86-63-%d8%a5%d9%84%d9%89-94/",
     "stationUuid": "b9c14ee3-1eb6-4d46-b38e-03a64231d881",
-    "checkedAt": "2026-12-21T11:48:04.349Z",
-    "lastActiveAt": "2026-12-21T11:48:04.349Z",
+    "checkedAt": "2026-12-28T12:56:04.523Z",
+    "lastActiveAt": "2026-12-28T12:56:04.523Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2508,7 +2583,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2517,8 +2592,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d9%85%d8%b3%d9%84%d9%85-%d9%85%d9%86-1-%d8%a5%d9%84%d9%89-15/",
     "stationUuid": "f7c4322a-42c2-4a23-8dfd-d3158ab992b8",
-    "checkedAt": "2026-12-21T11:48:04.353Z",
-    "lastActiveAt": "2026-12-21T11:48:04.353Z",
+    "checkedAt": "2026-12-28T12:56:04.536Z",
+    "lastActiveAt": "2026-12-28T12:56:04.536Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2533,7 +2608,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2542,8 +2617,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d9%85%d8%b3%d9%84%d9%85-%d9%85%d9%86-16-%d8%a5%d9%84%d9%89-34/",
     "stationUuid": "8a179265-77e5-4e31-ad8f-21d27c065f45",
-    "checkedAt": "2026-12-21T11:48:04.355Z",
-    "lastActiveAt": "2026-12-21T11:48:04.355Z",
+    "checkedAt": "2026-12-28T12:56:04.540Z",
+    "lastActiveAt": "2026-12-28T12:56:04.540Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2558,7 +2633,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2567,8 +2642,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d9%85%d8%b3%d9%84%d9%85-%d9%85%d9%86-35-%d8%a5%d9%84%d9%89-55/",
     "stationUuid": "a03baf8f-8177-4c6c-bda7-8de9d6d9f60e",
-    "checkedAt": "2026-12-21T11:48:04.360Z",
-    "lastActiveAt": "2026-12-21T11:48:04.360Z",
+    "checkedAt": "2026-12-28T12:56:04.552Z",
+    "lastActiveAt": "2026-12-28T12:56:04.552Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2583,7 +2658,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2592,8 +2667,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a3%d8%a8%d9%8a-%d8%af%d8%a7%d9%88%d8%af-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b7%d9%87%d8%a7%d8%b1%d8%a9-%d8%a5%d9%84%d9%89-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84/",
     "stationUuid": "79c43883-88ad-4517-b032-3454962f0024",
-    "checkedAt": "2026-12-21T11:48:04.372Z",
-    "lastActiveAt": "2026-12-21T11:48:04.372Z",
+    "checkedAt": "2026-12-28T12:56:04.562Z",
+    "lastActiveAt": "2026-12-28T12:56:04.562Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2608,7 +2683,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2617,8 +2692,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a3%d8%a8%d9%8a-%d8%af%d8%a7%d9%88%d8%af-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%84%d9%82%d8%b7%d8%a9-%d8%a5%d9%84%d9%89-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%a8/",
     "stationUuid": "a985c8f0-3105-4a2d-9479-3f6637d47d05",
-    "checkedAt": "2026-12-21T11:48:04.412Z",
-    "lastActiveAt": "2026-12-21T11:48:04.412Z",
+    "checkedAt": "2026-12-28T12:56:05.107Z",
+    "lastActiveAt": "2026-12-28T12:56:05.107Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2633,7 +2708,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2642,8 +2717,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a3%d8%a8%d9%8a-%d8%af%d8%a7%d9%88%d8%af-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%a5%d8%ac%d8%a7%d8%b2%d8%a9-%d8%a5%d9%84%d9%89-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84/",
     "stationUuid": "307d2915-f882-49d4-86bf-ce7f4a365625",
-    "checkedAt": "2026-12-21T11:48:04.421Z",
-    "lastActiveAt": "2026-12-21T11:48:04.421Z",
+    "checkedAt": "2026-12-28T12:56:05.208Z",
+    "lastActiveAt": "2026-12-28T12:56:05.208Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2658,7 +2733,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2667,8 +2742,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a7%d9%84%d8%af%d8%a7%d8%b1%d9%85%d9%8a/",
     "stationUuid": "49d1b1e2-7da4-4b6c-a95b-3129fd4afe2e",
-    "checkedAt": "2026-12-21T11:48:04.826Z",
-    "lastActiveAt": "2026-12-21T11:48:04.826Z",
+    "checkedAt": "2026-12-28T12:56:05.222Z",
+    "lastActiveAt": "2026-12-28T12:56:05.222Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2683,7 +2758,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2692,8 +2767,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%a6%d9%8a-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b7%d9%87%d8%a7%d8%b1%d8%a9-%d8%a5%d9%84%d9%89-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b5%d9%84/",
     "stationUuid": "8afef0f2-0a40-47ec-976b-92a0095fa8fb",
-    "checkedAt": "2026-12-21T11:48:04.833Z",
-    "lastActiveAt": "2026-12-21T11:48:04.833Z",
+    "checkedAt": "2026-12-28T12:56:05.233Z",
+    "lastActiveAt": "2026-12-28T12:56:05.233Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2708,7 +2783,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2717,8 +2792,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%a6%d9%8a-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d9%82%d9%8a%d8%a7%d9%85-%d8%a7%d9%84%d9%84%d9%8a%d9%84-%d9%88%d8%aa%d8%b7%d9%88%d8%b9-%d8%a7%d9%84/",
     "stationUuid": "c9d8973b-1332-424e-bece-0fc2e0a10b1a",
-    "checkedAt": "2026-12-21T11:48:04.845Z",
-    "lastActiveAt": "2026-12-21T11:48:04.845Z",
+    "checkedAt": "2026-12-28T12:56:05.243Z",
+    "lastActiveAt": "2026-12-28T12:56:05.243Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2733,7 +2808,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2742,8 +2817,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a7%d9%84%d9%86%d8%b3%d8%a7%d8%a6%d9%8a-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%81%d8%b1%d8%b9-%d9%88%d8%a7%d9%84%d8%b9%d8%aa%d9%8a%d8%b1%d8%a9-%d8%a5%d9%84%d9%89/",
     "stationUuid": "af343bff-f7d9-4a47-9f4e-e7862acc8d8a",
-    "checkedAt": "2026-12-21T11:48:04.859Z",
-    "lastActiveAt": "2026-12-21T11:48:04.859Z",
+    "checkedAt": "2026-12-28T12:56:05.246Z",
+    "lastActiveAt": "2026-12-28T12:56:05.246Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2758,7 +2833,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2767,8 +2842,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a7%d8%a8%d9%86-%d9%85%d8%a7%d8%ac%d9%87-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b4%d9%81%d8%b9%d8%a9/",
     "stationUuid": "8148ff2a-76c5-41a5-879b-6c5135cfbc94",
-    "checkedAt": "2026-12-21T11:48:04.946Z",
-    "lastActiveAt": "2026-12-21T11:48:04.946Z",
+    "checkedAt": "2026-12-28T12:56:05.252Z",
+    "lastActiveAt": "2026-12-28T12:56:05.252Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2783,7 +2858,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -2792,8 +2867,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b3%d9%86%d9%86-%d8%a7%d8%a8%d9%86-%d9%85%d8%a7%d8%ac%d9%87-%d9%85%d9%86-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d9%84%d9%82%d8%b7%d8%a9-%d8%a5%d9%84%d9%89-%d9%83%d8%aa%d8%a7%d8%a8-%d8%a7%d9%84%d8%b2/",
     "stationUuid": "4a07cf7f-54d5-49b9-bcd9-23790a6f384f",
-    "checkedAt": "2026-12-21T11:48:04.955Z",
-    "lastActiveAt": "2026-12-21T11:48:04.955Z",
+    "checkedAt": "2026-12-28T12:56:05.256Z",
+    "lastActiveAt": "2026-12-28T12:56:05.256Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2807,7 +2882,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2815,8 +2890,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%8a%d8%b3%d8%b1-%d9%85%d8%b5%d8%ad%d9%88%d8%a8%d9%8b%d8%a7-%d8%a8%d8%aa%d9%84%d8%a7%d9%88%d8%a9-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%85/",
     "stationUuid": "52c547ab-0b43-406e-8b23-a67d1767703b",
-    "checkedAt": "2026-12-21T11:48:04.960Z",
-    "lastActiveAt": "2026-12-21T11:48:04.960Z",
+    "checkedAt": "2026-12-28T12:56:05.734Z",
+    "lastActiveAt": "2026-12-28T12:56:05.734Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2830,7 +2905,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2838,8 +2913,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1%d8%a7%d9%88%d9%8a/",
     "stationUuid": "fd3f1605-fbaa-44a3-b4e1-9129ae6fede6",
-    "checkedAt": "2026-12-21T11:48:05.015Z",
-    "lastActiveAt": "2026-12-21T11:48:05.015Z",
+    "checkedAt": "2026-12-28T12:56:05.745Z",
+    "lastActiveAt": "2026-12-28T12:56:05.745Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2853,7 +2928,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2861,8 +2936,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d8%b9%d8%af%d9%8a/",
     "stationUuid": "5f349a7d-94f4-45c3-8380-1b69eac98591",
-    "checkedAt": "2026-12-21T11:48:06.034Z",
-    "lastActiveAt": "2026-12-21T11:48:06.034Z",
+    "checkedAt": "2026-12-28T12:56:05.748Z",
+    "lastActiveAt": "2026-12-28T12:56:05.748Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2876,7 +2951,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2884,8 +2959,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d9%85%d8%b9%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%a7%d9%84%d8%a2%d8%b3/",
     "stationUuid": "785e2b4f-8a3c-433f-afd6-6b5ff8dd9f3e",
-    "checkedAt": "2026-12-21T11:48:06.045Z",
-    "lastActiveAt": "2026-12-21T11:48:06.045Z",
+    "checkedAt": "2026-12-28T12:56:05.757Z",
+    "lastActiveAt": "2026-12-28T12:56:05.757Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2899,7 +2974,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2907,8 +2982,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d9%85%d8%b9%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%a7%d9%84%d8%a3%d8%b0/",
     "stationUuid": "479e43d7-902b-4240-92a2-1bd3a29f4799",
-    "checkedAt": "2026-12-21T11:48:06.050Z",
-    "lastActiveAt": "2026-12-21T11:48:06.050Z",
+    "checkedAt": "2026-12-28T12:56:05.761Z",
+    "lastActiveAt": "2026-12-28T12:56:05.761Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2922,7 +2997,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2930,8 +3005,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a8%d9%86%d8%ba%d8%a7%d9%84%d9%8a%d8%a9/",
     "stationUuid": "09eadfed-8f18-4511-88c8-18bff2871f54",
-    "checkedAt": "2026-12-21T11:48:06.071Z",
-    "lastActiveAt": "2026-12-21T11:48:06.071Z",
+    "checkedAt": "2026-12-28T12:56:05.770Z",
+    "lastActiveAt": "2026-12-28T12:56:05.770Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2945,7 +3020,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2953,8 +3028,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a8%d9%88%d8%b3%d9%86%d9%8a%d8%a9/",
     "stationUuid": "a510bb64-c030-4adc-9b86-ec0374585e74",
-    "checkedAt": "2026-12-21T11:48:06.114Z",
-    "lastActiveAt": "2026-12-21T11:48:06.114Z",
+    "checkedAt": "2026-12-28T12:56:05.780Z",
+    "lastActiveAt": "2026-12-28T12:56:05.780Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2968,7 +3043,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -2976,8 +3051,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9/",
     "stationUuid": "6b45e28d-1aeb-42c6-973c-688c46f3efcc",
-    "checkedAt": "2026-12-21T11:48:06.118Z",
-    "lastActiveAt": "2026-12-21T11:48:06.118Z",
+    "checkedAt": "2026-12-28T12:56:05.818Z",
+    "lastActiveAt": "2026-12-28T12:56:05.818Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -2995,8 +3070,8 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "77490b9d-28c9-4b50-b7c2-03f9b8bb3e81",
-    "checkedAt": "2026-12-21T11:48:06.125Z",
-    "lastActiveAt": "2026-12-21T11:48:06.125Z",
+    "checkedAt": "2026-12-28T12:56:06.350Z",
+    "lastActiveAt": "2026-12-28T12:56:06.350Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3014,8 +3089,8 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "7981abce-d7ac-4f74-8245-db92a8eeb438",
-    "checkedAt": "2026-12-21T11:48:06.134Z",
-    "lastActiveAt": "2026-12-21T11:48:06.134Z",
+    "checkedAt": "2026-12-28T12:56:06.354Z",
+    "lastActiveAt": "2026-12-28T12:56:06.354Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3029,7 +3104,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3037,66 +3112,10 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d9%85%d8%b9%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%a7%d9%84%d9%87%d9%88/",
     "stationUuid": "c627c3c7-b8e0-407b-a38e-77491b813abe",
-    "checkedAt": "2026-12-21T11:48:06.228Z",
-    "lastActiveAt": "2026-12-21T11:48:06.228Z",
+    "checkedAt": "2026-12-28T12:56:06.363Z",
+    "lastActiveAt": "2026-12-28T12:56:06.363Z",
     "status": 200,
     "contentType": "audio/mpeg"
-  },
-  {
-    "name": "Quran Radio راديو القرآن - Kuwait الكويت",
-    "url": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3",
-    "country": "KW",
-    "type": "egypt",
-    "tags": [
-      "egypt",
-      "islam",
-      "islamic",
-      "islam🕋",
-      "kuwait الكويت",
-      "quran",
-      "quran radio",
-      "saudi",
-      "راديو القرآن"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "arabic,العربية,عربي",
-    "favicon": "https://mp3islam.com/favicon.ico",
-    "homepage": "https://mp3islam.com/",
-    "stationUuid": "4ce99c8e-47bd-4d4d-896b-e9d5310384d3",
-    "checkedAt": "2026-12-21T11:48:06.513Z",
-    "lastActiveAt": "2026-12-21T11:48:06.513Z",
-    "status": 200,
-    "contentType": "audio/aacp"
-  },
-  {
-    "name": "Quran Radio راديو القرآن - Mishary Alafasy - مشاري العفاسي",
-    "url": "https://radio.mp3islam.com/listen/mishary/radio.mp3",
-    "country": "KW",
-    "type": "egypt",
-    "tags": [
-      "egypt",
-      "islam",
-      "islamic",
-      "kuwait",
-      "mishary alafasy",
-      "quran",
-      "quran radio",
-      "saudi",
-      "القرآن",
-      "راديو القرآن",
-      "مشاري العفاسي"
-    ],
-    "codec": "AAC+",
-    "bitrate": 64,
-    "language": "arabic,العربية,عربي",
-    "favicon": "https://radio.mp3islam.com/listen/mishary/radio.mp3",
-    "homepage": "https://mp3islam.com/",
-    "stationUuid": "e1affe77-8021-424b-ad88-d648919f17fe",
-    "checkedAt": "2026-12-21T11:48:06.532Z",
-    "lastActiveAt": "2026-12-21T11:48:06.532Z",
-    "status": 200,
-    "contentType": "audio/aacp"
   },
   {
     "name": "40 Hadith Of An Nawawi in English",
@@ -3109,7 +3128,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3118,8 +3137,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/the-forty-hadith-of-imam-an-nawawi-audio/",
     "stationUuid": "ff0039df-9972-46ec-bac8-5ceddf447cf6",
-    "checkedAt": "2026-12-21T11:48:06.537Z",
-    "lastActiveAt": "2026-12-21T11:48:06.537Z",
+    "checkedAt": "2026-12-28T12:56:06.376Z",
+    "lastActiveAt": "2026-12-28T12:56:06.376Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3133,7 +3152,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3141,8 +3160,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2/",
     "stationUuid": "3fd606bc-d60a-4936-8778-3b685d78e228",
-    "checkedAt": "2026-12-21T11:48:06.552Z",
-    "lastActiveAt": "2026-12-21T11:48:06.552Z",
+    "checkedAt": "2026-12-28T12:56:06.389Z",
+    "lastActiveAt": "2026-12-28T12:56:06.389Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3157,7 +3176,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3166,8 +3185,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/jami-at-tirmidhi-audio-book-of-purification-book-of-clothing/",
     "stationUuid": "23e9c68f-ba88-4b7d-826d-75c49aabe0c8",
-    "checkedAt": "2026-12-21T11:48:06.563Z",
-    "lastActiveAt": "2026-12-21T11:48:06.563Z",
+    "checkedAt": "2026-12-28T12:56:06.415Z",
+    "lastActiveAt": "2026-12-28T12:56:06.415Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3182,7 +3201,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3191,8 +3210,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/jami-at-tirmidhi-audio/",
     "stationUuid": "7d1f4c75-5230-414e-8d91-60a8acfac882",
-    "checkedAt": "2026-12-21T11:48:06.596Z",
-    "lastActiveAt": "2026-12-21T11:48:06.596Z",
+    "checkedAt": "2026-12-28T12:56:06.419Z",
+    "lastActiveAt": "2026-12-28T12:56:06.419Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3207,7 +3226,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3216,8 +3235,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%ac%d8%a7%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d9%85%d8%b0%d9%8a-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d9%86-44-%d8%a5%d9%84%d9%89-46/",
     "stationUuid": "b94b4f2f-dba8-41d5-ab17-189388e4e18b",
-    "checkedAt": "2026-12-21T11:48:06.610Z",
-    "lastActiveAt": "2026-12-21T11:48:06.610Z",
+    "checkedAt": "2026-12-28T12:56:06.428Z",
+    "lastActiveAt": "2026-12-28T12:56:06.428Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3232,7 +3251,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3241,8 +3260,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/muwatta-malik-audio/",
     "stationUuid": "e77a7767-1364-4947-8fff-294574131c3a",
-    "checkedAt": "2026-12-21T11:48:06.722Z",
-    "lastActiveAt": "2026-12-21T11:48:06.722Z",
+    "checkedAt": "2026-12-28T12:56:07.946Z",
+    "lastActiveAt": "2026-12-28T12:56:07.946Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3257,7 +3276,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3266,8 +3285,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/riyad-us-saliheen-audio/",
     "stationUuid": "576b23f1-bfbe-4afc-9ee4-8513b9cd40d6",
-    "checkedAt": "2026-12-21T11:48:06.806Z",
-    "lastActiveAt": "2026-12-21T11:48:06.806Z",
+    "checkedAt": "2026-12-28T12:56:08.116Z",
+    "lastActiveAt": "2026-12-28T12:56:08.116Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3282,7 +3301,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3291,8 +3310,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d9%86-1-%d8%a5%d9%84%d9%89-33/",
     "stationUuid": "2e9a8f2b-2c1c-40e8-9bfa-a5a334469108",
-    "checkedAt": "2026-12-21T11:48:06.823Z",
-    "lastActiveAt": "2026-12-21T11:48:06.823Z",
+    "checkedAt": "2026-12-28T12:56:08.342Z",
+    "lastActiveAt": "2026-12-28T12:56:08.342Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3307,7 +3326,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3316,8 +3335,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d9%86-34-%d8%a5%d9%84%d9%89-62/",
     "stationUuid": "52892378-95ba-4d8b-9f20-0b47bc6184a7",
-    "checkedAt": "2026-12-21T11:48:07.028Z",
-    "lastActiveAt": "2026-12-21T11:48:07.028Z",
+    "checkedAt": "2026-12-28T12:56:08.348Z",
+    "lastActiveAt": "2026-12-28T12:56:08.348Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3332,7 +3351,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3341,8 +3360,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d9%86-63-%d8%a5%d9%84%d9%89-70/",
     "stationUuid": "4d7b93f7-8227-4ba5-a201-8e9546f93101",
-    "checkedAt": "2026-12-21T11:48:07.044Z",
-    "lastActiveAt": "2026-12-21T11:48:07.044Z",
+    "checkedAt": "2026-12-28T12:56:08.350Z",
+    "lastActiveAt": "2026-12-28T12:56:08.350Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3357,7 +3376,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3366,8 +3385,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d9%86-71-%d8%a5%d9%84%d9%89-97/",
     "stationUuid": "3482a318-b75b-4313-ad22-85ed56778451",
-    "checkedAt": "2026-12-21T11:48:07.058Z",
-    "lastActiveAt": "2026-12-21T11:48:07.058Z",
+    "checkedAt": "2026-12-28T12:56:08.353Z",
+    "lastActiveAt": "2026-12-28T12:56:08.353Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3382,7 +3401,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3391,8 +3410,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d9%85%d8%b3%d9%84%d9%85-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d9%86-1-%d8%a5%d9%84%d9%89-15/",
     "stationUuid": "36271a1b-bdbb-4590-80c5-6716b14eae2c",
-    "checkedAt": "2026-12-21T11:48:07.089Z",
-    "lastActiveAt": "2026-12-21T11:48:07.089Z",
+    "checkedAt": "2026-12-28T12:56:08.371Z",
+    "lastActiveAt": "2026-12-28T12:56:08.371Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3407,7 +3426,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3416,8 +3435,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/%d8%b5%d8%ad%d9%8a%d8%ad-%d9%85%d8%b3%d9%84%d9%85-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d9%86-16-%d8%a5%d9%84%d9%89-54/",
     "stationUuid": "eaafeff4-fde2-4ac0-bcb3-27e5f7700c6c",
-    "checkedAt": "2026-12-21T11:48:07.107Z",
-    "lastActiveAt": "2026-12-21T11:48:07.107Z",
+    "checkedAt": "2026-12-28T12:56:08.383Z",
+    "lastActiveAt": "2026-12-28T12:56:08.383Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3432,7 +3451,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3441,8 +3460,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-abu-dawud-audio-from-purification-marriage/",
     "stationUuid": "6f2051ed-e1ef-4510-8bd9-92702d266cc3",
-    "checkedAt": "2026-12-21T11:48:07.205Z",
-    "lastActiveAt": "2026-12-21T11:48:07.205Z",
+    "checkedAt": "2026-12-28T12:56:08.615Z",
+    "lastActiveAt": "2026-12-28T12:56:08.615Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3457,7 +3476,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3466,8 +3485,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-abu-dawud-audio-from-divorce-employments/",
     "stationUuid": "bf9cd3d9-8dbe-4f16-8e87-15fda3a102b6",
-    "checkedAt": "2026-12-21T11:48:07.290Z",
-    "lastActiveAt": "2026-12-21T11:48:07.290Z",
+    "checkedAt": "2026-12-28T12:56:08.624Z",
+    "lastActiveAt": "2026-12-28T12:56:08.624Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3482,7 +3501,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3491,8 +3510,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-abu-dawud-audio-from-the-judgments-etiquette/",
     "stationUuid": "44de5c92-b45a-492c-ac45-06ed59619031",
-    "checkedAt": "2026-12-21T11:48:07.307Z",
-    "lastActiveAt": "2026-12-21T11:48:07.307Z",
+    "checkedAt": "2026-12-28T12:56:08.836Z",
+    "lastActiveAt": "2026-12-28T12:56:08.836Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3507,7 +3526,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3516,8 +3535,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-an-nasai-audio-from-book-of-purification-voluntary-prayers/",
     "stationUuid": "ec51ddfb-6026-418d-8d4c-66760e8bdef5",
-    "checkedAt": "2026-12-21T11:48:07.524Z",
-    "lastActiveAt": "2026-12-21T11:48:07.524Z",
+    "checkedAt": "2026-12-28T12:56:08.848Z",
+    "lastActiveAt": "2026-12-28T12:56:08.848Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3532,7 +3551,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3541,8 +3560,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-an-nasai-audio-from-book-of-funerals-gift-on-condition/",
     "stationUuid": "27cfcefc-340c-4de8-828d-b38570af5af4",
-    "checkedAt": "2026-12-21T11:48:07.547Z",
-    "lastActiveAt": "2026-12-21T11:48:07.547Z",
+    "checkedAt": "2026-12-28T12:56:08.853Z",
+    "lastActiveAt": "2026-12-28T12:56:08.853Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3557,7 +3576,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3566,8 +3585,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-an-nasai-audio-from-book-of-umra-drinks/",
     "stationUuid": "bc46107d-be9a-4985-a3aa-c2bce806b680",
-    "checkedAt": "2026-12-21T11:48:07.556Z",
-    "lastActiveAt": "2026-12-21T11:48:07.556Z",
+    "checkedAt": "2026-12-28T12:56:08.857Z",
+    "lastActiveAt": "2026-12-28T12:56:08.857Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3582,7 +3601,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3591,8 +3610,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-ibn-majah-audio-from-purification-funerals/",
     "stationUuid": "fdb2493c-60e5-40ad-b7c7-c21a80f6bdb2",
-    "checkedAt": "2026-12-21T11:48:07.568Z",
-    "lastActiveAt": "2026-12-21T11:48:07.568Z",
+    "checkedAt": "2026-12-28T12:56:08.861Z",
+    "lastActiveAt": "2026-12-28T12:56:08.861Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3607,7 +3626,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3616,8 +3635,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-ibn-majah-audio-from-fasting-jihad/",
     "stationUuid": "af20b8bb-877d-4f68-8e63-e6de413c4af6",
-    "checkedAt": "2026-12-21T11:48:07.595Z",
-    "lastActiveAt": "2026-12-21T11:48:07.595Z",
+    "checkedAt": "2026-12-28T12:56:08.878Z",
+    "lastActiveAt": "2026-12-28T12:56:08.878Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3632,7 +3651,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sunnah"
     ],
     "codec": "MP3",
@@ -3641,8 +3660,8 @@
     "favicon": null,
     "homepage": "https://sunnah.global/sunan-ibn-majah-audio-from-hajj-medicine/",
     "stationUuid": "1f44ffc9-7ef7-466d-85fd-ebdd1fa05f72",
-    "checkedAt": "2026-12-21T11:48:07.720Z",
-    "lastActiveAt": "2026-12-21T11:48:07.720Z",
+    "checkedAt": "2026-12-28T12:56:09.098Z",
+    "lastActiveAt": "2026-12-28T12:56:09.098Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3656,7 +3675,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3664,8 +3683,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9/",
     "stationUuid": "2e3a486c-8307-4ecd-9d23-c04003a89b46",
-    "checkedAt": "2026-12-21T11:48:07.770Z",
-    "lastActiveAt": "2026-12-21T11:48:07.770Z",
+    "checkedAt": "2026-12-28T12:56:09.104Z",
+    "lastActiveAt": "2026-12-28T12:56:09.104Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3692,8 +3711,8 @@
     "favicon": "https://radio.mp3islam.com/api/station/5/art/91d5c1c715991eb0e3958d37-1678174382.jpg",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "5c04a6d1-2444-4ae1-8a2b-024cf9a0d033",
-    "checkedAt": "2026-12-21T11:48:07.806Z",
-    "lastActiveAt": "2026-12-21T11:48:07.806Z",
+    "checkedAt": "2026-12-28T12:56:09.332Z",
+    "lastActiveAt": "2026-12-28T12:56:09.332Z",
     "status": 200,
     "contentType": "audio/aacp"
   },
@@ -3707,7 +3726,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3715,8 +3734,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a8%d8%a7%d9%84%d9%81%d8%b1%d9%86%d8%b3%d9%8a%d8%a9/",
     "stationUuid": "16558134-747f-49ea-8688-3accfdd82cb9",
-    "checkedAt": "2026-12-21T11:48:08.034Z",
-    "lastActiveAt": "2026-12-21T11:48:08.034Z",
+    "checkedAt": "2026-12-28T12:56:09.336Z",
+    "lastActiveAt": "2026-12-28T12:56:09.336Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3730,7 +3749,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3738,8 +3757,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%81%d8%b1%d9%86%d8%b3%d9%8a%d8%a9/",
     "stationUuid": "4c955971-67d8-469d-8db5-260dbbe99121",
-    "checkedAt": "2026-12-21T11:48:08.037Z",
-    "lastActiveAt": "2026-12-21T11:48:08.037Z",
+    "checkedAt": "2026-12-28T12:56:09.341Z",
+    "lastActiveAt": "2026-12-28T12:56:09.341Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3753,7 +3772,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3761,8 +3780,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%81%d9%88%d9%84%d8%a7%d9%86%d9%8a%d8%a9/",
     "stationUuid": "9a166fa3-abc4-4d14-8fa6-8ba940665ffb",
-    "checkedAt": "2026-12-21T11:48:08.042Z",
-    "lastActiveAt": "2026-12-21T11:48:08.042Z",
+    "checkedAt": "2026-12-28T12:56:09.351Z",
+    "lastActiveAt": "2026-12-28T12:56:09.351Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3776,7 +3795,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3784,8 +3803,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a9/",
     "stationUuid": "07f5ed96-5c98-4908-b655-65c1c24539ea",
-    "checkedAt": "2026-12-21T11:48:08.045Z",
-    "lastActiveAt": "2026-12-21T11:48:08.045Z",
+    "checkedAt": "2026-12-28T12:56:09.362Z",
+    "lastActiveAt": "2026-12-28T12:56:09.362Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3799,7 +3818,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3807,8 +3826,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%8a%d9%88%d9%86%d8%a7%d9%86%d9%8a%d8%a9/",
     "stationUuid": "05ae0419-459c-489d-9928-b3ae6c053557",
-    "checkedAt": "2026-12-21T11:48:08.063Z",
-    "lastActiveAt": "2026-12-21T11:48:08.063Z",
+    "checkedAt": "2026-12-28T12:56:09.383Z",
+    "lastActiveAt": "2026-12-28T12:56:09.383Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3822,7 +3841,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3830,8 +3849,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%87%d9%86%d8%af%d9%8a%d8%a9/",
     "stationUuid": "8c81602b-88b4-40e0-bfb4-052de988376a",
-    "checkedAt": "2026-12-21T11:48:08.079Z",
-    "lastActiveAt": "2026-12-21T11:48:08.079Z",
+    "checkedAt": "2026-12-28T12:56:09.579Z",
+    "lastActiveAt": "2026-12-28T12:56:09.579Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3845,7 +3864,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3853,8 +3872,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d8%b1%d9%8a%d8%a9/",
     "stationUuid": "98115466-1a4b-454d-838b-718a86a5a4e3",
-    "checkedAt": "2026-12-21T11:48:08.206Z",
-    "lastActiveAt": "2026-12-21T11:48:08.206Z",
+    "checkedAt": "2026-12-28T12:56:09.585Z",
+    "lastActiveAt": "2026-12-28T12:56:09.585Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3868,7 +3887,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -3876,8 +3895,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a5%d9%86%d8%af%d9%88%d9%86%d9%8a%d8%b3%d9%8a%d8%a9/",
     "stationUuid": "e6b05bf5-95e8-40f3-99d0-91b184402602",
-    "checkedAt": "2026-12-21T11:48:08.261Z",
-    "lastActiveAt": "2026-12-21T11:48:08.261Z",
+    "checkedAt": "2026-12-28T12:56:09.594Z",
+    "lastActiveAt": "2026-12-28T12:56:09.594Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3898,8 +3917,8 @@
     "favicon": null,
     "homepage": "https://mp3islam.com/",
     "stationUuid": "0485e9e6-9f89-4b28-a497-381e9cdf28ec",
-    "checkedAt": "2026-12-21T11:48:08.518Z",
-    "lastActiveAt": "2026-12-21T11:48:08.518Z",
+    "checkedAt": "2026-12-28T12:56:09.815Z",
+    "lastActiveAt": "2026-12-28T12:56:09.815Z",
     "status": 206,
     "contentType": "audio/aac"
   },
@@ -3912,7 +3931,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "spanish"
     ],
     "codec": "MP3",
@@ -3921,8 +3940,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a8%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a/",
     "stationUuid": "29e119ce-dce2-4da3-9736-72a437bec557",
-    "checkedAt": "2026-12-21T11:48:08.525Z",
-    "lastActiveAt": "2026-12-21T11:48:08.525Z",
+    "checkedAt": "2026-12-28T12:56:09.841Z",
+    "lastActiveAt": "2026-12-28T12:56:09.841Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3935,7 +3954,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "spanish"
     ],
     "codec": "MP3",
@@ -3944,8 +3963,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a8%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-2/",
     "stationUuid": "e0386942-841f-4446-8ecd-afbd935bcc84",
-    "checkedAt": "2026-12-21T11:48:08.531Z",
-    "lastActiveAt": "2026-12-21T11:48:08.531Z",
+    "checkedAt": "2026-12-28T12:56:09.846Z",
+    "lastActiveAt": "2026-12-28T12:56:09.846Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -3958,7 +3977,7 @@
       "islam",
       "quran",
       "recitation",
-      "religion"
+      "religious"
     ],
     "codec": "AAC",
     "bitrate": 64,
@@ -3966,10 +3985,63 @@
     "favicon": "https://mp3islam.com/favicon.ico",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "0d468016-910f-497f-b75e-26aed21086e9",
-    "checkedAt": "2026-12-21T11:48:08.549Z",
-    "lastActiveAt": "2026-12-21T11:48:08.549Z",
+    "checkedAt": "2026-12-28T12:56:09.849Z",
+    "lastActiveAt": "2026-12-28T12:56:09.849Z",
     "status": 206,
     "contentType": "audio/aac"
+  },
+  {
+    "name": "Quran Radio راديو القرآن - Kuwait الكويت",
+    "url": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3",
+    "country": "KW",
+    "type": "islam",
+    "tags": [
+      "islam",
+      "islamic",
+      "islam🕋",
+      "kuwait الكويت",
+      "quran",
+      "quran radio",
+      "saudi",
+      "راديو القرآن"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "arabic,العربية,عربي",
+    "favicon": "https://mp3islam.com/favicon.ico",
+    "homepage": "https://mp3islam.com/",
+    "stationUuid": "4ce99c8e-47bd-4d4d-896b-e9d5310384d3",
+    "checkedAt": "2026-12-28T12:56:09.854Z",
+    "lastActiveAt": "2026-12-28T12:56:09.854Z",
+    "status": 200,
+    "contentType": "audio/aacp"
+  },
+  {
+    "name": "Quran Radio راديو القرآن - Mishary Alafasy - مشاري العفاسي",
+    "url": "https://radio.mp3islam.com/listen/mishary/radio.mp3",
+    "country": "KW",
+    "type": "islam",
+    "tags": [
+      "islam",
+      "islamic",
+      "mishary alafasy",
+      "quran",
+      "quran radio",
+      "saudi",
+      "القرآن",
+      "راديو القرآن",
+      "مشاري العفاسي"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "arabic,العربية,عربي",
+    "favicon": "https://radio.mp3islam.com/listen/mishary/radio.mp3",
+    "homepage": "https://mp3islam.com/",
+    "stationUuid": "e1affe77-8021-424b-ad88-d648919f17fe",
+    "checkedAt": "2026-12-28T12:56:09.861Z",
+    "lastActiveAt": "2026-12-28T12:56:09.861Z",
+    "status": 200,
+    "contentType": "audio/aacp"
   },
   {
     "name": "Quran Radio راديو القرآن - Muhammad Al-Minshawi محمد صديق المنشاوي",
@@ -3997,8 +4069,8 @@
     "favicon": "https://radio.mp3islam.com/static/uploads/minshawi/album_art.1743893697.jpg",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "0a97035a-bd76-46da-acbb-894f0876da1f",
-    "checkedAt": "2026-12-21T11:48:08.553Z",
-    "lastActiveAt": "2026-12-21T11:48:08.553Z",
+    "checkedAt": "2026-12-28T12:56:09.918Z",
+    "lastActiveAt": "2026-12-28T12:56:09.918Z",
     "status": 206,
     "contentType": "audio/aac"
   },
@@ -4011,7 +4083,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "russian"
     ],
     "codec": "MP3",
@@ -4020,8 +4092,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%b3%d8%b9%d8%af%d9%8a-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%b1%d9%88%d8%b3%d9%8a%d8%a9/",
     "stationUuid": "0a736e14-6d95-4250-ae3a-4959ce91041c",
-    "checkedAt": "2026-12-21T11:48:08.557Z",
-    "lastActiveAt": "2026-12-21T11:48:08.557Z",
+    "checkedAt": "2026-12-28T12:56:09.947Z",
+    "lastActiveAt": "2026-12-28T12:56:09.947Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4034,7 +4106,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "swahili"
     ],
     "codec": "MP3",
@@ -4043,8 +4115,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b3%d9%88%d8%a7%d8%ad%d9%8a%d9%84%d9%8a%d8%a9/",
     "stationUuid": "0217fb2a-e253-42e6-bc02-4ee002f93a6a",
-    "checkedAt": "2026-12-21T11:48:08.576Z",
-    "lastActiveAt": "2026-12-21T11:48:08.576Z",
+    "checkedAt": "2026-12-28T12:56:10.098Z",
+    "lastActiveAt": "2026-12-28T12:56:10.098Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4058,7 +4130,7 @@
       "islamic",
       "persian",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4066,8 +4138,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%81%d8%a7%d8%b1%d8%b3%d9%8a%d8%a9/",
     "stationUuid": "aad245cf-6e7a-4b99-a215-c6f21c6aea4c",
-    "checkedAt": "2026-12-21T11:48:08.604Z",
-    "lastActiveAt": "2026-12-21T11:48:08.604Z",
+    "checkedAt": "2026-12-28T12:56:10.135Z",
+    "lastActiveAt": "2026-12-28T12:56:10.135Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4081,7 +4153,7 @@
       "islamic",
       "italian",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4089,8 +4161,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a%d8%a9/",
     "stationUuid": "26543653-6512-4800-82a1-6e6c2d953f17",
-    "checkedAt": "2026-12-21T11:48:08.615Z",
-    "lastActiveAt": "2026-12-21T11:48:08.615Z",
+    "checkedAt": "2026-12-28T12:56:10.209Z",
+    "lastActiveAt": "2026-12-28T12:56:10.209Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4104,7 +4176,7 @@
       "islamic",
       "kannada",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4112,8 +4184,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%86%d8%a7%d8%af%d8%a7/",
     "stationUuid": "faa5596a-48ab-4dab-a80b-a4f941594f6c",
-    "checkedAt": "2026-12-21T11:48:08.685Z",
-    "lastActiveAt": "2026-12-21T11:48:08.685Z",
+    "checkedAt": "2026-12-28T12:56:10.214Z",
+    "lastActiveAt": "2026-12-28T12:56:10.214Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4127,7 +4199,7 @@
       "islamic",
       "kashmiri",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4135,8 +4207,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%83%d8%b4%d9%85%d9%8a%d8%b1%d9%8a%d8%a9/",
     "stationUuid": "f1eec545-9985-444f-b89d-c85be5af7d63",
-    "checkedAt": "2026-12-21T11:48:08.760Z",
-    "lastActiveAt": "2026-12-21T11:48:08.760Z",
+    "checkedAt": "2026-12-28T12:56:10.227Z",
+    "lastActiveAt": "2026-12-28T12:56:10.227Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4150,7 +4222,7 @@
       "islamic",
       "korean",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4158,8 +4230,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%83%d9%88%d8%b1%d9%8a%d8%a9/",
     "stationUuid": "35827cdb-7512-42d2-9df5-12c60851334a",
-    "checkedAt": "2026-12-21T11:48:09.008Z",
-    "lastActiveAt": "2026-12-21T11:48:09.008Z",
+    "checkedAt": "2026-12-28T12:56:10.340Z",
+    "lastActiveAt": "2026-12-28T12:56:10.340Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4173,7 +4245,7 @@
       "islamic",
       "kurdish",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4181,8 +4253,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%83%d8%b1%d8%af%d9%8a%d8%a9/",
     "stationUuid": "2e36319e-295c-4642-a6b4-eafa217f277b",
-    "checkedAt": "2026-12-21T11:48:09.025Z",
-    "lastActiveAt": "2026-12-21T11:48:09.025Z",
+    "checkedAt": "2026-12-28T12:56:10.350Z",
+    "lastActiveAt": "2026-12-28T12:56:10.350Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4196,7 +4268,7 @@
       "islamic",
       "malay",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4204,8 +4276,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%85%d9%84%d8%a7%d9%8a%d9%88/",
     "stationUuid": "66817fa1-21ab-4192-b3f8-4e66a513f614",
-    "checkedAt": "2026-12-21T11:48:09.057Z",
-    "lastActiveAt": "2026-12-21T11:48:09.057Z",
+    "checkedAt": "2026-12-28T12:56:10.446Z",
+    "lastActiveAt": "2026-12-28T12:56:10.446Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4219,7 +4291,7 @@
       "islamic",
       "malayalam",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4227,8 +4299,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d9%85%d8%a7%d9%84%d8%a7%d9%8a%d8%a7%d9%84%d9%85/",
     "stationUuid": "9414377d-12b2-4e17-a1ae-e00346222115",
-    "checkedAt": "2026-12-21T11:48:09.325Z",
-    "lastActiveAt": "2026-12-21T11:48:09.325Z",
+    "checkedAt": "2026-12-28T12:56:10.578Z",
+    "lastActiveAt": "2026-12-28T12:56:10.578Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4242,7 +4314,7 @@
       "islamic",
       "maranao",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4250,8 +4322,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d9%84%d8%ba%d8%a9-%d9%85%d8%a7%d8%b1%d8%a7%d9%86%d8%a7%d9%88/",
     "stationUuid": "01998ad6-9b0b-42f7-ba0c-4e988cbb111c",
-    "checkedAt": "2026-12-21T11:48:09.337Z",
-    "lastActiveAt": "2026-12-21T11:48:09.337Z",
+    "checkedAt": "2026-12-28T12:56:10.618Z",
+    "lastActiveAt": "2026-12-28T12:56:10.618Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4265,7 +4337,7 @@
       "islamic",
       "oromo",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4273,8 +4345,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a3%d9%88%d8%b1%d9%88%d9%85%d9%8a%d8%a9/",
     "stationUuid": "30c4013e-82c6-4ff3-8e3c-0a2b7152c74e",
-    "checkedAt": "2026-12-21T11:48:09.354Z",
-    "lastActiveAt": "2026-12-21T11:48:09.354Z",
+    "checkedAt": "2026-12-28T12:56:10.689Z",
+    "lastActiveAt": "2026-12-28T12:56:10.689Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4288,7 +4360,7 @@
       "islamic",
       "pashto",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4296,8 +4368,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a8%d8%b4%d8%aa%d9%88/",
     "stationUuid": "6f0667ee-3744-4ed3-be43-6c0286b2e237",
-    "checkedAt": "2026-12-21T11:48:09.912Z",
-    "lastActiveAt": "2026-12-21T11:48:09.912Z",
+    "checkedAt": "2026-12-28T12:56:10.703Z",
+    "lastActiveAt": "2026-12-28T12:56:10.703Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4311,7 +4383,7 @@
       "islamic",
       "portuguese",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4319,8 +4391,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a8%d8%b1%d8%aa%d8%ba%d8%a7%d9%84%d9%8a%d8%a9/",
     "stationUuid": "58aa177e-df57-4cd8-bf5b-adf0d3b0f7f1",
-    "checkedAt": "2026-12-21T11:48:09.920Z",
-    "lastActiveAt": "2026-12-21T11:48:09.920Z",
+    "checkedAt": "2026-12-28T12:56:10.720Z",
+    "lastActiveAt": "2026-12-28T12:56:10.720Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4334,7 +4406,7 @@
       "islamic",
       "punjabi",
       "quran",
-      "religion"
+      "religious"
     ],
     "codec": "MP3",
     "bitrate": 128,
@@ -4342,8 +4414,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a8%d9%86%d8%ac%d8%a7%d8%a8%d9%8a%d8%a9/",
     "stationUuid": "b94e8e4f-2784-4374-a5c4-64193a38da4c",
-    "checkedAt": "2026-12-21T11:48:10.176Z",
-    "lastActiveAt": "2026-12-21T11:48:10.176Z",
+    "checkedAt": "2026-12-28T12:56:10.833Z",
+    "lastActiveAt": "2026-12-28T12:56:10.833Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4356,7 +4428,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "romanian"
     ],
     "codec": "MP3",
@@ -4365,8 +4437,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%88%d9%85%d8%a7%d9%86%d9%8a%d8%a9/",
     "stationUuid": "556b1d37-fc7e-4a59-9cc1-5fdc31cf33c5",
-    "checkedAt": "2026-12-21T11:48:10.217Z",
-    "lastActiveAt": "2026-12-21T11:48:10.217Z",
+    "checkedAt": "2026-12-28T12:56:10.839Z",
+    "lastActiveAt": "2026-12-28T12:56:10.839Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4379,7 +4451,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "russian"
     ],
     "codec": "MP3",
@@ -4388,8 +4460,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%88%d8%b3%d9%8a%d8%a9/",
     "stationUuid": "1bb3509f-bd0b-4625-a3b6-f12efb71e587",
-    "checkedAt": "2026-12-21T11:48:10.228Z",
-    "lastActiveAt": "2026-12-21T11:48:10.228Z",
+    "checkedAt": "2026-12-28T12:56:10.957Z",
+    "lastActiveAt": "2026-12-28T12:56:10.957Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4402,7 +4474,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "sinhala"
     ],
     "codec": "MP3",
@@ -4411,8 +4483,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b3%d9%86%d9%87%d8%a7%d9%84%d9%8a%d8%a9/",
     "stationUuid": "31a9a7ba-74f0-40bf-ba0b-2a12d360667f",
-    "checkedAt": "2026-12-21T11:48:10.455Z",
-    "lastActiveAt": "2026-12-21T11:48:10.455Z",
+    "checkedAt": "2026-12-28T12:56:11.057Z",
+    "lastActiveAt": "2026-12-28T12:56:11.057Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4425,7 +4497,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "somali"
     ],
     "codec": "MP3",
@@ -4434,8 +4506,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b5%d9%88%d9%85%d8%a7%d9%84%d9%8a%d8%a9/",
     "stationUuid": "f1ba2386-ab48-4dee-ba6c-67fc5d8b30f7",
-    "checkedAt": "2026-12-21T11:48:10.459Z",
-    "lastActiveAt": "2026-12-21T11:48:10.459Z",
+    "checkedAt": "2026-12-28T12:56:11.129Z",
+    "lastActiveAt": "2026-12-28T12:56:11.129Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4448,7 +4520,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "spanish"
     ],
     "codec": "MP3",
@@ -4457,8 +4529,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9/",
     "stationUuid": "90716422-6efe-46d9-a36f-2854c0416c8d",
-    "checkedAt": "2026-12-21T11:48:10.502Z",
-    "lastActiveAt": "2026-12-21T11:48:10.502Z",
+    "checkedAt": "2026-12-28T12:56:11.168Z",
+    "lastActiveAt": "2026-12-28T12:56:11.168Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4471,7 +4543,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "spanish"
     ],
     "codec": "MP3",
@@ -4480,8 +4552,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d9%84%d9%87%d8%ac%d8%a9-%d8%af%d9%88/",
     "stationUuid": "33c478f0-5061-49c4-b1c8-80bd679c8e47",
-    "checkedAt": "2026-12-21T11:48:10.519Z",
-    "lastActiveAt": "2026-12-21T11:48:10.519Z",
+    "checkedAt": "2026-12-28T12:56:11.183Z",
+    "lastActiveAt": "2026-12-28T12:56:11.183Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4494,7 +4566,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "swahili"
     ],
     "codec": "MP3",
@@ -4503,8 +4575,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b3%d9%88%d8%a7%d8%ad%d9%8a%d9%84%d9%8a%d8%a9/",
     "stationUuid": "635c55e2-0416-4dab-9f13-b7b7b88423b9",
-    "checkedAt": "2026-12-21T11:48:10.533Z",
-    "lastActiveAt": "2026-12-21T11:48:10.533Z",
+    "checkedAt": "2026-12-28T12:56:11.227Z",
+    "lastActiveAt": "2026-12-28T12:56:11.227Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4517,7 +4589,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "swedish"
     ],
     "codec": "MP3",
@@ -4526,8 +4598,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%b3%d9%88%d9%8a%d8%af%d9%8a%d8%a9/",
     "stationUuid": "5c649d71-179d-4c04-8a29-bd6b458bbe66",
-    "checkedAt": "2026-12-21T11:48:10.715Z",
-    "lastActiveAt": "2026-12-21T11:48:10.715Z",
+    "checkedAt": "2026-12-28T12:56:11.543Z",
+    "lastActiveAt": "2026-12-28T12:56:11.543Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4540,7 +4612,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "tagalog"
     ],
     "codec": "MP3",
@@ -4549,8 +4621,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d9%84%d9%88%d8%ac/",
     "stationUuid": "aea93648-9959-4bce-8052-180c91337b25",
-    "checkedAt": "2026-12-21T11:48:10.722Z",
-    "lastActiveAt": "2026-12-21T11:48:10.722Z",
+    "checkedAt": "2026-12-28T12:56:11.553Z",
+    "lastActiveAt": "2026-12-28T12:56:11.553Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4563,7 +4635,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "tamazight"
     ],
     "codec": "MP3",
@@ -4572,8 +4644,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d8%b2%d9%8a%d8%ba%d9%8a%d8%a9/",
     "stationUuid": "168393e6-9db2-464e-a322-7849de8309bb",
-    "checkedAt": "2026-12-21T11:48:10.759Z",
-    "lastActiveAt": "2026-12-21T11:48:10.759Z",
+    "checkedAt": "2026-12-28T12:56:11.569Z",
+    "lastActiveAt": "2026-12-28T12:56:11.569Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4586,7 +4658,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "tamil"
     ],
     "codec": "MP3",
@@ -4595,8 +4667,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d8%a7%d9%85%d9%8a%d9%84%d9%8a%d8%a9/",
     "stationUuid": "607996b9-1810-4aab-a22f-3f070b22c629",
-    "checkedAt": "2026-12-21T11:48:10.950Z",
-    "lastActiveAt": "2026-12-21T11:48:10.950Z",
+    "checkedAt": "2026-12-28T12:56:11.581Z",
+    "lastActiveAt": "2026-12-28T12:56:11.581Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4609,7 +4681,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "telugu"
     ],
     "codec": "MP3",
@@ -4618,8 +4690,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d9%84%d8%ba%d9%88/",
     "stationUuid": "f6a516b9-fdb4-4930-b6c7-d88d389d3d07",
-    "checkedAt": "2026-12-21T11:48:10.959Z",
-    "lastActiveAt": "2026-12-21T11:48:10.959Z",
+    "checkedAt": "2026-12-28T12:56:11.608Z",
+    "lastActiveAt": "2026-12-28T12:56:11.608Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4632,7 +4704,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "thai"
     ],
     "codec": "MP3",
@@ -4641,8 +4713,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d8%a7%d9%8a%d9%84%d8%a7%d9%86%d8%af%d9%8a%d8%a9/",
     "stationUuid": "684d7fe4-c643-416b-9ccb-a4933ccfae40",
-    "checkedAt": "2026-12-21T11:48:11.034Z",
-    "lastActiveAt": "2026-12-21T11:48:11.034Z",
+    "checkedAt": "2026-12-28T12:56:11.658Z",
+    "lastActiveAt": "2026-12-28T12:56:11.658Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4655,7 +4727,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "turkish"
     ],
     "codec": "MP3",
@@ -4664,8 +4736,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a5%d8%b0%d8%a7%d8%b9%d8%a9-%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a%d8%a9/",
     "stationUuid": "48b980fe-aa44-479b-b51c-4175c2d556ff",
-    "checkedAt": "2026-12-21T11:48:11.042Z",
-    "lastActiveAt": "2026-12-21T11:48:11.042Z",
+    "checkedAt": "2026-12-28T12:56:11.680Z",
+    "lastActiveAt": "2026-12-28T12:56:11.680Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4678,7 +4750,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "urdu"
     ],
     "codec": "MP3",
@@ -4687,8 +4759,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%8a%d8%a9/",
     "stationUuid": "87103b39-9ff4-446f-ae1e-5f01b30800a2",
-    "checkedAt": "2026-12-21T11:48:11.051Z",
-    "lastActiveAt": "2026-12-21T11:48:11.051Z",
+    "checkedAt": "2026-12-28T12:56:11.706Z",
+    "lastActiveAt": "2026-12-28T12:56:11.706Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4701,7 +4773,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "uyghur"
     ],
     "codec": "MP3",
@@ -4710,8 +4782,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d8%a3%d9%88%d9%8a%d8%ba%d9%88%d8%b1%d9%8a%d8%a9/",
     "stationUuid": "8ceea56e-ffdc-4ebd-b706-64787727be7d",
-    "checkedAt": "2026-12-21T11:48:11.347Z",
-    "lastActiveAt": "2026-12-21T11:48:11.347Z",
+    "checkedAt": "2026-12-28T12:56:12.023Z",
+    "lastActiveAt": "2026-12-28T12:56:12.023Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4724,7 +4796,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "vietnamese"
     ],
     "codec": "MP3",
@@ -4733,8 +4805,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%81%d9%8a%d8%aa%d9%86%d8%a7%d9%85%d9%8a%d8%a9/",
     "stationUuid": "7f4a6fd0-06f6-4f49-905a-92bb7f1f9f90",
-    "checkedAt": "2026-12-21T11:48:11.359Z",
-    "lastActiveAt": "2026-12-21T11:48:11.359Z",
+    "checkedAt": "2026-12-28T12:56:12.053Z",
+    "lastActiveAt": "2026-12-28T12:56:12.053Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4747,7 +4819,7 @@
       "islam",
       "islamic",
       "quran",
-      "religion",
+      "religious",
       "yoruba"
     ],
     "codec": "MP3",
@@ -4756,8 +4828,8 @@
     "favicon": null,
     "homepage": "https://quran-uni.com/radio/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a8%d8%a7%d9%84%d9%8a%d9%88%d8%b1%d8%a8%d8%a7/",
     "stationUuid": "ae21eebe-4e7a-4f75-9970-8ab93be8ae9a",
-    "checkedAt": "2026-12-21T11:48:11.463Z",
-    "lastActiveAt": "2026-12-21T11:48:11.463Z",
+    "checkedAt": "2026-12-28T12:56:12.074Z",
+    "lastActiveAt": "2026-12-28T12:56:12.074Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4775,71 +4847,8 @@
     "favicon": null,
     "homepage": "http://islamina.com/",
     "stationUuid": "186ff22a-2697-4ecc-9371-5b03d9ec61e3",
-    "checkedAt": "2026-12-21T11:48:11.631Z",
-    "lastActiveAt": "2026-12-21T11:48:11.631Z",
-    "status": 200,
-    "contentType": "audio/mpeg"
-  },
-  {
-    "name": "COKO Radio",
-    "url": "https://listen.radioking.com/radio/527335/stream/585745",
-    "country": "KW",
-    "type": "kuwait",
-    "tags": [
-      "kuwait",
-      "kw",
-      "middle-east"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
-    "homepage": "https://radioking.com/",
-    "stationUuid": "a75088c0-ffb7-499e-bd9f-dfc49ee36309",
-    "checkedAt": "2026-12-21T11:48:11.827Z",
-    "lastActiveAt": "2026-12-21T11:48:11.827Z",
-    "status": 200,
-    "contentType": "audio/mpeg"
-  },
-  {
-    "name": "Freefm.lk - Kuwait Sinhala Radio",
-    "url": "https://stream.zeno.fm/bvjcaiyiaabvv",
-    "country": "KW",
-    "type": "kuwait",
-    "tags": [
-      "kuwait",
-      "kw",
-      "middle-east"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "71f1c2b4-0bc2-4f81-8915-8bbc12cae5a3",
-    "checkedAt": "2026-12-21T11:48:11.859Z",
-    "lastActiveAt": "2026-12-21T11:48:11.859Z",
-    "status": 200,
-    "contentType": "audio/mpeg"
-  },
-  {
-    "name": "moja",
-    "url": "https://listen.radioking.com/radio/280804/stream/451810",
-    "country": "KW",
-    "type": "kuwait",
-    "tags": [
-      "kuwait",
-      "kw",
-      "middle-east"
-    ],
-    "codec": "MP3",
-    "bitrate": 192,
-    "language": "arabic",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
-    "homepage": "https://radioking.com/",
-    "stationUuid": "fb31f765-7106-4ed0-9897-cdc8264d5a21",
-    "checkedAt": "2026-12-21T11:48:11.921Z",
-    "lastActiveAt": "2026-12-21T11:48:11.921Z",
+    "checkedAt": "2026-12-28T12:56:12.080Z",
+    "lastActiveAt": "2026-12-28T12:56:12.080Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
@@ -4847,9 +4856,8 @@
     "name": "Quran Radio راديو القرآن - Saud Al-Shuraim سعود الشريم",
     "url": "https://radio.mp3islam.com/listen/alshuraim/radio.mp3",
     "country": "KW",
-    "type": "kuwait",
+    "type": "kuwait الكويت",
     "tags": [
-      "kuwait",
       "kuwait الكويت",
       "quran radio",
       "saud al-shuraim",
@@ -4866,31 +4874,10 @@
     "favicon": "https://mp3islam.com/favicon.ico",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "10f95a01-1066-471b-89c5-f9092e73a373",
-    "checkedAt": "2026-12-21T11:48:12.067Z",
-    "lastActiveAt": "2026-12-21T11:48:12.067Z",
+    "checkedAt": "2026-12-28T12:56:12.097Z",
+    "lastActiveAt": "2026-12-28T12:56:12.097Z",
     "status": 200,
     "contentType": "audio/aacp"
-  },
-  {
-    "name": "The Sound Social Radio",
-    "url": "https://listen.radioking.com/radio/223414/stream/266851",
-    "country": "KW",
-    "type": "kuwait",
-    "tags": [
-      "kuwait",
-      "kw",
-      "middle-east"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "arabic",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
-    "homepage": "https://radioking.com/",
-    "stationUuid": "a9fa4a88-50f4-4d66-a3e2-25bda2b2607a",
-    "checkedAt": "2026-12-21T11:48:12.247Z",
-    "lastActiveAt": "2026-12-21T11:48:12.247Z",
-    "status": 200,
-    "contentType": "audio/mpeg"
   },
   {
     "name": "Quran Radio راديو القرآن - Yasser AlDosari - ياسر الدوسري",
@@ -4915,8 +4902,8 @@
     "favicon": "https://mp3islam.com/favicon.ico",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "f25fc24b-c5b9-4800-8d51-3e26bb89a99d",
-    "checkedAt": "2026-12-21T11:48:12.267Z",
-    "lastActiveAt": "2026-12-21T11:48:12.267Z",
+    "checkedAt": "2026-12-28T12:56:12.137Z",
+    "lastActiveAt": "2026-12-28T12:56:12.137Z",
     "status": 200,
     "contentType": "audio/aacp"
   },
@@ -4940,8 +4927,8 @@
     "favicon": "https://mp3islam.com/favicon.ico",
     "homepage": "https://mp3islam.com/",
     "stationUuid": "e4df1ea1-b0c6-43b1-a0fb-fa685a42d72f",
-    "checkedAt": "2026-12-21T11:48:12.327Z",
-    "lastActiveAt": "2026-12-21T11:48:12.327Z",
+    "checkedAt": "2026-12-28T12:56:12.164Z",
+    "lastActiveAt": "2026-12-28T12:56:12.164Z",
     "status": 200,
     "contentType": "audio/aacp"
   },
@@ -4959,26 +4946,77 @@
     "favicon": null,
     "homepage": "https://media.gov.kw/LiveRadio.aspx?PanStation=Program2",
     "stationUuid": "2687511a-043a-4193-9f7c-9dd502f6868b",
-    "checkedAt": "2026-12-21T11:48:12.419Z",
-    "lastActiveAt": "2026-12-21T11:48:12.419Z",
+    "checkedAt": "2026-12-28T12:56:12.179Z",
+    "lastActiveAt": "2026-12-28T12:56:12.179Z",
     "status": 200,
     "contentType": "audio/mpeg"
   },
   {
-    "name": "Kuwait General Radio",
-    "url": "https://kwtkrdota.cdn.mangomolo.com/k1rdo/k1rdo.stream_aac/chunklist.m3u8",
+    "name": "COKO Radio",
+    "url": "https://listen.radioking.com/radio/527335/stream/585745",
     "country": "KW",
-    "type": "UNKNOWN",
+    "type": "MP3",
     "tags": [],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": null,
-    "favicon": "https://cdn-profiles.tunein.com/s37332/images/logoq.jpg?t=638887315800000000",
-    "homepage": "https://tunein.com/radio/Kuwait-General-Radio-s37332/",
-    "stationUuid": "38bb16a5-7996-442d-a03f-3cccf0aa8bb7",
-    "checkedAt": "2026-12-21T11:48:12.464Z",
-    "lastActiveAt": "2026-12-21T11:48:12.464Z",
-    "status": 206,
-    "contentType": "application/vnd.apple.mpegurl"
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "arabic",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+    "homepage": "https://radioking.com/",
+    "stationUuid": "a75088c0-ffb7-499e-bd9f-dfc49ee36309",
+    "checkedAt": "2026-12-28T12:56:12.206Z",
+    "lastActiveAt": "2026-12-28T12:56:12.206Z",
+    "status": 200,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "name": "Freefm.lk - Kuwait Sinhala Radio",
+    "url": "https://stream.zeno.fm/bvjcaiyiaabvv",
+    "country": "KW",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "arabic",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "71f1c2b4-0bc2-4f81-8915-8bbc12cae5a3",
+    "checkedAt": "2026-12-28T12:56:12.366Z",
+    "lastActiveAt": "2026-12-28T12:56:12.366Z",
+    "status": 200,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "name": "moja",
+    "url": "https://listen.radioking.com/radio/280804/stream/451810",
+    "country": "KW",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "arabic",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+    "homepage": "https://radioking.com/",
+    "stationUuid": "fb31f765-7106-4ed0-9897-cdc8264d5a21",
+    "checkedAt": "2026-12-28T12:56:12.387Z",
+    "lastActiveAt": "2026-12-28T12:56:12.387Z",
+    "status": 200,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "name": "The Sound Social Radio",
+    "url": "https://listen.radioking.com/radio/223414/stream/266851",
+    "country": "KW",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "arabic",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+    "homepage": "https://radioking.com/",
+    "stationUuid": "a9fa4a88-50f4-4d66-a3e2-25bda2b2607a",
+    "checkedAt": "2026-12-28T12:56:12.446Z",
+    "lastActiveAt": "2026-12-28T12:56:12.446Z",
+    "status": 200,
+    "contentType": "audio/mpeg"
   }
 ]

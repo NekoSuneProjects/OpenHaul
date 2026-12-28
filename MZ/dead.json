@@ -1,21 +1,42 @@
 [
   {
+    "name": "Rádio Moçambique Provincial Inhambane",
+    "url": "https://node.stream-africa.com:8443/InhambaneFM",
+    "country": "MZ",
+    "type": "cultural",
+    "tags": [
+      "cultural",
+      "folclore",
+      "marrabenta",
+      "moçambique",
+      "rádio pública",
+      "timbila",
+      "tradicional"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": null,
+    "favicon": "https://mozambiqueradio.com/logo/icon?bg=053025&hp=ffffff",
+    "homepage": "https://mozambiqueradio.com/",
+    "stationUuid": "7cf7cd9b-4b2b-435c-a3b6-1c0a18d19b3e",
+    "checkedAt": "2026-12-28T13:04:36.689Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
     "name": "Antenna Web Maputo",
     "url": "https://tinyurl.com/AntennaWebMaputo",
     "country": "MZ",
-    "type": "africa",
-    "tags": [
-      "africa",
-      "mozambique",
-      "mz"
-    ],
+    "type": "MP3",
+    "tags": [],
     "codec": "MP3",
     "bitrate": 320,
     "language": "portuguese",
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
     "homepage": "https://tinyurl.com/",
     "stationUuid": "c4343a46-e272-4552-8383-94e62499aada",
-    "checkedAt": "2026-12-21T11:57:02.558Z",
+    "checkedAt": "2026-12-28T13:04:36.694Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -32,7 +53,7 @@
     "favicon": null,
     "homepage": "https://www.rm.co.mz/canais/",
     "stationUuid": "957804bb-ed53-4da1-9aa3-390a4a90559c",
-    "checkedAt": "2026-12-21T11:57:02.615Z",
+    "checkedAt": "2026-12-28T13:04:36.798Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -51,7 +72,7 @@
     "favicon": null,
     "homepage": "https://www.rm.co.mz/rm.co.mz/",
     "stationUuid": "80a56515-a3d8-4e77-95a0-e88962dc0843",
-    "checkedAt": "2026-12-21T11:57:02.949Z",
+    "checkedAt": "2026-12-28T13:04:37.092Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -72,7 +93,7 @@
     "favicon": null,
     "homepage": "https://play.google.com/store/apps/details?id=com.radiosofala.fm",
     "stationUuid": "446920a8-c687-4fc6-8d50-74971f1dd504",
-    "checkedAt": "2026-12-21T11:57:03.130Z",
+    "checkedAt": "2026-12-28T13:04:37.287Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

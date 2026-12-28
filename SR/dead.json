@@ -11,10 +11,10 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/7uhduQMtjg.png",
     "homepage": "https://radiozender.mpbnetwerken.nl/radiosuriname",
     "stationUuid": "b3c838c8-02ec-4fdc-b6ca-86dd9c29dc23",
-    "checkedAt": "2026-12-21T12:13:50.542Z",
-    "status": 521,
-    "contentType": "text/html; charset=UTF-8",
-    "lastFailure": "HTTP 521"
+    "checkedAt": "2026-12-28T13:21:13.073Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "MPB Radio Suriname",
@@ -28,10 +28,10 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/7uhduQMtjg.png",
     "homepage": "https://radiozender.mpbnetwerken.nl/radiosuriname.mp3",
     "stationUuid": "2474577c-3819-4482-aa0d-d3a6830a915d",
-    "checkedAt": "2026-12-21T12:13:50.543Z",
+    "checkedAt": "2026-12-28T13:21:13.074Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "radiotrishul.com",
@@ -47,7 +47,7 @@
     "favicon": null,
     "homepage": "https://radiotrishul.com/",
     "stationUuid": "9377aa60-ad09-426f-a0d1-4917b78a8afa",
-    "checkedAt": "2026-12-21T12:13:51.022Z",
+    "checkedAt": "2026-12-28T13:21:13.641Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -56,17 +56,15 @@
     "name": "NIO 107.5FM",
     "url": "https://loa.beheerstream.nl:8060/stream",
     "country": "SR",
-    "type": "various",
-    "tags": [
-      "various"
-    ],
+    "type": "MP3",
+    "tags": [],
     "codec": "MP3",
     "bitrate": 128,
     "language": null,
     "favicon": "https://nio.sr/wp-content/uploads/2017/10/logo.png",
     "homepage": "https://nio.sr/",
     "stationUuid": "a87a7666-2400-4390-9c73-b0c3f7aadde7",
-    "checkedAt": "2026-12-21T12:13:52.035Z",
+    "checkedAt": "2026-12-28T13:21:13.965Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -85,7 +83,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/0/120820.v7.png",
     "homepage": "http://surinetradio.sr/",
     "stationUuid": "a1345018-6d70-4e27-9581-0a1fdc3811d3",
-    "checkedAt": "2026-12-21T12:13:52.056Z",
+    "checkedAt": "2026-12-28T13:21:16.258Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

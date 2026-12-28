@@ -1,26 +1,5 @@
 [
   {
-    "name": "Antenna Web Yaoundé",
-    "url": "https://tinyurl.com/AntennaWebYaounde",
-    "country": "CM",
-    "type": "africa",
-    "tags": [
-      "africa",
-      "cameroon",
-      "cm"
-    ],
-    "codec": "MP3",
-    "bitrate": 320,
-    "language": "english,french",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
-    "homepage": "https://tinyurl.com/",
-    "stationUuid": "d0d97de8-f0b4-4338-bc5c-bd55a0c0e289",
-    "checkedAt": "2026-12-21T11:07:32.414Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
     "name": "Volum'3",
     "url": "https://listen.radioking.com/radio/651205/stream/714685",
     "country": "CM",
@@ -37,7 +16,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "32cf0f3d-65db-4fa9-8fbb-4cb2efe4fbb9",
-    "checkedAt": "2026-12-21T11:07:32.418Z",
+    "checkedAt": "2026-12-28T12:10:40.168Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -59,10 +38,31 @@
     "favicon": null,
     "homepage": "https://www.radiobonnenouvelle.org/",
     "stationUuid": "e7a23f81-f41a-4bee-b58c-3846d1b627a1",
-    "checkedAt": "2026-12-21T11:07:33.878Z",
+    "checkedAt": "2026-12-28T12:10:41.484Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Veritas",
+    "url": "https://stream.zeno.fm/habvtzvnqxiuv",
+    "country": "CM",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "english",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "3d426e5d-d4c0-4b71-a6c9-8292c4702984",
+    "checkedAt": "2026-12-28T12:10:41.769Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "Equinoxe Radio",
@@ -78,10 +78,31 @@
     "favicon": null,
     "homepage": "http://www.radioequinoxe.com/",
     "stationUuid": "332f6491-d62d-48a4-b44a-fa8020896949",
-    "checkedAt": "2026-12-21T11:07:34.757Z",
+    "checkedAt": "2026-12-28T12:10:42.516Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Royal FM Cameroun",
+    "url": "http://server.it-innov.com:8000/royalfm.mp3",
+    "country": "CM",
+    "type": "generaliste",
+    "tags": [
+      "generaliste",
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 80,
+    "language": "french",
+    "favicon": null,
+    "homepage": "https://royalfm-cameroun.com/fr",
+    "stationUuid": "fca865ad-768b-492d-9103-996daa6c3f73",
+    "checkedAt": "2026-12-28T12:10:42.544Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Rissalatou Salam",
@@ -99,10 +120,27 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "04ca502e-2841-4568-a378-3df4fcbada2b",
-    "checkedAt": "2026-12-21T11:07:34.847Z",
+    "checkedAt": "2026-12-28T12:10:42.878Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Antenna Web Yaoundé",
+    "url": "https://tinyurl.com/AntennaWebYaounde",
+    "country": "CM",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "english,french",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+    "homepage": "https://tinyurl.com/",
+    "stationUuid": "d0d97de8-f0b4-4338-bc5c-bd55a0c0e289",
+    "checkedAt": "2026-12-28T12:10:42.969Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "CRTV Radio",
@@ -119,7 +157,7 @@
     "favicon": "https://radioenlignefrance.com/storage/radios/6885/8855/conversions/DkvJakmCUOOuVMaiESwrtRtXbTOkl6-metaQ1JUVi1SYWRpby5qcGc=--lg.webp",
     "homepage": "https://www.crtv.cm/",
     "stationUuid": "964b07c5-d89d-4b37-b5f1-dfddbac876c5",
-    "checkedAt": "2026-12-21T11:07:34.929Z",
+    "checkedAt": "2026-12-28T12:10:43.255Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -140,7 +178,7 @@
     "favicon": null,
     "homepage": "https://dir.rcast.net/players/244422",
     "stationUuid": "50e84985-0372-4270-a16b-053aac9ecbbf",
-    "checkedAt": "2026-12-21T11:07:35.072Z",
+    "checkedAt": "2026-12-28T12:10:43.420Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -160,7 +198,7 @@
     "favicon": null,
     "homepage": "https://skyfmcameroon.com/",
     "stationUuid": "0c8b8cd4-0b04-442b-8fe5-dda559a31903",
-    "checkedAt": "2026-12-21T11:07:35.583Z",
+    "checkedAt": "2026-12-28T12:10:44.208Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"

@@ -3,9 +3,9 @@
     "name": "Asia FM 106.9",
     "url": "https://lhttp.qingting.fm/live/20071/64k.mp3",
     "country": "MO",
-    "type": "asian music",
+    "type": "asian",
     "tags": [
-      "asian music",
+      "asian",
       "variety"
     ],
     "codec": "MP3",
@@ -14,27 +14,7 @@
     "favicon": "http://www.asiafm.net/favicon.ico",
     "homepage": "http://www.asiafm.net/",
     "stationUuid": "bb43694b-89ba-4ec6-a947-7e2406a0bf63",
-    "checkedAt": "2026-12-21T11:49:52.062Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
-    "name": "CityFM Macau - 90.5 FM",
-    "url": "https://lhttp.qtfm.cn/live/20500153/64k.mp3",
-    "country": "MO",
-    "type": "internet radio",
-    "tags": [
-      "internet radio",
-      "music"
-    ],
-    "codec": "MP3",
-    "bitrate": 0,
-    "language": "chinese,portuguese",
-    "favicon": "https://pic.qtfm.cn/2022/0703/20220703121159.jpeg",
-    "homepage": "https://m.qtfm.cn/",
-    "stationUuid": "5a7a719f-ed6b-46fc-a25e-b16d5d373b25",
-    "checkedAt": "2026-12-21T11:49:52.715Z",
+    "checkedAt": "2026-12-28T12:57:38.624Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -53,7 +33,7 @@
     "favicon": null,
     "homepage": "https://www.vfm995.com/m.html",
     "stationUuid": "6999fe07-c0f3-4d36-ad2c-179bdc749c03",
-    "checkedAt": "2026-12-21T11:49:53.771Z",
+    "checkedAt": "2026-12-28T12:57:40.914Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -72,7 +52,7 @@
     "favicon": "https://cdn.sao.fm/wp-content/uploads/20240115004813288.jpg",
     "homepage": "https://www.tdm.com.mo/zh-hant/program/radio_zh",
     "stationUuid": "e8d5fa81-e361-4952-9f18-4daea447e2eb",
-    "checkedAt": "2026-12-21T11:49:54.162Z",
+    "checkedAt": "2026-12-28T12:57:41.217Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -91,7 +71,7 @@
     "favicon": "https://cdn.sao.fm/wp-content/uploads/20240115003259241.jpg",
     "homepage": "https://www.tdm.com.mo/zh-hant/program/radio_zh",
     "stationUuid": "8b815a7a-da6a-468b-8e6f-08979408f1bd",
-    "checkedAt": "2026-12-21T11:49:54.305Z",
+    "checkedAt": "2026-12-28T12:57:41.332Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -110,7 +90,7 @@
     "favicon": "https://www.rvasia.org/favicon",
     "homepage": "https://www.rvasia.org/",
     "stationUuid": "8cb70465-2796-4d90-aed3-968dea6a3184",
-    "checkedAt": "2026-12-21T11:49:54.392Z",
+    "checkedAt": "2026-12-28T12:57:41.476Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -131,7 +111,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJlv53fkkLJDk_Kfdz2kv20-Rad_UnpdEgUKjuHbnKHmwoL7lSyYTsZLe6&s=10",
     "homepage": "https://bigheartfm.weebly.com/",
     "stationUuid": "a4c941e9-5ce2-4926-ae3c-4bd7d8f697e2",
-    "checkedAt": "2026-12-21T11:49:54.893Z",
+    "checkedAt": "2026-12-28T12:57:42.105Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -148,7 +128,7 @@
     "favicon": null,
     "homepage": "https://www.vfm995.com/m.html",
     "stationUuid": "82c7579a-dcfe-4224-bb02-ec11cf2f4744",
-    "checkedAt": "2026-12-21T11:49:55.368Z",
+    "checkedAt": "2026-12-28T12:57:42.209Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -165,14 +145,14 @@
     "favicon": null,
     "homepage": "https://fm995.ddns.net/",
     "stationUuid": "3faf8d23-bae1-4724-8201-89e0cc66fa21",
-    "checkedAt": "2026-12-21T11:49:55.585Z",
+    "checkedAt": "2026-12-28T12:57:42.237Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Lotus FM Macau HD - 97.4 FM",
-    "url": "https://lhttp.qtfm.cn/live/20533/64k.mp3",
+    "name": "Lotus Macau Radio - 1062 AM",
+    "url": "https://lhttp.qtfm.cn/live/20133/64k.mp3",
     "country": "MO",
     "type": "variety",
     "tags": [
@@ -184,8 +164,8 @@
     "language": "english,mandarin",
     "favicon": "https://upload.wikimedia.org/wikipedia/en/9/99/Lotus_TV_Macau_logo.jpg",
     "homepage": "https://wap.macaulotustv.cc/wap.php",
-    "stationUuid": "deb070ed-fa67-411a-afa4-b36bd45a15be",
-    "checkedAt": "2026-12-21T11:49:55.796Z",
+    "stationUuid": "535befe5-6f62-4e14-86bb-ec4ac4b7b337",
+    "checkedAt": "2026-12-28T12:57:42.651Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"

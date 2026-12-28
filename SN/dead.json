@@ -1,26 +1,5 @@
 [
   {
-    "name": "Antenna Web Dakar",
-    "url": "https://tinyurl.com/AntennaWebDakar",
-    "country": "SN",
-    "type": "africa",
-    "tags": [
-      "africa",
-      "senegal",
-      "sn"
-    ],
-    "codec": "MP3",
-    "bitrate": 320,
-    "language": "french",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
-    "homepage": "https://tinyurl.com/",
-    "stationUuid": "29559a9b-ccde-4174-a3ac-76b93ba1ab90",
-    "checkedAt": "2026-12-21T12:13:41.963Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
-  },
-  {
     "name": "Radio Oxy Jeunes 103.4 Pikine",
     "url": "http://s9.voscast.com:7994/;stream.nsv",
     "country": "SN",
@@ -34,10 +13,27 @@
     "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F__jz1rteNr9MfI1GGFmwJpVEvCGsjW6xR9APAcOKB-Q%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNBaTRueWxBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRaHVMUWtna01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE2OTY3MDkwMDA.webp&w=1920&q=100",
     "homepage": "https://www.facebook.com/BANEXU/",
     "stationUuid": "5df3c291-b0de-4ca4-86d1-9b86885f52af",
-    "checkedAt": "2026-12-21T12:13:44.225Z",
+    "checkedAt": "2026-12-28T13:21:04.360Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Antenna Web Dakar",
+    "url": "https://tinyurl.com/AntennaWebDakar",
+    "country": "SN",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "french",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+    "homepage": "https://tinyurl.com/",
+    "stationUuid": "29559a9b-ccde-4174-a3ac-76b93ba1ab90",
+    "checkedAt": "2026-12-28T13:21:04.534Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Sweet Radio",
@@ -54,9 +50,28 @@
     "favicon": "https://sweetradiosenegal.mystrikingly.com/favicon.ico",
     "homepage": "https://sweetradiosenegal.mystrikingly.com/",
     "stationUuid": "9d49b5d3-f566-47c0-a0f2-5b22e0bf089b",
-    "checkedAt": "2026-12-21T12:13:45.095Z",
+    "checkedAt": "2026-12-28T13:21:06.240Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Central FM 107.1 Thiés",
+    "url": "https://stream.zeno.fm/t2e45xqkunhvv",
+    "country": "SN",
+    "type": "talk",
+    "tags": [
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 112,
+    "language": "french",
+    "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F8I51IAfy-nt_TCaCPQWVjrnGccefLK96dH7nSvo4Bjc%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNRc0oyazVBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJcGFIZmpnc01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE2OTgwODAwMDA.webp&w=1920&q=100",
+    "homepage": "https://www.facebook.com/fmcentrale/",
+    "stationUuid": "f79c039e-e176-4dcc-ac89-29f3de462da6",
+    "checkedAt": "2026-12-28T13:21:06.386Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   }
 ]

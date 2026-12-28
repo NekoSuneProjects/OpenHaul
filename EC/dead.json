@@ -19,10 +19,27 @@
     "favicon": "https://radio11q.com/wp-content/uploads/2017/10/apple-touch-icon.png",
     "homepage": "https://radio11q.com/",
     "stationUuid": "47cea623-5cb5-11e9-a622-52543be04c81",
-    "checkedAt": "2026-12-21T11:29:27.534Z",
+    "checkedAt": "2026-12-28T12:35:53.619Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio ESPE",
+    "url": "https://radio.espe.edu.ec/radio/8000/radioespe",
+    "country": "EC",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 32,
+    "language": "spanish",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+ESPE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://radio.espe.edu.ec/",
+    "stationUuid": "41c2632b-cdd8-475a-82df-84a9639299bf",
+    "checkedAt": "2026-12-28T12:35:54.740Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Retro Music by Pelambre Records",
@@ -36,7 +53,7 @@
     "favicon": "https://static.wixstatic.com/media/11a381_59e62d5da10b4d6ca063f65e65d94748~mv2.png/v1/fill/w_35,h_35,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Logo%20Pelambre%20Records%201.png",
     "homepage": "https://www.djpelambrerecords.com/",
     "stationUuid": "b43b4297-c2b0-4713-a484-a5d28ccc915b",
-    "checkedAt": "2026-12-21T11:29:28.260Z",
+    "checkedAt": "2026-12-28T12:35:55.284Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -53,7 +70,7 @@
     "favicon": null,
     "homepage": "https://laradioredonda.ec/",
     "stationUuid": "f800f433-05be-4920-bafd-aa37ae9ff604",
-    "checkedAt": "2026-12-21T11:29:28.920Z",
+    "checkedAt": "2026-12-28T12:35:56.534Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -70,7 +87,7 @@
     "favicon": "https://laradioredonda.ec/favicon.ico",
     "homepage": "https://laradioredonda.ec/",
     "stationUuid": "22fe479c-dd39-4fa5-86ff-e1d3828298f9",
-    "checkedAt": "2026-12-21T11:29:28.967Z",
+    "checkedAt": "2026-12-28T12:35:56.572Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -87,7 +104,7 @@
     "favicon": "https://www.la99radio.com/wp-content/uploads/2023/02/La99Radio180x180.png",
     "homepage": "https://www.la99radio.com/",
     "stationUuid": "52d11eb5-6efd-42a7-b7e9-d27cc5b8c2a8",
-    "checkedAt": "2026-12-21T11:29:29.072Z",
+    "checkedAt": "2026-12-28T12:35:56.829Z",
     "status": 401,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 401"
@@ -104,7 +121,7 @@
     "favicon": "http://www.radiocoqueta.com/img/header-bg.jpg",
     "homepage": "http://www.radiocoqueta.com/",
     "stationUuid": "f9e21bfd-af98-4e47-83e6-eb575d002da3",
-    "checkedAt": "2026-12-21T11:29:29.612Z",
+    "checkedAt": "2026-12-28T12:35:58.084Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -126,7 +143,7 @@
     "favicon": "https://www.fabu.com.ec/wp-content/uploads/2022/02/22220555/Sin-titulo-3.png",
     "homepage": "https://www.fabu.com.ec/",
     "stationUuid": "1107f64c-dcd2-4bb3-9df0-163085a935b8",
-    "checkedAt": "2026-12-21T11:29:30.832Z",
+    "checkedAt": "2026-12-28T12:35:59.480Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -140,15 +157,37 @@
       "anime"
     ],
     "codec": "MP3",
-    "bitrate": 0,
+    "bitrate": 128,
     "language": "español - latinoamerica,spanish",
     "favicon": "https://www.nipon-anime.net/favicon.png",
     "homepage": "https://nipon-anime.net/",
     "stationUuid": "786943fe-63dc-4aa9-aae1-fe8af71098c3",
-    "checkedAt": "2026-12-21T11:29:31.023Z",
+    "checkedAt": "2026-12-28T12:35:59.527Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
+  },
+  {
+    "name": "Radio Alegria",
+    "url": "https://rr5100.globalhost1.com:8156/stream",
+    "country": "EC",
+    "type": "bachata",
+    "tags": [
+      "bachata",
+      "merengue",
+      "reggaeton",
+      "salsa"
+    ],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": "english,spanish",
+    "favicon": "https://radioalegriafm.com/logo-android-alegria.png",
+    "homepage": "https://radioalegriafm.com/index.html",
+    "stationUuid": "af2649c4-3066-4446-a5a0-812c75dc75fa",
+    "checkedAt": "2026-12-28T12:35:59.875Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Radio Nuevo Tiempo 92.1 FM",
@@ -171,7 +210,7 @@
     "favicon": null,
     "homepage": "http://nuevotiempo.org/ecuador/",
     "stationUuid": "92222fe8-5ca6-11e9-a622-52543be04c81",
-    "checkedAt": "2026-12-21T11:29:33.341Z",
+    "checkedAt": "2026-12-28T12:36:01.338Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -193,7 +232,7 @@
     "favicon": "https://alba-ec-lametro.cdn.mediatiquepress.com/wp-content/uploads/2022/10/cropped-la-metro-logo-2022-1-270x270.jpg",
     "homepage": "https://www.lametro.com.ec/",
     "stationUuid": "1be47acf-29cb-424d-8058-629168ce854c",
-    "checkedAt": "2026-12-21T11:29:33.558Z",
+    "checkedAt": "2026-12-28T12:36:01.619Z",
     "status": 404,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 404"
@@ -215,7 +254,7 @@
     "favicon": "https://alba-ec-lametro.cdn.mediatiquepress.com/wp-content/uploads/2022/10/cropped-la-metro-logo-2022-1-270x270.jpg",
     "homepage": "https://www.lametro.com.ec/",
     "stationUuid": "ddcb3504-b409-4ebd-b038-b3b6d156de15",
-    "checkedAt": "2026-12-21T11:29:33.662Z",
+    "checkedAt": "2026-12-28T12:36:01.775Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -237,7 +276,7 @@
     "favicon": "https://alba-ec-lametro.cdn.mediatiquepress.com/wp-content/uploads/2022/10/cropped-la-metro-logo-2022-1-270x270.jpg",
     "homepage": "https://www.lametro.com.ec/",
     "stationUuid": "76a18c39-9804-4ea8-a9cb-502dbf8365b6",
-    "checkedAt": "2026-12-21T11:29:33.713Z",
+    "checkedAt": "2026-12-28T12:36:01.845Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -264,32 +303,29 @@
     "favicon": null,
     "homepage": "https://www.radioantena3.com/",
     "stationUuid": "9d3cfaac-5c9a-11e9-a622-52543be04c81",
-    "checkedAt": "2026-12-21T11:29:33.919Z",
+    "checkedAt": "2026-12-28T12:36:02.024Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "RADIO ANTENA SUR 89.5FM (LA SEñAL DE ORO DESDE PONCE ENRIQUEZ(",
-    "url": "https://grupomundodigital.com:8504/antenashd",
+    "name": "Radio Los Lagos",
+    "url": "https://radioloslagos.ec/",
     "country": "EC",
-    "type": "cumbia",
+    "type": "cumbia ecuatoriana",
     "tags": [
-      "cumbia",
-      "folclor",
-      "musica andina",
-      "popular"
+      "cumbia ecuatoriana"
     ],
-    "codec": "AAC+",
-    "bitrate": 112,
-    "language": "spanish",
-    "favicon": "https://radioantenasur.com.ec/images/logo_antenasur2016yes1.png",
-    "homepage": "https://radioantenasur.com.ec/",
-    "stationUuid": "06dbca35-b046-49a0-ba41-7941ed291af1",
-    "checkedAt": "2026-12-21T11:29:34.304Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
+    "codec": null,
+    "bitrate": 0,
+    "language": "español - latinoamerica",
+    "favicon": "https://radioloslagos.ec/wp-content/uploads/2025/05/Radio-Los-Lagos-1080-x-1080-px-1024x1024.png",
+    "homepage": "https://radioloslagos.ec/",
+    "stationUuid": "09de5186-2869-4f2c-a156-74e3b5d55564",
+    "checkedAt": "2026-12-28T12:36:02.705Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Alfa Radio",
@@ -306,7 +342,7 @@
     "favicon": "https://www.alfa.com.ec/wp-content/uploads/2021/11/alfa-degra.png",
     "homepage": "https://www.alfa.com.ec/",
     "stationUuid": "f6a902b4-d3ae-4c2b-bb15-c00d55fd0711",
-    "checkedAt": "2026-12-21T11:29:34.848Z",
+    "checkedAt": "2026-12-28T12:36:02.970Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -329,7 +365,7 @@
     "favicon": "https://www.conecta2service.com/gallery_gen/aeb2309bdc6caff617c2acc2abc99d77_796x222.88.png",
     "homepage": "https://www.conecta2service.com/",
     "stationUuid": "726ec705-05de-47e6-967a-0895b00b0961",
-    "checkedAt": "2026-12-21T11:29:34.867Z",
+    "checkedAt": "2026-12-28T12:36:03.002Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -348,7 +384,7 @@
     "favicon": null,
     "homepage": "https://areadeportiva.ec/",
     "stationUuid": "fcc5e465-6871-4af2-8b51-754cfc8af693",
-    "checkedAt": "2026-12-21T11:29:35.241Z",
+    "checkedAt": "2026-12-28T12:36:03.362Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -371,7 +407,7 @@
     "favicon": "https://areadeportiva.ec/wp-content/uploads/2024/01/cropped-IMG_3205-1.png",
     "homepage": "https://areadeportiva.ec/",
     "stationUuid": "9a36312c-b96b-45ca-9d7b-0b3a98bfbef8",
-    "checkedAt": "2026-12-21T11:29:35.404Z",
+    "checkedAt": "2026-12-28T12:36:03.381Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -390,7 +426,7 @@
     "favicon": null,
     "homepage": "https://laradioredonda.ec/",
     "stationUuid": "9e0bc34e-9948-469a-a36e-e1b0f960f8a4",
-    "checkedAt": "2026-12-21T11:29:35.416Z",
+    "checkedAt": "2026-12-28T12:36:03.446Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -415,7 +451,7 @@
     "favicon": null,
     "homepage": "http://lamundialista103.com/",
     "stationUuid": "3f5f948f-6259-11e9-a622-52543be04c81",
-    "checkedAt": "2026-12-21T11:29:35.537Z",
+    "checkedAt": "2026-12-28T12:36:03.544Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -436,31 +472,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Genial&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "8173fb37-02f9-4413-a192-f880a815b144",
-    "checkedAt": "2026-12-21T11:29:37.211Z",
+    "checkedAt": "2026-12-28T12:36:03.637Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Kairosrc",
-    "url": "https://sonic.streamseguro.com/8032/stream",
-    "country": "EC",
-    "type": "ec",
-    "tags": [
-      "ec",
-      "ecuador",
-      "south-america"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Kairosrc&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://sonic.streamseguro.com/",
-    "stationUuid": "7af00f1f-535c-4c60-88ca-bb8c81055db1",
-    "checkedAt": "2026-12-21T11:29:37.305Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
   },
   {
     "name": "Radio Casa de la Cultura Ecuatoriana",
@@ -478,31 +493,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Casa+de+la+Cultura+Ecuatoriana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://grupomundodigital.com/",
     "stationUuid": "ff4f1279-a540-47fc-9956-a488c6635402",
-    "checkedAt": "2026-12-21T11:29:39.317Z",
+    "checkedAt": "2026-12-28T12:36:04.033Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio ESPE",
-    "url": "https://radio.espe.edu.ec/radio/8000/radioespe",
-    "country": "EC",
-    "type": "ec",
-    "tags": [
-      "ec",
-      "ecuador",
-      "south-america"
-    ],
-    "codec": "AAC",
-    "bitrate": 32,
-    "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+ESPE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://radio.espe.edu.ec/",
-    "stationUuid": "41c2632b-cdd8-475a-82df-84a9639299bf",
-    "checkedAt": "2026-12-21T11:29:39.917Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   },
   {
     "name": "Radio Génesis",
@@ -520,52 +514,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+G%C3%A9nesis&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://sv2.globalhostlive.com/",
     "stationUuid": "f66789c1-1c1c-4b33-982d-e18475e0a950",
-    "checkedAt": "2026-12-21T11:29:40.315Z",
+    "checkedAt": "2026-12-28T12:36:04.152Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
-  },
-  {
-    "name": "Radio Suprema 93.1 Fm",
-    "url": "https://sonicpanel.zonaradio.net/8232/stream",
-    "country": "EC",
-    "type": "ec",
-    "tags": [
-      "ec",
-      "ecuador",
-      "south-america"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Suprema+93.1+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://sonicpanel.zonaradio.net/",
-    "stationUuid": "fa897a8a-8faf-4e8f-b56a-e01197e52e82",
-    "checkedAt": "2026-12-21T11:29:42.177Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Radio Universitaria",
-    "url": "https://radio.cedia.org.ec/uce-radio",
-    "country": "EC",
-    "type": "ec",
-    "tags": [
-      "ec",
-      "ecuador",
-      "south-america"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Universitaria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://radio.cedia.org.ec/",
-    "stationUuid": "8849263e-d42a-4460-a37d-9a19ed61c702",
-    "checkedAt": "2026-12-21T11:29:42.287Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Xtrema FM",
@@ -583,7 +535,7 @@
     "favicon": "https://static.wixstatic.com/media/40a6b2_e9468b7d4581460da56d4ed5844066f7%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/40a6b2_e9468b7d4581460da56d4ed5844066f7%7Emv2.png",
     "homepage": "https://www.xtremafmecuador.com/",
     "stationUuid": "f2cec474-a4b6-4c3a-96fb-17e3e8af54e3",
-    "checkedAt": "2026-12-21T11:29:43.828Z",
+    "checkedAt": "2026-12-28T12:36:04.561Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -595,9 +547,9 @@
     "type": "latin music",
     "tags": [
       "latin music",
+      "musica latinoamericana",
       "música ecuatoriana",
       "música en español",
-      "música latinoamericana",
       "noticias",
       "noticias locales"
     ],
@@ -607,37 +559,10 @@
     "favicon": null,
     "homepage": "https://www.lavozdeltomebamba.com/",
     "stationUuid": "b14269a7-789f-404a-956b-a4de9105ca57",
-    "checkedAt": "2026-12-21T11:29:44.586Z",
+    "checkedAt": "2026-12-28T12:36:05.475Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Onda Positiva 94.1 FM",
-    "url": "https://streamingecuador.net:8011/radioondapositiva",
-    "country": "EC",
-    "type": "latin music",
-    "tags": [
-      "latin music",
-      "merengue",
-      "music",
-      "musica latina",
-      "musica romantica",
-      "news",
-      "religion",
-      "salsa",
-      "urban music"
-    ],
-    "codec": "AAC+",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": null,
-    "homepage": "https://radioondapositiva.com/",
-    "stationUuid": "6509e1cc-5ca3-11e9-a622-52543be04c81",
-    "checkedAt": "2026-12-21T11:29:44.659Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Tropicalida",
@@ -656,7 +581,7 @@
     "favicon": "https://alba-ec-tropicalida.cdn.mediatiquepress.com/wp-content/uploads/2022/02/22173451/circulo.png",
     "homepage": "https://www.tropicalida.com.ec/",
     "stationUuid": "4ac0f35b-4be3-4a74-8536-88f71e77875a",
-    "checkedAt": "2026-12-21T11:29:45.178Z",
+    "checkedAt": "2026-12-28T12:36:06.137Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -675,7 +600,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4dd045de-6d28-464d-8da0-96660487729e",
-    "checkedAt": "2026-12-21T11:29:45.212Z",
+    "checkedAt": "2026-12-28T12:36:06.164Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -692,7 +617,7 @@
     "favicon": null,
     "homepage": "https://hot106fuego.com/",
     "stationUuid": "63e93a78-18bf-4321-9003-0f25ca11334f",
-    "checkedAt": "2026-12-21T11:29:45.248Z",
+    "checkedAt": "2026-12-28T12:36:07.064Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -709,7 +634,7 @@
     "favicon": "https://semanario-la-noticia-digital-vinces.site.je/assets/img/icon/favicon-32x32.png",
     "homepage": "https://semanario-la-noticia-digital-vinces.site.je/",
     "stationUuid": "c3ab2ce5-d12f-4215-9e9c-d9a6f64b3c10",
-    "checkedAt": "2026-12-21T11:29:45.258Z",
+    "checkedAt": "2026-12-28T12:36:07.377Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -726,7 +651,7 @@
     "favicon": null,
     "homepage": "https://web.canelaradio.com/",
     "stationUuid": "a6a7a3c2-8085-44a0-bc9e-57d2ee13c7f2",
-    "checkedAt": "2026-12-21T11:29:45.620Z",
+    "checkedAt": "2026-12-28T12:36:08.499Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -748,7 +673,7 @@
     "favicon": null,
     "homepage": "http://www.radiomarejada.com/",
     "stationUuid": "964fceb6-6256-11e9-a622-52543be04c81",
-    "checkedAt": "2026-12-21T11:29:46.525Z",
+    "checkedAt": "2026-12-28T12:36:13.002Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -770,7 +695,7 @@
     "favicon": "https://olimpicafmradio.com/favicon.ico",
     "homepage": "https://olimpicafmradio.com/",
     "stationUuid": "6f5a7529-5d9b-11e9-a622-52543be04c81",
-    "checkedAt": "2026-12-21T11:29:46.583Z",
+    "checkedAt": "2026-12-28T12:36:13.019Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -787,7 +712,7 @@
     "favicon": null,
     "homepage": "https://lajefaradio.ec/",
     "stationUuid": "437d2822-1d64-40f7-96fa-e3f72623b789",
-    "checkedAt": "2026-12-21T11:29:47.352Z",
+    "checkedAt": "2026-12-28T12:36:13.839Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -808,7 +733,7 @@
     "favicon": "https://alba-ec-lametro.cdn.mediatiquepress.com/wp-content/uploads/2022/10/la-metro-logo-2022-1.jpg",
     "homepage": "https://www.lametro.com.ec/",
     "stationUuid": "52a8d29a-ab3e-4d4b-b15f-33358c636913",
-    "checkedAt": "2026-12-21T11:29:47.524Z",
+    "checkedAt": "2026-12-28T12:36:14.164Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -827,7 +752,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "1085f7f1-410b-4755-9631-21ac46a10ce6",
-    "checkedAt": "2026-12-21T11:29:47.547Z",
+    "checkedAt": "2026-12-28T12:36:14.185Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -846,7 +771,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8a9ded8d-cd5e-4817-879d-1a37a36b407a",
-    "checkedAt": "2026-12-21T11:29:47.646Z",
+    "checkedAt": "2026-12-28T12:36:14.258Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -865,7 +790,7 @@
     "favicon": "https://alba-ec-lametro.cdn.mediatiquepress.com/wp-content/uploads/2022/10/la-metro-logo-2022-1.jpg",
     "homepage": "https://www.lametro.com.ec/",
     "stationUuid": "eae3828b-a74b-4ec5-ab8e-944ec2b4505a",
-    "checkedAt": "2026-12-21T11:29:47.678Z",
+    "checkedAt": "2026-12-28T12:36:14.310Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -884,7 +809,7 @@
     "favicon": "https://alba-ec-lametro.cdn.mediatiquepress.com/wp-content/uploads/2022/10/la-metro-logo-2022-1.jpg",
     "homepage": "https://www.lametro.com.ec/",
     "stationUuid": "dc5706be-14f9-479f-8da0-2c90647dbca7",
-    "checkedAt": "2026-12-21T11:29:47.713Z",
+    "checkedAt": "2026-12-28T12:36:14.339Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -903,7 +828,7 @@
     "favicon": "https://www.lametro.com.ec/wp-content/uploads/2022/10/la-metro-logo-2022-1.jpg",
     "homepage": "https://www.lametro.com.ec/",
     "stationUuid": "5e37853b-be3e-452f-8f15-2035beba4ef3",
-    "checkedAt": "2026-12-21T11:29:47.728Z",
+    "checkedAt": "2026-12-28T12:36:14.342Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -922,7 +847,7 @@
     "favicon": "https://i.ytimg.com/vi/s4rgiw1yd84/hqdefault.jpg",
     "homepage": "https://wwwradiocadenastereo.blogspot.com/",
     "stationUuid": "559c6829-65cc-4b36-aabb-ffd583a07cda",
-    "checkedAt": "2026-12-21T11:29:47.789Z",
+    "checkedAt": "2026-12-28T12:36:14.488Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -941,7 +866,7 @@
     "favicon": "https://i.ytimg.com/vi/s4rgiw1yd84/hqdefault.jpg",
     "homepage": "https://wwwradiocadenastereo.blogspot.com/",
     "stationUuid": "6ec9f024-706f-416e-9cfa-fd296fc7650f",
-    "checkedAt": "2026-12-21T11:29:47.845Z",
+    "checkedAt": "2026-12-28T12:36:14.518Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -958,9 +883,28 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiQArAOiFyT729LYISoz_s_vS_LfbEXrZT6o5KYLlNOw&s",
     "homepage": "https://www.alfa.com.ec/",
     "stationUuid": "2470939f-bb77-4193-a35b-3d93d4cb7da7",
-    "checkedAt": "2026-12-21T11:29:47.860Z",
+    "checkedAt": "2026-12-28T12:36:14.586Z",
     "status": 404,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Caracol Ambato 91.3 FM",
+    "url": "https://rr5100.globalhost1.com:8122/stream",
+    "country": "EC",
+    "type": "variedad",
+    "tags": [
+      "variedad"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": null,
+    "homepage": "https://radiocaracolfm.com/",
+    "stationUuid": "09ba488a-cd63-4b7d-a8fd-dd21ec257075",
+    "checkedAt": "2026-12-28T12:36:14.781Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   }
 ]

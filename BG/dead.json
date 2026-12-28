@@ -1,5 +1,48 @@
 [
   {
+    "name": "Magic FM",
+    "url": "https://nova-radio.neterra.tv/magicfm",
+    "country": "BG",
+    "type": "1980s",
+    "tags": [
+      "1980s",
+      "1990s",
+      "oldies",
+      "pop"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "bulgarian",
+    "favicon": "https://www.magic.bg/resources/assets/images/favicon/apple-touch-icon.png",
+    "homepage": "https://www.magic.bg/",
+    "stationUuid": "05cd25b3-1328-4c78-9a75-062658b1466b",
+    "checkedAt": "2026-12-28T11:59:45.340Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "MAGIC PARTY",
+    "url": "https://nova-radio.neterra.tv/magicparty",
+    "country": "BG",
+    "type": "1990s",
+    "tags": [
+      "1990s",
+      "party",
+      "pop"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://play.nova.bg/video/magicparty/611100",
+    "stationUuid": "fb30ac4a-3077-4aa3-bd15-9ee99da9106f",
+    "checkedAt": "2026-12-28T11:59:45.344Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
     "name": "Общинско радио Велико Търново",
     "url": "http://195.34.121.140:8004/",
     "country": "BG",
@@ -17,7 +60,7 @@
     "favicon": "https://www.predavatel.com/bg/8/velikotarnovo_img/radio-vt98-2.png",
     "homepage": "https://radiovelikotarnovo.com/",
     "stationUuid": "c293656b-90a5-40e0-b2f3-6dcb937fe8fa",
-    "checkedAt": "2026-12-21T10:57:12.427Z",
+    "checkedAt": "2026-12-28T11:59:45.567Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -41,29 +84,7 @@
     "favicon": "https://top-radio.ru/assets/image/radio/180/radio-shlager.jpg",
     "homepage": "https://netbox.bgdelta/",
     "stationUuid": "9acdf1bd-41b3-443c-97e9-c132bfbf8922",
-    "checkedAt": "2026-12-21T10:57:12.428Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Magic FM",
-    "url": "https://nova-radio.neterra.tv/magicfm",
-    "country": "BG",
-    "type": "80s",
-    "tags": [
-      "80s",
-      "90s",
-      "oldies",
-      "pop"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "bulgarian",
-    "favicon": "https://www.magic.bg/resources/assets/images/favicon/apple-touch-icon.png",
-    "homepage": "https://www.magic.bg/",
-    "stationUuid": "05cd25b3-1328-4c78-9a75-062658b1466b",
-    "checkedAt": "2026-12-21T10:57:12.429Z",
+    "checkedAt": "2026-12-28T11:59:45.644Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -80,7 +101,7 @@
     "favicon": "https://www.radiopi.top/wp-content/themes/bridge/img/logo_white.png",
     "homepage": "https://www.radiopi.top/",
     "stationUuid": "375229cb-2a6b-4814-a679-ff67cd72c236",
-    "checkedAt": "2026-12-21T10:57:13.051Z",
+    "checkedAt": "2026-12-28T11:59:46.158Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -97,7 +118,7 @@
     "favicon": "https://www.radiopi.top/favicon.ico",
     "homepage": "https://www.radiopi.top/",
     "stationUuid": "3672a2f3-a7d9-4319-8d2c-9089bb43505e",
-    "checkedAt": "2026-12-21T10:57:13.068Z",
+    "checkedAt": "2026-12-28T11:59:46.167Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -114,7 +135,7 @@
     "favicon": null,
     "homepage": "https://bnr.bg/burgas",
     "stationUuid": "9dc887fc-81d1-459c-b07f-c70d02581dbc",
-    "checkedAt": "2026-12-21T10:57:13.092Z",
+    "checkedAt": "2026-12-28T11:59:46.256Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -131,7 +152,7 @@
     "favicon": null,
     "homepage": "http://bnr.bg/shumen",
     "stationUuid": "859b1a8e-02ba-11ea-bbf2-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:13.095Z",
+    "checkedAt": "2026-12-28T11:59:46.259Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -148,7 +169,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "46f0d102-59a6-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:13.102Z",
+    "checkedAt": "2026-12-28T11:59:46.312Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -165,7 +186,7 @@
     "favicon": null,
     "homepage": "http://www.radiomixx.net/",
     "stationUuid": "96165981-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:13.122Z",
+    "checkedAt": "2026-12-28T11:59:46.316Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -182,7 +203,7 @@
     "favicon": null,
     "homepage": "https://radiomixx.net/",
     "stationUuid": "bb5a3144-402f-4f7c-a1c6-2c5e80170d19",
-    "checkedAt": "2026-12-21T10:57:13.129Z",
+    "checkedAt": "2026-12-28T11:59:46.392Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -199,7 +220,7 @@
     "favicon": null,
     "homepage": "http://bnr.bg/hristobotev",
     "stationUuid": "96158e94-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:13.253Z",
+    "checkedAt": "2026-12-28T11:59:46.768Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -221,7 +242,7 @@
     "favicon": null,
     "homepage": "https://mmirojv.business.site/",
     "stationUuid": "230505d5-eb2a-48fd-87fd-d10d1bc7f0dc",
-    "checkedAt": "2026-12-21T10:57:13.707Z",
+    "checkedAt": "2026-12-28T11:59:47.440Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -242,7 +263,7 @@
     "favicon": null,
     "homepage": "https://folkradionazdrave.com/",
     "stationUuid": "bc30d1a6-a29f-4306-a1bb-04c864b6802a",
-    "checkedAt": "2026-12-21T10:57:14.026Z",
+    "checkedAt": "2026-12-28T11:59:47.707Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -271,7 +292,7 @@
     "favicon": "https://bgrapradio.com/img/bgrapradio.png",
     "homepage": "https://bgrapradio.com/",
     "stationUuid": "d59e3d12-3052-4626-8092-27a2b83d1f6e",
-    "checkedAt": "2026-12-21T10:57:14.364Z",
+    "checkedAt": "2026-12-28T11:59:47.958Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -284,18 +305,16 @@
     "tags": [
       "best",
       "dance",
-      "hip-hop",
+      "hip hop",
       "hit",
       "hits",
       "modern",
-      "music",
       "nrg",
       "nrj",
       "party",
       "party hits",
       "party mix",
       "pop",
-      "radio",
       "rap",
       "retro",
       "urban"
@@ -306,35 +325,14 @@
     "favicon": "https://radionrg.com/img/radionrg.png",
     "homepage": "https://radionrg.com/",
     "stationUuid": "8123fac5-890c-4dd1-b306-71f511d3fbf1",
-    "checkedAt": "2026-12-21T10:57:14.384Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
-  },
-  {
-    "name": "Antenna Web Sofia",
-    "url": "https://tinyurl.com/Antenna-Web-Sofia",
-    "country": "BG",
-    "type": "bg",
-    "tags": [
-      "bg",
-      "bulgaria",
-      "eastern-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 320,
-    "language": "bulgarian",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
-    "homepage": "https://tinyurl.com/",
-    "stationUuid": "dacbc0bf-151e-4312-b87d-a8991bbe2a78",
-    "checkedAt": "2026-12-21T10:57:14.580Z",
+    "checkedAt": "2026-12-28T11:59:48.027Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
   },
   {
-    "name": "Radio Folk 91.6",
-    "url": "http://83.97.65.98:8000/",
+    "name": "Radyo Yonika",
+    "url": "https://radyo1.radyo-dinle.tc/8222/stream",
     "country": "BG",
     "type": "bg",
     "tags": [
@@ -342,34 +340,13 @@
       "bulgaria",
       "eastern-europe"
     ],
-    "codec": "MP3",
-    "bitrate": 320,
+    "codec": null,
+    "bitrate": 0,
     "language": "bulgarian",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Folk+91.6&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "2f55abc9-cc6e-440e-a04c-f0c8c2e22618",
-    "checkedAt": "2026-12-21T10:57:15.473Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Интернет радио Леле Мале",
-    "url": "https://radio.jump.bg:7332/stream",
-    "country": "BG",
-    "type": "bg",
-    "tags": [
-      "bg",
-      "bulgaria",
-      "eastern-europe"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "bulgarian",
-    "favicon": "https://ui-avatars.com/api/?name=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82+%D1%80%D0%B0%D0%B4%D0%B8%D0%BE+%D0%9B%D0%B5%D0%BB%D0%B5+%D0%9C%D0%B0%D0%BB%D0%B5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://radio.jump.bg/",
-    "stationUuid": "143259f6-7bfb-4a3c-ada0-7e5864ee49f6",
-    "checkedAt": "2026-12-21T10:57:16.203Z",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradyo1.radyo-dinle.tc&size=128",
+    "homepage": "https://radyo1.radyo-dinle.tc/",
+    "stationUuid": "2ed25b98-b749-48a2-91a9-0bd2164783d8",
+    "checkedAt": "2026-12-28T11:59:48.141Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -390,7 +367,7 @@
     "favicon": null,
     "homepage": "http://bnr.bg/sofia",
     "stationUuid": "961634ec-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:16.793Z",
+    "checkedAt": "2026-12-28T11:59:48.515Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -410,7 +387,7 @@
     "favicon": null,
     "homepage": "http://bnr.bg/horizont",
     "stationUuid": "9616308f-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:17.067Z",
+    "checkedAt": "2026-12-28T11:59:48.658Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -432,7 +409,7 @@
     "favicon": "https://radio.euronews.bg/wp-content/uploads/2024/12/Radio-Logo-Blue.jpg",
     "homepage": "https://radio.euronews.bg/",
     "stationUuid": "abd6bf4b-210a-45da-ad7a-c87241c68040",
-    "checkedAt": "2026-12-21T10:57:17.200Z",
+    "checkedAt": "2026-12-28T11:59:48.914Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -452,7 +429,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "6ebedbdc-cf68-43a0-846c-49728c635531",
-    "checkedAt": "2026-12-21T10:57:17.297Z",
+    "checkedAt": "2026-12-28T11:59:48.924Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -475,7 +452,7 @@
     "favicon": "https://deepradio.eu/wp-content/uploads/2019/10/cropped-DEEPRADIONEWLOGOfluterrre-192x192.png",
     "homepage": "https://deepradio.eu/lounge/",
     "stationUuid": "f6ccb065-120e-44e5-b230-75d3e800d3b6",
-    "checkedAt": "2026-12-21T10:57:17.301Z",
+    "checkedAt": "2026-12-28T11:59:48.964Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -494,7 +471,7 @@
     "favicon": null,
     "homepage": "https://141.147.25.113/public/radio_big_boss",
     "stationUuid": "81d1c9d0-12a4-4cd0-8ea4-0703ea1fac90",
-    "checkedAt": "2026-12-21T10:57:17.599Z",
+    "checkedAt": "2026-12-28T11:59:49.249Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -522,7 +499,7 @@
     "favicon": null,
     "homepage": "https://radio-glas.mitropolia-sofia.org/",
     "stationUuid": "087bbce7-9fc7-48f3-9f8b-1b1109852108",
-    "checkedAt": "2026-12-21T10:57:17.928Z",
+    "checkedAt": "2026-12-28T11:59:49.626Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -543,7 +520,7 @@
     "favicon": null,
     "homepage": "https://www.radio1rock.bg/",
     "stationUuid": "2bd2057b-6b17-4343-ae2f-0de00e5c6fcc",
-    "checkedAt": "2026-12-21T10:57:18.368Z",
+    "checkedAt": "2026-12-28T11:59:50.260Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -564,7 +541,7 @@
     "favicon": null,
     "homepage": "https://bnr.bg/hristobotev",
     "stationUuid": "0dec7232-1b72-4316-996b-09d318a29b38",
-    "checkedAt": "2026-12-21T10:57:18.382Z",
+    "checkedAt": "2026-12-28T11:59:50.335Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -586,7 +563,7 @@
     "favicon": "http://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png",
     "homepage": "http://radiomaia.com/",
     "stationUuid": "96409a24-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:18.561Z",
+    "checkedAt": "2026-12-28T11:59:50.530Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -608,7 +585,7 @@
     "favicon": "https://deepradio.eu/wp-content/uploads/2019/10/cropped-DEEPRADIONEWLOGOfluterrre-192x192.png",
     "homepage": "https://deepradio.eu/",
     "stationUuid": "fe175565-8369-4309-8351-dfbd41c6caca",
-    "checkedAt": "2026-12-21T10:57:18.715Z",
+    "checkedAt": "2026-12-28T11:59:50.847Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -627,7 +604,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "331464ed-2614-11e9-a80b-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:18.831Z",
+    "checkedAt": "2026-12-28T11:59:50.887Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -646,7 +623,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "16af6da3-dbaa-4f5e-8c7d-e48f04970a99",
-    "checkedAt": "2026-12-21T10:57:20.218Z",
+    "checkedAt": "2026-12-28T11:59:52.322Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -667,7 +644,7 @@
     "favicon": null,
     "homepage": "https://extrahitfolk.com/",
     "stationUuid": "ac215183-915b-48a9-93b6-3261b4f5a9ad",
-    "checkedAt": "2026-12-21T10:57:20.954Z",
+    "checkedAt": "2026-12-28T11:59:53.138Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -686,7 +663,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "28950e81-adbf-445b-ac81-367e35e739d3",
-    "checkedAt": "2026-12-21T10:57:21.249Z",
+    "checkedAt": "2026-12-28T11:59:53.489Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -705,7 +682,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "2b50c4c2-0f07-468c-bfa1-88f8c77607b3",
-    "checkedAt": "2026-12-21T10:57:21.309Z",
+    "checkedAt": "2026-12-28T11:59:53.597Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -725,7 +702,7 @@
     "favicon": null,
     "homepage": "https://folkradionazdrave.com/",
     "stationUuid": "5df71484-7818-4c6e-8c5a-948af4a4fcbd",
-    "checkedAt": "2026-12-21T10:57:21.865Z",
+    "checkedAt": "2026-12-28T11:59:54.001Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -734,9 +711,8 @@
     "name": "Радио Пияника",
     "url": "http://mpc1.mediacp.eu:8024/;",
     "country": "BG",
-    "type": "greece",
+    "type": "greek",
     "tags": [
-      "greece",
       "greek",
       "greek music"
     ],
@@ -746,7 +722,7 @@
     "favicon": "https://www.radiopi.top/favicon.ico",
     "homepage": "https://www.radiopi.top/",
     "stationUuid": "7e075105-f9e7-4519-bf85-dc256ffb30ec",
-    "checkedAt": "2026-12-21T10:57:21.903Z",
+    "checkedAt": "2026-12-28T11:59:54.017Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -772,7 +748,7 @@
     "favicon": "https://www.badrockradio.net/wp-content/uploads/2024/06/960x0-100x100.webp",
     "homepage": "https://badrockradio.net/",
     "stationUuid": "2091bc8a-ced6-43cd-8f38-5b05d62ce3c5",
-    "checkedAt": "2026-12-21T10:57:21.923Z",
+    "checkedAt": "2026-12-28T11:59:54.034Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -798,7 +774,7 @@
     "favicon": "https://www.badrockradio.net/wp-content/uploads/2024/06/960x0-100x100.webp",
     "homepage": "https://www.badrockradio.net/",
     "stationUuid": "25608063-9335-43a9-a911-4697ea76a0ad",
-    "checkedAt": "2026-12-21T10:57:21.936Z",
+    "checkedAt": "2026-12-28T11:59:54.073Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -820,7 +796,7 @@
     "favicon": "https://radiobizonio.com/images/152x152/20845598/Logo-h5xaEmKq3AFQq1yy02vy5w-LKUtvUEy37k0j26CfyToEw.png",
     "homepage": "https://radiobizonio.com/",
     "stationUuid": "1093be0c-28cb-4622-ba7d-079b5737aec4",
-    "checkedAt": "2026-12-21T10:57:22.109Z",
+    "checkedAt": "2026-12-28T11:59:54.252Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -841,7 +817,7 @@
     "favicon": "https://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png",
     "homepage": "http://radiomaia.com/",
     "stationUuid": "96427e24-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:22.386Z",
+    "checkedAt": "2026-12-28T11:59:54.503Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -860,10 +836,29 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "0c5c526f-d09f-49d7-89c6-4e82fe55b470",
-    "checkedAt": "2026-12-21T10:57:23.047Z",
+    "checkedAt": "2026-12-28T11:59:55.340Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Deep Disco",
+    "url": "http://79.98.108.170:8000/autodj",
+    "country": "BG",
+    "type": "misc",
+    "tags": [
+      "misc"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "b9e7c01e-afe2-41d9-8889-8f6807bf769c",
+    "checkedAt": "2026-12-28T11:59:55.444Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Mall Sofia",
@@ -879,7 +874,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8a3996de-66d8-4305-9722-fe58a16ee0b4",
-    "checkedAt": "2026-12-21T10:57:23.400Z",
+    "checkedAt": "2026-12-28T11:59:55.557Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -898,7 +893,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8cf3525d-11ff-4d26-ae8c-6da274eda1a9",
-    "checkedAt": "2026-12-21T10:57:23.524Z",
+    "checkedAt": "2026-12-28T11:59:55.718Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -917,10 +912,27 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8c1988a3-9a4a-4399-8c63-8a673a6f1dcb",
-    "checkedAt": "2026-12-21T10:57:23.905Z",
+    "checkedAt": "2026-12-28T11:59:55.967Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Antenna Web Sofia",
+    "url": "https://tinyurl.com/Antenna-Web-Sofia",
+    "country": "BG",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "bulgarian",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
+    "homepage": "https://tinyurl.com/",
+    "stationUuid": "dacbc0bf-151e-4312-b87d-a8991bbe2a78",
+    "checkedAt": "2026-12-28T11:59:56.000Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "BadRock Classic Rock",
@@ -934,7 +946,7 @@
     "favicon": null,
     "homepage": "https://play-radio0.jump.bg:7489/live",
     "stationUuid": "6a52f8f9-4ff1-4443-b501-4507d6070dbb",
-    "checkedAt": "2026-12-21T10:57:23.913Z",
+    "checkedAt": "2026-12-28T11:59:56.035Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -951,7 +963,7 @@
     "favicon": "https://badrockradio.net/wp-content/uploads/2025/01/max1-2.png",
     "homepage": "https://www.badrockradio.net/",
     "stationUuid": "e70fca85-a797-40c4-bb47-2f032ed14da7",
-    "checkedAt": "2026-12-21T10:57:23.943Z",
+    "checkedAt": "2026-12-28T11:59:56.065Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -968,7 +980,7 @@
     "favicon": "https://badrockradio.net/wp-content/uploads/2025/01/max1-2.png",
     "homepage": "https://www.badrockradio.net/",
     "stationUuid": "68db2b22-56ab-4f8e-96a6-e50012884f65",
-    "checkedAt": "2026-12-21T10:57:23.969Z",
+    "checkedAt": "2026-12-28T11:59:56.096Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -985,7 +997,7 @@
     "favicon": "https://bgrapradio.com/img/bgrapradio.png",
     "homepage": "https://bgrapradio.com/",
     "stationUuid": "bb71de6e-ce50-4409-9470-da465e23de33",
-    "checkedAt": "2026-12-21T10:57:23.987Z",
+    "checkedAt": "2026-12-28T11:59:56.189Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1002,7 +1014,7 @@
     "favicon": "http://www.bumerangfm.net/images/logo.jpg",
     "homepage": "http://www.bumerangfm.net/",
     "stationUuid": "380f2d6f-eaac-4f64-ac88-30ff0203aa03",
-    "checkedAt": "2026-12-21T10:57:24.052Z",
+    "checkedAt": "2026-12-28T11:59:56.193Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1019,7 +1031,7 @@
     "favicon": "https://www.bumerangfm.net/images/logo.jpg",
     "homepage": "https://www.bumerangfm.net/",
     "stationUuid": "19f5080a-9a9b-463b-afa5-a659c8ed445a",
-    "checkedAt": "2026-12-21T10:57:24.057Z",
+    "checkedAt": "2026-12-28T11:59:56.263Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1036,10 +1048,27 @@
     "favicon": "https://danpenradio.net/wp-content/uploads/2024/07/cropped-7-192x192.png",
     "homepage": "https://danpenradio.net/",
     "stationUuid": "88f7e954-62de-4a53-88c2-4d25caf4c5a6",
-    "checkedAt": "2026-12-21T10:57:24.215Z",
+    "checkedAt": "2026-12-28T11:59:56.467Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio Folk 91.6",
+    "url": "http://83.97.65.98:8000/",
+    "country": "BG",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "bulgarian",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Folk+91.6&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "2f55abc9-cc6e-440e-a04c-f0c8c2e22618",
+    "checkedAt": "2026-12-28T11:59:58.766Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Radio Folk BG",
@@ -1053,7 +1082,7 @@
     "favicon": null,
     "homepage": "http://www.folkbg.net/",
     "stationUuid": "dff1a1e1-8060-4f0a-b4e9-88687da0f92e",
-    "checkedAt": "2026-12-21T10:57:25.562Z",
+    "checkedAt": "2026-12-28T11:59:58.793Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1070,7 +1099,7 @@
     "favicon": "https://radiorazgrad.com/wp-content/uploads/2019/05/radiorz_logo_v2-167x38.png",
     "homepage": "https://radiorazgrad.com/",
     "stationUuid": "c5a0ff8d-6bd7-4f21-9741-1ba3cb9e263f",
-    "checkedAt": "2026-12-21T10:57:25.930Z",
+    "checkedAt": "2026-12-28T11:59:59.526Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1087,7 +1116,24 @@
     "favicon": null,
     "homepage": "https://zetramedia.com/",
     "stationUuid": "0bdfeaf3-3d5b-42d8-af96-a04c4f929882",
-    "checkedAt": "2026-12-21T10:57:26.140Z",
+    "checkedAt": "2026-12-28T11:59:59.976Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Интернет радио Леле Мале",
+    "url": "https://radio.jump.bg:7332/stream",
+    "country": "BG",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "bulgarian",
+    "favicon": "https://ui-avatars.com/api/?name=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82+%D1%80%D0%B0%D0%B4%D0%B8%D0%BE+%D0%9B%D0%B5%D0%BB%D0%B5+%D0%9C%D0%B0%D0%BB%D0%B5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://radio.jump.bg/",
+    "stationUuid": "143259f6-7bfb-4a3c-ada0-7e5864ee49f6",
+    "checkedAt": "2026-12-28T12:00:00.775Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1104,7 +1150,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "8493fd40-59a6-11e8-b0ce-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:26.644Z",
+    "checkedAt": "2026-12-28T12:00:00.888Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1121,7 +1167,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "f99b605b-8e53-11e8-aa66-52543be04c81",
-    "checkedAt": "2026-12-21T10:57:26.653Z",
+    "checkedAt": "2026-12-28T12:00:00.939Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1138,7 +1184,7 @@
     "favicon": "https://mitropolia-sofia.org/wp-content/uploads/2023/09/heder-newvision5-1-150x150.png",
     "homepage": "https://radio-glas.mitropolia-sofia.org/",
     "stationUuid": "72ed6ad2-92b4-47f1-9cea-b203fe237f9d",
-    "checkedAt": "2026-12-21T10:57:26.679Z",
+    "checkedAt": "2026-12-28T12:00:00.981Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1158,7 +1204,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "3dd2d494-32df-40a1-ac44-b70316bf3e9c",
-    "checkedAt": "2026-12-21T10:57:28.526Z",
+    "checkedAt": "2026-12-28T12:00:03.604Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -1177,10 +1223,10 @@
     "favicon": "https://radiodns.mpbnl.nl/logos/note/radio-nostalgia.png",
     "homepage": "https://notefmbg.free.bg/",
     "stationUuid": "079278b7-f8cd-42b3-a81f-709f2a460887",
-    "checkedAt": "2026-12-21T10:57:31.127Z",
+    "checkedAt": "2026-12-28T12:00:06.214Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "БНР – Детска програма (Детското.БНР)",
@@ -1196,7 +1242,7 @@
     "favicon": null,
     "homepage": "https://detskotobnr.binar.bg/",
     "stationUuid": "7820351e-7f52-49b2-98ff-93ac323323d6",
-    "checkedAt": "2026-12-21T10:57:31.524Z",
+    "checkedAt": "2026-12-28T12:00:06.532Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1215,7 +1261,7 @@
     "favicon": null,
     "homepage": "https://bnr.bg/burgas",
     "stationUuid": "5d08753c-335d-431b-824e-6b47f627e793",
-    "checkedAt": "2026-12-21T10:57:31.624Z",
+    "checkedAt": "2026-12-28T12:00:06.592Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1234,7 +1280,7 @@
     "favicon": null,
     "homepage": "https://bnr.bg/plovdiv",
     "stationUuid": "ca5ab04f-d5f8-448a-bbd5-1fc37f323708",
-    "checkedAt": "2026-12-21T10:57:31.790Z",
+    "checkedAt": "2026-12-28T12:00:06.690Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1253,7 +1299,7 @@
     "favicon": null,
     "homepage": "https://bnr.bg/starazagora",
     "stationUuid": "cbd82be3-7d6a-4fe2-903c-432ce47e85e4",
-    "checkedAt": "2026-12-21T10:57:31.818Z",
+    "checkedAt": "2026-12-28T12:00:06.756Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1272,7 +1318,7 @@
     "favicon": "http://njsradio.com/wp-content/uploads/2019/04/njsavatar.png",
     "homepage": "http://njsradio.com/",
     "stationUuid": "2c1d1e23-eceb-485b-a2ad-ad94347f0bf7",
-    "checkedAt": "2026-12-21T10:57:31.819Z",
+    "checkedAt": "2026-12-28T12:00:06.760Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1291,7 +1337,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "33b4fadb-b0ed-4db9-99d3-af347a1141f0",
-    "checkedAt": "2026-12-21T10:57:32.158Z",
+    "checkedAt": "2026-12-28T12:00:07.122Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1310,7 +1356,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "010265c7-9bf7-401b-8cf1-6dd124efc916",
-    "checkedAt": "2026-12-21T10:57:32.183Z",
+    "checkedAt": "2026-12-28T12:00:07.156Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1329,7 +1375,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "d695ad18-81c0-47b2-902f-453663a88f76",
-    "checkedAt": "2026-12-21T10:57:32.544Z",
+    "checkedAt": "2026-12-28T12:00:07.641Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1348,7 +1394,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "c84a259b-ed0a-4642-ae20-13e11072d81d",
-    "checkedAt": "2026-12-21T10:57:32.609Z",
+    "checkedAt": "2026-12-28T12:00:07.643Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1367,7 +1413,7 @@
     "favicon": null,
     "homepage": "https://bnr.bg/vidin",
     "stationUuid": "996ec8cf-4ed8-4ee4-84e5-b843d0fbcdcc",
-    "checkedAt": "2026-12-21T10:57:32.611Z",
+    "checkedAt": "2026-12-28T12:00:07.712Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

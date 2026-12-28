@@ -1,26 +1,5 @@
 [
   {
-    "name": "Marina FM",
-    "url": "https://ffs3.gulfsat.com/MARINA-FM-904/tracks-a1/mono.m3u8",
-    "country": "KW",
-    "type": "kuwait",
-    "tags": [
-      "kuwait",
-      "kw",
-      "middle-east"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "arabic",
-    "favicon": null,
-    "homepage": "https://ffs3.gulfsat.com/",
-    "stationUuid": "7b58d03c-8640-4eea-b22a-17c051028f92",
-    "checkedAt": "2026-12-21T11:48:11.914Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
     "name": "OFW Radio",
     "url": "https://s74.radiolize.com:8020/radio.mp3?t=1780673757445",
     "country": "KW",
@@ -37,7 +16,24 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8zlTxP-QMZVvQUOeVri0rmHntqKjsjtg2OyZFtn46qQ&s",
     "homepage": "https://streema.com/radios/OFW_RADIO",
     "stationUuid": "00714981-4dc7-4515-9210-b1963261e136",
-    "checkedAt": "2026-12-21T11:48:12.432Z",
+    "checkedAt": "2026-12-28T12:56:12.531Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Marina FM",
+    "url": "https://ffs3.gulfsat.com/MARINA-FM-904/tracks-a1/mono.m3u8",
+    "country": "KW",
+    "type": "UNKNOWN",
+    "tags": [],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "arabic",
+    "favicon": null,
+    "homepage": "https://ffs3.gulfsat.com/",
+    "stationUuid": "7b58d03c-8640-4eea-b22a-17c051028f92",
+    "checkedAt": "2026-12-28T12:56:12.543Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

@@ -19,48 +19,10 @@
     "favicon": "https://www.mahakax.com/wp-content/uploads/2022/06/logo-kisfm.png",
     "homepage": "https://www.kis951fm.com/",
     "stationUuid": "97a53925-e4bb-4d93-8d09-d03a2efe8e17",
-    "checkedAt": "2026-12-21T11:41:40.254Z",
+    "checkedAt": "2026-12-28T12:48:38.708Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Kinozal.TV",
-    "url": "https://listen7.myradio24.com/kinozaltv",
-    "country": "ID",
-    "type": "2024",
-    "tags": [
-      "2024",
-      "adult conterporary",
-      "best",
-      "club",
-      "club house",
-      "dance",
-      "dance pop",
-      "deep house",
-      "electro",
-      "electronic",
-      "fresh",
-      "hot",
-      "house",
-      "misc",
-      "new",
-      "party",
-      "pop",
-      "remix",
-      "variety",
-      "various"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "bahasa indonesia,indonesian",
-    "favicon": null,
-    "homepage": "https://kinozal.tv/radio.php",
-    "stationUuid": "2095808c-8025-4944-8550-ff29270e8d69",
-    "checkedAt": "2026-12-21T11:41:40.256Z",
-    "status": 403,
-    "contentType": "audio/mpeg",
-    "lastFailure": "HTTP 403"
   },
   {
     "name": "Most 1058",
@@ -80,27 +42,27 @@
     "favicon": "https://radio-online.id/assets/image/radio/180/most1058.jpg",
     "homepage": "https://www.most1058fm.com/",
     "stationUuid": "97b55cd1-357b-4324-bee9-8c5005e19707",
-    "checkedAt": "2026-12-21T11:41:40.933Z",
+    "checkedAt": "2026-12-28T12:48:39.373Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "BOOS 104,2 FM Padang",
-    "url": "http://sv3.alhasmedia.com/radio/8320/radio?1786805519233",
+    "name": "80s Radio Hits",
+    "url": "https://stream.zeno.fm/05eu8medd3quv",
     "country": "ID",
     "type": "AAC",
     "tags": [],
     "codec": "AAC",
     "bitrate": 128,
-    "language": null,
-    "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_4yOMnXCf9NmB01xARScPcMzEjswb5bYwOi3u4gzgC9GNj7QRuy0mgurZFcz92fDyYklukiz7RMM6dOcrjLxPZ6gY5wPBjjoZMfsi-1upCIAtH98EHbETK1-wUgCZ0TT6RIXwK_EiLtCL/s253/Logo+Radio+Boos+FM+Padang.png",
-    "homepage": "http://www.radioboosfm.com/",
-    "stationUuid": "9a9e1720-3678-43e8-aafe-1f0cb682890a",
-    "checkedAt": "2026-12-21T11:41:42.639Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=80s+Radio+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "5e380a40-603c-46ac-bd78-284bae51e3dd",
+    "checkedAt": "2026-12-28T12:48:39.963Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Cosmopolitan 90.4 FM Jakarta",
@@ -114,7 +76,7 @@
     "favicon": "https://i.ibb.co/sypbbhj/untitled-design-2.png",
     "homepage": "https://cosmopolitanfm.com/",
     "stationUuid": "736345ce-11b5-4cd6-bcf5-4b2f02c80921",
-    "checkedAt": "2026-12-21T11:41:42.985Z",
+    "checkedAt": "2026-12-28T12:48:42.021Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -131,7 +93,7 @@
     "favicon": "https://firzadankiaradio.blogspot.com/favicon.ico",
     "homepage": "https://firzadankiaradio.blogspot.com/",
     "stationUuid": "e4715c0a-ed7c-4255-92c4-7793139086aa",
-    "checkedAt": "2026-12-21T11:41:43.200Z",
+    "checkedAt": "2026-12-28T12:48:42.587Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -148,10 +110,27 @@
     "favicon": "https://gcdfm.com/cni-content/uploads/modules/siteconfig/thumbs/small/20160929094815.jpg",
     "homepage": "https://gcdfm.com/",
     "stationUuid": "19e9056a-10e0-445f-8016-49d5cdea9f0d",
-    "checkedAt": "2026-12-21T11:41:43.223Z",
+    "checkedAt": "2026-12-28T12:48:42.760Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Glory FM",
+    "url": "https://stream.zeno.fm/3qwo0p01xh5uv",
+    "country": "ID",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 96,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Glory+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "daecf276-ab07-442e-8df5-97fcb392f864",
+    "checkedAt": "2026-12-28T12:48:42.979Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
   },
   {
     "name": "KIARA FM IKIP PADANG",
@@ -165,10 +144,27 @@
     "favicon": "http://cdn.theradiohub.com/logos/157.jpg",
     "homepage": "https://firzadankiaradio.blogspot.com/",
     "stationUuid": "6fde88b3-1d11-471e-abf0-5f25e468a9af",
-    "checkedAt": "2026-12-21T11:41:44.171Z",
+    "checkedAt": "2026-12-28T12:48:43.209Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "KPFM Balikpapan",
+    "url": "https://pu.klikhost.com/proxy/kpfmbpn/stream",
+    "country": "ID",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 160,
+    "language": null,
+    "favicon": "https://live.kapefm.com/wp-content/uploads/2024/07/logo-kapefmcom.png",
+    "homepage": "https://live.kapefm.com/",
+    "stationUuid": "4eb96af6-524e-4236-9243-bd27a4624dbe",
+    "checkedAt": "2026-12-28T12:48:43.554Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Lodiko MuLo",
@@ -182,7 +178,7 @@
     "favicon": "https://www.radioplug.co.uk/img/channel/06-07-2019-08-11-00.png",
     "homepage": "https://firzadankiaradio.blogspot.com/",
     "stationUuid": "d7dc1b62-3f55-46bd-add7-65b8913795fa",
-    "checkedAt": "2026-12-21T11:41:44.523Z",
+    "checkedAt": "2026-12-28T12:48:43.763Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -199,7 +195,7 @@
     "favicon": "https://www.radioplug.co.uk/img/channel/06-07-2019-08-11-00.png",
     "homepage": "https://firzadankiaradio.blogspot.com/",
     "stationUuid": "e72e7256-23ad-4bb7-8da1-20d6502b6b66",
-    "checkedAt": "2026-12-21T11:41:44.546Z",
+    "checkedAt": "2026-12-28T12:48:43.772Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -216,10 +212,27 @@
     "favicon": "https://mercuryfm.id/wp-content/uploads/2024/08/LOGO-PUTIH.png",
     "homepage": "https://mercuryfm.id/",
     "stationUuid": "8ac07371-2964-4fa6-87ce-580e90f281f8",
-    "checkedAt": "2026-12-21T11:41:44.733Z",
+    "checkedAt": "2026-12-28T12:48:44.041Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Palace Radio",
+    "url": "https://s7.alhastream.com/listen/station_47/radio",
+    "country": "ID",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://s7.alhastream.com/public/station_47",
+    "stationUuid": "6ba550bb-51d8-4546-a271-53f5665f6c44",
+    "checkedAt": "2026-12-28T12:48:44.861Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Radio Gema Randik",
@@ -233,7 +246,7 @@
     "favicon": "https://gemarandik.mubakab.go.id/real/logo.png",
     "homepage": "https://gemarandik.mubakab.go.id/",
     "stationUuid": "811c1f2b-e697-4d45-85f5-8e7304d425fc",
-    "checkedAt": "2026-12-21T11:41:46.186Z",
+    "checkedAt": "2026-12-28T12:48:46.457Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -250,7 +263,7 @@
     "favicon": "https://remfm.unnes.ac.id/assets/img/favicon.png",
     "homepage": "https://remfm.unnes.ac.id/index.php/",
     "stationUuid": "a78c5fc5-a0d0-4df3-a599-9505c4fb7ac9",
-    "checkedAt": "2026-12-21T11:41:46.844Z",
+    "checkedAt": "2026-12-28T12:48:48.260Z",
     "status": 416,
     "contentType": "text/html",
     "lastFailure": "HTTP 416"
@@ -267,7 +280,7 @@
     "favicon": "https://radio.retrosquad.id/static/uploads/browser_icon/192.1777128038.png",
     "homepage": "https://retrosquad.id/",
     "stationUuid": "7349ebdd-f839-4100-8cee-4a361a0b9c58",
-    "checkedAt": "2026-12-21T11:41:46.976Z",
+    "checkedAt": "2026-12-28T12:48:48.272Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
@@ -284,44 +297,10 @@
     "favicon": null,
     "homepage": "https://retrosquad.id/",
     "stationUuid": "15775b47-33a5-4734-84e6-84191ba4656c",
-    "checkedAt": "2026-12-21T11:41:46.999Z",
+    "checkedAt": "2026-12-28T12:48:48.313Z",
     "status": 530,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 530"
-  },
-  {
-    "name": "Spirit Online",
-    "url": "https://radio.spirittoc.com:8060/spirit_online",
-    "country": "ID",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "https://spirittoc.com/wp-content/uploads/2021/08/cropped-Spirit-Online-2-1.png",
-    "homepage": "https://spirittoc.com/",
-    "stationUuid": "69b0e1d4-092a-4e58-936c-25b6ac35e899",
-    "checkedAt": "2026-12-21T11:41:47.363Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Suara Gracia FM",
-    "url": "https://pu.klikhost.com/proxy/gracia/stream",
-    "country": "ID",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 320,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://www.suaragraciafm.com/",
-    "stationUuid": "9e314a21-e7d5-4846-afde-84bf40b9c786",
-    "checkedAt": "2026-12-21T11:41:47.482Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "V.O.S Radio SMANSA-MOZAR",
@@ -335,9 +314,26 @@
     "favicon": null,
     "homepage": "https://vosmedia.net/",
     "stationUuid": "c287681e-34c4-4f85-a910-df626c4409ef",
-    "checkedAt": "2026-12-21T11:41:47.857Z",
+    "checkedAt": "2026-12-28T12:48:49.696Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Walisongo FM",
+    "url": "https://streaming.classynetradio.com/listen/walisongofm/walisongofm",
+    "country": "ID",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 48,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Walisongo+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "6b7b42d4-8d3e-4dff-9b89-161fd161aa70",
+    "checkedAt": "2026-12-28T12:48:49.874Z",
+    "status": 404,
+    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -352,7 +348,7 @@
     "favicon": "https://deltafm.net/_ipx/q_100/img/logo.png",
     "homepage": "https://deltafm.net/",
     "stationUuid": "a7e7bdd1-ab8c-45c4-8853-481fc85cea65",
-    "checkedAt": "2026-12-21T11:41:48.239Z",
+    "checkedAt": "2026-12-28T12:48:50.562Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -369,27 +365,10 @@
     "favicon": null,
     "homepage": "https://femaleradio.co.id/",
     "stationUuid": "8edcb6da-009a-4bf7-95f4-b2b78d570a76",
-    "checkedAt": "2026-12-21T11:41:48.334Z",
+    "checkedAt": "2026-12-28T12:48:50.979Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Kharisma FM Kediri",
-    "url": "http://stream.kharismafm.com:9550/kharismafm",
-    "country": "ID",
-    "type": "AAC+",
-    "tags": [],
-    "codec": "AAC+",
-    "bitrate": 32,
-    "language": "indonesian,javanese",
-    "favicon": null,
-    "homepage": "http://kharismafm.com/",
-    "stationUuid": "bf9ecc18-2fd3-46ea-918a-a9fefa7a0f63",
-    "checkedAt": "2026-12-21T11:41:48.948Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "LPPL BATARA",
@@ -403,7 +382,7 @@
     "favicon": null,
     "homepage": "https://batarafm.baritoutarakab.go.id/",
     "stationUuid": "298c621e-f7da-45b1-ad73-587243884b05",
-    "checkedAt": "2026-12-21T11:41:49.074Z",
+    "checkedAt": "2026-12-28T12:48:52.308Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -420,7 +399,7 @@
     "favicon": null,
     "homepage": "https://mustang88fm.com/",
     "stationUuid": "f4a992d1-27a1-4686-bd32-7bfa82ce5e68",
-    "checkedAt": "2026-12-21T11:41:49.753Z",
+    "checkedAt": "2026-12-28T12:48:52.953Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -437,7 +416,7 @@
     "favicon": null,
     "homepage": "https://www.pramborsfm.com/",
     "stationUuid": "0fc564bb-fb29-4d76-a36f-394dd826144a",
-    "checkedAt": "2026-12-21T11:41:50.314Z",
+    "checkedAt": "2026-12-28T12:48:53.560Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -454,7 +433,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/id/d/d1/Prambors.svg",
     "homepage": "https://www.pramborsfm.com/",
     "stationUuid": "cfbcd6dd-dd71-411f-82f8-1b7c2f0bcca8",
-    "checkedAt": "2026-12-21T11:41:50.324Z",
+    "checkedAt": "2026-12-28T12:48:53.563Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -471,10 +450,27 @@
     "favicon": null,
     "homepage": "http://radioelfara.com/",
     "stationUuid": "c6f2d758-129a-4470-92d9-0728323b01d1",
-    "checkedAt": "2026-12-21T11:41:50.983Z",
+    "checkedAt": "2026-12-28T12:48:54.045Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Elshinta Surabaya",
+    "url": "https://stream-ssl.arenastreaming.com:8030/surabaya",
+    "country": "ID",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 48,
+    "language": null,
+    "favicon": "https://elshinta.com/template/elshinta_mobile/images/radio.png",
+    "homepage": "https://elshinta.com//live/radio",
+    "stationUuid": "39e90ff6-e0d7-432c-a5ff-a6e629724a31",
+    "checkedAt": "2026-12-28T12:48:54.186Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Radio Galasika FM",
@@ -488,7 +484,7 @@
     "favicon": "https://galasikamedia.web.id/images/logo.png",
     "homepage": "https://www.galasikamedia.web.id/",
     "stationUuid": "77f91986-4021-4786-b462-5cd3a3505385",
-    "checkedAt": "2026-12-21T11:41:51.222Z",
+    "checkedAt": "2026-12-28T12:48:54.318Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -505,7 +501,7 @@
     "favicon": "https://streaming.radioidola.com/wp-content/themes/livecast/np/images/noImagePic.jpg",
     "homepage": "https://streaming.radioidola.com/",
     "stationUuid": "d80a922b-0892-4ac0-b9bb-0439bb6e46ff",
-    "checkedAt": "2026-12-21T11:41:51.320Z",
+    "checkedAt": "2026-12-28T12:48:54.367Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -522,7 +518,7 @@
     "favicon": null,
     "homepage": "http://www.salafybelitung.com/radio.html",
     "stationUuid": "844458a6-1779-42f2-863c-6cdf07122023",
-    "checkedAt": "2026-12-21T11:41:51.355Z",
+    "checkedAt": "2026-12-28T12:48:54.515Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -539,7 +535,24 @@
     "favicon": null,
     "homepage": "http://radiokitafm.com/index.html",
     "stationUuid": "969de0c7-4c5a-4844-b955-1bdbf2c428a5",
-    "checkedAt": "2026-12-21T11:41:51.433Z",
+    "checkedAt": "2026-12-28T12:48:54.891Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Kotaperak",
+    "url": "http://203.30.236.2:9460/",
+    "country": "ID",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Kotaperak&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "238c402f-c326-400f-8f19-d59071ae9515",
+    "checkedAt": "2026-12-28T12:48:54.932Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -556,7 +569,7 @@
     "favicon": "https://drive.google.com/file/d/1uSOTY7C1nDTbWMltHubSjwUUPXssmxQa/view?usp=sharing",
     "homepage": "https://singosarifmbrebes.radiostream123.com/",
     "stationUuid": "ce1930c4-3fec-4c9c-b8da-f76068d5a630",
-    "checkedAt": "2026-12-21T11:41:53.121Z",
+    "checkedAt": "2026-12-28T12:48:56.826Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -573,7 +586,7 @@
     "favicon": "https://drive.google.com/file/d/1uSOTY7C1nDTbWMltHubSjwUUPXssmxQa/view?usp=sharing",
     "homepage": "https://singosarifmbrebes.radiostream123.com/",
     "stationUuid": "cae591b2-3050-494c-bb33-cbf4fe55bb80",
-    "checkedAt": "2026-12-21T11:41:53.168Z",
+    "checkedAt": "2026-12-28T12:48:56.865Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -590,7 +603,7 @@
     "favicon": null,
     "homepage": "https://indonesiastreaming.com/suarainspirasi/",
     "stationUuid": "b1e0a07c-a8f7-4d0c-bc8d-ab9102e014c2",
-    "checkedAt": "2026-12-21T11:41:53.225Z",
+    "checkedAt": "2026-12-28T12:48:56.890Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -612,7 +625,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbrC6oNQdlo-WUOCcuRMa2pYNg69uarSGrKA&s",
     "homepage": "https://jak101fm.com/",
     "stationUuid": "68cfd6a4-59c1-440d-af4b-4b2153e99591",
-    "checkedAt": "2026-12-21T11:41:54.129Z",
+    "checkedAt": "2026-12-28T12:48:58.288Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -631,7 +644,7 @@
     "favicon": "https://cdn.phototourl.com/free/2026-09-12-f841aa42-8595-481a-a012-3784d5b05151.png",
     "homepage": "https://vadanyaplaylist01.apacobagjls1.workers.dev/",
     "stationUuid": "ec51de6a-9b1e-419b-bec5-9a421909b7b0",
-    "checkedAt": "2026-12-21T11:41:54.499Z",
+    "checkedAt": "2026-12-28T12:48:58.665Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -653,7 +666,7 @@
     "favicon": null,
     "homepage": "https://www.fressfm.com/",
     "stationUuid": "18fc76a2-046d-42f1-bf41-adbd4bc33151",
-    "checkedAt": "2026-12-21T11:41:55.675Z",
+    "checkedAt": "2026-12-28T12:49:00.192Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -673,7 +686,7 @@
     "favicon": null,
     "homepage": "https://kbr.id/",
     "stationUuid": "c67d843c-89d6-4cbe-912e-17327973f18f",
-    "checkedAt": "2026-12-21T11:41:55.838Z",
+    "checkedAt": "2026-12-28T12:49:00.391Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -692,7 +705,7 @@
     "favicon": "https://i.ibb.co.com/jZy7WctZ/bjb.jpg",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "45271624-9959-43f1-8a33-27b2abe9715d",
-    "checkedAt": "2026-12-21T11:41:56.410Z",
+    "checkedAt": "2026-12-28T12:49:00.989Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -712,7 +725,7 @@
     "favicon": null,
     "homepage": "https://kis951fm.com/streaming",
     "stationUuid": "a6c85fd2-f610-4d72-91ea-3c14239a759e",
-    "checkedAt": "2026-12-21T11:41:56.997Z",
+    "checkedAt": "2026-12-28T12:49:01.696Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -733,7 +746,7 @@
     "favicon": "https://spirittoc.com/wp-content/uploads/2021/08/cropped-Spirit-Online-2-1.png",
     "homepage": "https://spirittoc.com/",
     "stationUuid": "5f474f3f-ce07-4273-9f9e-1c23d18948db",
-    "checkedAt": "2026-12-21T11:41:57.079Z",
+    "checkedAt": "2026-12-28T12:49:01.756Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -757,7 +770,7 @@
     "favicon": "https://blogger.googleusercontent.com/img/a/AVvXsEhdrOev9J4qtJ2fy3--jDuqSEJS0xtjR7ujzHbl5xZKHjnq8nlozAiNlCi-6cOBeTjNKKa7p2RFw5NdpYDl7y419h1h9nVTKrbnMdJWo0Eoug96sWYJ7YTYvvx-AIwSMsv3iCXsWn9yRWdGLTYJk9WOPW6XTRDRyqitB_6OOgLZQymiLo1yvLXRYfkwmA=s1600",
     "homepage": "https://www.1921baliheadbanger.com/",
     "stationUuid": "e256f349-4796-4998-971c-f0d22f3465f8",
-    "checkedAt": "2026-12-21T11:41:57.152Z",
+    "checkedAt": "2026-12-28T12:49:01.885Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -782,7 +795,7 @@
     "favicon": "https://www.mahakax.com/wp-content/uploads/2022/06/logo-mustang.png",
     "homepage": "https://mustang88fm.com/",
     "stationUuid": "0e8d8529-72b2-4988-843f-d7d6c75b446a",
-    "checkedAt": "2026-12-21T11:41:57.645Z",
+    "checkedAt": "2026-12-28T12:49:02.111Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -803,7 +816,7 @@
     "favicon": "https://i0.wp.com/www.salafycirebon.com/wp-content/uploads/2017/10/cropped-logo-sccom8.png?fit=180%2c180&#038;ssl=1",
     "homepage": "https://www.salafycirebon.com/",
     "stationUuid": "0ec5f129-e885-49e0-85f2-b7bb55b135e2",
-    "checkedAt": "2026-12-21T11:41:58.760Z",
+    "checkedAt": "2026-12-28T12:49:03.189Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -822,7 +835,7 @@
     "favicon": "https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/1c/be/120598/1/c300.png",
     "homepage": "http://firzadankiaradio.blogspot.com/",
     "stationUuid": "24b3d0de-b3f7-4686-bdf7-8a18296855ef",
-    "checkedAt": "2026-12-21T11:41:58.761Z",
+    "checkedAt": "2026-12-28T12:49:03.267Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -842,7 +855,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/",
     "stationUuid": "2eeff69e-23ed-4edc-9db2-bc99d20755fc",
-    "checkedAt": "2026-12-21T11:41:59.159Z",
+    "checkedAt": "2026-12-28T12:49:03.763Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -864,10 +877,32 @@
     "favicon": "https://i.imgur.com/7K0xs17.png",
     "homepage": null,
     "stationUuid": "fa9a81e1-3481-47e3-b4f3-1b4c4b833af9",
-    "checkedAt": "2026-12-21T11:41:59.437Z",
+    "checkedAt": "2026-12-28T12:49:04.491Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Bintan Radio (96.5 FM)",
+    "url": "http://202.43.230.4:8000/live",
+    "country": "ID",
+    "type": "dangdut",
+    "tags": [
+      "dangdut",
+      "jazz",
+      "melayu",
+      "pop"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "indonesian",
+    "favicon": "https://965fm.bintankab.go.id/upload/profil_web/logo.png",
+    "homepage": "https://965fm.bintankab.go.id/",
+    "stationUuid": "4a53956d-a0da-4a51-a9d1-b3a28bf19e59",
+    "checkedAt": "2026-12-28T12:49:04.621Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Hot 93.2 FM Jakarta",
@@ -885,7 +920,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/bwa9cq6nkvue.jpg",
     "homepage": "https://hot932fm.com/",
     "stationUuid": "4fbee4a8-f8e6-4b34-98ed-21bde0af1b0d",
-    "checkedAt": "2026-12-21T11:42:00.117Z",
+    "checkedAt": "2026-12-28T12:49:04.937Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -905,7 +940,7 @@
     "favicon": "https://i1.sndcdn.com/artworks-000401074338-uht722-t500x500.jpg",
     "homepage": "https://grobogan.go.id/",
     "stationUuid": "7b035d6f-48a0-4730-8e92-95f7bc8feb8a",
-    "checkedAt": "2026-12-21T11:42:00.645Z",
+    "checkedAt": "2026-12-28T12:49:06.006Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -926,7 +961,7 @@
     "favicon": null,
     "homepage": "https://www.radiowijangsongko.com/",
     "stationUuid": "ba97bbba-ae42-4071-9fea-f92023d23a2b",
-    "checkedAt": "2026-12-21T11:42:00.820Z",
+    "checkedAt": "2026-12-28T12:49:06.086Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -949,7 +984,7 @@
     "favicon": "https://declared-pac-broken-roulette.trycloudflare.com/logo.png",
     "homepage": "https://declared-pac-broken-roulette.trycloudflare.com/radio",
     "stationUuid": "1832122b-5cc8-4312-9b31-71a70157f5cc",
-    "checkedAt": "2026-12-21T11:42:01.513Z",
+    "checkedAt": "2026-12-28T12:49:06.778Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -972,7 +1007,7 @@
     "favicon": "https://clarity-url-posted-participation.trycloudflare.com/logo.png",
     "homepage": "https://clarity-url-posted-participation.trycloudflare.com/radio",
     "stationUuid": "83d3c1ea-8edd-4ff3-9975-84a027908d46",
-    "checkedAt": "2026-12-21T11:42:01.540Z",
+    "checkedAt": "2026-12-28T12:49:06.818Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -995,7 +1030,7 @@
     "favicon": "https://left-throat-aquatic-fired.trycloudflare.com/logo.png",
     "homepage": "https://left-throat-aquatic-fired.trycloudflare.com/radio",
     "stationUuid": "bb7e1693-ffe2-419f-93a5-b6308c17b9e8",
-    "checkedAt": "2026-12-21T11:42:01.543Z",
+    "checkedAt": "2026-12-28T12:49:06.843Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1018,7 +1053,7 @@
     "favicon": "https://authority-rain-prison-curves.trycloudflare.com/logo.png",
     "homepage": "https://authority-rain-prison-curves.trycloudflare.com/radio",
     "stationUuid": "9477ae65-5241-4a4c-80d2-7e3dcbf8a553",
-    "checkedAt": "2026-12-21T11:42:01.569Z",
+    "checkedAt": "2026-12-28T12:49:06.847Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1041,7 +1076,7 @@
     "favicon": "https://discover-humidity-indexed-memo.trycloudflare.com/logo.png",
     "homepage": "https://discover-humidity-indexed-memo.trycloudflare.com/radio",
     "stationUuid": "4a9251d7-1ead-420a-867c-949992ac4d47",
-    "checkedAt": "2026-12-21T11:42:01.574Z",
+    "checkedAt": "2026-12-28T12:49:06.865Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1064,7 +1099,7 @@
     "favicon": "https://did-controller-jacksonville-ages.trycloudflare.com/logo.png",
     "homepage": "https://did-controller-jacksonville-ages.trycloudflare.com/radio",
     "stationUuid": "67612e40-0a57-41d8-81c6-2fb36897f5d6",
-    "checkedAt": "2026-12-21T11:42:01.649Z",
+    "checkedAt": "2026-12-28T12:49:06.869Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1087,7 +1122,7 @@
     "favicon": "https://validation-societies-barely-cab.trycloudflare.com/logo.png",
     "homepage": "https://validation-societies-barely-cab.trycloudflare.com/radio",
     "stationUuid": "cdd00673-e944-4f28-9be0-e13469aa8a6d",
-    "checkedAt": "2026-12-21T11:42:01.652Z",
+    "checkedAt": "2026-12-28T12:49:06.886Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1110,7 +1145,7 @@
     "favicon": "https://capabilities-amongst-snapshot-handled.trycloudflare.com/logo.png",
     "homepage": "https://capabilities-amongst-snapshot-handled.trycloudflare.com/radio",
     "stationUuid": "e495734c-332f-4622-9f43-e62e4a22e40c",
-    "checkedAt": "2026-12-21T11:42:01.656Z",
+    "checkedAt": "2026-12-28T12:49:06.899Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1133,7 +1168,7 @@
     "favicon": "https://landing-flows-release-status.trycloudflare.com/logo.png",
     "homepage": "https://landing-flows-release-status.trycloudflare.com/radio",
     "stationUuid": "5fd1d1c2-f521-49f5-b30b-24ee4253bb61",
-    "checkedAt": "2026-12-21T11:42:01.666Z",
+    "checkedAt": "2026-12-28T12:49:06.924Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1154,7 +1189,7 @@
     "favicon": "http://www.radiosmartfm.com/assets/icon.ico",
     "homepage": "http://radiosmartfm.com/",
     "stationUuid": "14257686-118d-4a31-ac31-601075190c77",
-    "checkedAt": "2026-12-21T11:42:01.921Z",
+    "checkedAt": "2026-12-28T12:49:07.167Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1173,7 +1208,7 @@
     "favicon": "https://i.ibb.co/cpy1q30r/ramadan-mpo777.png",
     "homepage": "https://cosmopolitanfm.com/",
     "stationUuid": "1e879be6-a5bf-4e67-871c-357199a28e4b",
-    "checkedAt": "2026-12-21T11:42:02.117Z",
+    "checkedAt": "2026-12-28T12:49:07.329Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1192,7 +1227,7 @@
     "favicon": "https://i.ibb.co/sypbbhj/untitled-design-2.png",
     "homepage": "https://cosmopolitanfm.com/",
     "stationUuid": "a3fbed44-49c4-47d7-8fdc-15bd87d361eb",
-    "checkedAt": "2026-12-21T11:42:02.165Z",
+    "checkedAt": "2026-12-28T12:49:07.403Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1211,7 +1246,7 @@
     "favicon": "null",
     "homepage": "http://streaming.mendhutfm.com:8790/stream",
     "stationUuid": "9d428c44-08e4-4a00-93d3-068600d17814",
-    "checkedAt": "2026-12-21T11:42:02.211Z",
+    "checkedAt": "2026-12-28T12:49:07.444Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1230,7 +1265,7 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/",
     "stationUuid": "71e24e9a-a82c-4666-b61b-56b89c6f256d",
-    "checkedAt": "2026-12-21T11:42:02.413Z",
+    "checkedAt": "2026-12-28T12:49:07.634Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1249,10 +1284,69 @@
     "favicon": "https://f4.bcbits.com/img/0000616041_71.jpg",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "b3b290e7-815a-4bbf-97e4-0d752e795f47",
-    "checkedAt": "2026-12-21T11:42:02.770Z",
+    "checkedAt": "2026-12-28T12:49:08.084Z",
     "status": 500,
     "contentType": "text/plain;charset=UTF-8",
     "lastFailure": "HTTP 500"
+  },
+  {
+    "name": "Delta FM Bandung",
+    "url": "https://stream-pd-bdg.dimasalfaridzi.my.id/delta",
+    "country": "ID",
+    "type": "hits",
+    "tags": [
+      "hits"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": "indonesian",
+    "favicon": "https://radio-online.id/assets/image/radio/180/delta_bandung.png",
+    "homepage": "https://www.deltafm.net/",
+    "stationUuid": "1370d97c-aef7-4a87-bd80-87a7787f96f0",
+    "checkedAt": "2026-12-28T12:49:08.706Z",
+    "status": 530,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 530"
+  },
+  {
+    "name": "KPFM Balikpapan",
+    "url": "https://pu.klikhost.com/proxy/kpfmbpn/stream",
+    "country": "ID",
+    "type": "hits",
+    "tags": [
+      "hits",
+      "indonesia",
+      "pop"
+    ],
+    "codec": "OGG",
+    "bitrate": 230,
+    "language": "bahasa indonesia,english,indonesian",
+    "favicon": "https://live.kapefm.com/wp-content/uploads/2024/07/logo-kapefmcom.png",
+    "homepage": "https://live.kapefm.com/",
+    "stationUuid": "03a48833-aaeb-4576-aac2-2d5c7c106cbc",
+    "checkedAt": "2026-12-28T12:49:08.755Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Prambors Bandung 98.4 FM",
+    "url": "https://stream-pd-bdg.dimasalfaridzi.my.id/prambors",
+    "country": "ID",
+    "type": "hits",
+    "tags": [
+      "hits"
+    ],
+    "codec": "AAC",
+    "bitrate": 64,
+    "language": "indonesian",
+    "favicon": "https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Prambors_%28logo%29.svg/250px-Prambors_%28logo%29.svg.png",
+    "homepage": "https://www.pramborsfm.com/",
+    "stationUuid": "168696d4-5983-4c01-8a9d-2313d95f8a53",
+    "checkedAt": "2026-12-28T12:49:08.957Z",
+    "status": 530,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 530"
   },
   {
     "name": "Prambors FM Jakarta 102.2",
@@ -1271,7 +1365,7 @@
     "favicon": "https://static.wixstatic.com/media/f66dc6_9dc6cbfe361c4cb0bddbe39262ec761d~mv2.png/v1/fill/w_980,h_980,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/f66dc6_9dc6cbfe361c4cb0bddbe39262ec761d~mv2.png",
     "homepage": "http://www.pramborsfm.com/",
     "stationUuid": "ab8ee851-2750-475e-ab77-aab0b2c49823",
-    "checkedAt": "2026-12-21T11:42:03.863Z",
+    "checkedAt": "2026-12-28T12:49:08.980Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1290,77 +1384,14 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdGjOvrjJ4pt9-BmbmOg7_4WxP8zKeoy9EDd9wcfjMAzFuwoQPN5ziO84&s=10",
     "homepage": "https://pramborsmks.com/",
     "stationUuid": "b9d101fc-e7d5-4804-9aef-a198769c70db",
-    "checkedAt": "2026-12-21T11:42:03.978Z",
+    "checkedAt": "2026-12-28T12:49:08.998Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "80s Radio Hits",
-    "url": "https://stream.zeno.fm/05eu8medd3quv",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=80s+Radio+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "5e380a40-603c-46ac-bd78-284bae51e3dd",
-    "checkedAt": "2026-12-21T11:42:05.016Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "87.7 FM Madama",
-    "url": "https://free.rcast.net/70697",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "AAC+",
-    "bitrate": 48,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=87.7+FM+Madama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "06a85841-1d1d-437c-8a31-81135d3d783f",
-    "checkedAt": "2026-12-21T11:42:05.112Z",
-    "status": 500,
-    "contentType": "text/html; charset=UTF-8",
-    "lastFailure": "HTTP 500"
-  },
-  {
-    "name": "9020 FB FM Purwakarta",
-    "url": "https://ssg.streamingmurah.com:8434/stream",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "AAC+",
-    "bitrate": 128,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=9020+FB+FM+Purwakarta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://ssg.streamingmurah.com/",
-    "stationUuid": "f0b0ce1e-b7fe-4e33-b739-8c153078fd0e",
-    "checkedAt": "2026-12-21T11:42:05.127Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "KARMILA FM 107.9",
-    "url": "https://r8.siar.us:8030/karmilafm",
+    "name": "Elshanda FM Indramayu",
+    "url": "https://streaming.elshandafm.com/live",
     "country": "ID",
     "type": "id",
     "tags": [
@@ -1371,34 +1402,13 @@
     "codec": "MP3",
     "bitrate": 128,
     "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=KARMILA+FM+107.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://r8.siar.us/",
-    "stationUuid": "8da3914c-c066-4522-8131-57c936105042",
-    "checkedAt": "2026-12-21T11:42:08.553Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Kotafm Bojonegoro",
-    "url": "https://svara-stream.radioddns.net/bojonegoro_kotafm_",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=Kotafm+Bojonegoro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://svara-stream.radioddns.net/",
-    "stationUuid": "698977a4-1659-4791-89f2-4185c826d763",
-    "checkedAt": "2026-12-21T11:42:08.931Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
+    "favicon": "https://ui-avatars.com/api/?name=Elshanda+FM+Indramayu&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "a1175774-5a18-4cda-b46b-59079a9b3d34",
+    "checkedAt": "2026-12-28T12:49:10.325Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Madinah FM",
@@ -1416,31 +1426,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Madinah+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://a7.siar.us/",
     "stationUuid": "1b1f217d-9ae3-4960-bd08-e28cf4a97e66",
-    "checkedAt": "2026-12-21T11:42:09.079Z",
+    "checkedAt": "2026-12-28T12:49:10.416Z",
     "status": 404,
-    "contentType": "text/html",
+    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Milenials Radio",
-    "url": "https://stream.zeno.fm/g3053z20fkhvv",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "MP3",
-    "bitrate": 64,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=Milenials+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "f81b5852-3337-4d7d-b69d-58895bdfe1e4",
-    "checkedAt": "2026-12-21T11:42:09.713Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
   },
   {
     "name": "Most FM Medan",
@@ -1458,52 +1447,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Most+FM+Medan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://pu.klikhost.com/",
     "stationUuid": "7a2c6182-656b-40bf-903f-74a1c01e661e",
-    "checkedAt": "2026-12-21T11:42:09.777Z",
-    "status": 502,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 502"
-  },
-  {
-    "name": "Move Online Radio",
-    "url": "https://stream.algotech.co.id/8758/stream",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "AAC+",
-    "bitrate": 128,
-    "language": "indonesian",
-    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Falgotech.co.id&size=128",
-    "homepage": "https://algotech.co.id/",
-    "stationUuid": "3b3ffa01-58d9-4405-b454-85ba2c96c258",
-    "checkedAt": "2026-12-21T11:42:09.860Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Ofa Radio",
-    "url": "https://stream.ofaradio.com/listen/ofa_radio_(stream)/radio.mp3",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=Ofa+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://ofaradio.com/",
-    "stationUuid": "abc975e8-ae8a-460b-92fa-44624a302891",
-    "checkedAt": "2026-12-21T11:42:10.221Z",
-    "status": 416,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 416"
+    "checkedAt": "2026-12-28T12:49:10.456Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Radio IDOLA 96.6 FM BSK RADIO NETWORK",
@@ -1521,14 +1468,14 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+IDOLA+96.6+FM+BSK+RADIO+NETWORK&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://stream1.bskmedia.net/",
     "stationUuid": "99f42298-0969-4375-9e53-8e03b06f298e",
-    "checkedAt": "2026-12-21T11:42:12.013Z",
+    "checkedAt": "2026-12-28T12:49:10.690Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "Radio Kotaperak",
-    "url": "http://203.30.236.2:9460/",
+    "name": "SUSIA FM",
+    "url": "https://radioku.my.id:8143/susia",
     "country": "ID",
     "type": "id",
     "tags": [
@@ -1536,57 +1483,15 @@
       "indonesia",
       "rest-asia"
     ],
-    "codec": "AAC+",
-    "bitrate": 64,
+    "codec": null,
+    "bitrate": 0,
     "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Kotaperak&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "238c402f-c326-400f-8f19-d59071ae9515",
-    "checkedAt": "2026-12-21T11:42:12.351Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Rodja Majalengka 93.1 FM",
-    "url": "https://radioislamindonesia.com/rodja-majalengka.mp3",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=Rodja+Majalengka+93.1+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://radioislamindonesia.com/",
-    "stationUuid": "61208f47-8e35-4bdc-b926-682296bd9472",
-    "checkedAt": "2026-12-21T11:42:14.691Z",
+    "favicon": "https://ui-avatars.com/api/?name=SUSIA+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://radioku.my.id/",
+    "stationUuid": "c329cfb4-1b17-43ba-92f3-f8b1b974e43b",
+    "checkedAt": "2026-12-28T12:49:10.825Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Walisongo FM",
-    "url": "https://streaming.classynetradio.com/listen/walisongofm/walisongofm",
-    "country": "ID",
-    "type": "id",
-    "tags": [
-      "id",
-      "indonesia",
-      "rest-asia"
-    ],
-    "codec": "AAC",
-    "bitrate": 48,
-    "language": "indonesian",
-    "favicon": "https://ui-avatars.com/api/?name=Walisongo+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "6b7b42d4-8d3e-4dff-9b89-161fd161aa70",
-    "checkedAt": "2026-12-21T11:42:16.970Z",
-    "status": 404,
-    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -1607,7 +1512,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi57hSIBiIVp-4lzSM_9nOl4PjUHNS1EHv9g&usqp=CAU",
     "homepage": "https://zeno.fm/",
     "stationUuid": "9d22ff88-65e2-4e80-bb05-cb55e3037522",
-    "checkedAt": "2026-12-21T11:42:17.809Z",
+    "checkedAt": "2026-12-28T12:49:10.863Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1630,7 +1535,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbOar4cPXVK8MrnO6gP7fUc8fQVpkLRFPdCQ&s",
     "homepage": "https://gen987fm.com/",
     "stationUuid": "a7443a0f-36ea-44cc-8e86-372d5e6d8380",
-    "checkedAt": "2026-12-21T11:42:17.835Z",
+    "checkedAt": "2026-12-28T12:49:10.957Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1651,7 +1556,7 @@
     "favicon": "https://i.imgur.com/E0GN8Eu.png",
     "homepage": "https://radiomasakini.com/",
     "stationUuid": "8bd79219-f613-469f-aee2-10dacdea95db",
-    "checkedAt": "2026-12-21T11:42:18.218Z",
+    "checkedAt": "2026-12-28T12:49:10.966Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1672,7 +1577,7 @@
     "favicon": "https://i.imgur.com/9hMuEke.jpeg",
     "homepage": "https://tidiradio.com/",
     "stationUuid": "2ffe6f15-2151-4874-96aa-ce90981c6561",
-    "checkedAt": "2026-12-21T11:42:18.644Z",
+    "checkedAt": "2026-12-28T12:49:11.008Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1693,7 +1598,7 @@
     "favicon": "https://live.youngstersradio.com/logoyoungsters.jpeg",
     "homepage": "https://youngstersradio.com/",
     "stationUuid": "63894d00-c332-41c1-bd00-b04f22193cba",
-    "checkedAt": "2026-12-21T11:42:18.689Z",
+    "checkedAt": "2026-12-28T12:49:11.021Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1713,7 +1618,7 @@
     "favicon": "https://api.manhajulanbiya.com/img/gdz6xyly4n.png",
     "homepage": "https://manhajulanbiya.com/",
     "stationUuid": "a720fd6b-5190-4872-89c9-8f8154291c5c",
-    "checkedAt": "2026-12-21T11:42:19.071Z",
+    "checkedAt": "2026-12-28T12:49:11.474Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1733,7 +1638,7 @@
     "favicon": "https://www.radio.net/175/japanimradio.png?version=3d5ac811aaf956b4801b89ea7b55944b8a0edc26",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "7a131f94-8512-4970-9d71-5b23ba009703",
-    "checkedAt": "2026-12-21T11:42:19.541Z",
+    "checkedAt": "2026-12-28T12:49:11.937Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1754,10 +1659,10 @@
     "favicon": null,
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "3cc94fad-9a6f-4b9a-bee7-7dc0d7eb33ef",
-    "checkedAt": "2026-12-21T11:42:19.859Z",
-    "status": 404,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 404"
+    "checkedAt": "2026-12-28T12:49:12.176Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Muarasipongi",
@@ -1774,7 +1679,7 @@
     "favicon": "http://firzadankiaradio.blogspot.com/favicon.ico",
     "homepage": "http://firzadankiaradio.blogspot.com/",
     "stationUuid": "e6e58185-5327-494b-a74f-a8256aef839e",
-    "checkedAt": "2026-12-21T11:42:20.874Z",
+    "checkedAt": "2026-12-28T12:49:13.209Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1793,7 +1698,7 @@
     "favicon": "https://files.wap4.co/download/BQACAgUAAyEGAATmhXPfAAMNaiwaxyOwQQH7G0j64kc_LvQPaUIAAkYkAAJlfmBVF2OkoNxRBjg8BA/logo.jpeg",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "d8f9577d-21fc-4bba-983d-094601b65c18",
-    "checkedAt": "2026-12-21T11:42:21.037Z",
+    "checkedAt": "2026-12-28T12:49:13.308Z",
     "status": 500,
     "contentType": "text/plain;charset=UTF-8",
     "lastFailure": "HTTP 500"
@@ -1816,7 +1721,7 @@
     "favicon": "http://www.sonora.co.id/assets/icon.ico",
     "homepage": "http://www.sonora.co.id/",
     "stationUuid": "3ff79e0c-6051-4aec-a3e9-40472c78ddb1",
-    "checkedAt": "2026-12-21T11:42:21.448Z",
+    "checkedAt": "2026-12-28T12:49:13.798Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1838,7 +1743,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrbO3GhqbU6aFrxog5dD_oSs-8f-G-ovTSJamwgi0WANW_DK9EFaALIko&s=10",
     "homepage": "https://radioswarasemarangfm.co.id/",
     "stationUuid": "e45d3451-d020-4ee5-a273-a25fc7df02bf",
-    "checkedAt": "2026-12-21T11:42:21.616Z",
+    "checkedAt": "2026-12-28T12:49:13.907Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1858,7 +1763,7 @@
     "favicon": "https://imgx.sonora.id/file/smartfm/desktop/images/logo-smartfm.png",
     "homepage": "https://smartfm.sonora.id/",
     "stationUuid": "e6a3dac9-955f-4d6c-a452-bb2da87d9cf7",
-    "checkedAt": "2026-12-21T11:42:21.919Z",
+    "checkedAt": "2026-12-28T12:49:14.359Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1877,7 +1782,7 @@
     "favicon": "https://1.bp.blogspot.com/-34W3zxwUV3s/Xxt4aEddUII/AAAAAAAAbRk/z5KItZoR5TQThJmJ0MMXBd_g82GtC4_owCLcBGAsYHQ/s320/firza%2BRadio.png",
     "homepage": "http://firzadankiaradio.blogspot.com/",
     "stationUuid": "5cdf8807-6f27-4239-9d43-e4a2a468aee8",
-    "checkedAt": "2026-12-21T11:42:21.922Z",
+    "checkedAt": "2026-12-28T12:49:14.375Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1896,7 +1801,7 @@
     "favicon": null,
     "homepage": "http://cakrawalafm.net/",
     "stationUuid": "af8dd437-d0b2-49e9-8a9c-99bf5bd7f1f1",
-    "checkedAt": "2026-12-21T11:42:22.807Z",
+    "checkedAt": "2026-12-28T12:49:15.301Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1915,7 +1820,7 @@
     "favicon": "https://www.sonorabandung.com/icon-gila.webp",
     "homepage": "http://www.sonorabandung.com/",
     "stationUuid": "bffe0959-edde-4adb-8b05-6a045317dca2",
-    "checkedAt": "2026-12-21T11:42:23.381Z",
+    "checkedAt": "2026-12-28T12:49:15.774Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1934,7 +1839,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "236b5aaf-cbd7-411d-9047-b1ab3e8849cd",
-    "checkedAt": "2026-12-21T11:42:23.492Z",
+    "checkedAt": "2026-12-28T12:49:15.870Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1951,7 +1856,7 @@
     "favicon": "https://mqfmnetwork.com/wp-content/uploads/2023/02/cropped-logo-MQFM-768x172.png",
     "homepage": "https://mqfmnetwork.com/",
     "stationUuid": "fed42d6a-4243-4ec3-8ac1-8c54571ade93",
-    "checkedAt": "2026-12-21T11:42:23.788Z",
+    "checkedAt": "2026-12-28T12:49:16.202Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1968,7 +1873,7 @@
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/cJzEPL7JJJ.png",
     "homepage": "https://www.1921baliheadbanger.com/?m=1",
     "stationUuid": "b9dfc5e8-bba1-49e2-97bd-5db30229dfac",
-    "checkedAt": "2026-12-21T11:42:23.815Z",
+    "checkedAt": "2026-12-28T12:49:16.224Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -1985,7 +1890,7 @@
     "favicon": "https://www.medanfm.id/2017/assets/img/logo.png",
     "homepage": "https://www.medanfm.id/2017/",
     "stationUuid": "7b17aa19-e2e9-44e3-8be5-d5e60e41fd04",
-    "checkedAt": "2026-12-21T11:42:23.851Z",
+    "checkedAt": "2026-12-28T12:49:16.274Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2002,7 +1907,7 @@
     "favicon": "https://bravaradio.com/wp-content/uploads/2014/12/logo.gif",
     "homepage": "https://bravaradio.com/",
     "stationUuid": "37a9cbce-07ec-4747-84d2-3774baac2e6f",
-    "checkedAt": "2026-12-21T11:42:24.585Z",
+    "checkedAt": "2026-12-28T12:49:17.308Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2019,9 +1924,26 @@
     "favicon": null,
     "homepage": "https://bravaradio.com/",
     "stationUuid": "a4d441bf-b23d-40b2-b2cd-bb8022e6b033",
-    "checkedAt": "2026-12-21T11:42:24.596Z",
+    "checkedAt": "2026-12-28T12:49:17.332Z",
     "status": 404,
     "contentType": null,
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Cakra Krisna",
+    "url": "https://radio.promediateknologi.id/cakrakrisna.ogg",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Cakra+Krisna&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://radio.promediateknologi.id/",
+    "stationUuid": "8adfe095-aefd-4330-9569-0d182c1f1557",
+    "checkedAt": "2026-12-28T12:49:17.382Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
@@ -2036,7 +1958,7 @@
     "favicon": "https://cityradio.id/5.0/assets/img/city_logo_web.png",
     "homepage": "https://www.cityradio.id/",
     "stationUuid": "691728f3-a498-4fdb-beb2-c72405efa2d6",
-    "checkedAt": "2026-12-21T11:42:24.612Z",
+    "checkedAt": "2026-12-28T12:49:17.387Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2053,27 +1975,27 @@
     "favicon": "https://cityradio.id/5.0/assets/img/city_logo_web.png",
     "homepage": "https://www.cityradio.id/",
     "stationUuid": "8cf1797a-e216-4c9f-bc42-f593a0289770",
-    "checkedAt": "2026-12-21T11:42:24.638Z",
+    "checkedAt": "2026-12-28T12:49:17.496Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "DENGERIN MUSIK INDONESIA",
-    "url": "https://stream.denger.in/",
+    "name": "Elthree Radio",
+    "url": "https://eu1.fastcast4u.com/proxy/elthree?mp=%2F1",
     "country": "ID",
     "type": "MP3",
     "tags": [],
     "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "https://denger.in/images/dmi-tosca.png",
-    "homepage": "https://denger.in/",
-    "stationUuid": "231336ef-6a7c-4b35-bd11-36164f6b16ab",
-    "checkedAt": "2026-12-21T11:42:24.726Z",
-    "status": null,
+    "bitrate": 96,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Elthree+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "dee1e3d3-9d30-41f5-b3e5-98339b17e172",
+    "checkedAt": "2026-12-28T12:49:18.242Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Fresh Radio",
@@ -2087,7 +2009,7 @@
     "favicon": "https://fresh959fm.com/wp-content/uploads/2024/04/Logo-Fresh-retina-300x135.png",
     "homepage": "https://fresh959fm.com/",
     "stationUuid": "4e8c9b76-06dd-41b7-a128-156edb79312c",
-    "checkedAt": "2026-12-21T11:42:25.059Z",
+    "checkedAt": "2026-12-28T12:49:18.404Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2104,7 +2026,7 @@
     "favicon": "https://gemini101fm.com/wp-content/uploads/2024/04/cropped-LOGO-GEMINI.png",
     "homepage": "https://gemini101fm.com/",
     "stationUuid": "5b5d9efa-8482-4824-b9fd-e3b5be7f32d7",
-    "checkedAt": "2026-12-21T11:42:25.290Z",
+    "checkedAt": "2026-12-28T12:49:18.501Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2121,10 +2043,27 @@
     "favicon": "https://kbr.id/images/logo/kbr-with-tagline-with-age.svg",
     "homepage": "https://kbr.id/",
     "stationUuid": "281b3203-b256-47aa-990c-321d8cd2f6a1",
-    "checkedAt": "2026-12-21T11:42:26.039Z",
+    "checkedAt": "2026-12-28T12:49:19.972Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Memora FM Gorontalo",
+    "url": "https://ssg.streamingmurah.com:8022/memorafm",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Memora+FM+Gorontalo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://ssg.streamingmurah.com/",
+    "stationUuid": "1e55fea0-a3b2-4958-94e7-4b60f4269769",
+    "checkedAt": "2026-12-28T12:49:20.549Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Montini 106 FM Manado",
@@ -2138,7 +2077,7 @@
     "favicon": "https://montiniradio.com/wp-content/uploads/2022/03/LOGO.png",
     "homepage": "https://montiniradio.com/",
     "stationUuid": "c113e919-39c3-42d2-ad59-4900ed67ac7c",
-    "checkedAt": "2026-12-21T11:42:27.478Z",
+    "checkedAt": "2026-12-28T12:49:21.476Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2155,10 +2094,10 @@
     "favicon": "https://www.motionradiofm.com/assets/logo.png",
     "homepage": "https://www.motionradiofm.com/",
     "stationUuid": "99024ce7-02ca-482f-9584-c2024e83c726",
-    "checkedAt": "2026-12-21T11:42:27.507Z",
-    "status": null,
+    "checkedAt": "2026-12-28T12:49:21.507Z",
+    "status": 404,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "MQFM Bandung - Indonesia",
@@ -2172,7 +2111,7 @@
     "favicon": "https://mqfmnetwork.com/wp-content/uploads/2023/02/cropped-logo-MQFM-768x172.png",
     "homepage": "https://mqfmnetwork.com/",
     "stationUuid": "78dee7e2-14ad-4303-af9a-785fc7f4e3ea",
-    "checkedAt": "2026-12-21T11:42:27.613Z",
+    "checkedAt": "2026-12-28T12:49:21.585Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2189,10 +2128,27 @@
     "favicon": "https://mtbfm.co.id/wp-content/uploads/2024/11/Logo-MTB-3.png",
     "homepage": "https://mtbfm.co.id/#",
     "stationUuid": "39772aa7-69e7-443f-bb27-1107d6dc8552",
-    "checkedAt": "2026-12-21T11:42:27.668Z",
+    "checkedAt": "2026-12-28T12:49:21.606Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Ofa Radio",
+    "url": "https://stream.ofaradio.com/listen/ofa_radio_(stream)/radio.mp3",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Ofa+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://ofaradio.com/",
+    "stationUuid": "abc975e8-ae8a-460b-92fa-44624a302891",
+    "checkedAt": "2026-12-28T12:49:22.020Z",
+    "status": 416,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 416"
   },
   {
     "name": "Paddygrooves",
@@ -2206,9 +2162,43 @@
     "favicon": "https://thumbnailer.mixcloud.com/unsafe/160x160/profile/8/b/5/2/cc9f-1737-481d-861e-2ca4fa65ec83",
     "homepage": "https://paddygrooves.radio/",
     "stationUuid": "e28b7ecb-f8d4-49fc-828c-b71d557aa7ea",
-    "checkedAt": "2026-12-21T11:42:28.313Z",
+    "checkedAt": "2026-12-28T12:49:22.478Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "PrimaFM 95.8",
+    "url": "http://live.primafmindramayu.com:9580/primafm",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://primafmindramayu.com&size=16",
+    "homepage": "https://primafmindramayu.com/",
+    "stationUuid": "e75e8c2a-b512-4abd-8ca0-2934ab60e754",
+    "checkedAt": "2026-12-28T12:49:22.721Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Bantul 89.10 FM",
+    "url": "https://stream.swadesifm.com/radio/8130/radio.mp3",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": "https://swadesifm.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fswadesibantul.png&w=828&q=75",
+    "homepage": "https://swadesifm.com/",
+    "stationUuid": "621862d4-21d7-4d61-af9a-6e60b7052e39",
+    "checkedAt": "2026-12-28T12:49:24.076Z",
+    "status": 404,
+    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -2223,7 +2213,7 @@
     "favicon": null,
     "homepage": "https://radiocahayaislam.blogspot.com/",
     "stationUuid": "83980d82-c147-4b18-9632-fc590d76b8fd",
-    "checkedAt": "2026-12-21T11:42:30.250Z",
+    "checkedAt": "2026-12-28T12:49:24.368Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2240,27 +2230,10 @@
     "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieeRuYlJ5MU5CTQ-QBNViUNynBs4uiosiAbME-72SS-r_Jp0hsHejC7xBzNvSuqEAaMl1hVqLXcf-4mDpUj_hBW1lb7n2rlHB51oCcBpUTL6W3vFrAy5vZQP-dWyITxEJg1ek40dC6HJmJmrjI8qqNMiLDIf47-aeY6x3ZQZRGiE1-IQ/s1600/1000272864.png",
     "homepage": "https://radiocahayaislam.blogspot.com/",
     "stationUuid": "2394176b-b601-469d-b1a2-743101584d6b",
-    "checkedAt": "2026-12-21T11:42:30.271Z",
+    "checkedAt": "2026-12-28T12:49:24.389Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Ichthus",
-    "url": "http://svara-stream.radioddns.net/ichthusfm",
-    "country": "ID",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": "http://ichthusfm.com/wp-content/themes/ichthusfm/no-image.jpg",
-    "homepage": "http://ichthusfm.com/",
-    "stationUuid": "5cc8deb3-c6e5-4c09-9a76-289c58d883a5",
-    "checkedAt": "2026-12-21T11:42:31.038Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Internet Indonesia (radio-i2.com)",
@@ -2274,7 +2247,7 @@
     "favicon": "https://radio-i2.com/wp-content/uploads/2025/11/favicon-radioi2-300x302.png",
     "homepage": "https://radio-i2.com/",
     "stationUuid": "31e57a47-3737-4aa9-9461-9bd31eec8f24",
-    "checkedAt": "2026-12-21T11:42:31.553Z",
+    "checkedAt": "2026-12-28T12:49:25.411Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2291,7 +2264,7 @@
     "favicon": null,
     "homepage": "http://y2mate.com/",
     "stationUuid": "c2562aa0-6e56-41d7-ba3e-f7d7d65701ec",
-    "checkedAt": "2026-12-21T11:42:31.912Z",
+    "checkedAt": "2026-12-28T12:49:26.076Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2308,7 +2281,7 @@
     "favicon": "https://hpanel.hostinger.com/favicons/hostinger.png",
     "homepage": "https://www.sas.or.id/",
     "stationUuid": "ab6a8302-cf1c-48c9-b26a-1deb5b7b36b1",
-    "checkedAt": "2026-12-21T11:42:32.011Z",
+    "checkedAt": "2026-12-28T12:49:26.259Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2325,7 +2298,7 @@
     "favicon": null,
     "homepage": "http://www.sulita.net/",
     "stationUuid": "896b0eda-d623-48e6-b55d-eaf067648465",
-    "checkedAt": "2026-12-21T11:42:32.248Z",
+    "checkedAt": "2026-12-28T12:49:26.346Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2342,7 +2315,7 @@
     "favicon": null,
     "homepage": "https://www.radiorodja.com/live/",
     "stationUuid": "70abc402-ef45-42ae-84ce-daf16cea3ca9",
-    "checkedAt": "2026-12-21T11:42:32.479Z",
+    "checkedAt": "2026-12-28T12:49:26.979Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2359,7 +2332,7 @@
     "favicon": "https://www.radiorumahoma.com/assets/img/rroblack.jpg",
     "homepage": "https://radiorumahoma.com/",
     "stationUuid": "538128a3-0288-44f6-ae82-e2c4611b3146",
-    "checkedAt": "2026-12-21T11:42:32.656Z",
+    "checkedAt": "2026-12-28T12:49:27.125Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2376,7 +2349,7 @@
     "favicon": "https://radio.sayangquran.com/static/uploads/browser_icon/180.1762835340.png",
     "homepage": "https://radio.sayangquran.com/public/radiosq",
     "stationUuid": "9b9f9ccf-c33a-4dd4-89ac-14b864819e87",
-    "checkedAt": "2026-12-21T11:42:32.815Z",
+    "checkedAt": "2026-12-28T12:49:27.159Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2393,10 +2366,78 @@
     "favicon": "http://serambifm.com/wp-content/themes/v3.3/img/laguna-britana.png?1772024008517",
     "homepage": "http://serambifm.com/",
     "stationUuid": "8b58a3ec-26ae-4c25-8db3-e575a75db9bb",
-    "checkedAt": "2026-12-21T11:42:32.863Z",
+    "checkedAt": "2026-12-28T12:49:27.187Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Rapma FM",
+    "url": "https://c2.siar.us/radio/8270/stream",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "indonesian",
+    "favicon": "https://ui-avatars.com/api/?name=Rapma+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://c2.siar.us/",
+    "stationUuid": "7eea3787-ce19-482b-9c7a-e7c0447c3f45",
+    "checkedAt": "2026-12-28T12:49:30.207Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Sananta FM Tegal",
+    "url": "http://i.klikhost.com:8500/;super.mp3",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "bahasa indonesia",
+    "favicon": "http://www.streaming.sanantafm.com/img/sanantafm.png",
+    "homepage": "http://www.streaming.sanantafm.com/",
+    "stationUuid": "86202045-8db9-4607-9208-ec3256cef434",
+    "checkedAt": "2026-12-28T12:49:31.760Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Sananta FM Tegal",
+    "url": "http://i.klikhost.com:8500/;super.mp3",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "bahasa indonesia",
+    "favicon": "http://www.streaming.sanantafm.com/img/sanantafm.png",
+    "homepage": "http://www.streaming.sanantafm.com/",
+    "stationUuid": "bd184baa-cf75-470e-9edd-45465ac55df8",
+    "checkedAt": "2026-12-28T12:49:31.787Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Singosari Fm Brebes (Official Station)",
+    "url": "https://s2.free-shoutcast.com/stream/18096",
+    "country": "ID",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "indonesian",
+    "favicon": "https://drive.google.com/file/d/1uSOTY7C1nDTbWMltHubSjwUUPXssmxQa/view?usp=sharing",
+    "homepage": "https://singosarifmbrebes.radiostream123.com/",
+    "stationUuid": "18c14ecd-8a8d-45ee-a6f2-4f233a9f1cfe",
+    "checkedAt": "2026-12-28T12:49:32.195Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Solopos FM",
@@ -2410,7 +2451,7 @@
     "favicon": null,
     "homepage": "https://radio.solopos.com/",
     "stationUuid": "da90ca9a-8e73-40f5-8bb1-d6c1448456b0",
-    "checkedAt": "2026-12-21T11:42:35.501Z",
+    "checkedAt": "2026-12-28T12:49:32.566Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2427,7 +2468,7 @@
     "favicon": "http://www.sonora.co.id/assets/icon.ico",
     "homepage": "http://www.sonora.co.id/network/15/Palembang",
     "stationUuid": "14b9911e-91e5-4b93-bd5a-034987f1b53c",
-    "checkedAt": "2026-12-21T11:42:35.675Z",
+    "checkedAt": "2026-12-28T12:49:32.816Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2444,7 +2485,7 @@
     "favicon": "https://www.stylefmtasik.com/wp-content/uploads/2020/07/logo-kotak.png",
     "homepage": "https://www.stylefmtasik.com/",
     "stationUuid": "4ffbf4dd-415f-433f-8404-4abc261d3cd8",
-    "checkedAt": "2026-12-21T11:42:35.768Z",
+    "checkedAt": "2026-12-28T12:49:33.211Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2461,7 +2502,7 @@
     "favicon": "https://www.stylefmtasik.com/wp-content/uploads/2020/07/logo-kotak.png",
     "homepage": "https://www.stylefmtasik.com/",
     "stationUuid": "10c96c09-2c0e-42fa-9a0a-c25fb8f90da7",
-    "checkedAt": "2026-12-21T11:42:35.848Z",
+    "checkedAt": "2026-12-28T12:49:33.352Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2478,7 +2519,7 @@
     "favicon": null,
     "homepage": "https://radio.pasuruankab.go.id/",
     "stationUuid": "bf5ed4a2-60a8-47f5-9898-0158d3304773",
-    "checkedAt": "2026-12-21T11:42:36.189Z",
+    "checkedAt": "2026-12-28T12:49:34.018Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2497,7 +2538,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoorUN6xkuaIk6TGP-9ihpdnXm229tGwOtllkyFdsupw&s",
     "homepage": "https://www.deltafm.net/",
     "stationUuid": "6c2703d2-1e6d-4de3-8b02-97d86a8c46aa",
-    "checkedAt": "2026-12-21T11:42:38.313Z",
+    "checkedAt": "2026-12-28T12:49:36.340Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2516,31 +2557,10 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoorUN6xkuaIk6TGP-9ihpdnXm229tGwOtllkyFdsupw&s",
     "homepage": "https://www.deltafm.net/",
     "stationUuid": "cdd58252-09b9-4c89-b688-243cf107ad29",
-    "checkedAt": "2026-12-21T11:42:38.423Z",
+    "checkedAt": "2026-12-28T12:49:36.344Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Kis 95.1 FM",
-    "url": "http://103.246.184.62:1935/noice_kisfm/kisfm/chunklist_w1678859544.m3u8",
-    "country": "ID",
-    "type": "music",
-    "tags": [
-      "music",
-      "news",
-      "talk"
-    ],
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "language": "indonesian",
-    "favicon": "https://kis951fm.com/assets/img/favicon.ico",
-    "homepage": "https://kis951fm.com/",
-    "stationUuid": "c926b2da-3360-4fc3-8111-1a46e8fc5da5",
-    "checkedAt": "2026-12-21T11:42:38.620Z",
-    "status": 404,
-    "contentType": null,
-    "lastFailure": "HTTP 404"
   },
   {
     "name": "Sonora 92.0 FM Jakarta",
@@ -2558,29 +2578,49 @@
     "favicon": "https://i-car.id/wp-content/uploads/2021/07/son-jakarta.jpg",
     "homepage": "https://www.sonora.co.id/",
     "stationUuid": "fc4d5e3b-fe29-4ef8-b9d8-24773cde62db",
-    "checkedAt": "2026-12-21T11:42:39.519Z",
+    "checkedAt": "2026-12-28T12:49:36.818Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "107 Dakta FM",
-    "url": "http://175.103.48.4:9302/stream",
+    "name": "CNN Indonesia",
+    "url": "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8",
     "country": "ID",
     "type": "news",
     "tags": [
       "news"
     ],
-    "codec": "MP3",
-    "bitrate": 96,
+    "codec": "AAC,H.264",
+    "bitrate": 384,
     "language": null,
-    "favicon": "https://images-v2.noiceid.cc/catalog/300x300/content-1699857375042.webp",
-    "homepage": "https://radiostream.novawap.com/",
-    "stationUuid": "2970a4fd-51c9-4ea5-86d3-320918e4e575",
-    "checkedAt": "2026-12-21T11:42:39.875Z",
-    "status": 401,
+    "favicon": null,
+    "homepage": "https://cnnindonesia.com/",
+    "stationUuid": "6f424852-4bf4-431e-a715-3fcb553095b3",
+    "checkedAt": "2026-12-28T12:49:37.182Z",
+    "status": null,
     "contentType": null,
-    "lastFailure": "HTTP 401"
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Kis 95.1 FM",
+    "url": "http://103.246.184.62:1935/noice_kisfm/kisfm/chunklist_w1678859544.m3u8",
+    "country": "ID",
+    "type": "news",
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "language": "indonesian",
+    "favicon": "https://kis951fm.com/assets/img/favicon.ico",
+    "homepage": "https://kis951fm.com/",
+    "stationUuid": "c926b2da-3360-4fc3-8111-1a46e8fc5da5",
+    "checkedAt": "2026-12-28T12:49:37.698Z",
+    "status": 404,
+    "contentType": null,
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Korea, Today & Tomorrow",
@@ -2596,7 +2636,7 @@
     "favicon": "https://programres.kbs.co.kr/i0000-2083/2020/10/23/1603419373882_286788.jpg",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "6e549610-fc75-44c6-ace0-93d949ddda63",
-    "checkedAt": "2026-12-21T11:42:40.315Z",
+    "checkedAt": "2026-12-28T12:49:37.714Z",
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 404"
@@ -2617,7 +2657,7 @@
     "favicon": "https://i.postimg.cc/SscsjcFX/300817895-463238445813397-6367606043435269443-n.jpg",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "3c95e857-595d-4ea2-a064-6f75aad49d16",
-    "checkedAt": "2026-12-21T11:42:41.517Z",
+    "checkedAt": "2026-12-28T12:49:39.178Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2634,7 +2674,7 @@
     "favicon": null,
     "homepage": "https://musikeren.web.id/",
     "stationUuid": "683d12c5-9515-48d0-85c7-533c159f10e6",
-    "checkedAt": "2026-12-21T11:42:42.453Z",
+    "checkedAt": "2026-12-28T12:49:39.912Z",
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
     "lastFailure": "HTTP 404"
@@ -2651,7 +2691,7 @@
     "favicon": null,
     "homepage": "http://tanghofm.on-air.fm/",
     "stationUuid": "28a9700b-8354-4de2-b31e-faaea672b386",
-    "checkedAt": "2026-12-21T11:42:42.656Z",
+    "checkedAt": "2026-12-28T12:49:40.081Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -2670,7 +2710,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/323/brava-radio.f6f68914.png",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "f62d226a-9020-4397-9ef5-4b3573e84762",
-    "checkedAt": "2026-12-21T11:42:43.182Z",
+    "checkedAt": "2026-12-28T12:49:40.651Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2689,7 +2729,7 @@
     "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi57hSIBiIVp-4lzSM_9nOl4PjUHNS1EHv9g&usqp=CAU",
     "homepage": "https://zeno.fm/",
     "stationUuid": "c580792d-f54d-4238-8f74-c93f0a263816",
-    "checkedAt": "2026-12-21T11:42:43.278Z",
+    "checkedAt": "2026-12-28T12:49:40.737Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2708,7 +2748,7 @@
     "favicon": "https://firzadankiaradio.blogspot.com/favicon.ico",
     "homepage": "https://firzadankiaradio.blogspot.com/",
     "stationUuid": "5db18055-48a2-4179-92d0-38a3631fe0d8",
-    "checkedAt": "2026-12-21T11:42:43.988Z",
+    "checkedAt": "2026-12-28T12:49:41.380Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2727,7 +2767,7 @@
     "favicon": "https://www.mahakax.com/wp-content/uploads/2022/09/Logo-Gen-Jkt-png.png",
     "homepage": "https://gen987fm.com/",
     "stationUuid": "d804911c-51bf-4f86-ae99-9564b11d210d",
-    "checkedAt": "2026-12-21T11:42:44.585Z",
+    "checkedAt": "2026-12-28T12:49:42.006Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2746,7 +2786,7 @@
     "favicon": "https://liveonlineradio.net/wp-content/uploads/2013/12 /gen-fm-1.Jpg",
     "homepage": "https://radiofm.novawap.com/",
     "stationUuid": "499b6a84-90ab-439d-9351-8ef66be5c799",
-    "checkedAt": "2026-12-21T11:42:44.633Z",
+    "checkedAt": "2026-12-28T12:49:42.019Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2765,7 +2805,7 @@
     "favicon": "https://liveonlineradio.net/wp-content/uploads/2013/12/gen-fm-1.jpg",
     "homepage": "https://radiofm.novawap.com/",
     "stationUuid": "e879b3dd-45a2-47ea-9520-833d9a0d9305",
-    "checkedAt": "2026-12-21T11:42:44.760Z",
+    "checkedAt": "2026-12-28T12:49:42.021Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2784,7 +2824,26 @@
     "favicon": "https://www.mahakax.com/wp-content/uploads/2022/06/jakfm.png",
     "homepage": "https://jak101fm.com/",
     "stationUuid": "a5dbe024-ac26-4e09-b56c-8e7023fa8bcf",
-    "checkedAt": "2026-12-21T11:42:45.478Z",
+    "checkedAt": "2026-12-28T12:49:42.819Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "KIARA MPC RADIO",
+    "url": "http://mpc1.mediacp.eu/stream/kiara-radio",
+    "country": "ID",
+    "type": "pop",
+    "tags": [
+      "pop"
+    ],
+    "codec": "AAC",
+    "bitrate": 128,
+    "language": "bahasa indonesia",
+    "favicon": "https://firzadankiaradio.blogspot.com/favicon.ico",
+    "homepage": "https://firzadankiaradio.blogspot.com/",
+    "stationUuid": "6e3d1eea-7c9d-44b0-b1e0-0547d13670de",
+    "checkedAt": "2026-12-28T12:49:42.938Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2803,7 +2862,45 @@
     "favicon": "https://streaming.classynetradio.com/static/uploads/kr_radio/album_art.1725613994.png",
     "homepage": "https://www.krradiojogja.com/",
     "stationUuid": "938723d6-33d4-4e27-b14c-94853b9984ce",
-    "checkedAt": "2026-12-21T11:42:45.827Z",
+    "checkedAt": "2026-12-28T12:49:43.001Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Polaris FM Kudus",
+    "url": "https://i.klikhost.com:8160/stream",
+    "country": "ID",
+    "type": "pop",
+    "tags": [
+      "pop"
+    ],
+    "codec": "AAC+",
+    "bitrate": 64,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radiostream.novawap.com/",
+    "stationUuid": "75dd38c7-462c-4c78-813d-bb1fa5e3ad8c",
+    "checkedAt": "2026-12-28T12:49:44.429Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Bantul 89.10 FM",
+    "url": "https://stream.swadesifm.com/radio/8130/radio.mp3",
+    "country": "ID",
+    "type": "pop",
+    "tags": [
+      "pop"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "indonesian",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJF8y-O1ocSyEUCPv1J5NK_8-DFS1U9pHWp7PMQUGfdUDjL5-5iF-E51w&s=10",
+    "homepage": "https://www.swadesifm.com/",
+    "stationUuid": "7486efce-8b9d-4ddb-bdfa-ec727f9715e9",
+    "checkedAt": "2026-12-28T12:49:45.373Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2822,28 +2919,9 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/323/brava-radio.f6f68914.png",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "680a6837-bb31-4ecb-8dd0-2637157f48a5",
-    "checkedAt": "2026-12-21T11:42:49.341Z",
+    "checkedAt": "2026-12-28T12:49:46.371Z",
     "status": 404,
     "contentType": null,
-    "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Suara Gracia FM",
-    "url": "https://pu.klikhost.com/proxy/gracia/stream",
-    "country": "ID",
-    "type": "pop",
-    "tags": [
-      "pop"
-    ],
-    "codec": "AAC",
-    "bitrate": 320,
-    "language": null,
-    "favicon": "https://klikhost.com/lunaplayer/graciafm/logo.png",
-    "homepage": "https://radiostream.novawap.com/",
-    "stationUuid": "4b58bc63-786a-4d62-a101-64551d05ff8b",
-    "checkedAt": "2026-12-21T11:42:50.355Z",
-    "status": 404,
-    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -2860,7 +2938,7 @@
     "favicon": "https://liveonlineradio.net/wp-content/uploads/2021/11/Toss-FM-100x47.webp",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "dd9a8eb4-b2d1-433c-9502-38f9a59957e9",
-    "checkedAt": "2026-12-21T11:42:50.616Z",
+    "checkedAt": "2026-12-28T12:49:48.082Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -2879,7 +2957,7 @@
     "favicon": "https://static-roov.rctiplus.id/images/radio/trax-fm-jakarta-1759820968.jpg",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "3e1e40af-712f-43d1-a48f-41b00d2e17d2",
-    "checkedAt": "2026-12-21T11:42:50.657Z",
+    "checkedAt": "2026-12-28T12:49:48.174Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -2898,7 +2976,7 @@
     "favicon": "https://cdn.onlineradiobox.com/img/l/8/99048.v10.png",
     "homepage": "https://radiostream.novawap.com/",
     "stationUuid": "d9dde90e-3ecb-47bf-b93b-603dc817f434",
-    "checkedAt": "2026-12-21T11:42:50.756Z",
+    "checkedAt": "2026-12-28T12:49:48.201Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2918,7 +2996,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/543/voks-radio-bali-102-fm.a66dc9b5.png",
     "homepage": "https://voksradiobali.com/",
     "stationUuid": "37301c44-126c-4c5e-9a96-cad2492558c1",
-    "checkedAt": "2026-12-21T11:42:50.853Z",
+    "checkedAt": "2026-12-28T12:49:48.289Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -2938,7 +3016,7 @@
     "favicon": "https://static2.mytuner.mobi/media/tvos_radios/544/voks-radio-bali-993-fm.e48e3a67.png",
     "homepage": "https://www.voksradiobali.com/",
     "stationUuid": "b0dd710b-8778-44fe-b618-325ec33600de",
-    "checkedAt": "2026-12-21T11:42:50.932Z",
+    "checkedAt": "2026-12-28T12:49:48.368Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -2957,31 +3035,10 @@
     "favicon": "https://kis951fm.com/assets/img/xfavicon.ico.pagespeed.ic.7xpwd2svoy.png",
     "homepage": "https://kis951fm.com/",
     "stationUuid": "2f80c876-86a0-4c3e-b104-94d26030da80",
-    "checkedAt": "2026-12-21T11:42:51.814Z",
+    "checkedAt": "2026-12-28T12:49:48.823Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "DENGERIN MUSIK INDONESIA",
-    "url": "https://stream.denger.in/",
-    "country": "ID",
-    "type": "pop music",
-    "tags": [
-      "pop music",
-      "pop rock",
-      "top 40"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "indonesian",
-    "favicon": "https://denger.in/logo.png",
-    "homepage": "https://denger.in/",
-    "stationUuid": "4a81cd8d-4d78-4711-a351-5ccd5bd02d68",
-    "checkedAt": "2026-12-21T11:42:51.939Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   },
   {
     "name": "Dua Tujuh FM",
@@ -2997,7 +3054,7 @@
     "favicon": "https://i.postimg.cc/7LfNn5pj/Chat-GPT-Image-1-Jun-2026-13-25-24.png",
     "homepage": "https://duatujuhfm.radio12345.com/",
     "stationUuid": "ec7dd731-025b-4edb-bd5a-6982eec16697",
-    "checkedAt": "2026-12-21T11:42:52.058Z",
+    "checkedAt": "2026-12-28T12:49:49.279Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3017,29 +3074,10 @@
     "favicon": "https://www.radioplug.co.uk/img/channel/07-07-2019-06-09-53.jpg",
     "homepage": "https://firzadankiaradio.blogspot.com/",
     "stationUuid": "ea98daef-9f9a-46af-9b36-1811212ae4c7",
-    "checkedAt": "2026-12-21T11:42:52.117Z",
+    "checkedAt": "2026-12-28T12:49:49.301Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "KIARA MPC RADIO",
-    "url": "http://mpc1.mediacp.eu/stream/kiara-radio",
-    "country": "ID",
-    "type": "pop music",
-    "tags": [
-      "pop music"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "bahasa indonesia",
-    "favicon": "https://firzadankiaradio.blogspot.com/favicon.ico",
-    "homepage": "https://firzadankiaradio.blogspot.com/",
-    "stationUuid": "6e3d1eea-7c9d-44b0-b1e0-0547d13670de",
-    "checkedAt": "2026-12-21T11:42:52.225Z",
-    "status": null,
-    "contentType": null,
-    "lastFailure": "fetch failed"
   },
   {
     "name": "Lopo Par85",
@@ -3055,7 +3093,7 @@
     "favicon": "https://cdn.theradiohub.com/logos/263.png",
     "homepage": "https://firzadankiaradio.blogspot.com/",
     "stationUuid": "4f02ff6c-877a-46e9-9ba7-9bd57f21a7e6",
-    "checkedAt": "2026-12-21T11:42:52.244Z",
+    "checkedAt": "2026-12-28T12:49:49.418Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -3074,7 +3112,7 @@
     "favicon": "https://assets-static.therockinlife.com/wp-content/uploads/2024/12/TRL-MUSIC-STREAM-PLAYER-BANDUNG.jpg",
     "homepage": "https://therockinlife.com/streaming-bandung/",
     "stationUuid": "4ea1cf6c-39ad-4ef1-afc5-044f79c95cf4",
-    "checkedAt": "2026-12-21T11:42:54.316Z",
+    "checkedAt": "2026-12-28T12:49:51.632Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
@@ -3093,7 +3131,7 @@
     "favicon": "https://i.imgur.com/ToiFPP2.jpg",
     "homepage": "https://www.radioistara.com/",
     "stationUuid": "6dca0860-d2eb-4a4d-a170-87b186495bdc",
-    "checkedAt": "2026-12-21T11:42:54.356Z",
+    "checkedAt": "2026-12-28T12:49:51.715Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -3112,7 +3150,7 @@
     "favicon": "https://zws.im/󠁿󠁰󠁧󠁹‌󠁩󠁵",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "e4b7faa5-e810-4cde-8bb4-828fffd06e3e",
-    "checkedAt": "2026-12-21T11:42:54.938Z",
+    "checkedAt": "2026-12-28T12:49:52.326Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3131,7 +3169,7 @@
     "favicon": "https://zws.im/󠁿󠁰󠁧󠁹‌󠁩󠁵",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "f8c19849-701f-479c-b973-4452f6610c1d",
-    "checkedAt": "2026-12-21T11:42:55.024Z",
+    "checkedAt": "2026-12-28T12:49:52.425Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3150,7 +3188,7 @@
     "favicon": "https://www.youtube.com/s/desktop/5ee39131/img/favicon_144x144.png",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "14414e71-de96-4594-ab64-c190a13db231",
-    "checkedAt": "2026-12-21T11:42:55.054Z",
+    "checkedAt": "2026-12-28T12:49:52.498Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3169,7 +3207,7 @@
     "favicon": "https://www.youtube.com/s/desktop/8b0677e9/img/logos/favicon_144x144.png",
     "homepage": "https://www.youtube.com/watch?v=Fkk9DI-8el4",
     "stationUuid": "909669b1-92fb-4fbc-aa2a-261f9deb5124",
-    "checkedAt": "2026-12-21T11:42:55.077Z",
+    "checkedAt": "2026-12-28T12:49:52.510Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -3186,7 +3224,7 @@
     "favicon": "https://cdn.cnnindonesia.com/cnnid/mobile/images/logo__cnn.png?v=10.16.9",
     "homepage": "http://www.cnnindonesia.com/",
     "stationUuid": "aa3cee2f-df72-11e8-a9cc-52543be04c81",
-    "checkedAt": "2026-12-21T11:42:55.397Z",
+    "checkedAt": "2026-12-28T12:49:52.950Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

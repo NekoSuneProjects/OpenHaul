@@ -16,7 +16,7 @@
     "favicon": null,
     "homepage": "https://www.facebook.com/DaunPenhEFM",
     "stationUuid": "6de058e6-63d5-4c24-b19f-9e1631262f72",
-    "checkedAt": "2026-12-21T11:47:34.352Z",
+    "checkedAt": "2026-12-28T12:55:35.081Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -39,33 +39,27 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "e323fc91-48c5-4c2f-a898-9225cb700e85",
-    "checkedAt": "2026-12-21T11:47:34.354Z",
-    "status": null,
+    "checkedAt": "2026-12-28T12:55:35.083Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 401"
   },
   {
-    "name": "Phnom Penh Radio FM 103",
-    "url": "http://radio99.servradio.com:9294/",
+    "name": "VAYO FM",
+    "url": "https://radio.vayofm.com/vayofm",
     "country": "KH",
-    "type": "khmer",
-    "tags": [
-      "khmer",
-      "news",
-      "phnom penh",
-      "talk",
-      "variety"
-    ],
+    "type": "MP3",
+    "tags": [],
     "codec": "MP3",
-    "bitrate": 96,
+    "bitrate": 64,
     "language": "khmer",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "a8a82fd2-8c28-43e2-bbe2-ed3120862175",
-    "checkedAt": "2026-12-21T11:47:34.413Z",
-    "status": null,
+    "favicon": "https://vayofm.com/images/vayo.png",
+    "homepage": "https://vayofm.com/",
+    "stationUuid": "21fa5132-de2e-4065-89c1-50eaabaec4b6",
+    "checkedAt": "2026-12-28T12:55:35.670Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Women's Radio",
@@ -81,7 +75,7 @@
     "favicon": "https://wmc.org.kh/wp-content/uploads/2023/03/Logo-Womens-Media-Final_OK_02-1-21-1.png",
     "homepage": "https://wmc.org.kh/page/10/",
     "stationUuid": "da59f51b-a371-4350-b5cd-b603914e5bdc",
-    "checkedAt": "2026-12-21T11:47:34.854Z",
+    "checkedAt": "2026-12-28T12:55:35.774Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
