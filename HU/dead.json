@@ -1,5 +1,27 @@
 [
   {
+    "name": "Hobby Rádió",
+    "url": "http://www.hobbyradio.hu:8000/hobbyradio.mp3",
+    "country": "HU",
+    "type": "1970s",
+    "tags": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "hungarian",
+    "favicon": null,
+    "homepage": "http://www.hobbyradio.hu/",
+    "stationUuid": "960ca20d-0601-11e8-ae97-52543be04c81",
+    "checkedAt": "2026-12-29T12:09:47.085Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
     "name": "Deja Vu Radio",
     "url": "https://carina.streamerr.co:8178/dejavuradio?type=http&nocache=297",
     "country": "HU",
@@ -19,27 +41,32 @@
     "favicon": "https://mmo.aiircdn.com/1377/6669663b59417.png",
     "homepage": "https://dejavuradio.hu/",
     "stationUuid": "5e4d837f-bfc5-4494-bb26-4ee78c6a88b2",
-    "checkedAt": "2026-12-28T12:48:03.921Z",
+    "checkedAt": "2026-12-29T12:09:47.408Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Lakihegy Rádió",
-    "url": "http://lakihegyradio.hu/player/stream.php",
+    "name": "Hobby Rádió",
+    "url": "http://www.hobbyradio.hu:8000/hobbyradio.mp3",
     "country": "HU",
-    "type": "AAC",
-    "tags": [],
-    "codec": "AAC",
-    "bitrate": 0,
-    "language": "hungarian",
+    "type": "70s",
+    "tags": [
+      "70s",
+      "80s",
+      "90s",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
     "favicon": null,
-    "homepage": "http://lakihegyradio.hu/",
-    "stationUuid": "9637c5ab-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:04.834Z",
+    "homepage": null,
+    "stationUuid": "33f89d19-549b-4c61-ba30-43a0e67aca1b",
+    "checkedAt": "2026-12-29T12:09:47.463Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Oxygen Music Győr",
@@ -53,7 +80,7 @@
     "favicon": "https://oxygenmusic.hu/logo192.png",
     "homepage": "https://oxygenmusic.hu/",
     "stationUuid": "dabdf677-ffbf-4fc5-9b5e-c2e06cd158e7",
-    "checkedAt": "2026-12-28T12:48:04.888Z",
+    "checkedAt": "2026-12-29T12:09:48.603Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -72,7 +99,7 @@
     "favicon": null,
     "homepage": "http://ilovepecsradio.hu/",
     "stationUuid": "9642caa7-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:06.239Z",
+    "checkedAt": "2026-12-29T12:09:49.351Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -92,7 +119,7 @@
     "favicon": "https://www.dropbox.com/scl/fi/c4d5cx0ln4anyosv5szrn/DOD-FAVICON031326-3.001.jpeg?rlkey=wn0llvylw8cnpfh12m9hw750m&st=un0gotk4&dl=0",
     "homepage": "http://dreamofdroid.com/",
     "stationUuid": "8c2e9464-4c03-48ea-b8c7-28d9c040b78a",
-    "checkedAt": "2026-12-28T12:48:06.570Z",
+    "checkedAt": "2026-12-29T12:09:49.683Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -119,7 +146,7 @@
     "favicon": "https://glitchdom.blog/wp-content/uploads/2026/12/radio-glitchdom-station-logo.png",
     "homepage": "https://glitchdom.blog/radio/",
     "stationUuid": "ff9ba21a-d0e9-43e4-999a-14f086093066",
-    "checkedAt": "2026-12-28T12:48:06.877Z",
+    "checkedAt": "2026-12-29T12:09:49.962Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -139,7 +166,7 @@
     "favicon": null,
     "homepage": "https://momoradio.hu/",
     "stationUuid": "e46cc843-dd5c-4b16-8fc7-ff87113c01a3",
-    "checkedAt": "2026-12-28T12:48:07.403Z",
+    "checkedAt": "2026-12-29T12:09:50.487Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -160,7 +187,7 @@
     "favicon": null,
     "homepage": "https://momoradio.hu/meset-hallgatok/",
     "stationUuid": "700aa831-d975-4de1-a7ec-99b79afacf6e",
-    "checkedAt": "2026-12-28T12:48:07.406Z",
+    "checkedAt": "2026-12-29T12:09:50.495Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -186,7 +213,7 @@
     "favicon": "https://rootedharmonies.ismyradio.com/favicon.ico",
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "2e63367d-8522-417a-9f05-2d217262e1c1",
-    "checkedAt": "2026-12-28T12:48:07.546Z",
+    "checkedAt": "2026-12-29T12:09:50.641Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -210,7 +237,7 @@
     "favicon": null,
     "homepage": "http://rootedharmonies.caster.fm/",
     "stationUuid": "cab24a2c-cae3-4518-ac80-00bd9e7daa1c",
-    "checkedAt": "2026-12-28T12:48:07.784Z",
+    "checkedAt": "2026-12-29T12:09:50.870Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -235,7 +262,7 @@
     "favicon": null,
     "homepage": "http://sjt99.caster.fm/",
     "stationUuid": "d2a01958-e64d-4f1e-b904-61365829012d",
-    "checkedAt": "2026-12-28T12:48:07.787Z",
+    "checkedAt": "2026-12-29T12:09:50.875Z",
     "status": 404,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 404"
@@ -260,7 +287,7 @@
     "favicon": null,
     "homepage": "http://caster.fm/rootedharmonies",
     "stationUuid": "3f848926-a1a6-4304-9a96-81530278e8c4",
-    "checkedAt": "2026-12-28T12:48:07.797Z",
+    "checkedAt": "2026-12-29T12:09:50.880Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -285,7 +312,7 @@
     "favicon": "https://rootedharmonies.ismyradio.com/favicon.ico",
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "48c56855-c8f0-4039-82af-c4b34e57f25c",
-    "checkedAt": "2026-12-28T12:48:08.108Z",
+    "checkedAt": "2026-12-29T12:09:50.972Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -310,7 +337,7 @@
     "favicon": "https://rootedharmonies.ismyradio.com/favicon.ico",
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "47729a9a-9e53-4c12-9e86-61e66113dfea",
-    "checkedAt": "2026-12-28T12:48:08.140Z",
+    "checkedAt": "2026-12-29T12:09:51.197Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -335,7 +362,7 @@
     "favicon": "https://rootedharmonies.ismyradio.com/favicon.ico",
     "homepage": "https://rootedharmonies.ismyradio.com/",
     "stationUuid": "6b7bdc85-d8ca-432b-82e4-786321c39a54",
-    "checkedAt": "2026-12-28T12:48:08.189Z",
+    "checkedAt": "2026-12-29T12:09:51.272Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -360,7 +387,7 @@
     "favicon": null,
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "7b02853c-d499-400d-a798-011cf31fadf5",
-    "checkedAt": "2026-12-28T12:48:08.508Z",
+    "checkedAt": "2026-12-29T12:09:51.340Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -385,7 +412,7 @@
     "favicon": null,
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "b032330c-39b6-49f9-960c-c5cb96a1c1cb",
-    "checkedAt": "2026-12-28T12:48:08.516Z",
+    "checkedAt": "2026-12-29T12:09:51.424Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -410,7 +437,7 @@
     "favicon": null,
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "a8c1c0af-652d-4bbb-a762-53179ff450a2",
-    "checkedAt": "2026-12-28T12:48:08.517Z",
+    "checkedAt": "2026-12-29T12:09:51.625Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -431,7 +458,7 @@
     "favicon": null,
     "homepage": "http://www.medievalradio.org/",
     "stationUuid": "96354b4c-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:09.893Z",
+    "checkedAt": "2026-12-29T12:09:52.359Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -450,7 +477,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "dd72afd8-5613-427f-93bb-44ccf26f55d4",
-    "checkedAt": "2026-12-28T12:48:10.184Z",
+    "checkedAt": "2026-12-29T12:09:52.383Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -474,7 +501,7 @@
     "favicon": "https://www.gyorplusz.hu/wp-content/themes/gyorplusz/static/images/favicons/apple-icon-144x144.png",
     "homepage": "https://www.gyorplusz.hu/egyeb/gyor-radio/",
     "stationUuid": "f5a526ac-06ee-48f6-bf57-b9c951c8913d",
-    "checkedAt": "2026-12-28T12:48:10.188Z",
+    "checkedAt": "2026-12-29T12:09:52.387Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -494,7 +521,7 @@
     "favicon": null,
     "homepage": "https://periszkopradio.hu/",
     "stationUuid": "83c6b15d-850b-46a1-9d6f-b32fe1d97fa6",
-    "checkedAt": "2026-12-28T12:48:12.553Z",
+    "checkedAt": "2026-12-29T12:09:54.132Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -516,7 +543,7 @@
     "favicon": null,
     "homepage": "https://clubflashh.com/",
     "stationUuid": "c51eca39-e5b1-4a72-9ba3-b562f80dfffb",
-    "checkedAt": "2026-12-28T12:48:12.834Z",
+    "checkedAt": "2026-12-29T12:09:54.303Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -537,7 +564,7 @@
     "favicon": "https://risefm.hu/wp-content/themes/risefm/images/favicon.png",
     "homepage": "https://risefm.hu/",
     "stationUuid": "d179dbad-dc36-4306-b1bc-4fccea9becca",
-    "checkedAt": "2026-12-28T12:48:13.350Z",
+    "checkedAt": "2026-12-29T12:09:54.845Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -558,7 +585,7 @@
     "favicon": "https://risefm.hu/wp-content/themes/risefm/images/favicon.png",
     "homepage": "https://risefm.hu/",
     "stationUuid": "28b16157-a0a0-4f6b-b9eb-f0143212783b",
-    "checkedAt": "2026-12-28T12:48:13.399Z",
+    "checkedAt": "2026-12-29T12:09:54.865Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -578,7 +605,7 @@
     "favicon": "https://risefm.hu/wp-content/themes/risefm/images/favicon.png",
     "homepage": "https://risefm.hu/",
     "stationUuid": "52664d85-94f2-4a12-aa8f-c7fae6ccf2da",
-    "checkedAt": "2026-12-28T12:48:13.419Z",
+    "checkedAt": "2026-12-29T12:09:54.903Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -602,7 +629,7 @@
     "favicon": "https://kephost.net/p/MjM0MjAxNw.jpg",
     "homepage": "https://a5.asurahosting.com/public/streamx_radio",
     "stationUuid": "c11a071c-29cd-4ac1-a046-5b37c2be988e",
-    "checkedAt": "2026-12-28T12:48:13.447Z",
+    "checkedAt": "2026-12-29T12:09:54.904Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -624,7 +651,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/hu/thumb/5/56/DW_radio.png/250px-DW_radio.png",
     "homepage": "http://www.mediaklikk.hu/dunaworldradio/",
     "stationUuid": "96182b3c-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:13.678Z",
+    "checkedAt": "2026-12-29T12:09:55.163Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -646,7 +673,7 @@
     "favicon": "https://only1.hu/assets/img/fav/favicon-196x196.png",
     "homepage": "https://only1.hu/",
     "stationUuid": "63c29edb-72df-4981-9b5a-b22cdc5edd1b",
-    "checkedAt": "2026-12-28T12:48:13.877Z",
+    "checkedAt": "2026-12-29T12:09:55.325Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -666,7 +693,7 @@
     "favicon": null,
     "homepage": "https://takk-r.com/",
     "stationUuid": "4373c9bc-645c-4ad3-937b-13d6edb2d945",
-    "checkedAt": "2026-12-28T12:48:14.140Z",
+    "checkedAt": "2026-12-29T12:09:55.613Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -689,7 +716,7 @@
     "favicon": "https://netradio.online/files/styles/180/public/logo/nemzeti-sportradio.jpg?itok=kDexZ43P",
     "homepage": "https://www.nemzetisport.hu/",
     "stationUuid": "bc28ee22-af0a-4519-ac97-a21bd8707100",
-    "checkedAt": "2026-12-28T12:48:14.201Z",
+    "checkedAt": "2026-12-29T12:09:55.682Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -710,7 +737,7 @@
     "favicon": null,
     "homepage": "http://www.magicdiscoradio.com/",
     "stationUuid": "e2a91620-815e-11e9-aa30-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:14.251Z",
+    "checkedAt": "2026-12-29T12:09:55.706Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -731,7 +758,7 @@
     "favicon": null,
     "homepage": "http://www.magicdiscoradio.com/",
     "stationUuid": "bdfc73e0-1091-45a1-a5ee-a8fe309e8021",
-    "checkedAt": "2026-12-28T12:48:14.909Z",
+    "checkedAt": "2026-12-29T12:09:56.582Z",
     "status": 500,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 500"
@@ -752,7 +779,7 @@
     "favicon": null,
     "homepage": "https://radiosense.hu/",
     "stationUuid": "7dcb71f0-5a5e-4d5f-95e7-90f2a1b6f670",
-    "checkedAt": "2026-12-28T12:48:15.207Z",
+    "checkedAt": "2026-12-29T12:09:57.140Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -771,7 +798,7 @@
     "favicon": null,
     "homepage": "https://www.jazzradio.hu/",
     "stationUuid": "5ed50943-04d1-4883-995e-e0a93379bd00",
-    "checkedAt": "2026-12-28T12:48:15.532Z",
+    "checkedAt": "2026-12-29T12:09:57.523Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -788,7 +815,7 @@
     "favicon": null,
     "homepage": "https://www.balatonfm.hu/",
     "stationUuid": "1335a4a5-1a11-4451-988d-44c095d79395",
-    "checkedAt": "2026-12-28T12:48:16.448Z",
+    "checkedAt": "2026-12-29T12:09:58.764Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -805,7 +832,7 @@
     "favicon": null,
     "homepage": "https://clubflashh.com/",
     "stationUuid": "8dc603e8-3714-4136-acfc-8b351a3eefaa",
-    "checkedAt": "2026-12-28T12:48:17.010Z",
+    "checkedAt": "2026-12-29T12:09:59.268Z",
     "status": 502,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 502"
@@ -822,7 +849,7 @@
     "favicon": "https://yt3.googleusercontent.com/ytc/AIdro_m2M8stb2L_OLmi4fhIKalcjwO2pXXfHSuizY8Fukjc4Q=s900-c-k-c0x00ffffff-no-rj",
     "homepage": "https://euphonicmoments.com/radio/",
     "stationUuid": "7f8c2b16-148d-4bd9-bc31-daab5e6c43ba",
-    "checkedAt": "2026-12-28T12:48:18.495Z",
+    "checkedAt": "2026-12-29T12:09:59.890Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -839,7 +866,7 @@
     "favicon": null,
     "homepage": "http://www.forrasradio.hu/",
     "stationUuid": "96281df5-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:18.846Z",
+    "checkedAt": "2026-12-29T12:10:00.144Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -856,7 +883,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "40bcfdd2-6b27-4623-ae7f-f13138a8bcd9",
-    "checkedAt": "2026-12-28T12:48:19.540Z",
+    "checkedAt": "2026-12-29T12:10:00.679Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -873,7 +900,7 @@
     "favicon": null,
     "homepage": "http://www.koronaradio.hu/",
     "stationUuid": "96281bc6-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:19.868Z",
+    "checkedAt": "2026-12-29T12:10:00.991Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -890,7 +917,7 @@
     "favicon": "https://nextfm.hu/wp-content/uploads/2021/11/cropped-nextfm70-1-1-180x180.png",
     "homepage": "https://nextfm.hu/",
     "stationUuid": "90820cde-4edc-489a-ab93-cc76c7961122",
-    "checkedAt": "2026-12-28T12:48:21.105Z",
+    "checkedAt": "2026-12-29T12:10:02.627Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -907,7 +934,7 @@
     "favicon": "http://pannoniaradio.hu/favicon.ico",
     "homepage": "http://pannoniaradio.hu/",
     "stationUuid": "2ce301af-e48a-11e9-a8ba-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:21.518Z",
+    "checkedAt": "2026-12-29T12:10:03.212Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -924,7 +951,7 @@
     "favicon": "http://periszkopradio.hu/kepek/perilogo2014-masik.jpg",
     "homepage": "http://periszkopradio.hu/",
     "stationUuid": "671ec970-d2ec-44ed-a908-88b4b073ac4e",
-    "checkedAt": "2026-12-28T12:48:21.701Z",
+    "checkedAt": "2026-12-29T12:10:03.434Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -941,7 +968,7 @@
     "favicon": null,
     "homepage": "https://rohej-radio.webnode.hu/",
     "stationUuid": "96f4105b-3286-4ab3-93bc-43f3ce63627e",
-    "checkedAt": "2026-12-28T12:48:23.598Z",
+    "checkedAt": "2026-12-29T12:10:04.983Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -958,7 +985,7 @@
     "favicon": null,
     "homepage": "https://www.triofm.hu/",
     "stationUuid": "57ec4019-23fd-493a-98c7-2ffecc537e85",
-    "checkedAt": "2026-12-28T12:48:23.986Z",
+    "checkedAt": "2026-12-29T12:10:05.705Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -975,7 +1002,7 @@
     "favicon": "http://zugradio.hu/favicon.ico",
     "homepage": "http://zugradio.hu/",
     "stationUuid": "c75a5dd7-bdb2-11e9-acb2-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:24.365Z",
+    "checkedAt": "2026-12-29T12:10:06.031Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -995,7 +1022,7 @@
     "favicon": "https://magyarnews.online/wp-content/uploads/2026/01/mnewsradio.png",
     "homepage": "https://magyarnews.online/",
     "stationUuid": "2e5c0eb0-58d5-4fcd-863b-90cf54f11dd9",
-    "checkedAt": "2026-12-28T12:48:24.606Z",
+    "checkedAt": "2026-12-29T12:10:06.324Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1016,7 +1043,7 @@
     "favicon": "https://upload.wikimedia.org/wikipedia/hu/5/56/DW_radio.png",
     "homepage": "https://mediaklikk.hu/dunaworldradio/",
     "stationUuid": "b75923d4-58d3-4083-827d-2a81b39d7ba1",
-    "checkedAt": "2026-12-28T12:48:24.643Z",
+    "checkedAt": "2026-12-29T12:10:06.369Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1035,7 +1062,7 @@
     "favicon": null,
     "homepage": "http://caster.fm/",
     "stationUuid": "144461b2-c326-437e-8239-1548074cc26d",
-    "checkedAt": "2026-12-28T12:48:24.691Z",
+    "checkedAt": "2026-12-29T12:10:06.421Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1052,7 +1079,7 @@
     "favicon": null,
     "homepage": "https://stream.nightride.fm/",
     "stationUuid": "a47d2311-1845-492d-ac26-2a53b4cc7ca4",
-    "checkedAt": "2026-12-28T12:48:24.764Z",
+    "checkedAt": "2026-12-29T12:10:06.482Z",
     "status": 404,
     "contentType": "text/xml; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -1069,7 +1096,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/es/",
     "stationUuid": "b7865f61-d758-46d8-91aa-63919e9f85e3",
-    "checkedAt": "2026-12-28T12:48:24.821Z",
+    "checkedAt": "2026-12-29T12:10:06.506Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1086,7 +1113,7 @@
     "favicon": null,
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "6ef53f49-a65f-401d-b08c-dd58ecabe20e",
-    "checkedAt": "2026-12-28T12:48:24.891Z",
+    "checkedAt": "2026-12-29T12:10:06.563Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1103,7 +1130,7 @@
     "favicon": "https://rootedharmonies.ismyradio.com/favicon.ico",
     "homepage": "https://rootedharmonies.ismyradio.com/player",
     "stationUuid": "4b16d519-a506-4a95-9eab-06ad8b10da90",
-    "checkedAt": "2026-12-28T12:48:24.933Z",
+    "checkedAt": "2026-12-29T12:10:06.623Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1120,7 +1147,7 @@
     "favicon": null,
     "homepage": "https://zeno.fm/es/",
     "stationUuid": "aceeb5ed-2f13-43ec-844a-02a80556a500",
-    "checkedAt": "2026-12-28T12:48:24.977Z",
+    "checkedAt": "2026-12-29T12:10:06.657Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -1139,7 +1166,7 @@
     "favicon": "http://www.gong.hu/images2/apple-icon-120x120.png",
     "homepage": "http://www.gong.hu/",
     "stationUuid": "960c2848-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-28T12:48:25.365Z",
+    "checkedAt": "2026-12-29T12:10:07.239Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1158,7 +1185,7 @@
     "favicon": "null",
     "homepage": "http://82.141.165.6:8000/home.html?sid=1",
     "stationUuid": "11e837b4-6c0d-45fa-9658-8c57a0053261",
-    "checkedAt": "2026-12-28T12:48:25.537Z",
+    "checkedAt": "2026-12-29T12:10:07.256Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -1177,7 +1204,7 @@
     "favicon": null,
     "homepage": "http://www.maxiradio.hu/",
     "stationUuid": "c26ea966-7cab-4c32-bb08-0aa6972a8a92",
-    "checkedAt": "2026-12-28T12:48:25.615Z",
+    "checkedAt": "2026-12-29T12:10:07.417Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -1197,7 +1224,7 @@
     "favicon": "https://risefm.hu/wp-content/themes/risefm/images/favicon.png",
     "homepage": "https://risefm.hu/",
     "stationUuid": "03852a9d-ea45-44af-8471-1014f222e4fd",
-    "checkedAt": "2026-12-28T12:48:27.012Z",
+    "checkedAt": "2026-12-29T12:10:08.838Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1216,7 +1243,7 @@
     "favicon": null,
     "homepage": "https://m4sport.hu/musor",
     "stationUuid": "59d532c2-fddf-4f17-8a3d-50bf632ae553",
-    "checkedAt": "2026-12-28T12:48:27.839Z",
+    "checkedAt": "2026-12-29T12:10:09.297Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -1235,7 +1262,7 @@
     "favicon": null,
     "homepage": "https://videos.prd.dlivecdn.com/dlive/live.m3u8",
     "stationUuid": "6b97af80-6dd8-4d88-a824-62fca94d8fdc",
-    "checkedAt": "2026-12-28T12:48:27.858Z",
+    "checkedAt": "2026-12-29T12:10:09.313Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

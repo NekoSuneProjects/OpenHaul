@@ -18,7 +18,7 @@
     "favicon": "https://glowlinks.net/the-glow-network.png",
     "homepage": "https://glowlinks.net/radio",
     "stationUuid": "11c07bdc-4fc3-4ee7-af17-f8eb1db7493c",
-    "checkedAt": "2026-12-28T12:57:08.222Z",
+    "checkedAt": "2026-12-29T12:18:12.955Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -40,10 +40,30 @@
     "favicon": null,
     "homepage": "https://www.smilefm.md/",
     "stationUuid": "c63563c8-edc3-4bb5-9962-63375bb4d6ad",
-    "checkedAt": "2026-12-28T12:57:10.918Z",
+    "checkedAt": "2026-12-29T12:18:24.258Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Megapolis FM Moldova",
+    "url": "https://megapolisfm.md:8443/886",
+    "country": "MD",
+    "type": "classic hits",
+    "tags": [
+      "classic hits",
+      "contemporary hits"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "moldovian",
+    "favicon": null,
+    "homepage": "http://megapolisfm.md/",
+    "stationUuid": "272507fc-f3b7-4a10-a280-7da26bafb901",
+    "checkedAt": "2026-12-29T12:18:24.568Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio DAR",
@@ -59,10 +79,75 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "9a608389-3cae-4614-8768-2561f18472f7",
-    "checkedAt": "2026-12-28T12:57:11.074Z",
+    "checkedAt": "2026-12-29T12:18:24.971Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Chișinău",
+    "url": "https://radiochisinau.md/hls/RChisinau.m3u8",
+    "country": "MD",
+    "type": "culture",
+    "tags": [
+      "culture",
+      "news",
+      "talk"
+    ],
+    "codec": "AAC,H.264",
+    "bitrate": 0,
+    "language": "romanian",
+    "favicon": "https://radiochisinau.md/static/images/v1.logo.png",
+    "homepage": "https://radiochisinau.md/",
+    "stationUuid": "fc35788d-7e79-4228-b130-2598c5a46738",
+    "checkedAt": "2026-12-29T12:18:25.424Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Focul din Vatră",
+    "url": "https://aiciascult.eu/radio",
+    "country": "MD",
+    "type": "dance",
+    "tags": [
+      "dance",
+      "hits",
+      "pop"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": null,
+    "favicon": "https://aiciascult.eu/favicon.ico",
+    "homepage": "https://aiciascult.eu/",
+    "stationUuid": "731e33db-8138-40d2-9581-b2f5911c66e4",
+    "checkedAt": "2026-12-29T12:18:25.958Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Megapolis Fm",
+    "url": "https://megapolisfm.md:8443/886",
+    "country": "MD",
+    "type": "dance",
+    "tags": [
+      "dance",
+      "dance pop",
+      "electronic",
+      "house",
+      "new music"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "moldovian,romanian,russian",
+    "favicon": null,
+    "homepage": "https://megapolisfm.md/",
+    "stationUuid": "0e527d75-30db-4d43-850c-4db38984c18e",
+    "checkedAt": "2026-12-29T12:18:26.032Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Radio Moldova",
@@ -80,7 +165,7 @@
     "favicon": "https://radiomoldova.md/apple-touch-icon.png",
     "homepage": "https://radiomoldova.md/",
     "stationUuid": "ff73092b-7efe-464b-b70c-51c771058dc1",
-    "checkedAt": "2026-12-28T12:57:11.629Z",
+    "checkedAt": "2026-12-29T12:18:27.001Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -99,7 +184,24 @@
     "favicon": null,
     "homepage": "http://drivefm.md/",
     "stationUuid": "78160e93-0a17-49ff-9903-7f97c0e501c5",
-    "checkedAt": "2026-12-28T12:57:11.983Z",
+    "checkedAt": "2026-12-29T12:18:27.556Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Glowwave-FM",
+    "url": "https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1",
+    "country": "MD",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": null,
+    "favicon": "https://glowlinks.net/the-glow-network.png",
+    "homepage": "https://glowlinks.net/radio",
+    "stationUuid": "3dfcd6f8-948a-45cf-a3b9-4b5b399b35a1",
+    "checkedAt": "2026-12-29T12:18:28.253Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -116,7 +218,7 @@
     "favicon": "https://glowlinks.net/the-glow-network.png",
     "homepage": "https://glowlinks.net/radio",
     "stationUuid": "1cf33481-5bc1-4e66-a95f-9d5278542df1",
-    "checkedAt": "2026-12-28T12:57:12.501Z",
+    "checkedAt": "2026-12-29T12:18:28.264Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -133,7 +235,7 @@
     "favicon": null,
     "homepage": "http://imago.fm/",
     "stationUuid": "e9680f99-116f-43a4-aba5-f1d3bb54edc9",
-    "checkedAt": "2026-12-28T12:57:12.531Z",
+    "checkedAt": "2026-12-29T12:18:28.273Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -150,7 +252,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio7.md&size=128",
     "homepage": "https://radio7.md/",
     "stationUuid": "3ce7f445-c310-41be-ae07-ae8f702b3dd9",
-    "checkedAt": "2026-12-28T12:57:12.578Z",
+    "checkedAt": "2026-12-29T12:18:28.483Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -167,7 +269,7 @@
     "favicon": "https://www.miculsamaritean.com/favicon.png",
     "homepage": "https://www.miculsamaritean.com/",
     "stationUuid": "220e3f38-4f2b-402a-af1a-350e82aaddcb",
-    "checkedAt": "2026-12-28T12:57:12.695Z",
+    "checkedAt": "2026-12-29T12:18:29.032Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
