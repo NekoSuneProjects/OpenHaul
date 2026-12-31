@@ -1,24 +1,5 @@
 [
   {
-    "name": "fm.92",
-    "url": "http://s33.myradiostream.com:13872/listen.m4a",
-    "country": "PK",
-    "type": "classical",
-    "tags": [
-      "classical"
-    ],
-    "codec": "AAC+",
-    "bitrate": 32,
-    "language": null,
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "4a8afdc5-60a8-4ad5-b228-a83d14bcee01",
-    "checkedAt": "2026-12-29T12:33:07.767Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
-  },
-  {
     "name": "fm.92.",
     "url": "http://s47.myradiostream.com:12804/listen.m4a",
     "country": "PK",
@@ -32,7 +13,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "c51340b2-9fbc-4cea-8738-258b2a33d16d",
-    "checkedAt": "2026-12-29T12:33:07.812Z",
+    "checkedAt": "2026-12-31T20:09:00.991Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -49,7 +30,7 @@
     "favicon": null,
     "homepage": "http://aladinradio.com/",
     "stationUuid": "4a29dbc1-77e1-449a-b6b5-62e19f66a8fc",
-    "checkedAt": "2026-12-29T12:33:08.673Z",
+    "checkedAt": "2026-12-31T20:09:01.793Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -66,7 +47,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Djlive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "87b5923a-d5d4-4012-a904-faeedafe9cd2",
-    "checkedAt": "2026-12-29T12:33:08.810Z",
+    "checkedAt": "2026-12-31T20:09:02.036Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -83,14 +64,88 @@
     "favicon": "https://zeno.fm/favicon.ico",
     "homepage": "https://zeno.fm/radio/ilm-radio-renala/",
     "stationUuid": "8281a8d0-4d03-4e1f-96ea-dbae81e5bf28",
-    "checkedAt": "2026-12-29T12:33:10.477Z",
+    "checkedAt": "2026-12-31T20:09:04.299Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
   },
   {
-    "name": "FM 101 Khairpur",
-    "url": "https://whmsonic.radio.gov.pk:8054/stream",
+    "name": "Jeay FM Larkana",
+    "url": "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream",
+    "country": "PK",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": "english,urdu",
+    "favicon": "https://ui-avatars.com/api/?name=Jeay+FM+Larkana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": "https://ssl.rockhost.com/",
+    "stationUuid": "6fed7ffa-c8bb-499b-9692-4258b75f2110",
+    "checkedAt": "2026-12-31T20:09:04.330Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Pakistan Hyderabad MW 1008 KHz",
+    "url": "https://whmsonic.radio.gov.pk:8042/stream",
+    "country": "PK",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radio.gov.pk/",
+    "stationUuid": "36be6e9b-4750-4164-a307-cb7e604f06fe",
+    "checkedAt": "2026-12-31T20:09:04.924Z",
+    "status": 503,
+    "contentType": null,
+    "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Radio Awaz",
+    "url": "https://gujratfm105-awazradionetwork.radioca.st/stream",
+    "country": "PK",
+    "type": "pakistan",
+    "tags": [
+      "pakistan",
+      "pk",
+      "rest-asia"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "english,urdu",
+    "favicon": "https://ui-avatars.com/api/?name=Radio+Awaz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "homepage": null,
+    "stationUuid": "80efa830-5b80-494f-af49-5a467dc3cdf0",
+    "checkedAt": "2026-12-31T20:09:06.444Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Radio Pakistan D.I. Khan MW 711",
+    "url": "https://whmsonic.radio.gov.pk:7000/Dikhan",
+    "country": "PK",
+    "type": "public radio",
+    "tags": [
+      "public radio"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://radio.gov.pk/",
+    "stationUuid": "a8067725-3d72-406f-828b-9ba72f638479",
+    "checkedAt": "2026-12-31T20:09:06.488Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Pakistan Karachi MW 639",
+    "url": "https://whmsonic.radio.gov.pk:7000/MW639khi",
     "country": "PK",
     "type": "public radio",
     "tags": [
@@ -101,10 +156,10 @@
     "language": null,
     "favicon": null,
     "homepage": "https://radio.gov.pk/",
-    "stationUuid": "db40900f-da30-44c1-84d0-1fb235daf393",
-    "checkedAt": "2026-12-29T12:33:12.348Z",
-    "status": 503,
-    "contentType": null,
-    "lastFailure": "HTTP 503"
+    "stationUuid": "5a71813c-32f6-472e-8db1-51ccbe37cc19",
+    "checkedAt": "2026-12-31T20:09:06.494Z",
+    "status": 404,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 404"
   }
 ]

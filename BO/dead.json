@@ -30,7 +30,7 @@
     "favicon": null,
     "homepage": "https://www.radiohitbolivia.com/",
     "stationUuid": "33d5863f-3f2f-4d7a-839e-70a766958997",
-    "checkedAt": "2026-12-29T11:25:36.686Z",
+    "checkedAt": "2026-12-31T18:54:10.254Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -47,10 +47,10 @@
     "favicon": "https://lapatria.bo/favicon.ico",
     "homepage": "https://lapatria.bo/radio/",
     "stationUuid": "b116be7f-ebe9-4e03-9746-2ee2569bc149",
-    "checkedAt": "2026-12-29T11:25:37.381Z",
+    "checkedAt": "2026-12-31T18:54:10.659Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   },
   {
     "name": "LOVE FM: All you need is Love ♥ Amor en tu radio",
@@ -64,7 +64,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://maxplay.com.mx/radios/love-veracruz-1037-fm/",
     "stationUuid": "8fc9d9c7-432c-4a2f-8818-5f6ad1799457",
-    "checkedAt": "2026-12-29T11:25:37.700Z",
+    "checkedAt": "2026-12-31T18:54:10.843Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -81,10 +81,27 @@
     "favicon": "https://radiofronterayacuiba.com/imagenes/favicon.png",
     "homepage": "https://radiofronterayacuiba.com/",
     "stationUuid": "0fe4e8a7-d335-4a67-a305-b6e3a2f6bd6c",
-    "checkedAt": "2026-12-29T11:25:37.854Z",
+    "checkedAt": "2026-12-31T18:54:11.116Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Código WM",
+    "url": "https://streaming.radiosenlinea.com.ar:10686/;",
+    "country": "BO",
+    "type": "AAC+",
+    "tags": [],
+    "codec": "AAC+",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "fda5b30e-eafc-4ead-adc7-94c4be6d94ac",
+    "checkedAt": "2026-12-31T18:54:11.786Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Ciudad Radio 101.5 FM",
@@ -106,7 +123,7 @@
     "favicon": "https://ciudadradiofm.com/imagenes/radio-ciudad-montero.jpg",
     "homepage": "https://ciudadradiofm.com/",
     "stationUuid": "49f62c80-0b72-435f-babb-93e1f9524f33",
-    "checkedAt": "2026-12-29T11:25:39.558Z",
+    "checkedAt": "2026-12-31T18:54:12.800Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -127,7 +144,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fconectperu.com&size=128",
     "homepage": "https://conectperu.com/",
     "stationUuid": "13c3b465-ceca-4164-ae14-e4f3e7966a39",
-    "checkedAt": "2026-12-29T11:25:40.299Z",
+    "checkedAt": "2026-12-31T18:54:13.862Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -148,31 +165,10 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+la+Joya+Tv+Bolivia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "397b6943-f2fb-43a5-89c5-ea58460ac9ca",
-    "checkedAt": "2026-12-29T11:25:40.325Z",
+    "checkedAt": "2026-12-31T18:54:13.960Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Yaguarí 103.1",
-    "url": "https://azura1.bitstreaming.net/listen/radio_yaguari/radio.aac",
-    "country": "BO",
-    "type": "bo",
-    "tags": [
-      "bo",
-      "bolivia",
-      "south-america"
-    ],
-    "codec": "AAC",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Radio+Yaguar%C3%AD+103.1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": null,
-    "stationUuid": "ef05cfed-235b-464c-969e-feb6ebc63729",
-    "checkedAt": "2026-12-29T11:25:40.338Z",
-    "status": 410,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 410"
   },
   {
     "name": "Radio Conquistador FM 99.1",
@@ -190,7 +186,7 @@
     "favicon": "https://radioconquistadorsucre.com/img/fm.png",
     "homepage": "https://radioconquistadorsucre.com/",
     "stationUuid": "e68dfd86-ec4b-4343-8f6a-c6b605f72051",
-    "checkedAt": "2026-12-29T11:25:40.693Z",
+    "checkedAt": "2026-12-31T18:54:15.195Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -210,7 +206,7 @@
     "favicon": null,
     "homepage": "https://www.rqp.com.bo/",
     "stationUuid": "8c6d6806-cfdb-465e-8848-8fb907625b3a",
-    "checkedAt": "2026-12-29T11:25:40.782Z",
+    "checkedAt": "2026-12-31T18:54:15.430Z",
     "status": 404,
     "contentType": "application/vnd.apple.mpegurl",
     "lastFailure": "HTTP 404"
@@ -233,7 +229,7 @@
     "favicon": "https://cdn-profiles.tunein.com/s303807/images/logod.jpg",
     "homepage": "https://www.horizontes.com.bo/",
     "stationUuid": "958dcc6f-9d6e-466b-b967-5a8f15beaeb0",
-    "checkedAt": "2026-12-29T11:25:40.939Z",
+    "checkedAt": "2026-12-31T18:54:15.998Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -254,7 +250,7 @@
     "favicon": "https://www.radiosangabriel.org.bo/rsg/sites/default/files/favicon_1.ico",
     "homepage": "https://www.radiosangabriel.org.bo/rsg/",
     "stationUuid": "c4470760-58cd-429e-bc53-2421377c854d",
-    "checkedAt": "2026-12-29T11:25:40.979Z",
+    "checkedAt": "2026-12-31T18:54:16.068Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -275,7 +271,7 @@
     "favicon": "https://graph.facebook.com/radiosangabrieldebolivia/picture?width=200&height=200",
     "homepage": "https://www.radiosangabriel.org.bo/",
     "stationUuid": "0d3b22fb-5c35-48eb-9f57-8446aff5da12",
-    "checkedAt": "2026-12-29T11:25:41.113Z",
+    "checkedAt": "2026-12-31T18:54:16.133Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -298,7 +294,7 @@
     "favicon": "https://aiquileradiotelevision.com/wp-content/uploads/2024/04/cropped-cropped-cropped-cropped-cropped-AIQUILEvA-TV-160x76.png",
     "homepage": "https://aiquileradiotelevision.com/",
     "stationUuid": "02526d3c-631d-403d-95a8-33b8e72ecdd0",
-    "checkedAt": "2026-12-29T11:25:41.142Z",
+    "checkedAt": "2026-12-31T18:54:16.568Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -318,7 +314,7 @@
     "favicon": null,
     "homepage": "https://www.radiomonumental.com.bo/index",
     "stationUuid": "3d208e62-09d4-4308-ac88-9df5a1f30750",
-    "checkedAt": "2026-12-29T11:25:41.313Z",
+    "checkedAt": "2026-12-31T18:54:17.298Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -343,7 +339,26 @@
     "favicon": "https://image.winudf.com/v2/image1/Y29tLnRlY25pY29tcHVzZWJhc2VyaS5yYWRpb2FjdGl2YWd1YW5heV9zY3JlZW5fMF8xNzMwMjI3ODkwXzA0OQ/screen-0.webp?h=200&fakeurl=1&type=.webp",
     "homepage": "https://www.tiktok.com/@radio.activa.guan/",
     "stationUuid": "458db59b-c0c9-467e-93c8-febb0dec8415",
-    "checkedAt": "2026-12-29T11:25:41.339Z",
+    "checkedAt": "2026-12-31T18:54:17.326Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Monumental FM 105.1",
+    "url": "https://stm1.deportetotal.com.bo:7010/stream",
+    "country": "BO",
+    "type": "deportes",
+    "tags": [
+      "deportes"
+    ],
+    "codec": "AAC+",
+    "bitrate": 32,
+    "language": "español - latinoamerica",
+    "favicon": "https://monumental.fm/wp-content/uploads/2026/06/logo_monumental.png",
+    "homepage": "https://monumental.fm/",
+    "stationUuid": "63b68c60-2967-4f27-a34e-bd8116866b68",
+    "checkedAt": "2026-12-31T18:54:17.346Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -364,7 +379,7 @@
     "favicon": "https://ibb.co/ksyWcQzg",
     "homepage": "https://www.radio-browser.info/add",
     "stationUuid": "8d5f0b96-6026-42bf-8cbd-b2021fc6934d",
-    "checkedAt": "2026-12-29T11:25:41.652Z",
+    "checkedAt": "2026-12-31T18:54:17.896Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -386,7 +401,7 @@
     "favicon": null,
     "homepage": "http://elderribadorradio.disweb.top/",
     "stationUuid": "2e0080ef-dd8b-481b-a7f7-9bba15b6a59d",
-    "checkedAt": "2026-12-29T11:25:42.211Z",
+    "checkedAt": "2026-12-31T18:54:18.592Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -407,7 +422,7 @@
     "favicon": "https://i.ibb.co/v6BKzZfx/logo-viacha.jpg",
     "homepage": "https://viacha.gob.bo/",
     "stationUuid": "80a8e612-2804-4f1b-82e3-8121b65562aa",
-    "checkedAt": "2026-12-29T11:25:42.395Z",
+    "checkedAt": "2026-12-31T18:54:19.125Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -424,7 +439,7 @@
     "favicon": null,
     "homepage": "https://atlantidafm903.com/",
     "stationUuid": "a6e6d8ec-2096-419a-987e-2f387513377e",
-    "checkedAt": "2026-12-29T11:25:42.730Z",
+    "checkedAt": "2026-12-31T18:54:19.600Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -441,7 +456,7 @@
     "favicon": "https://graph.facebook.com/chacaltaya93.7/picture?width=200&height=200",
     "homepage": "https://radiochacaltayafm.com.bo/",
     "stationUuid": "20fe6d28-2664-432f-9aef-9de6c4bbe5a1",
-    "checkedAt": "2026-12-29T11:25:44.706Z",
+    "checkedAt": "2026-12-31T18:54:21.058Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -460,29 +475,29 @@
     "favicon": "https://radiogigante.com.bo/brand.php?v=1",
     "homepage": "https://radiogigante.com.bo/",
     "stationUuid": "32662860-845b-4e93-9304-9bd251d04a75",
-    "checkedAt": "2026-12-29T11:25:47.166Z",
+    "checkedAt": "2026-12-31T18:54:23.159Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
   },
   {
-    "name": "Radio Fides La Paz",
-    "url": "https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1",
+    "name": "Radio Guadalupe Llallagua 103.1",
+    "url": "http://radios.istbolivia.com:9304/stream",
     "country": "BO",
-    "type": "música y noticias",
+    "type": "pop",
     "tags": [
-      "música y noticias"
+      "pop"
     ],
-    "codec": "MP3",
-    "bitrate": 96,
+    "codec": "AAC+",
+    "bitrate": 64,
     "language": "spanish",
-    "favicon": "https://cdn-profiles.tunein.com/s13712/images/logog.png?t=154460",
-    "homepage": "https://www.radiofides.com/radio-online",
-    "stationUuid": "cb1fb8a2-99eb-457a-9628-04f7cba06958",
-    "checkedAt": "2026-12-29T11:25:47.213Z",
-    "status": 503,
+    "favicon": null,
+    "homepage": "https://www.radioguadalupellallagua.com/",
+    "stationUuid": "b73ca763-15eb-41cc-b98c-ac35d75e7a61",
+    "checkedAt": "2026-12-31T18:54:24.073Z",
+    "status": 401,
     "contentType": null,
-    "lastFailure": "HTTP 503"
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Radio Gente",
@@ -498,7 +513,7 @@
     "favicon": "https://fexred.com/player/gente/logo.png",
     "homepage": "https://radiogentebol.com/",
     "stationUuid": "1d8fb10c-382c-4951-8946-ee4e0739fe4d",
-    "checkedAt": "2026-12-29T11:25:47.794Z",
+    "checkedAt": "2026-12-31T18:54:24.355Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"

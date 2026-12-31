@@ -16,7 +16,7 @@
     "favicon": null,
     "homepage": "https://stinesen.dk/",
     "stationUuid": "c86d26e1-0fdd-48e8-b362-67145770d981",
-    "checkedAt": "2026-12-29T11:51:04.372Z",
+    "checkedAt": "2026-12-31T19:18:07.525Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -33,7 +33,7 @@
     "favicon": "https://lostinthe80s.com/wp-content/uploads/2020/02/cropped-ezgif.com-resize-5.png",
     "homepage": "https://lostinthe80s.com/",
     "stationUuid": "f96c6d9e-bce1-4ef9-bb19-07a98c74b043",
-    "checkedAt": "2026-12-29T11:51:07.629Z",
+    "checkedAt": "2026-12-31T19:18:11.080Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -55,7 +55,7 @@
     "favicon": "https://www.phonostar.de/images/auto_created/DR_P6_4184x184.png",
     "homepage": "https://www.dr.dk/lyd/p6beat",
     "stationUuid": "eb6ef47c-ae5b-448e-9075-086655e6a149",
-    "checkedAt": "2026-12-29T11:51:09.284Z",
+    "checkedAt": "2026-12-31T19:18:12.727Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -78,12 +78,31 @@
     "codec": "MP3",
     "bitrate": 256,
     "language": null,
-    "favicon": "https://humleborg.dk/templates/yootheme/vendor/yootheme/theme-joomla/assets/images/favicon.png",
+    "favicon": null,
     "homepage": "https://humleborg.dk/",
     "stationUuid": "6491342a-6d10-45da-87fd-edca5464367f",
-    "checkedAt": "2026-12-29T11:51:10.088Z",
+    "checkedAt": "2026-12-31T19:18:13.124Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
+    "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "UCB",
+    "url": "https://s2.radio.co/s6f04f551c/listen",
+    "country": "DK",
+    "type": "christian",
+    "tags": [
+      "christian"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "danish",
+    "favicon": null,
+    "homepage": "https://www.ucb.dk/",
+    "stationUuid": "51720211-d1ed-4e1e-bf63-bb56c9d4843f",
+    "checkedAt": "2026-12-31T19:18:13.340Z",
+    "status": 403,
+    "contentType": "text/html",
     "lastFailure": "HTTP 403"
   },
   {
@@ -101,7 +120,7 @@
     "favicon": "https://www.phonostar.de/images/auto_created/DR_P2_4184x184.png",
     "homepage": "https://www.dr.dk/lyd/p2",
     "stationUuid": "9fb61667-1d5d-4b5d-b22f-88708afa8b05",
-    "checkedAt": "2026-12-29T11:51:10.533Z",
+    "checkedAt": "2026-12-31T19:18:14.022Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -123,35 +142,10 @@
     "favicon": "https://www.dr.dk/favicon.ico",
     "homepage": "https://www.dr.dk/lyd/p1",
     "stationUuid": "308ec8a5-4473-4cf5-8318-1c827acc9b95",
-    "checkedAt": "2026-12-29T11:51:11.408Z",
+    "checkedAt": "2026-12-31T19:18:14.517Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Historyradio.org low bandwidth",
-    "url": "https://cast1.asurahosting.com/proxy/historyr/stream.mp3",
-    "country": "DK",
-    "type": "culture",
-    "tags": [
-      "culture",
-      "educational",
-      "history",
-      "literature",
-      "old time radio",
-      "talk",
-      "talk & speech"
-    ],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "english",
-    "favicon": "https://cdn-profiles.tunein.com/s361016/images/logod.jpg?t=639246983870000000",
-    "homepage": "https://historyradio.free.nf/",
-    "stationUuid": "adca3071-8636-4114-a18e-2d458054ed58",
-    "checkedAt": "2026-12-29T11:51:11.428Z",
-    "status": 500,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 500"
   },
   {
     "name": "DR P3 HLS 96",
@@ -168,7 +162,7 @@
     "favicon": "https://www.radio.de/images/broadcasts/ea/89/10773/2/c300.png",
     "homepage": "https://www.dr.dk/lyd/p3",
     "stationUuid": "813fe40d-5afb-4fd5-a56a-7a24c6c6db3d",
-    "checkedAt": "2026-12-29T11:51:13.159Z",
+    "checkedAt": "2026-12-31T19:18:15.397Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -187,10 +181,29 @@
     "favicon": "https://www.phonostar.de/images/auto_created/DR_P8_5184x184.png",
     "homepage": "https://www.dr.dk/lyd/p8jazz",
     "stationUuid": "f27942a0-068b-401c-baf6-c5922b814a8f",
-    "checkedAt": "2026-12-29T11:51:13.628Z",
+    "checkedAt": "2026-12-31T19:18:16.437Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Radio Rønde",
+    "url": "https://netradio.djurslandskanalen.dk/djurs192",
+    "country": "DK",
+    "type": "local",
+    "tags": [
+      "local"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "danish",
+    "favicon": null,
+    "homepage": "https://www.sdlr.dk/",
+    "stationUuid": "770cf978-7833-4a06-ae37-705bdaf5e5c7",
+    "checkedAt": "2026-12-31T19:18:16.490Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Charlie Classical",
@@ -204,7 +217,7 @@
     "favicon": null,
     "homepage": "https://charlie.nu/",
     "stationUuid": "365e31ea-1278-494a-ba6f-249ff49d7dda",
-    "checkedAt": "2026-12-29T11:51:14.399Z",
+    "checkedAt": "2026-12-31T19:18:18.891Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -221,7 +234,7 @@
     "favicon": null,
     "homepage": "https://charlie.nu/",
     "stationUuid": "9c4faca4-07bf-4049-b594-bf079f660890",
-    "checkedAt": "2026-12-29T11:51:14.431Z",
+    "checkedAt": "2026-12-31T19:18:19.011Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -238,7 +251,7 @@
     "favicon": null,
     "homepage": "https://charlie.nu/",
     "stationUuid": "c3de2d7c-d820-42f2-9f4b-fcc737ae2a12",
-    "checkedAt": "2026-12-29T11:51:14.464Z",
+    "checkedAt": "2026-12-31T19:18:19.027Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -255,7 +268,7 @@
     "favicon": "https://asset.dr.dk/imagescaler/?protocol=https&server=api.dr.dk&file=%2Fradio%2Fv2%2Fimages%2Fraw%2Furn%3Adr%3Aradio%3Aimage%3A6025105a7e656f3a131798ef&scaleAfter=crop&quality=70&w=300&h=169",
     "homepage": "https://www.dr.dk/lyd/p6beat",
     "stationUuid": "292b9615-6f5a-431a-a1b7-a077a01b593a",
-    "checkedAt": "2026-12-29T11:51:14.862Z",
+    "checkedAt": "2026-12-31T19:18:19.459Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -272,7 +285,7 @@
     "favicon": "https://www.dr.dk/lyd/programmer",
     "homepage": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "stationUuid": "d79bac43-32ab-45e9-b3ed-f64750f517a0",
-    "checkedAt": "2026-12-29T11:51:14.915Z",
+    "checkedAt": "2026-12-31T19:18:19.560Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -289,7 +302,7 @@
     "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "e8cf62bc-61f2-445c-b2ed-bec5bd5226ea",
-    "checkedAt": "2026-12-29T11:51:15.135Z",
+    "checkedAt": "2026-12-31T19:18:19.736Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -306,7 +319,7 @@
     "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "f84f4e21-d148-4f56-bb08-91c451a112de",
-    "checkedAt": "2026-12-29T11:51:15.323Z",
+    "checkedAt": "2026-12-31T19:18:20.144Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -323,7 +336,7 @@
     "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "6ab19eed-7623-4ac6-958d-e83948a4e2fe",
-    "checkedAt": "2026-12-29T11:51:16.037Z",
+    "checkedAt": "2026-12-31T19:18:20.872Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -340,7 +353,7 @@
     "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "6a4bd31d-4268-43b8-9910-5f4467dd607e",
-    "checkedAt": "2026-12-29T11:51:16.303Z",
+    "checkedAt": "2026-12-31T19:18:20.890Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -357,7 +370,7 @@
     "favicon": "https://www.dr.dk/favicon.ico",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "62a1c816-add0-4319-88c1-90d28456f522",
-    "checkedAt": "2026-12-29T11:51:16.418Z",
+    "checkedAt": "2026-12-31T19:18:20.930Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -374,7 +387,7 @@
     "favicon": "https://www.dr.dk/favicon.ico",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "d3147cc4-f679-4539-91bc-e47b1612cb16",
-    "checkedAt": "2026-12-29T11:51:19.365Z",
+    "checkedAt": "2026-12-31T19:18:24.759Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -391,7 +404,7 @@
     "favicon": "https://asset.dr.dk/imagescaler/?protocol=https&server=api.dr.dk&file=%2Fradio%2Fv2%2Fimages%2Fraw%2Furn%3Adr%3Aradio%3Aimage%3A6025106e7e656f3a131798f6&scaleAfter=crop&quality=70&w=300&h=169",
     "homepage": "https://www.dr.dk/lyd/p6beat",
     "stationUuid": "ed6dbdc4-3512-41d2-aa2d-136b83d8b505",
-    "checkedAt": "2026-12-29T11:51:24.013Z",
+    "checkedAt": "2026-12-31T19:18:28.107Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -408,7 +421,7 @@
     "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "434c4e8f-ce9b-447c-80f6-1f2f75a3e566",
-    "checkedAt": "2026-12-29T11:51:24.041Z",
+    "checkedAt": "2026-12-31T19:18:28.145Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -425,7 +438,7 @@
     "favicon": "https://mmo.aiircdn.com/1027/6435447863904.jpg",
     "homepage": "https://www.femernfm.dk/",
     "stationUuid": "a4053cb4-7fd0-4c3b-9228-a93a1275c6ad",
-    "checkedAt": "2026-12-29T11:51:24.384Z",
+    "checkedAt": "2026-12-31T19:18:28.592Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -442,7 +455,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Fri-born&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "bcd8762f-9f4f-437a-b0de-65eebaeaab71",
-    "checkedAt": "2026-12-29T11:51:24.459Z",
+    "checkedAt": "2026-12-31T19:18:28.871Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -459,7 +472,7 @@
     "favicon": null,
     "homepage": "https://www.flrnord.dk/",
     "stationUuid": "7017408d-aae6-4565-a615-5654c1dc32cb",
-    "checkedAt": "2026-12-29T11:51:28.529Z",
+    "checkedAt": "2026-12-31T19:18:30.547Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -476,7 +489,7 @@
     "favicon": "https://r8dio.dk/favicon.ico",
     "homepage": "https://r8dio.dk/",
     "stationUuid": "6c8287a6-64a8-4144-a960-c14d88ea832c",
-    "checkedAt": "2026-12-29T11:51:31.023Z",
+    "checkedAt": "2026-12-31T19:18:31.973Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -493,7 +506,7 @@
     "favicon": "https://radiomars.dk/wp-content/uploads/2025/02/logo-300x300.png",
     "homepage": "https://radiomars.dk/",
     "stationUuid": "4b4e418e-b536-48f8-b970-78bab26845c5",
-    "checkedAt": "2026-12-29T11:51:37.312Z",
+    "checkedAt": "2026-12-31T19:18:34.044Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -510,7 +523,7 @@
     "favicon": "https://oestfm.dk/favicon.ico",
     "homepage": "https://oestfm.dk/",
     "stationUuid": "351496cd-e670-4bee-b835-3500bf7c1edb",
-    "checkedAt": "2026-12-29T11:51:37.427Z",
+    "checkedAt": "2026-12-31T19:18:34.127Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -527,27 +540,10 @@
     "favicon": "https://radiovictoria.dk/favicon.ico",
     "homepage": "https://radiovictoria.dk/",
     "stationUuid": "9a08be90-0ae7-4963-b40b-bc7627c8d53a",
-    "checkedAt": "2026-12-29T11:51:38.193Z",
+    "checkedAt": "2026-12-31T19:18:34.907Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
-  },
-  {
-    "name": "Retro1",
-    "url": "http://streammp3.retro-radio.dk/retro-mp3",
-    "country": "DK",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 192,
-    "language": "danish",
-    "favicon": null,
-    "homepage": "http://www.retro-radio.dk/",
-    "stationUuid": "1bcec07c-48df-11e8-b1b0-52543be04c81",
-    "checkedAt": "2026-12-29T11:51:38.637Z",
-    "status": 403,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 403"
   },
   {
     "name": "UMLANDO Radio",
@@ -561,7 +557,7 @@
     "favicon": null,
     "homepage": "http://www.umlando.dk/",
     "stationUuid": "bd2c8477-0702-4efe-aa9b-207880a1d68f",
-    "checkedAt": "2026-12-29T11:51:39.137Z",
+    "checkedAt": "2026-12-31T19:18:36.164Z",
     "status": 416,
     "contentType": "text/html",
     "lastFailure": "HTTP 416"
@@ -578,7 +574,7 @@
     "favicon": null,
     "homepage": "https://skala.fm/",
     "stationUuid": "7ad24348-a4d4-48e1-9293-8d52904244ac",
-    "checkedAt": "2026-12-29T11:51:39.212Z",
+    "checkedAt": "2026-12-31T19:18:36.251Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -599,7 +595,7 @@
     "favicon": "https://www.phonostar.de/images/auto_created/DR_P4_4184x184.png",
     "homepage": "https://www.dr.dk/lyd/p4kbh",
     "stationUuid": "608e7e03-7c4d-4a44-a55a-f83967d00170",
-    "checkedAt": "2026-12-29T11:51:39.864Z",
+    "checkedAt": "2026-12-31T19:18:36.987Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -619,7 +615,7 @@
     "favicon": "https://www.dr.dk/favicon.ico",
     "homepage": "https://www.dr.dk/lyd/p3",
     "stationUuid": "1e412c99-d6ac-4d25-9f14-417a7a219c60",
-    "checkedAt": "2026-12-29T11:51:40.117Z",
+    "checkedAt": "2026-12-31T19:18:37.194Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -636,7 +632,7 @@
     "favicon": null,
     "homepage": "https://charlie.nu/",
     "stationUuid": "5f7920e3-e564-4fb1-84d7-6b16775f0382",
-    "checkedAt": "2026-12-29T11:51:40.217Z",
+    "checkedAt": "2026-12-31T19:18:37.664Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -655,10 +651,29 @@
     "favicon": "https://listenapi.s3.amazonaws.com/img/ConfigWebListenBarLogoImageUrl/212.jpg?ver=1490197142",
     "homepage": "http://www.radioplay.dk/radiosoft",
     "stationUuid": "963cba5e-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-29T11:51:41.553Z",
+    "checkedAt": "2026-12-31T19:18:39.498Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Rar",
+    "url": "http://techno-low.rautemusik.fm/",
+    "country": "DK",
+    "type": "tec",
+    "tags": [
+      "tec"
+    ],
+    "codec": "AAC",
+    "bitrate": 48,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://rar/",
+    "stationUuid": "5761523c-2a23-480b-82e3-b20a09f48ae4",
+    "checkedAt": "2026-12-31T19:18:39.620Z",
+    "status": 451,
+    "contentType": "text/html; charset=UTF-8",
+    "lastFailure": "HTTP 451"
   },
   {
     "name": "Mod Strømmen",
@@ -674,7 +689,7 @@
     "favicon": "https://www.blogger.com/",
     "homepage": "https://modstroem.blogspot.com/",
     "stationUuid": "d2c846c1-bb55-4987-a683-a181b22cd276",
-    "checkedAt": "2026-12-29T11:51:42.411Z",
+    "checkedAt": "2026-12-31T19:18:40.301Z",
     "status": 404,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 404"
@@ -691,7 +706,7 @@
     "favicon": "https://www.dr.dk/nyhedsbrev/images/drlyd.png",
     "homepage": "https://www.dr.dk/lyd/programmer",
     "stationUuid": "9dad9743-9cb9-41c3-a093-4158ae9bb4eb",
-    "checkedAt": "2026-12-29T11:51:42.441Z",
+    "checkedAt": "2026-12-31T19:18:40.321Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -708,7 +723,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "3877366e-eb34-4cb8-84a1-b7b187a97a67",
-    "checkedAt": "2026-12-29T11:51:42.444Z",
+    "checkedAt": "2026-12-31T19:18:40.325Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
