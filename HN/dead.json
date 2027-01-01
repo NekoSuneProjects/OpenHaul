@@ -18,10 +18,44 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240417_102647045.jpg?alt=media&token=e9afe8f7-5120-4cbb-832a-a1a2654eef3b",
     "homepage": "https://radioglobohonduras.com/",
     "stationUuid": "72bce72a-7ba2-49e5-8fbc-59aa1cdcbc08",
-    "checkedAt": "2026-12-31T19:43:59.767Z",
+    "checkedAt": "2027-01-01T12:26:31.197Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Radio Ondas Del Ulua",
+    "url": "http://stream.playerlive.info:8287/ondas.aac",
+    "country": "HN",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 48,
+    "language": "spanish",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fplayerlive.info&size=128",
+    "homepage": "https://playerlive.info/",
+    "stationUuid": "8241f6b6-4014-4232-a1a9-88f12472e955",
+    "checkedAt": "2027-01-01T12:26:33.084Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "SB Stereo",
+    "url": "https://stream.playerlive.info:8285/sb.aac",
+    "country": "HN",
+    "type": "AAC",
+    "tags": [],
+    "codec": "AAC",
+    "bitrate": 48,
+    "language": "spanish",
+    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fplayerlive.info&size=128",
+    "homepage": "https://playerlive.info/",
+    "stationUuid": "d80f3523-6eea-438c-b32e-cfd142cf116e",
+    "checkedAt": "2027-01-01T12:26:33.339Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Radio Estereo Centro",
@@ -35,7 +69,32 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Estereo+Centro&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://tampa.audio-stream.com/",
     "stationUuid": "ec7ec4ef-e6bb-470c-9bda-e08ff66d82c9",
-    "checkedAt": "2026-12-31T19:44:02.755Z",
+    "checkedAt": "2027-01-01T12:26:33.791Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
+  },
+  {
+    "name": "Girasol Stereo 102.3 FM",
+    "url": "https://stream.playerlive.info:8037/live.aac",
+    "country": "HN",
+    "type": "bachata",
+    "tags": [
+      "bachata",
+      "banda",
+      "cumbia",
+      "grupera",
+      "latino",
+      "regional mexican",
+      "tropical"
+    ],
+    "codec": "AAC",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://girasolradiotvhn.com/wp-content/uploads/2020/10/radio-girasolfm-logo.png",
+    "homepage": "https://radiogirasolfm.girasolradiotvhn.com/",
+    "stationUuid": "e8b033f7-3c57-4e34-9959-882b14eeb104",
+    "checkedAt": "2027-01-01T12:26:36.360Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -59,7 +118,7 @@
     "favicon": "https://sites.google.com/view/stereo-cafe-hnhttps://lh4.googleusercontent.com/WP_P7Ymm7P_b-ob4v62Ye4yKkMG7iokPd38zLENnbxg-C0V6eKVjVIX3XKFotisA55nEUynEHEn3QSAywCJk5_c=w16383",
     "homepage": "https://sites.google.com/view/stereo-cafe-hn",
     "stationUuid": "f9978545-4082-4c8b-b8ba-ce630dfb8642",
-    "checkedAt": "2026-12-31T19:44:06.095Z",
+    "checkedAt": "2027-01-01T12:26:36.712Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -80,10 +139,32 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Frr5100.globalhost1.com&size=128",
     "homepage": "https://rr5100.globalhost1.com/",
     "stationUuid": "64016e23-1ee9-44da-85ea-df41fa02ae56",
-    "checkedAt": "2026-12-31T19:44:06.353Z",
+    "checkedAt": "2027-01-01T12:26:37.049Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Suprema FM",
+    "url": "https://stream.playerlive.info:8093/live.aac",
+    "country": "HN",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "news",
+      "pop",
+      "talk"
+    ],
+    "codec": "AAC",
+    "bitrate": 32,
+    "language": "spanish",
+    "favicon": null,
+    "homepage": "https://www.chrradios.hn/suprema-fm",
+    "stationUuid": "8b2e9dd0-5f0c-44c7-a2ae-09d3346c6f18",
+    "checkedAt": "2027-01-01T12:26:37.269Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   },
   {
     "name": "Stereo Azul 97.7FM",
@@ -99,7 +180,7 @@
     "favicon": null,
     "homepage": "https://stereoazul.net/",
     "stationUuid": "cf1e7a0d-797b-4c8a-9142-77b71343408e",
-    "checkedAt": "2026-12-31T19:44:06.624Z",
+    "checkedAt": "2027-01-01T12:26:37.321Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -124,7 +205,7 @@
     "favicon": "https://soygarifuna.com/assets/img/favicon.svg",
     "homepage": "https://soygarifuna.com/radio",
     "stationUuid": "8936e42d-8438-470f-8366-f641c4e0bc36",
-    "checkedAt": "2026-12-31T19:44:07.440Z",
+    "checkedAt": "2027-01-01T12:26:37.937Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -149,7 +230,7 @@
     "favicon": "https://stationselect.com/images/logos/1723762240.jpeg",
     "homepage": "https://radioradicalhn.wixsite.com/radio",
     "stationUuid": "75651957-9536-4416-bb99-3ac1572bf117",
-    "checkedAt": "2026-12-31T19:44:07.928Z",
+    "checkedAt": "2027-01-01T12:26:38.458Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -173,7 +254,7 @@
     "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240614_160930828.jpg?alt=media&token=042674ca-24e7-46ed-83b0-42d177518a55",
     "homepage": "https://radioradicalhn.wix.com/radio",
     "stationUuid": "b4cffb45-f973-45e2-b338-6ce19ae1fb28",
-    "checkedAt": "2026-12-31T19:44:08.154Z",
+    "checkedAt": "2027-01-01T12:26:38.675Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -190,7 +271,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Advent+Hope+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://cloudstream2030.conectarhosting.com/",
     "stationUuid": "54cc1f5f-9240-4d3f-9740-be6773dd4ba0",
-    "checkedAt": "2026-12-31T19:44:08.728Z",
+    "checkedAt": "2027-01-01T12:26:39.265Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -207,7 +288,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
     "homepage": "https://tinyurl.com/",
     "stationUuid": "d3ed6470-462c-4bc2-9443-acf4ebe98b28",
-    "checkedAt": "2026-12-31T19:44:09.338Z",
+    "checkedAt": "2027-01-01T12:26:39.704Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -224,27 +305,10 @@
     "favicon": "https://images.squarespace-cdn.com/content/v1/5fd57ba467ebfc29b0938c90/1610329153763-DUDSB19ZPOCLOD1IN4CD/REDESIGN+MOBILE+LOGO.jpg?format=1500w",
     "homepage": "https://www.bluewaveradio.live/",
     "stationUuid": "b6788b86-2836-41d7-84d9-343cb3e53ea2",
-    "checkedAt": "2026-12-31T19:44:09.591Z",
+    "checkedAt": "2027-01-01T12:26:40.014Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
-  },
-  {
-    "name": "Estereo Sula",
-    "url": "https://tampa.audio-stream.com/proxy/rudass01?mp=%2Fstream",
-    "country": "HN",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": "spanish",
-    "favicon": "https://ui-avatars.com/api/?name=Estereo+Sula&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "homepage": "https://tampa.audio-stream.com/",
-    "stationUuid": "64d13c15-fbe5-4dc3-919e-7745d57354b0",
-    "checkedAt": "2026-12-31T19:44:10.123Z",
-    "status": 502,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 502"
   },
   {
     "name": "Radio Cristiana Internacional",
@@ -258,7 +322,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Cristiana+Internacional&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "5423ee90-5613-4bfd-b195-b9839609090a",
-    "checkedAt": "2026-12-31T19:44:13.429Z",
+    "checkedAt": "2027-01-01T12:26:44.097Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -275,7 +339,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Mass&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": "https://radio.worldkast.com/",
     "stationUuid": "f50aa151-68e0-41f9-8606-bc6573ffab5f",
-    "checkedAt": "2026-12-31T19:44:14.461Z",
+    "checkedAt": "2027-01-01T12:26:45.143Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -292,7 +356,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Solo+Exitos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "f9792c60-0675-49a7-ac4f-19cda98c0110",
-    "checkedAt": "2026-12-31T19:44:15.115Z",
+    "checkedAt": "2027-01-01T12:26:45.714Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -309,7 +373,7 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+Solo+Exitos+HN&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "eac131a4-ec08-4ea6-b58f-c648bb35c18c",
-    "checkedAt": "2026-12-31T19:44:15.125Z",
+    "checkedAt": "2027-01-01T12:26:45.808Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -326,7 +390,7 @@
     "favicon": "https://soygarifuna.com/assets/img/favicon.svg",
     "homepage": "https://soygarifuna.com/radio",
     "stationUuid": "6a2a1804-fb11-4d95-a369-26b283057609",
-    "checkedAt": "2026-12-31T19:44:15.785Z",
+    "checkedAt": "2027-01-01T12:26:46.405Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -343,7 +407,7 @@
     "favicon": "null",
     "homepage": "https://estereoluz.com/",
     "stationUuid": "82acf123-e29f-4ce7-ac0f-c0a95e3e32eb",
-    "checkedAt": "2026-12-31T19:44:15.965Z",
+    "checkedAt": "2027-01-01T12:26:46.657Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -363,7 +427,7 @@
     "favicon": null,
     "homepage": "https://crh.hn/",
     "stationUuid": "18259b0a-0d0f-444c-b76b-55dbb7254dbc",
-    "checkedAt": "2026-12-31T19:44:16.703Z",
+    "checkedAt": "2027-01-01T12:26:47.266Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -383,7 +447,7 @@
     "favicon": "https://crh.hn/wp-content/uploads/2023/08/cropped-cropped-cropped-logo-crh-180x180.png",
     "homepage": "https://crh.hn/",
     "stationUuid": "02f71899-4f63-4768-8d79-36da4556251c",
-    "checkedAt": "2026-12-31T19:44:16.729Z",
+    "checkedAt": "2027-01-01T12:26:47.394Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -403,7 +467,7 @@
     "favicon": "http://www.panamericanafm.com/favicon.ico",
     "homepage": "http://www.panamericanafm.com/",
     "stationUuid": "9648fd95-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-31T19:44:17.339Z",
+    "checkedAt": "2027-01-01T12:26:47.707Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -422,7 +486,7 @@
     "favicon": "https://zeno.fm/player/radio-templaria-online",
     "homepage": "https://zeno.fm/player/radio-templaria-online",
     "stationUuid": "3ebad864-466c-4e46-a8e4-25e6a00a56cd",
-    "checkedAt": "2026-12-31T19:44:17.805Z",
+    "checkedAt": "2027-01-01T12:26:48.364Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"

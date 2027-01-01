@@ -17,7 +17,7 @@
     "favicon": "https://wolfmusicradio.com/img/favicon.png",
     "homepage": "https://wolfmusicradio.com/",
     "stationUuid": "72e8ae22-3366-4123-b8ba-05ec6d4f6c5d",
-    "checkedAt": "2026-12-31T20:25:10.092Z",
+    "checkedAt": "2027-01-01T13:10:42.457Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -40,7 +40,7 @@
     "favicon": "https://i0.wp.com/i-x.live/wp-content/uploads/2020/02/cropped-i-x-logo-1.png?fit=32%2C32&ssl=1",
     "homepage": "https://i-x.live/",
     "stationUuid": "65a3fc40-5eea-4fce-9e57-f77a050d8873",
-    "checkedAt": "2026-12-31T20:25:10.096Z",
+    "checkedAt": "2027-01-01T13:10:42.459Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
@@ -64,7 +64,7 @@
     "favicon": "https://hutsul.radio.fm/favicon.ico",
     "homepage": "https://hutsul.radio.fm/",
     "stationUuid": "f8752550-7d50-4f6e-a7c0-652a7b908625",
-    "checkedAt": "2026-12-31T20:25:10.756Z",
+    "checkedAt": "2027-01-01T13:10:43.081Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -86,7 +86,7 @@
     "favicon": "https://gonivo.com.ua/images/favicon.webp",
     "homepage": "https://gonivo.com.ua/",
     "stationUuid": "d006d344-f2eb-4df1-a6b4-f9f343161d41",
-    "checkedAt": "2026-12-31T20:25:10.785Z",
+    "checkedAt": "2027-01-01T13:10:43.290Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -114,7 +114,7 @@
     "favicon": null,
     "homepage": "https://plivka.online/",
     "stationUuid": "5209ec8b-e803-4152-8ba9-56816180710a",
-    "checkedAt": "2026-12-31T20:25:10.933Z",
+    "checkedAt": "2027-01-01T13:10:43.372Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -138,7 +138,7 @@
     "favicon": "https://www.pulzusfm.eu/sites/all/themes/ino/ino_sub/favicon.ico",
     "homepage": "https://www.pulzusfm.eu/ua",
     "stationUuid": "31a3aae7-9bc4-4c5f-9519-64793223133c",
-    "checkedAt": "2026-12-31T20:25:11.023Z",
+    "checkedAt": "2027-01-01T13:10:43.384Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -155,7 +155,7 @@
     "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicq7VMlMqV7nu2t0SQY8jJ6WIXTNtUD_75HQOV0oLZOVbCq7xe7IHVnwbEcD_DhBgK8YOibP4h_ka7ksdNBVlQSubODcZn97ERrEaaVDe9jpaW7mBMtgOgeVay2FmLjBub-Hsvg2RTxIhl/s72-c/slide3.jpg",
     "homepage": "https://www.fressfm.com/?m=1",
     "stationUuid": "f299b31d-73b0-4e2c-a299-6bff35a6f247",
-    "checkedAt": "2026-12-31T20:25:12.561Z",
+    "checkedAt": "2027-01-01T13:10:44.888Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -172,7 +172,7 @@
     "favicon": null,
     "homepage": "http://www.tvoeradio.com/",
     "stationUuid": "440d2a15-e99b-11e8-a471-52543be04c81",
-    "checkedAt": "2026-12-31T20:25:12.595Z",
+    "checkedAt": "2027-01-01T13:10:45.017Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -197,7 +197,7 @@
     "favicon": "https://radiumfm.com/icon-512.png",
     "homepage": "https://radiumfm.com/lviv",
     "stationUuid": "bb0fb246-622e-4f4c-84be-00b0f9a0e7cb",
-    "checkedAt": "2026-12-31T20:25:13.499Z",
+    "checkedAt": "2027-01-01T13:10:45.849Z",
     "status": 410,
     "contentType": null,
     "lastFailure": "HTTP 410"
@@ -216,10 +216,30 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "2326c5fc-5f02-4f3c-94e9-ce67b8f39108",
-    "checkedAt": "2026-12-31T20:25:14.698Z",
+    "checkedAt": "2027-01-01T13:10:46.783Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "fetch failed"
+    "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Radio M",
+    "url": "https://live.radiom.ua/stream_mp3",
+    "country": "UA",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 320,
+    "language": "ukrainian",
+    "favicon": null,
+    "homepage": "https://radiom.ua/",
+    "stationUuid": "7768945a-afd3-4d4c-885d-4cde4f42642a",
+    "checkedAt": "2027-01-01T13:10:47.841Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "Garmonia Mira",
@@ -237,7 +257,7 @@
     "favicon": "https://garmoniamira.com/wa-data/public/site/themes/garmonia/img/mylogo.png",
     "homepage": "https://garmoniamira.com/",
     "stationUuid": "3e1d723b-fcfe-4651-b593-b82ac2ecd646",
-    "checkedAt": "2026-12-31T20:25:16.444Z",
+    "checkedAt": "2027-01-01T13:10:48.910Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -257,7 +277,7 @@
     "favicon": "https://europaplus.kiev.ua/europa-box/2020/10/cropped-EP_Logo_final-180x180.png",
     "homepage": "https://europaplus.kiev.ua/",
     "stationUuid": "d0050edc-29b5-4b7e-83fb-c4584c54b811",
-    "checkedAt": "2026-12-31T20:25:16.870Z",
+    "checkedAt": "2027-01-01T13:10:49.390Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -284,7 +304,7 @@
     "favicon": "https://soullessradio.com/site/img/default_cover.png",
     "homepage": "https://soullessradio.com/",
     "stationUuid": "becb9341-6e9f-47c7-a7f6-7ecfc449b320",
-    "checkedAt": "2026-12-31T20:25:18.523Z",
+    "checkedAt": "2027-01-01T13:10:51.866Z",
     "status": 502,
     "contentType": "text/html",
     "lastFailure": "HTTP 502"
@@ -303,7 +323,7 @@
     "favicon": null,
     "homepage": "http://xradio.in.ua/",
     "stationUuid": "4e172256-486d-4e56-b431-d7a6ecd3506e",
-    "checkedAt": "2026-12-31T20:25:21.785Z",
+    "checkedAt": "2027-01-01T13:10:53.679Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -325,7 +345,7 @@
     "favicon": null,
     "homepage": "https://plivka.online/",
     "stationUuid": "5ecaa853-c6e5-401b-9faa-b029ea857581",
-    "checkedAt": "2026-12-31T20:25:23.248Z",
+    "checkedAt": "2027-01-01T13:10:56.650Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -354,7 +374,7 @@
     "favicon": "http://holos.fm/webplayer/img/coverart.png",
     "homepage": "http://holos.fm/",
     "stationUuid": "0c3270e5-2990-4fb3-9dc2-12cfb65b13ab",
-    "checkedAt": "2026-12-31T20:25:23.955Z",
+    "checkedAt": "2027-01-01T13:10:57.105Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -373,7 +393,7 @@
     "favicon": null,
     "homepage": "http://prmstrm.1.fm:8000/deephouse",
     "stationUuid": "bc3929af-9f60-4f2c-a4bb-5c31209f7737",
-    "checkedAt": "2026-12-31T20:25:24.113Z",
+    "checkedAt": "2027-01-01T13:10:57.269Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -395,7 +415,7 @@
     "favicon": null,
     "homepage": "http://www.newday.org.ua/",
     "stationUuid": "058ab793-086e-4ef1-9950-ec5d4b050376",
-    "checkedAt": "2026-12-31T20:25:26.838Z",
+    "checkedAt": "2027-01-01T13:10:59.757Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -417,7 +437,7 @@
     "favicon": null,
     "homepage": "https://boguslav.media/",
     "stationUuid": "97825a4f-74d1-4bb2-b27d-3523e4a76586",
-    "checkedAt": "2026-12-31T20:25:27.072Z",
+    "checkedAt": "2027-01-01T13:11:00.003Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -441,7 +461,7 @@
     "favicon": "null",
     "homepage": "https://www.instagram.com/prosto102.5?igsh=MTZ3d2R6ZmluMzdicg==",
     "stationUuid": "0e7fb2c1-e2b6-4a88-a180-aeac40b2a861",
-    "checkedAt": "2026-12-31T20:25:27.183Z",
+    "checkedAt": "2027-01-01T13:11:00.159Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -465,7 +485,7 @@
     "favicon": "null",
     "homepage": "https://nordbess-news.cv.ua/",
     "stationUuid": "31049d60-9b47-444b-a8b0-6712339d606c",
-    "checkedAt": "2026-12-31T20:25:27.802Z",
+    "checkedAt": "2027-01-01T13:11:00.736Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -486,7 +506,7 @@
     "favicon": "https://dobreff.com/images/radio/favicon.svg",
     "homepage": "https://radio.dobreff.com/",
     "stationUuid": "b946515e-942d-4844-9828-2006d74a0964",
-    "checkedAt": "2026-12-31T20:25:28.327Z",
+    "checkedAt": "2027-01-01T13:11:01.321Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -503,7 +523,7 @@
     "favicon": null,
     "homepage": "http://vtsu.org.ua/",
     "stationUuid": "ed44c3ea-9618-410e-a2fe-ff2069666a95",
-    "checkedAt": "2026-12-31T20:25:34.723Z",
+    "checkedAt": "2027-01-01T13:11:07.543Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -520,7 +540,7 @@
     "favicon": "https://radio-hooligan.com/favicon.png",
     "homepage": "https://radio-hooligan.com/",
     "stationUuid": "52b9f9bf-91c2-454a-9193-a0089d67aa03",
-    "checkedAt": "2026-12-31T20:25:34.756Z",
+    "checkedAt": "2027-01-01T13:11:07.567Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -537,7 +557,7 @@
     "favicon": "http://vatan.fm/wp-content/uploads/2022/03/cropped-favicon_new-180x180.png",
     "homepage": "http://vatan.fm/",
     "stationUuid": "1aa78e30-b65d-40b2-acf2-28d9e566615b",
-    "checkedAt": "2026-12-31T20:25:35.536Z",
+    "checkedAt": "2027-01-01T13:11:08.281Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -554,7 +574,7 @@
     "favicon": null,
     "homepage": "https://xradio.in.ua/",
     "stationUuid": "f5f7cad7-e13f-4428-b3ff-51196e4816c8",
-    "checkedAt": "2026-12-31T20:25:35.638Z",
+    "checkedAt": "2027-01-01T13:11:08.541Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -571,7 +591,7 @@
     "favicon": null,
     "homepage": "https://xradio.in.ua/",
     "stationUuid": "482d0a90-ac75-4e5e-baf3-e9d82eefeccd",
-    "checkedAt": "2026-12-31T20:25:35.684Z",
+    "checkedAt": "2027-01-01T13:11:08.559Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -588,7 +608,7 @@
     "favicon": null,
     "homepage": "https://zolochiv.fm/",
     "stationUuid": "75a708f0-409b-47a6-8808-722434b21b57",
-    "checkedAt": "2026-12-31T20:25:36.365Z",
+    "checkedAt": "2027-01-01T13:11:09.065Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -605,7 +625,7 @@
     "favicon": "https://www.kanalblagodati.org/favicon.ico",
     "homepage": "https://www.kanalblagodati.org/",
     "stationUuid": "c3da81fa-aea8-11e9-88f4-52543be04c81",
-    "checkedAt": "2026-12-31T20:25:36.476Z",
+    "checkedAt": "2027-01-01T13:11:09.232Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -622,7 +642,7 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128",
     "homepage": "https://myradio24.org/",
     "stationUuid": "e7f34bfb-33c6-472e-934b-096b355db5ea",
-    "checkedAt": "2026-12-31T20:25:37.182Z",
+    "checkedAt": "2027-01-01T13:11:10.140Z",
     "status": 404,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 404"
@@ -639,7 +659,7 @@
     "favicon": "https://ui-avatars.com/api/?name=%D0%AD%D0%BA%D0%BE-%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "6989d440-0286-4788-b946-631d36be6b97",
-    "checkedAt": "2026-12-31T20:25:38.520Z",
+    "checkedAt": "2027-01-01T13:11:11.287Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -660,9 +680,29 @@
     "favicon": null,
     "homepage": "https://brg.ua/business-radio/",
     "stationUuid": "5538ea54-668e-480b-a4d1-5992732f8d6a",
-    "checkedAt": "2026-12-31T20:25:38.953Z",
+    "checkedAt": "2027-01-01T13:11:11.613Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Українське радіо. Кропивницький",
+    "url": "http://radio.ukr.radio:8000/ur1-kr-mp3",
+    "country": "UA",
+    "type": "news",
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 192,
+    "language": "ukrainian",
+    "favicon": null,
+    "homepage": "https://ukr.radio/",
+    "stationUuid": "01af4de8-3ea4-4eb8-a49e-f0733b07fa4e",
+    "checkedAt": "2027-01-01T13:11:12.543Z",
+    "status": 404,
+    "contentType": "text/html",
     "lastFailure": "HTTP 404"
   },
   {
@@ -677,7 +717,7 @@
     "favicon": null,
     "homepage": "https://espreso.tv/",
     "stationUuid": "15071367-b807-458f-b6f7-cd042f307c39",
-    "checkedAt": "2026-12-31T20:25:40.274Z",
+    "checkedAt": "2027-01-01T13:11:12.822Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -698,7 +738,7 @@
     "favicon": null,
     "homepage": "https://brg.ua/radio-shanson/",
     "stationUuid": "e2e83370-1d1b-4cb9-a9ef-168a50b5c900",
-    "checkedAt": "2026-12-31T20:25:40.402Z",
+    "checkedAt": "2027-01-01T13:11:12.898Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -715,7 +755,7 @@
     "favicon": null,
     "homepage": "https://ukr.radio/",
     "stationUuid": "6d6dd1ef-3972-43ab-abf4-a19a569a27f7",
-    "checkedAt": "2026-12-31T20:25:40.782Z",
+    "checkedAt": "2027-01-01T13:11:13.174Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -734,7 +774,7 @@
     "favicon": null,
     "homepage": "http://radio.moa.org.ua/power.m3u",
     "stationUuid": "f74978ea-ea82-4802-90b9-4e880a1b3621",
-    "checkedAt": "2026-12-31T20:25:41.112Z",
+    "checkedAt": "2027-01-01T13:11:13.550Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -753,7 +793,7 @@
     "favicon": "https://volochysk.com.ua/wp-content/uploads/2026/06/ChatGPT-Image-21-%D1%87%D0%B5%D1%80%D0%B2.-2026-%D1%80.-23_16_16-1024x1024.png",
     "homepage": "https://volochysk.com.ua/radio",
     "stationUuid": "1162d0f5-fb2c-451f-b812-c3db0ed8b9ab",
-    "checkedAt": "2026-12-31T20:25:43.357Z",
+    "checkedAt": "2027-01-01T13:11:15.542Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -772,7 +812,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "f9c5585d-1dee-45a0-a29f-9ad8533890e1",
-    "checkedAt": "2026-12-31T20:25:44.267Z",
+    "checkedAt": "2027-01-01T13:11:16.447Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -791,7 +831,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "e512fec3-600e-43ec-bb18-324183064b77",
-    "checkedAt": "2026-12-31T20:25:44.374Z",
+    "checkedAt": "2027-01-01T13:11:16.485Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -810,7 +850,7 @@
     "favicon": "https://ibb.co/YBKtyS12",
     "homepage": "https://morcast.caster.fm.com/",
     "stationUuid": "305cf71b-aa50-4c8b-beea-fd6f6e690241",
-    "checkedAt": "2026-12-31T20:25:44.876Z",
+    "checkedAt": "2027-01-01T13:11:17.097Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -829,7 +869,7 @@
     "favicon": "null",
     "homepage": "https://radiokotelva.github.io/",
     "stationUuid": "30d960b8-ae1d-48bd-ae13-6498fe0add74",
-    "checkedAt": "2026-12-31T20:25:44.942Z",
+    "checkedAt": "2027-01-01T13:11:17.099Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -848,7 +888,7 @@
     "favicon": "https://ibb.co/YBKtyS12",
     "homepage": "https://morcast.caster.fm/",
     "stationUuid": "7020fc80-6866-4c15-a502-78c5f28f3561",
-    "checkedAt": "2026-12-31T20:25:45.006Z",
+    "checkedAt": "2027-01-01T13:11:17.199Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

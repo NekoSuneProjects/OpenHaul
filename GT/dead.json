@@ -16,7 +16,7 @@
     "favicon": "https://yt3.googleusercontent.com/ytc/APkrFKbGOrZMbz2DoH0SGUd1pe2xLQ4R1IQeX5VG7RJ0Bg=s176-c-k-c0x00ffffff-no-rj",
     "homepage": "https://actitud.fm/",
     "stationUuid": "9038777d-df11-4e57-a0bb-5f190fc8afbc",
-    "checkedAt": "2026-12-31T19:43:43.053Z",
+    "checkedAt": "2027-01-01T12:26:13.470Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -33,7 +33,7 @@
     "favicon": "https://i.postimg.cc/pd2qpS5j/lovefm1037.jpg",
     "homepage": "https://lovefm.com.mx/",
     "stationUuid": "d02c9870-3580-4f3d-8ab1-9366335a712d",
-    "checkedAt": "2026-12-31T19:43:43.658Z",
+    "checkedAt": "2027-01-01T12:26:14.205Z",
     "status": 400,
     "contentType": "application/json; charset=utf-8",
     "lastFailure": "HTTP 400"
@@ -50,7 +50,7 @@
     "favicon": null,
     "homepage": "https://www.orionstereo.org/",
     "stationUuid": "e4cfd599-988f-4d58-b282-7faf21e98a8c",
-    "checkedAt": "2026-12-31T19:43:43.694Z",
+    "checkedAt": "2027-01-01T12:26:14.228Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -67,7 +67,7 @@
     "favicon": null,
     "homepage": "https://astroradiogt.com/",
     "stationUuid": "7e163da0-4b78-4f0f-ad3c-162f55bba2b4",
-    "checkedAt": "2026-12-31T19:43:43.907Z",
+    "checkedAt": "2027-01-01T12:26:14.440Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -93,50 +93,51 @@
     "favicon": "https://statics-v3.streema.com/static/img/radios/profile_background_default_380.abf7abe7e86a.jpg",
     "homepage": "https://www.medios.gt/elcomandante",
     "stationUuid": "4f20bac8-09d8-4a2d-bb1f-bdd9a25826a4",
-    "checkedAt": "2026-12-31T19:43:45.664Z",
+    "checkedAt": "2027-01-01T12:26:16.748Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
   },
   {
-    "name": "Emaús Radio",
-    "url": "https://sh2.radioonlinehd.com:8141/;",
+    "name": "Radio 107 Exito - 107.1 FM",
+    "url": "http://play10.tikast.com:8159/stream",
     "country": "GT",
-    "type": "bible",
+    "type": "banda",
     "tags": [
-      "bible",
-      "catholic",
-      "cristiana",
-      "evangelio",
-      "gospel"
+      "banda",
+      "grupera",
+      "música variada",
+      "norteño",
+      "reggaeton",
+      "regional mexican"
     ],
-    "codec": "AAC",
-    "bitrate": 64,
+    "codec": "MP3",
+    "bitrate": 96,
     "language": "spanish",
-    "favicon": "https://emausradio.org/wp-content/uploads/2023/02/Logotipo-Emaus-Radio.png",
-    "homepage": "https://emausradio.org/",
-    "stationUuid": "e79ce986-0d7f-4c51-859b-c40c2511bf81",
-    "checkedAt": "2026-12-31T19:43:46.219Z",
+    "favicon": "https://cdn.onlineradiobox.com/img/l/3/27023.v6.png",
+    "homepage": "https://www.facebook.com/107.1exito",
+    "stationUuid": "e9fafede-ff87-4595-b513-3ef8b828741e",
+    "checkedAt": "2027-01-01T12:26:17.118Z",
     "status": 404,
-    "contentType": "text/html",
+    "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
   },
   {
-    "name": "EMAUS RADIO",
-    "url": "https://sh2.radioonlinehd.com:8141/;",
+    "name": "Radio Uncion La Voz Católica",
+    "url": "https://streamtotal.net/proxy/radiouncion/stream",
     "country": "GT",
     "type": "catholic",
     "tags": [
       "catholic",
       "christian"
     ],
-    "codec": "AAC",
-    "bitrate": 64,
-    "language": null,
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
     "favicon": null,
-    "homepage": "https://emausradio.net/",
-    "stationUuid": "5e24cb0b-858a-4c8a-8604-e49b4eab8536",
-    "checkedAt": "2026-12-31T19:43:46.534Z",
+    "homepage": "https://radiouncion959.com/",
+    "stationUuid": "49ba5d14-f331-4b83-bdd3-14cb9db7ee9e",
+    "checkedAt": "2027-01-01T12:26:18.217Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -157,10 +158,30 @@
     "favicon": "https://ui-avatars.com/api/?name=Radio+La+Poderosa+Guatemala&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
     "homepage": null,
     "stationUuid": "90fb7df1-5c9f-4b7e-bee5-f71467cf37cf",
-    "checkedAt": "2026-12-31T19:43:47.556Z",
+    "checkedAt": "2027-01-01T12:26:18.639Z",
     "status": 503,
     "contentType": null,
     "lastFailure": "HTTP 503"
+  },
+  {
+    "name": "Radio Joya",
+    "url": "https://empresarialgt.com:9990/;",
+    "country": "GT",
+    "type": "christian",
+    "tags": [
+      "christian",
+      "community"
+    ],
+    "codec": "MP3",
+    "bitrate": 64,
+    "language": "spanish",
+    "favicon": "https://www.estacionquedamas.com/images/cropped-JOYA-sabado-8-180x180.gif",
+    "homepage": "https://www.estacionquedamas.com/",
+    "stationUuid": "d296bc80-6ee6-44c8-8b55-acc1a2e28c7b",
+    "checkedAt": "2027-01-01T12:26:20.340Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Radio Actitud",
@@ -176,10 +197,30 @@
     "favicon": "https://actitud.fm/apple-touch-icon.png",
     "homepage": "https://actitud.fm/",
     "stationUuid": "9b64520a-ae4e-4f41-aaeb-9fc3f635bd4a",
-    "checkedAt": "2026-12-31T19:43:50.432Z",
+    "checkedAt": "2027-01-01T12:26:21.768Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Salamá Stereo 91.5 FM",
+    "url": "https://cast5.my-control-panel.com/proxy/salamastereo/stream",
+    "country": "GT",
+    "type": "latin",
+    "tags": [
+      "latin",
+      "pop"
+    ],
+    "codec": "AAC",
+    "bitrate": 96,
+    "language": "spanish",
+    "favicon": "https://i0.wp.com/salamastereo915.com/wp-content/uploads/2024/10/cropped-logo-salama.png?fit=180%2C180&ssl=1",
+    "homepage": "https://salamastereo915.com/",
+    "stationUuid": "507b8fa8-40df-4b0d-bc13-b68449a0687a",
+    "checkedAt": "2027-01-01T12:26:25.906Z",
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "lastFailure": "HTTP 404"
   },
   {
     "name": "Actitud 100.9 FM",
@@ -193,7 +234,7 @@
     "favicon": "http://actitud.fm/wp-content/uploads/2017/09/logo-fb-white.png",
     "homepage": "https://actitud.fm/",
     "stationUuid": "eb5366ae-d727-405e-91b8-04a4638eb1ec",
-    "checkedAt": "2026-12-31T19:43:55.198Z",
+    "checkedAt": "2027-01-01T12:26:26.533Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -210,7 +251,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "06c833c3-6945-41d2-afef-b7ae14adcfe6",
-    "checkedAt": "2026-12-31T19:43:55.224Z",
+    "checkedAt": "2027-01-01T12:26:26.557Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -227,7 +268,7 @@
     "favicon": null,
     "homepage": "https://arcaradiohd.com/radioplayer/index.html",
     "stationUuid": "37749565-26fc-491c-981e-1e8434bb2fb1",
-    "checkedAt": "2026-12-31T19:43:55.250Z",
+    "checkedAt": "2027-01-01T12:26:26.642Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -244,10 +285,27 @@
     "favicon": "https://www.futuraradio.com.gt/assets/img/futura_923.png",
     "homepage": "https://www.futuraradio.com.gt/#/",
     "stationUuid": "3a4bea5a-1aa1-4e73-bc6c-50737a4558f5",
-    "checkedAt": "2026-12-31T19:43:55.583Z",
+    "checkedAt": "2027-01-01T12:26:26.978Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
+  },
+  {
+    "name": "Metropolis Antigua",
+    "url": "https://polaris.hostingnica.net:7010/stream",
+    "country": "GT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": "spanish",
+    "favicon": "https://metropolisantigua.com/wp-content/uploads/2025/11/cropped-logo-3-192x192.png",
+    "homepage": "https://metropolisantigua.com/",
+    "stationUuid": "e6d7a104-c09d-42d6-985d-9da6c70c1d8b",
+    "checkedAt": "2027-01-01T12:26:27.571Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Aires Radio Musica Xela",
@@ -263,30 +321,9 @@
     "favicon": "https://www.appcreator24.com/srv/imgs/gen/309761_ico.png?v=28",
     "homepage": "https://aires.radiostream321.com/",
     "stationUuid": "12dcec60-9b7c-4144-8053-a7b754f2092b",
-    "checkedAt": "2026-12-31T19:43:57.839Z",
+    "checkedAt": "2027-01-01T12:26:29.092Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Radio Siglo",
-    "url": "https://play10.tikast.com/proxy/siglo1047?mp=/stream",
-    "country": "GT",
-    "type": "news",
-    "tags": [
-      "news",
-      "sports",
-      "talk"
-    ],
-    "codec": "AAC+",
-    "bitrate": 96,
-    "language": "spanish",
-    "favicon": null,
-    "homepage": null,
-    "stationUuid": "3adf559b-ce98-4864-b4ca-0314583812d5",
-    "checkedAt": "2026-12-31T19:43:57.974Z",
-    "status": 404,
-    "contentType": "text/html; charset=utf-8",
-    "lastFailure": "HTTP 404"
   }
 ]

@@ -11,7 +11,7 @@
     "favicon": null,
     "homepage": "https://nostalgie.at/radioplayer/",
     "stationUuid": "c20abc11-245c-4ff7-a85f-bf4ed7851749",
-    "checkedAt": "2026-12-31T18:42:53.513Z",
+    "checkedAt": "2027-01-01T11:19:38.685Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -37,7 +37,7 @@
     "favicon": null,
     "homepage": "https://vanessa-unreceptive-dia.ngrok-free.dev/",
     "stationUuid": "812223d2-81b1-49c2-9bc4-b0b7b3f026c2",
-    "checkedAt": "2026-12-31T18:42:54.770Z",
+    "checkedAt": "2027-01-01T11:19:39.976Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -57,7 +57,7 @@
     "favicon": "https://vogalfunk.com/wp-content/uploads/2021/01/VF_Web_Grafik_Home.png",
     "homepage": "https://www.acousticlakeside.com/",
     "stationUuid": "ce13abb5-0471-4501-863d-5fd6de469d7d",
-    "checkedAt": "2026-12-31T18:42:55.459Z",
+    "checkedAt": "2027-01-01T11:19:40.559Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -80,7 +80,7 @@
     "favicon": "https://cdn.sanity.io/images/0smxd0yv/production/e21c49aec89f19279ac0b5d37a283e0a5be838c1-500x500.svg?w=300&h=300&fm=png&fit=max&auto=format",
     "homepage": "https://callshopradio.com/",
     "stationUuid": "1d60fa7b-fb94-4a5f-ac41-1215e9c33391",
-    "checkedAt": "2026-12-31T18:42:55.749Z",
+    "checkedAt": "2027-01-01T11:19:40.942Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -104,10 +104,31 @@
     "favicon": "https://www.fro.at/wp-content/themes/fro/images/fro_favicon_32x32pxl.png",
     "homepage": "http://www.fro.at/index.php",
     "stationUuid": "961d67e0-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-31T18:42:56.096Z",
+    "checkedAt": "2027-01-01T11:19:41.232Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Stahlradio",
+    "url": "https://simba.streampanel.cloud:5280/stream",
+    "country": "AT",
+    "type": "at",
+    "tags": [
+      "at",
+      "austria",
+      "central-europe"
+    ],
+    "codec": null,
+    "bitrate": 0,
+    "language": "german",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "b2aa0562-0b3c-4547-b128-eb08cf4440ff",
+    "checkedAt": "2027-01-01T11:19:41.292Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "WELLE 1 - Oberösterreich - HQ",
@@ -123,7 +144,7 @@
     "favicon": "https://welle1.at/wp-content/uploads/2020/06/cropped-radiopro_theme_icon_1080x1080_2020-180x180.png",
     "homepage": "https://welle1.at/",
     "stationUuid": "65d4ae6a-eda2-4d2c-bc68-7b8ee6310bde",
-    "checkedAt": "2026-12-31T18:42:56.126Z",
+    "checkedAt": "2027-01-01T11:19:41.367Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -143,7 +164,7 @@
     "favicon": "https://static.wixstatic.com/media/548694_aae16b06081043c2822c5e9eadff5bde%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/548694_aae16b06081043c2822c5e9eadff5bde%7emv2.png",
     "homepage": "https://www.t-rock.at/",
     "stationUuid": "3493572b-9798-40b2-98fb-aef2295b6133",
-    "checkedAt": "2026-12-31T18:43:02.459Z",
+    "checkedAt": "2027-01-01T11:19:46.862Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -166,7 +187,7 @@
     "favicon": "https://cdn.brandfetch.io/idBu4-_WiS/w/2048/h/2048/theme/dark/icon.jpeg?c=1bxid64Mup7aczewSAYMX&t=1769076313016",
     "homepage": "https://energy.at/",
     "stationUuid": "f9e99aae-d4cc-47e3-ac1a-cecc842343a1",
-    "checkedAt": "2026-12-31T18:43:03.693Z",
+    "checkedAt": "2027-01-01T11:19:48.184Z",
     "status": 403,
     "contentType": "text/plain; charset=utf-8",
     "lastFailure": "HTTP 403"
@@ -185,10 +206,29 @@
     "favicon": "http://www.radiosol.at/favicon.ico",
     "homepage": "http://www.radiosol.at/",
     "stationUuid": "962492bf-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-31T18:43:06.401Z",
+    "checkedAt": "2027-01-01T11:19:50.970Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Museumsradio AM 1476",
+    "url": "https://museum.streamserver24.com:8080/stream",
+    "country": "AT",
+    "type": "international",
+    "tags": [
+      "international"
+    ],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": null,
+    "favicon": null,
+    "homepage": "https://plattenkiste.radio/",
+    "stationUuid": "cfe922ac-2063-42b3-9bda-2c115488106d",
+    "checkedAt": "2027-01-01T11:19:51.874Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
   },
   {
     "name": "Styrialounge",
@@ -204,7 +244,7 @@
     "favicon": null,
     "homepage": "https://styrialounge.com/",
     "stationUuid": "63c4bb83-8567-42e3-ad1c-c1968b367ecf",
-    "checkedAt": "2026-12-31T18:43:07.697Z",
+    "checkedAt": "2027-01-01T11:19:52.200Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -223,7 +263,7 @@
     "favicon": null,
     "homepage": "https://www.kronehit.at/",
     "stationUuid": "0a4053ad-4e90-40f2-993c-540b4ed2e667",
-    "checkedAt": "2026-12-31T18:43:07.789Z",
+    "checkedAt": "2027-01-01T11:19:52.342Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -240,7 +280,7 @@
     "favicon": null,
     "homepage": "https://www.radio886.at/",
     "stationUuid": "0cee0f71-175b-4c1d-9b32-8939e2797151",
-    "checkedAt": "2026-12-31T18:43:08.720Z",
+    "checkedAt": "2027-01-01T11:19:53.025Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -257,7 +297,7 @@
     "favicon": null,
     "homepage": "https://www.radio886.at/",
     "stationUuid": "df6d4fe8-6f77-49fc-bb3a-9341e5d9f54c",
-    "checkedAt": "2026-12-31T18:43:08.724Z",
+    "checkedAt": "2027-01-01T11:19:53.058Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -274,7 +314,7 @@
     "favicon": null,
     "homepage": "https://www.radio886.at/",
     "stationUuid": "7c630780-bfce-43d8-ae6a-fabfe4ca3a05",
-    "checkedAt": "2026-12-31T18:43:08.766Z",
+    "checkedAt": "2027-01-01T11:19:53.080Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -291,7 +331,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "d969748b-895b-4dbc-a929-e06317b6d4a8",
-    "checkedAt": "2026-12-31T18:43:08.956Z",
+    "checkedAt": "2027-01-01T11:19:53.259Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -308,7 +348,7 @@
     "favicon": "https://austrianpowerradio.com/favicon.ico",
     "homepage": "https://austrianpowerradio.com/",
     "stationUuid": "216d8ef9-e1fe-49fc-a44b-1f6896f6a680",
-    "checkedAt": "2026-12-31T18:43:10.449Z",
+    "checkedAt": "2027-01-01T11:19:54.426Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -325,7 +365,7 @@
     "favicon": "https://austrianpowerradio.com/wp-content/uploads/2024/04/Logo_transparen-WEISSt-768x841.png",
     "homepage": "https://austrianpowerradio.com/",
     "stationUuid": "e56af1d8-ec96-40c7-bb6c-00dc06e3b453",
-    "checkedAt": "2026-12-31T18:43:10.461Z",
+    "checkedAt": "2027-01-01T11:19:54.451Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -342,7 +382,7 @@
     "favicon": null,
     "homepage": "https://www.fhstp.ac.at/en/campus/on-campus-media/campus-city-radio-94.4",
     "stationUuid": "5fd361c7-c8be-4efb-9581-b4f514683078",
-    "checkedAt": "2026-12-31T18:43:11.419Z",
+    "checkedAt": "2027-01-01T11:19:55.245Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -359,7 +399,7 @@
     "favicon": null,
     "homepage": "http://audio.gendercriminals.gay/listen/garage_sounds/radio.mp3.m3u",
     "stationUuid": "256e2302-c65a-491d-a65d-dcac07bf40ca",
-    "checkedAt": "2026-12-31T18:43:13.899Z",
+    "checkedAt": "2027-01-01T11:19:57.644Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -376,7 +416,92 @@
     "favicon": "https://infinisync.at/data/images/logo_small.png",
     "homepage": "https://infinisync.at/",
     "stationUuid": "935cbbf6-312f-4adb-b7e9-79404e53f52f",
-    "checkedAt": "2026-12-31T18:43:14.891Z",
+    "checkedAt": "2027-01-01T11:19:58.344Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "museumsradio",
+    "url": "https://museum.streamserver24.com:8080/stream",
+    "country": "AT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "german",
+    "favicon": null,
+    "homepage": "https://www.plattenkiste.net/",
+    "stationUuid": "73d444ea-c4e4-43cc-a8b1-4ea9ed7b5eea",
+    "checkedAt": "2027-01-01T11:20:00.679Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "museumsradio",
+    "url": "https://museum.streamserver24.com:8080/stream",
+    "country": "AT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "german",
+    "favicon": null,
+    "homepage": "https://museum.streamserver24.com:8080/stream",
+    "stationUuid": "629fde89-f1d3-4935-a81b-20f927b4f198",
+    "checkedAt": "2027-01-01T11:20:00.727Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "museumsradio",
+    "url": "https://museum.streamserver24.com:8080/stream",
+    "country": "AT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "german",
+    "favicon": null,
+    "homepage": "https://www.plattenkiste.net/",
+    "stationUuid": "cc338f08-2284-412e-b8e1-c055e1145266",
+    "checkedAt": "2027-01-01T11:20:00.733Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "museumsradio",
+    "url": "https://museum.streamserver24.com:8080/stream",
+    "country": "AT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "german",
+    "favicon": null,
+    "homepage": "https://www.plattenkiste.net/",
+    "stationUuid": "b8d80240-6c88-477a-9e28-49b891489265",
+    "checkedAt": "2027-01-01T11:20:00.749Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Museumsradio AM 1476",
+    "url": "https://museum.streamserver24.com:8080/stream/1/",
+    "country": "AT",
+    "type": "MP3",
+    "tags": [],
+    "codec": "MP3",
+    "bitrate": 256,
+    "language": "german",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "48ac2cb1-830c-4f39-9dea-c00bd8aacda8",
+    "checkedAt": "2027-01-01T11:20:00.774Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -393,7 +518,7 @@
     "favicon": null,
     "homepage": "http://www.radioharmonie.at/",
     "stationUuid": "96096e93-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-31T18:43:19.838Z",
+    "checkedAt": "2027-01-01T11:20:03.369Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -410,7 +535,7 @@
     "favicon": null,
     "homepage": "http://www.radiomax.at/",
     "stationUuid": "960633eb-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-31T18:43:20.205Z",
+    "checkedAt": "2027-01-01T11:20:03.995Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -427,7 +552,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "14d62c34-95ef-4d67-aa63-7fe3c1aa7795",
-    "checkedAt": "2026-12-31T18:43:20.960Z",
+    "checkedAt": "2027-01-01T11:20:04.892Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -444,7 +569,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "6c66f5e7-3989-4836-85b9-ffcec7ba877b",
-    "checkedAt": "2026-12-31T18:43:21.009Z",
+    "checkedAt": "2027-01-01T11:20:04.977Z",
     "status": 451,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 451"
@@ -461,7 +586,7 @@
     "favicon": "https://replayscape.com/pix/logo/171206a_simpler_full_0of12_zoom_tiny_blue.jpg",
     "homepage": "https://replayscape.com/",
     "stationUuid": "a9c48772-e12c-4eb6-9fd2-39d13240fce2",
-    "checkedAt": "2026-12-31T18:43:21.854Z",
+    "checkedAt": "2027-01-01T11:20:05.943Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -478,7 +603,7 @@
     "favicon": "https://replayscape.com/pix/logo/171206a_simpler_full_0of12_zoom_tiny_blue.jpg",
     "homepage": "https://replayscape.com/",
     "stationUuid": "dbd87fa6-def3-4d64-81dc-77a30609b49f",
-    "checkedAt": "2026-12-31T18:43:21.893Z",
+    "checkedAt": "2027-01-01T11:20:05.969Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -495,7 +620,7 @@
     "favicon": "https://replayscape.com/pix/logo/171206a_simpler_full_0of12_zoom_tiny_blue.jpg",
     "homepage": "https://replayscape.com/",
     "stationUuid": "67e0ad0a-b3b4-4385-b5df-f0c61fe72b11",
-    "checkedAt": "2026-12-31T18:43:21.895Z",
+    "checkedAt": "2027-01-01T11:20:06.034Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -512,7 +637,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "7d1068fe-99da-4d8e-a843-ee4f2f8bf6d2",
-    "checkedAt": "2026-12-31T18:43:22.057Z",
+    "checkedAt": "2027-01-01T11:20:06.090Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -529,7 +654,7 @@
     "favicon": "http://audio.gendercriminals.gay/static/uploads/sleepytime_tea/album_art.1711358678.jpg",
     "homepage": "http://audio.gendercriminals.gay/",
     "stationUuid": "777df551-2ce6-4797-a460-de591bcc91c9",
-    "checkedAt": "2026-12-31T18:43:22.907Z",
+    "checkedAt": "2027-01-01T11:20:07.042Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -546,7 +671,7 @@
     "favicon": null,
     "homepage": "https://styrialounge.com/",
     "stationUuid": "b45a5241-119c-11e9-a80b-52543be04c81",
-    "checkedAt": "2026-12-31T18:43:23.037Z",
+    "checkedAt": "2027-01-01T11:20:07.153Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -563,7 +688,7 @@
     "favicon": "https://www.sub.fm/wp-content/uploads/2020/11/subfm350-1.png",
     "homepage": "https://www.sub.fm/",
     "stationUuid": "1e001fc9-5e74-492c-9154-e8eae252a14a",
-    "checkedAt": "2026-12-31T18:43:23.119Z",
+    "checkedAt": "2027-01-01T11:20:07.299Z",
     "status": 404,
     "contentType": "text/html; charset=UTF-8",
     "lastFailure": "HTTP 404"
@@ -580,7 +705,7 @@
     "favicon": null,
     "homepage": "http://www.superfly.fm/",
     "stationUuid": "9605bab6-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-31T18:43:23.183Z",
+    "checkedAt": "2027-01-01T11:20:07.434Z",
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "lastFailure": "HTTP 404"
@@ -597,27 +722,10 @@
     "favicon": "https://superfly.fm/player/img/s_logo.png?cb=V3000009",
     "homepage": "https://superfly.fm/player/index.php?stream=web_pure_playlist%22",
     "stationUuid": "28ab7f9d-2cb7-4f56-9f10-69c59cc15916",
-    "checkedAt": "2026-12-31T18:43:23.254Z",
+    "checkedAt": "2027-01-01T11:20:07.508Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "WEL 105,5",
-    "url": "http://wel105point5.stream.laut.fm/wel105point5",
-    "country": "AT",
-    "type": "MP3",
-    "tags": [],
-    "codec": "MP3",
-    "bitrate": 128,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://laut.fm/wel105point5",
-    "stationUuid": "2cfa421b-b335-4c19-8a2f-920ac7bbb94b",
-    "checkedAt": "2026-12-31T18:43:23.849Z",
-    "status": 429,
-    "contentType": "text/html",
-    "lastFailure": "HTTP 429"
   },
   {
     "name": "Freies Radio Österreich",
@@ -631,7 +739,7 @@
     "favicon": null,
     "homepage": "http://www.fro.at/",
     "stationUuid": "9605fc47-0601-11e8-ae97-52543be04c81",
-    "checkedAt": "2026-12-31T18:43:24.120Z",
+    "checkedAt": "2027-01-01T11:20:08.829Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -648,27 +756,10 @@
     "favicon": null,
     "homepage": "https://www.oe24radio.at/player/radioplayer/5",
     "stationUuid": "80630be8-1675-47d3-8c1f-d53eb48a7d3f",
-    "checkedAt": "2026-12-31T18:43:25.078Z",
+    "checkedAt": "2027-01-01T11:20:09.795Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
-  },
-  {
-    "name": "Servus Radio",
-    "url": "https://servusradio.at/radiochannel/servusradio/",
-    "country": "AT",
-    "type": "Other",
-    "tags": [],
-    "codec": null,
-    "bitrate": 0,
-    "language": null,
-    "favicon": null,
-    "homepage": "https://servusradio.at/",
-    "stationUuid": "0ce77775-9058-497b-b9e1-fd961fe507a4",
-    "checkedAt": "2026-12-31T18:43:25.128Z",
-    "status": 403,
-    "contentType": "text/html; charset=UTF-8",
-    "lastFailure": "HTTP 403"
   },
   {
     "name": "Stadtradio Krems",
@@ -684,7 +775,7 @@
     "favicon": "https://www.stadtradio.at/favicon.ico",
     "homepage": "https://www.stadtradio.at/",
     "stationUuid": "eb62bb35-c701-41ec-b661-661412cffaf9",
-    "checkedAt": "2026-12-31T18:43:25.923Z",
+    "checkedAt": "2027-01-01T11:20:10.989Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
@@ -706,7 +797,7 @@
     "favicon": "https://example.com/besticon.png",
     "homepage": "https://28radio.cc/",
     "stationUuid": "c15e7f15-b5b3-4bca-9a42-c97f345ed2f4",
-    "checkedAt": "2026-12-31T18:43:26.131Z",
+    "checkedAt": "2027-01-01T11:20:11.190Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -728,7 +819,7 @@
     "favicon": "https://example.com/besticon.png",
     "homepage": "https://28radio.cc/",
     "stationUuid": "3356312f-f88a-4fe1-b752-cc28c07ad927",
-    "checkedAt": "2026-12-31T18:43:26.140Z",
+    "checkedAt": "2027-01-01T11:20:11.201Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -750,7 +841,7 @@
     "favicon": "https://example.com/besticon.png",
     "homepage": "https://28radio.cc/",
     "stationUuid": "ea59d91a-bf84-4650-8817-46bdda4f72a5",
-    "checkedAt": "2026-12-31T18:43:26.145Z",
+    "checkedAt": "2027-01-01T11:20:11.227Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -769,7 +860,7 @@
     "favicon": "http://audio.gendercriminals.gay/static/uploads/sleepytime_tea/album_art.1711358678.jpg",
     "homepage": "http://audio.gendercriminals.gay/public/lo-fi_halloween_and_chill",
     "stationUuid": "171259e7-3712-4ce4-9af8-602eab100870",
-    "checkedAt": "2026-12-31T18:43:27.186Z",
+    "checkedAt": "2027-01-01T11:20:12.780Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -788,7 +879,7 @@
     "favicon": "http://audio.gendercriminals.gay/static/uploads/sleepytime_tea/album_art.1711358678.jpg",
     "homepage": "http://audio.gendercriminals.gay/public/lo-fi_halloween_and_chill",
     "stationUuid": "93fbc908-ad0f-4fec-977b-b6296f89a9f1",
-    "checkedAt": "2026-12-31T18:43:27.233Z",
+    "checkedAt": "2027-01-01T11:20:12.782Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -805,7 +896,7 @@
     "favicon": "https://img.redbull.com/images/c_scale,w_120/favicons/www.redbull.com/favicon/apple-touch-icon-120.png",
     "homepage": "http://www.redbull.tv/",
     "stationUuid": "ce5e3664-f894-11e8-a237-52543be04c81",
-    "checkedAt": "2026-12-31T18:43:27.580Z",
+    "checkedAt": "2027-01-01T11:20:13.042Z",
     "status": 404,
     "contentType": "application/x-mpegURL",
     "lastFailure": "HTTP 404"
@@ -824,9 +915,9 @@
     "favicon": "https://emap.fm/images/logo_emap.gif",
     "homepage": "https://emap.fm/",
     "stationUuid": "8837db1f-de40-4205-80c1-cc78ca807e84",
-    "checkedAt": "2026-12-31T18:43:27.605Z",
+    "checkedAt": "2027-01-01T11:20:13.168Z",
     "status": null,
     "contentType": null,
-    "lastFailure": "The operation was aborted due to timeout"
+    "lastFailure": "fetch failed"
   }
 ]

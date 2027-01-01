@@ -17,7 +17,7 @@
     "favicon": null,
     "homepage": "https://flavaradioandtv.com/",
     "stationUuid": "7f5bc9bf-6987-4644-aed2-c64c6e20805b",
-    "checkedAt": "2026-12-31T21:07:34.139Z",
+    "checkedAt": "2027-01-01T13:46:47.594Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -38,7 +38,7 @@
     "favicon": null,
     "homepage": "https://kasamaradio.com/",
     "stationUuid": "9a4b7c3f-f637-46e8-b915-2c755e475fd1",
-    "checkedAt": "2026-12-31T21:07:34.140Z",
+    "checkedAt": "2027-01-01T13:46:47.595Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -59,7 +59,7 @@
     "favicon": null,
     "homepage": "https://kfmmansa.radio12345.com/",
     "stationUuid": "581d323f-0fe1-4aae-8cb8-f26815897284",
-    "checkedAt": "2026-12-31T21:07:35.099Z",
+    "checkedAt": "2027-01-01T13:46:48.413Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -80,7 +80,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "03fbba24-8323-4247-b611-62a1dca6b03e",
-    "checkedAt": "2026-12-31T21:07:35.306Z",
+    "checkedAt": "2027-01-01T13:46:48.521Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -101,7 +101,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "42af65ce-abef-47e2-b9b9-cb2b1f1c3aab",
-    "checkedAt": "2026-12-31T21:07:36.302Z",
+    "checkedAt": "2027-01-01T13:46:49.153Z",
     "status": 404,
     "contentType": "text/html",
     "lastFailure": "HTTP 404"
@@ -122,7 +122,7 @@
     "favicon": null,
     "homepage": "https://www.radiomaria.co.zm/",
     "stationUuid": "74f66d82-991e-439c-9d81-69446f4d954f",
-    "checkedAt": "2026-12-31T21:07:36.444Z",
+    "checkedAt": "2027-01-01T13:46:49.249Z",
     "status": 401,
     "contentType": null,
     "lastFailure": "HTTP 401"
@@ -143,7 +143,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "87559094-0e45-49ad-ba5b-7b6cd2f7917c",
-    "checkedAt": "2026-12-31T21:07:36.693Z",
+    "checkedAt": "2027-01-01T13:46:49.299Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -164,7 +164,7 @@
     "favicon": null,
     "homepage": "https://sites.google.com/view/edgeboltradio/home",
     "stationUuid": "b709c349-9cb1-4ae1-b9cd-d56235a6d48b",
-    "checkedAt": "2026-12-31T21:07:37.741Z",
+    "checkedAt": "2027-01-01T13:46:50.213Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -181,10 +181,30 @@
     "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128",
     "homepage": "https://tinyurl.com/",
     "stationUuid": "f96625e1-752a-42d9-98e7-0a46aee76950",
-    "checkedAt": "2026-12-31T21:07:38.301Z",
+    "checkedAt": "2027-01-01T13:46:50.548Z",
     "status": null,
     "contentType": null,
     "lastFailure": "The operation was aborted due to timeout"
+  },
+  {
+    "name": "Byta FM",
+    "url": "https://s13.myradiostream.com/38946/listen.mp3",
+    "country": "ZM",
+    "type": "news",
+    "tags": [
+      "news",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "english",
+    "favicon": null,
+    "homepage": null,
+    "stationUuid": "6fa4b5a6-a1cf-4944-ad95-e766aca9745b",
+    "checkedAt": "2027-01-01T13:46:51.211Z",
+    "status": 401,
+    "contentType": null,
+    "lastFailure": "HTTP 401"
   },
   {
     "name": "Parliament Radio",
@@ -202,7 +222,28 @@
     "favicon": null,
     "homepage": "https://www.parliament.gov.zm/",
     "stationUuid": "ad6251f9-d345-4ecf-8b40-59af404e9cd2",
-    "checkedAt": "2026-12-31T21:07:40.442Z",
+    "checkedAt": "2027-01-01T13:46:51.901Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "fetch failed"
+  },
+  {
+    "name": "Tuta Radio",
+    "url": "https://s11.myradiostream.com/24282/;?type=http&nocache=1791494215",
+    "country": "ZM",
+    "type": "news",
+    "tags": [
+      "news",
+      "sports",
+      "talk"
+    ],
+    "codec": "MP3",
+    "bitrate": 96,
+    "language": "english",
+    "favicon": null,
+    "homepage": "https://tutaradio.com/",
+    "stationUuid": "eb76e7a2-25b7-4fb5-8415-8f39b938aee9",
+    "checkedAt": "2027-01-01T13:46:52.310Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"

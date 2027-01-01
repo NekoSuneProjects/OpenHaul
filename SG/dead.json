@@ -11,9 +11,9 @@
     "favicon": null,
     "homepage": "https://biblewitness.com/bwwr/",
     "stationUuid": "8b143b5e-e16c-4413-86d4-484b0ae55357",
-    "checkedAt": "2026-12-31T20:20:49.026Z",
+    "checkedAt": "2027-01-01T13:05:51.939Z",
     "status": 404,
-    "contentType": "text/html",
+    "contentType": "text/html; charset=ISO-8859-1",
     "lastFailure": "HTTP 404"
   },
   {
@@ -32,10 +32,29 @@
     "favicon": null,
     "homepage": "https://www.radiochutney.com/",
     "stationUuid": "68ea0711-c0e9-4a71-a3d0-efcd94ea0ca8",
-    "checkedAt": "2026-12-31T20:20:53.929Z",
+    "checkedAt": "2027-01-01T13:05:57.689Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"
+  },
+  {
+    "name": "indiego",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/INDIEGO_S01_PREM.aac",
+    "country": "SG",
+    "type": "melisten",
+    "tags": [
+      "melisten"
+    ],
+    "codec": "MP3",
+    "bitrate": 0,
+    "language": "english",
+    "favicon": "https://www16.mediacorp.sg/melisten/radiostation-logos/indiego.png",
+    "homepage": "https://www.melisten.sg/radio/indiego",
+    "stationUuid": "9b866c6a-f3b5-4032-ad24-62856c925b4c",
+    "checkedAt": "2027-01-01T13:06:01.653Z",
+    "status": null,
+    "contentType": null,
+    "lastFailure": "The operation was aborted due to timeout"
   },
   {
     "name": "UPDATED 88.3JIA Cantonese Song",
@@ -49,7 +68,7 @@
     "favicon": "https://kakee.sg/images/camokakislibraries/kakee-reskin/img-kakee-logo.png",
     "homepage": "https://kakee.sg/",
     "stationUuid": "aeeff4da-ef06-4562-b1ba-47cdac547889",
-    "checkedAt": "2026-12-31T20:20:58.483Z",
+    "checkedAt": "2027-01-01T13:06:10.221Z",
     "status": null,
     "contentType": null,
     "lastFailure": "fetch failed"
@@ -68,7 +87,7 @@
     "favicon": null,
     "homepage": null,
     "stationUuid": "4a4760a9-da09-4a12-9962-d9d7b545099c",
-    "checkedAt": "2026-12-31T20:20:59.152Z",
+    "checkedAt": "2027-01-01T13:06:11.108Z",
     "status": 403,
     "contentType": "text/html",
     "lastFailure": "HTTP 403"

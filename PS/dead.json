@@ -13,7 +13,7 @@
     "favicon": "https://yamakan.place/palestine/favicon.ico",
     "homepage": "https://yamakan.place/palestine/",
     "stationUuid": "d62fa52b-7c1c-492c-9861-cd2c0ec02f00",
-    "checkedAt": "2026-12-31T20:10:57.241Z",
+    "checkedAt": "2027-01-01T12:54:05.233Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -32,7 +32,7 @@
     "favicon": "https://www.radioalhara.net/favicon.ico",
     "homepage": "https://www.radioalhara.net/",
     "stationUuid": "308a9f58-fb54-44dc-b95d-bb40fe4f3631",
-    "checkedAt": "2026-12-31T20:10:57.244Z",
+    "checkedAt": "2027-01-01T12:54:05.241Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -51,7 +51,7 @@
     "favicon": "https://www.radioalhara.net/favicon.ico",
     "homepage": "https://www.radioalhara.net/",
     "stationUuid": "25099007-e335-4bad-bd3a-515a34be3cc4",
-    "checkedAt": "2026-12-31T20:10:57.268Z",
+    "checkedAt": "2027-01-01T12:54:05.248Z",
     "status": 404,
     "contentType": null,
     "lastFailure": "HTTP 404"
@@ -68,9 +68,28 @@
     "favicon": "https://amen24.ps/sites/default/files/amen-logo2_0.png",
     "homepage": "https://amen24.ps/",
     "stationUuid": "5a51cff5-24d5-422f-bbab-aa0a8078f88b",
-    "checkedAt": "2026-12-31T20:10:57.364Z",
-    "status": 401,
-    "contentType": null,
-    "lastFailure": "HTTP 401"
+    "checkedAt": "2027-01-01T12:54:05.298Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
+  },
+  {
+    "name": "Raya FM",
+    "url": "https://rstream.hadara.ps/proxy/raya/stream",
+    "country": "PS",
+    "type": "news",
+    "tags": [
+      "news"
+    ],
+    "codec": "MP3",
+    "bitrate": 128,
+    "language": null,
+    "favicon": "https://static-roov.rctiplus.id/images/radio/raya-fm-1753330916.jpg",
+    "homepage": "https://radiostream.novawap.com/",
+    "stationUuid": "5a98544a-340b-4c5a-82b7-4641b67a2264",
+    "checkedAt": "2027-01-01T12:54:05.310Z",
+    "status": 502,
+    "contentType": "text/html",
+    "lastFailure": "HTTP 502"
   }
 ]
